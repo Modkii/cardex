@@ -2,6 +2,7 @@
 // câmera e galeria funcionam. Apagada na Task 7.
 import { Canvas, Circle } from '@shopify/react-native-skia';
 import { CameraView, useCameraPermissions } from 'expo-camera';
+import { Link } from 'expo-router';
 import { Image } from 'expo-image';
 import * as ImagePicker from 'expo-image-picker';
 import { useEffect, useState } from 'react';
@@ -52,6 +53,9 @@ export default function VerificationScreen() {
   return (
     <SafeAreaView style={styles.safe}>
       <ScrollView contentContainerStyle={styles.container}>
+        <Link href="/ink-lab" style={{ color: '#FFFFFF', textDecorationLine: 'underline', marginBottom: 16 }}>
+          Abrir laboratório de tinta (Task 6)
+        </Link>
         <Text style={styles.title}>CARDEX · VERIFICAÇÃO</Text>
         <Text style={styles.caption}>Tela temporária da Task 1 (Expo SDK 58)</Text>
 
