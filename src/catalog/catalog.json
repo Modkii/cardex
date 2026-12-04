@@ -1,0 +1,197 @@
+{
+  "brands": [
+    { "id": "porsche", "name": "Porsche", "country": "DE" },
+    { "id": "ferrari", "name": "Ferrari", "country": "IT" },
+    { "id": "lamborghini", "name": "Lamborghini", "country": "IT" }
+  ],
+  "models": [
+    {
+      "id": "porsche-911",
+      "brandId": "porsche",
+      "name": "911",
+      "generations": [
+        {
+          "id": "porsche-911-993",
+          "name": "993",
+          "years": "1994–1998",
+          "rarity": "lendario",
+          "tags": ["anos-90", "coupe"],
+          "specs": { "hp": 272, "zeroTo100": 5.6, "topSpeedKmh": 270, "unitsProduced": 68881 },
+          "fact": "Último 911 refrigerado a ar."
+        },
+        {
+          "id": "porsche-911-996",
+          "name": "996",
+          "years": "1998–2004",
+          "rarity": "raro",
+          "tags": ["anos-2000", "coupe"],
+          "specs": { "hp": 300, "zeroTo100": 5.2, "topSpeedKmh": 280, "unitsProduced": 175262 },
+          "fact": "Primeiro 911 refrigerado a água, com os faróis 'ovo frito'."
+        },
+        {
+          "id": "porsche-911-992",
+          "name": "992",
+          "years": "2019–hoje",
+          "rarity": "comum",
+          "tags": ["atual", "coupe"],
+          "specs": { "hp": 385, "zeroTo100": 4.2, "topSpeedKmh": 293 },
+          "fact": "A geração atual, a mais vista nas ruas."
+        }
+      ]
+    },
+    {
+      "id": "porsche-cayman",
+      "brandId": "porsche",
+      "name": "Cayman",
+      "generations": [
+        {
+          "id": "porsche-cayman-987",
+          "name": "987",
+          "years": "2005–2012",
+          "rarity": "comum",
+          "tags": ["anos-2000", "coupe"],
+          "specs": { "hp": 245, "zeroTo100": 6.1, "topSpeedKmh": 258 },
+          "fact": "Cupê de motor central derivado do Boxster."
+        }
+      ]
+    },
+    {
+      "id": "porsche-carrera-gt",
+      "brandId": "porsche",
+      "name": "Carrera GT",
+      "generations": [
+        {
+          "id": "porsche-carrera-gt-980",
+          "name": "980",
+          "years": "2003–2006",
+          "rarity": "exotico",
+          "tags": ["anos-2000", "hipercarro", "v10"],
+          "specs": { "hp": 612, "zeroTo100": 3.9, "topSpeedKmh": 330, "unitsProduced": 1270 },
+          "fact": "O V10 nasceu de um projeto de corrida que nunca chegou à pista."
+        }
+      ]
+    },
+    {
+      "id": "ferrari-458",
+      "brandId": "ferrari",
+      "name": "458",
+      "generations": [
+        {
+          "id": "ferrari-458-italia",
+          "name": "Italia",
+          "years": "2009–2015",
+          "rarity": "epico",
+          "tags": ["anos-2010", "v8"],
+          "specs": { "hp": 570, "zeroTo100": 3.4, "topSpeedKmh": 325 },
+          "fact": "O último Ferrari V8 de motor central sem turbo."
+        },
+        {
+          "id": "ferrari-458-speciale",
+          "name": "Speciale",
+          "years": "2013–2015",
+          "rarity": "lendario",
+          "tags": ["anos-2010", "v8"],
+          "specs": { "hp": 605, "zeroTo100": 3.0, "topSpeedKmh": 325 },
+          "fact": "Versão leve e afiada do 458, com 605 cv aspirados."
+        }
+      ]
+    },
+    {
+      "id": "ferrari-f40",
+      "brandId": "ferrari",
+      "name": "F40",
+      "generations": [
+        {
+          "id": "ferrari-f40-f40",
+          "name": "F40",
+          "years": "1987–1992",
+          "rarity": "exotico",
+          "tags": ["anos-80", "hipercarro", "v8"],
+          "specs": { "hp": 478, "zeroTo100": 4.1, "topSpeedKmh": 324, "unitsProduced": 1315 },
+          "fact": "Último Ferrari aprovado pessoalmente por Enzo Ferrari."
+        }
+      ]
+    },
+    {
+      "id": "ferrari-laferrari",
+      "brandId": "ferrari",
+      "name": "LaFerrari",
+      "generations": [
+        {
+          "id": "ferrari-laferrari-laferrari",
+          "name": "LaFerrari",
+          "years": "2013–2016",
+          "rarity": "mitico",
+          "tags": ["anos-2010", "hipercarro", "hibrido", "v12"],
+          "specs": { "hp": 963, "zeroTo100": 2.9, "topSpeedKmh": 350, "unitsProduced": 499 },
+          "fact": "Primeiro Ferrari híbrido de produção."
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-huracan",
+      "brandId": "lamborghini",
+      "name": "Huracán",
+      "generations": [
+        {
+          "id": "lamborghini-huracan-lp610",
+          "name": "LP610-4",
+          "years": "2014–2019",
+          "rarity": "epico",
+          "tags": ["anos-2010", "v10"],
+          "specs": { "hp": 610, "zeroTo100": 3.2, "topSpeedKmh": 325 },
+          "fact": "Substituiu o Gallardo mantendo o V10 aspirado."
+        },
+        {
+          "id": "lamborghini-huracan-evo",
+          "name": "EVO",
+          "years": "2019–2024",
+          "rarity": "raro",
+          "tags": ["anos-2010", "atual", "v10"],
+          "specs": { "hp": 640, "zeroTo100": 2.9, "topSpeedKmh": 325 },
+          "fact": "Herdou o motor do Performante e ganhou direção nas quatro rodas."
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-diablo",
+      "brandId": "lamborghini",
+      "name": "Diablo",
+      "generations": [
+        {
+          "id": "lamborghini-diablo-vt",
+          "name": "VT",
+          "years": "1993–1998",
+          "rarity": "lendario",
+          "tags": ["anos-90", "v12"],
+          "specs": { "hp": 492, "zeroTo100": 4.5, "topSpeedKmh": 325 },
+          "fact": "Primeiro Lamborghini a passar dos 320 km/h."
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-aventador",
+      "brandId": "lamborghini",
+      "name": "Aventador",
+      "generations": [
+        {
+          "id": "lamborghini-aventador-lp700",
+          "name": "LP700-4",
+          "years": "2011–2016",
+          "rarity": "lendario",
+          "tags": ["anos-2010", "v12"],
+          "specs": { "hp": 700, "zeroTo100": 2.9, "topSpeedKmh": 350 },
+          "fact": "Primeiro Lamborghini com monocoque inteiro de fibra de carbono."
+        }
+      ]
+    }
+  ],
+  "collections": [
+    { "id": "anos-90", "name": "Esportivos dos anos 90", "rule": { "tag": "anos-90" } },
+    {
+      "id": "hipercarros",
+      "name": "Hipercarros",
+      "generationIds": ["ferrari-f40-f40", "porsche-carrera-gt-980", "ferrari-laferrari-laferrari"]
+    }
+  ]
+}
