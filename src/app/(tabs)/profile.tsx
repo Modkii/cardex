@@ -12,13 +12,16 @@ import { useAuth } from '@/state/AuthContext';
 import { useCardexData } from '@/state/useCardexData';
 import { tokens } from '@/theme/tokens';
 
+const REMOVED_LABEL = 'Removido do catálogo';
+
 export default function ProfileScreen() {
   const { user, signOut } = useAuth();
   const { catalog, sightings } = useCardexData();
 
   const rarest = rarestSighting(catalog, sightings);
   const rarestRef = rarest?.sighting.generationId ? getGenerationRef(catalog, rarest.sighting.generationId) : undefined;
-  const outside = sightings.filter((s) => s.generationId === null);
+  // Fora do catálogo = digitadas à mão + as de gerações que saíram do catálogo (não contam no progresso).
+  const outside = sightings.filter((s) => s.generationId === null || getGenerationRef(catalog, s.generationId) === undefined);
 
   return (
     <Screen eyebrow="Cardex" title="Perfil" scroll>
@@ -65,10 +68,10 @@ export default function ProfileScreen() {
                 source={{ uri: s.photoUri }}
                 style={styles.thumb}
                 contentFit="cover"
-                accessibilityLabel={`Foto de ${s.customName ?? 'carro fora do catálogo'}`}
+                accessibilityLabel={`Foto de ${s.customName ?? REMOVED_LABEL}`}
               />
               <View style={styles.rowText}>
-                <AppText>{s.customName ?? ''}</AppText>
+                <AppText muted={s.customName === null}>{s.customName ?? REMOVED_LABEL}</AppText>
                 <AppText variant="caption" muted>
                   {formatDate(s.takenAt)}
                 </AppText>

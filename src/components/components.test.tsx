@@ -35,6 +35,12 @@ describe('RarityBadge', () => {
     await render(<RarityBadge rarity="mitico" />);
     expect(screen.getByText('MÍTICO')).toBeTruthy();
   });
+
+  test('apagado: cinza e sem degradê, para gerações não capturadas', async () => {
+    await render(<RarityBadge rarity="mitico" muted />);
+    expect(screen.getAllByText('MÍTICO')).toHaveLength(1);
+    expect(screen.getByText('MÍTICO')).toHaveStyle({ color: tokens.colors.muted });
+  });
 });
 
 describe('ProgressRow', () => {

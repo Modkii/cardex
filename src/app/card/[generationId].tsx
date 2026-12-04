@@ -61,7 +61,7 @@ export default function CardScreen() {
         <AppText variant="caption" muted>
           {generation.years}
         </AppText>
-        <RarityBadge rarity={generation.rarity} />
+        <RarityBadge rarity={generation.rarity} muted={!latest} />
         <AppText variant="caption">{`Visto ${captures.length}x`}</AppText>
       </View>
 

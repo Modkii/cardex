@@ -33,6 +33,12 @@ export default function RegisterScreen() {
   const results = query.trim() ? searchGenerations(catalog, query) : [];
   const canSubmit = custom || selected !== null;
 
+  /** Nova busca desfaz a escolha: o carro escolhido pode nem estar mais na lista. */
+  function changeQuery(text: string) {
+    setQuery(text);
+    setSelected(null);
+  }
+
   async function save() {
     if (savingRef.current) return;
     const name = customName.trim();
@@ -79,7 +85,7 @@ export default function RegisterScreen() {
         </>
       ) : (
         <>
-          <TextField label="Buscar no catálogo" value={query} onChangeText={setQuery} placeholder="Marca, modelo ou geração" />
+          <TextField label="Buscar no catálogo" value={query} onChangeText={changeQuery} placeholder="Marca, modelo ou geração" />
           <View style={styles.results}>
             {results.map((ref) => {
               const isSelected = selected?.generation.id === ref.generation.id;

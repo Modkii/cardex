@@ -12,11 +12,14 @@ const MaskedView = MaskedViewImport as unknown as ComponentType<{ maskElement: R
 
 export interface RarityBadgeProps {
   rarity: Rarity;
+  /** Cinza e sem degradê, para gerações ainda não capturadas (sem cor). */
+  muted?: boolean;
 }
 
 /** Selo com o nome da raridade em caixa alta, na cor dela. O Mítico (multicolor) vem em degradê. */
-export function RarityBadge({ rarity }: RarityBadgeProps) {
+export function RarityBadge({ rarity, muted = false }: RarityBadgeProps) {
   const meta = rarityMeta(rarity);
+  if (muted) return <Badge label={meta.label} color={tokens.colors.muted} />;
   const [first = tokens.colors.text, second, ...rest] = meta.colors;
 
   if (second === undefined) return <Badge label={meta.label} color={first} />;

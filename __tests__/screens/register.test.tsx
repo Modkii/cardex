@@ -103,6 +103,19 @@ describe('RegisterScreen', () => {
     expect(add).toHaveBeenCalledTimes(1);
   });
 
+  test('mudar a busca depois de escolher desfaz a escolha (não salva um carro que sumiu da lista)', async () => {
+    const add = jest.fn(async (_userId: string, input: NewSighting) => savedFrom(input));
+    await renderRegister(add);
+    await fireEvent.changeText(screen.getByLabelText('Buscar no catálogo'), '911');
+    await fireEvent.press(await screen.findByText('Porsche · 911 · 993'));
+    expect(screen.getByRole('button', { name: 'REGISTRAR' })).toBeEnabled();
+    await fireEvent.changeText(screen.getByLabelText('Buscar no catálogo'), 'huracan');
+    expect(await screen.findByText('Lamborghini · Huracán · LP610-4')).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'REGISTRAR' })).toBeDisabled();
+    await fireEvent.press(screen.getByText('REGISTRAR'));
+    expect(add).not.toHaveBeenCalled();
+  });
+
   test('fora do catálogo exige o nome do carro e salva com generationId nulo', async () => {
     mockParams = { photoUri: 'file:///cam.jpg', source: 'camera' };
     const add = jest.fn(async (_userId: string, input: NewSighting) => savedFrom(input));

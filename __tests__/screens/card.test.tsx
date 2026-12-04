@@ -1,6 +1,7 @@
 import { screen } from '@testing-library/react-native';
 import CardScreen from '../../src/app/card/[generationId]';
 import { makeSighting, renderWithProviders } from '../../src/test/providers';
+import { tokens } from '../../src/theme/tokens';
 
 let mockParams: Record<string, string> = { generationId: 'porsche-911-993' };
 jest.mock('expo-router', () => ({
@@ -35,5 +36,17 @@ describe('CardScreen', () => {
     await renderWithProviders(<CardScreen />);
     expect(await screen.findByText('Visto 0x')).toBeTruthy();
     expect(screen.getByText('???')).toBeTruthy();
+  });
+
+  test('geração nunca capturada não mostra cor: o selo de raridade fica cinza', async () => {
+    mockParams = { generationId: 'ferrari-f40-f40' };
+    await renderWithProviders(<CardScreen />);
+    expect(await screen.findByText('EXÓTICO')).toHaveStyle({ color: tokens.colors.muted });
+  });
+
+  test('geração capturada mostra o selo na cor da raridade', async () => {
+    mockParams = { generationId: 'porsche-911-993' };
+    await renderWithProviders(<CardScreen />, { sightings: [makeSighting({ generationId: 'porsche-911-993' })] });
+    expect(await screen.findByText('LENDÁRIO')).toHaveStyle({ color: '#E8B23A' });
   });
 });

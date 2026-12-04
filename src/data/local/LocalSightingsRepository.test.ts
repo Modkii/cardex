@@ -3,7 +3,7 @@ import { Directory, File, Paths } from 'expo-file-system';
 import path from 'path';
 import type { NewSighting } from '../../domain/types';
 import { preparePhoto } from '../photo';
-import { LocalSightingsRepository, storePhotoLocally } from './LocalSightingsRepository';
+import { LocalSightingsRepository, resolvePhotoUri, storePhotoLocally } from './LocalSightingsRepository';
 
 jest.mock('../photo', () => ({
   ...jest.requireActual<typeof import('../photo')>('../photo'),
@@ -35,12 +35,14 @@ beforeEach(async () => {
 });
 
 describe('LocalSightingsRepository', () => {
-  const storePhoto = jest.fn(async (_source: string, id: string) => `file:///doc/sightings/${id}.jpg`);
+  // storePhoto devolve o caminho relativo à pasta de documentos; o repositório resolve na leitura.
+  const storePhoto = jest.fn(async (_source: string, id: string) => `sightings/${id}.jpg`);
+  const documentUri = () => 'file:///doc/';
 
   beforeEach(() => storePhoto.mockClear());
 
   test('add + list: mais recente primeiro, isolado por usuário', async () => {
-    const repo = new LocalSightingsRepository({ storePhoto, now: ticking() });
+    const repo = new LocalSightingsRepository({ storePhoto, documentUri, now: ticking() });
 
     const first = await repo.add('u1', input('porsche-911-993'));
     const second = await repo.add('u1', input('porsche-911-996'));
@@ -65,18 +67,67 @@ describe('LocalSightingsRepository', () => {
   });
 
   test('usuário sem capturas → []', async () => {
-    expect(await new LocalSightingsRepository({ storePhoto }).list('ninguem')).toEqual([]);
+    expect(await new LocalSightingsRepository({ storePhoto, documentUri }).list('ninguem')).toEqual([]);
   });
 
   test('ids únicos, createdAt em ISO e dados persistidos para outra instância', async () => {
-    const repo = new LocalSightingsRepository({ storePhoto });
+    const repo = new LocalSightingsRepository({ storePhoto, documentUri });
     const a = await repo.add('u1', input('porsche-911-993'));
     const b = await repo.add('u1', input('porsche-911-993'));
     expect(a.id).not.toBe(b.id);
     expect(a.createdAt).toMatch(ISO);
 
-    const again = await new LocalSightingsRepository({ storePhoto }).list('u1');
+    const again = await new LocalSightingsRepository({ storePhoto, documentUri }).list('u1');
     expect(again).toHaveLength(2);
+  });
+
+  test('guarda o caminho relativo: se a pasta do app mudar (atualização do Expo Go), a foto continua achada', async () => {
+    const before = new LocalSightingsRepository({ storePhoto, documentUri: () => 'file:///old-container/Documents/' });
+    const added = await before.add('u1', input('porsche-911-993'));
+    expect(added.photoUri).toBe(`file:///old-container/Documents/sightings/${added.id}.jpg`);
+
+    const raw = JSON.parse((await AsyncStorage.getItem('cardex.sightings.u1')) ?? '[]') as { photoUri: string }[];
+    expect(raw[0]?.photoUri).toBe(`sightings/${added.id}.jpg`);
+
+    const after = new LocalSightingsRepository({ storePhoto, documentUri: () => 'file:///new-container/Documents/' });
+    expect((await after.list('u1'))[0]?.photoUri).toBe(`file:///new-container/Documents/sightings/${added.id}.jpg`);
+  });
+
+  test('registro antigo com caminho absoluto é reapontado para a pasta atual, e continua assim depois de outro add', async () => {
+    const legacy = {
+      id: 'old-1',
+      userId: 'u1',
+      generationId: 'porsche-911-993',
+      customName: null,
+      photoUri: 'file:///var/mobile/Containers/Data/Application/OLD/Documents/ExponentExperienceData/cardex/sightings/old-1.jpg',
+      takenAt: '2026-01-02T12:00:00.000Z',
+      source: 'camera',
+      lat: null,
+      lng: null,
+      createdAt: '2026-01-02T12:00:00.000Z',
+    };
+    await AsyncStorage.setItem('cardex.sightings.u1', JSON.stringify([legacy]));
+    const repo = new LocalSightingsRepository({ storePhoto, documentUri: () => 'file:///new/', now: () => new Date('2026-02-01T00:00:00.000Z') });
+
+    expect((await repo.list('u1'))[0]?.photoUri).toBe('file:///new/sightings/old-1.jpg');
+    await repo.add('u1', input('porsche-911-996'));
+    const later = new LocalSightingsRepository({ storePhoto, documentUri: () => 'file:///newer/' });
+    expect((await later.list('u1')).map((s) => s.photoUri)).toEqual([
+      expect.stringMatching(/^file:\/\/\/newer\/sightings\/.+\.jpg$/),
+      'file:///newer/sightings/old-1.jpg',
+    ]);
+  });
+});
+
+describe('resolvePhotoUri', () => {
+  test('caminho relativo → dentro da pasta de documentos', () => {
+    expect(resolvePhotoUri('sightings/a.jpg', 'file:///doc/')).toBe('file:///doc/sightings/a.jpg');
+    expect(resolvePhotoUri('sightings/a.jpg', 'file:///doc')).toBe('file:///doc/sightings/a.jpg');
+  });
+
+  test('URI absoluta fora de sightings, ou de outro esquema, fica como está', () => {
+    expect(resolvePhotoUri('file:///tmp/x.jpg', 'file:///doc/')).toBe('file:///tmp/x.jpg');
+    expect(resolvePhotoUri('https://example.com/sightings/a.jpg', 'file:///doc/')).toBe('https://example.com/sightings/a.jpg');
   });
 });
 
@@ -88,16 +139,16 @@ describe('storePhotoLocally', () => {
     jest.mocked(preparePhoto).mockReset();
   });
 
-  test('prepara a foto e move para documentDirectory/sightings/<id>.jpg', async () => {
+  test('prepara a foto, move para documentDirectory/sightings/<id>.jpg e devolve o caminho relativo', async () => {
     const prepared = new File(Paths.cache, 'preparada.jpg');
     prepared.create();
     jest.mocked(preparePhoto).mockResolvedValue({ uri: prepared.uri, width: 1600, height: 1200 });
 
-    const uri = await storePhotoLocally('file:///tmp/original.jpg', 'abc-123');
+    const stored = await storePhotoLocally('file:///tmp/original.jpg', 'abc-123');
 
     expect(preparePhoto).toHaveBeenCalledWith('file:///tmp/original.jpg');
-    expect(uri).toBe(new File(Paths.document, 'sightings', 'abc-123.jpg').uri);
-    expect(new File(uri).exists).toBe(true);
+    expect(stored).toBe('sightings/abc-123.jpg');
+    expect(new File(Paths.document, 'sightings', 'abc-123.jpg').exists).toBe(true);
     expect(prepared.exists).toBe(false);
     expect(new Directory(Paths.document, 'sightings').exists).toBe(true);
   });
@@ -108,7 +159,7 @@ describe('storePhotoLocally', () => {
     prepared.create();
     jest.mocked(preparePhoto).mockResolvedValue({ uri: prepared.uri, width: 800, height: 600 });
 
-    const uri = await storePhotoLocally('file:///tmp/o2.jpg', 'id-2');
-    expect(new File(uri).exists).toBe(true);
+    await storePhotoLocally('file:///tmp/o2.jpg', 'id-2');
+    expect(new File(Paths.document, 'sightings', 'id-2.jpg').exists).toBe(true);
   });
 });

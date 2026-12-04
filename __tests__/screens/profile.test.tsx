@@ -18,6 +18,17 @@ describe('ProfileScreen', () => {
     expect(screen.getByText('Fusca azul')).toBeTruthy();
   });
 
+  test('captura de geração que saiu do catálogo aparece na lista fora do catálogo', async () => {
+    const sightings = [
+      makeSighting({ generationId: 'porsche-911-993' }),
+      makeSighting({ generationId: 'geracao-removida' }),
+    ];
+    await renderWithProviders(<ProfileScreen />, { sightings });
+    expect(await screen.findByText('2')).toBeTruthy();
+    expect(screen.getByText('Removido do catálogo')).toBeTruthy();
+    expect(screen.queryByText('Nenhuma captura fora do catálogo.')).toBeNull();
+  });
+
   test('sem capturas mostra 0 e "—" na mais rara', async () => {
     await renderWithProviders(<ProfileScreen />);
     expect(await screen.findByText('0')).toBeTruthy();

@@ -1,3 +1,4 @@
+import { useIsFocused } from 'expo-router';
 import { useCallback, useMemo, useRef, useState } from 'react';
 import { FlatList, StyleSheet, View, useWindowDimensions, type FlatListProps } from 'react-native';
 import type { CarModel, Generation } from '../domain/types';
@@ -43,6 +44,8 @@ export function GenerationGrid({ groups, captured, latestPhoto, onPressGeneratio
   const tile = Math.floor((width - tokens.border * (COLUMNS - 1)) / COLUMNS);
   const rows = useMemo(() => toRows(groups), [groups]);
   const [visible, setVisible] = useState<Set<string>>(() => new Set());
+  // Com outra tela por cima (card aberto), a grade continua montada: a tinta para.
+  const focused = useIsFocused();
 
   const onViewableItemsChanged = useRef(({ viewableItems }: ViewableItemsInfo) => {
     const next = new Set<string>();
@@ -57,20 +60,20 @@ export function GenerationGrid({ groups, captured, latestPhoto, onPressGeneratio
     ({ item }: { item: Row }) => {
       if (item.type === 'model') {
         return (
-          <View style={styles.modelRow}>
+          <View style={styles.modelRow} testID={`grid-row-${item.key}`}>
             <AppText variant="lead">{item.model.name}</AppText>
           </View>
         );
       }
       return (
-        <View style={styles.pairRow}>
+        <View style={styles.pairRow} testID={`grid-row-${item.key}`}>
           {item.generations.map((generation, index) => (
             <View key={generation.id} style={[styles.cell, index === 0 && styles.cellDivider]}>
               <GenerationTile
                 generation={generation}
                 captured={captured.has(generation.id)}
                 photoUri={latestPhoto.get(generation.id) ?? null}
-                animated={visible.has(generation.id)}
+                animated={focused && visible.has(generation.id)}
                 onPress={() => onPressGeneration(generation.id)}
                 size={tile}
                 showName={generation.name !== item.model.name}
@@ -80,7 +83,7 @@ export function GenerationGrid({ groups, captured, latestPhoto, onPressGeneratio
         </View>
       );
     },
-    [captured, latestPhoto, visible, onPressGeneration, tile],
+    [captured, latestPhoto, visible, focused, onPressGeneration, tile],
   );
 
   return (
@@ -91,6 +94,7 @@ export function GenerationGrid({ groups, captured, latestPhoto, onPressGeneratio
       onViewableItemsChanged={onViewableItemsChanged}
       viewabilityConfig={viewabilityConfig}
       contentContainerStyle={styles.content}
+      testID="generation-grid"
     />
   );
 }
