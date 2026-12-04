@@ -1,0 +1,37 @@
+# Cardex — contexto do projeto para o Claude Code
+
+App pessoal do Gabriel: uma "Pokédex de carros" para car spotting. Você fotografa um carro esportivo, identifica o modelo e ele entra na **Cardex** com uma raridade. O app mostra o progresso por **marca** e por **coleção**. Não vai ser lançado nas lojas: é um projeto pessoal e de portfólio.
+
+## Leia antes de qualquer coisa
+1. `docs/superpowers/specs/2026-12-03-cardex-design.md`: o documento de design (fonte da verdade).
+2. `docs/historico-decisoes.md`: o resumo da conversa de brainstorming em que tudo foi decidido, com o porquê de cada escolha.
+3. O plano da fase atual em `docs/superpowers/plans/`.
+
+## Fases (em ordem; não pule)
+1. **App.** Design, login e todas as funcionalidades, com dados locais. Plano: `docs/superpowers/plans/2026-12-03-cardex-fase-1-app.md`.
+2. **Supabase.** Login real e coleção na nuvem, ainda sem o catálogo real de carros.
+3. **Catálogo.** JSON dos carros esportivos, montado **junto com o Gabriel** (a IA rascunha e ele revisa).
+4. **Identificação por IA.** Claude Haiku 5.5 via Edge Function do Supabase.
+
+Depois: conquistas, XP, desafios, compartilhar card, comparar carros, mapa, animação de revelação e tema claro.
+
+Ao terminar uma fase, mostre ao Gabriel o resultado dos critérios de "pronto" e espere a aprovação dele. Para a fase seguinte, escreva um plano novo com a skill `superpowers:writing-plans`, a partir do spec.
+
+## Regras que não mudam
+- **Custo zero.** Nada de serviço pago, conta Apple paga ou recarga automática de créditos.
+- **Expo Go no iPhone** é o alvo. Use só bibliotecas incluídas no Expo Go, instaladas com `npx expo install`. Se algo exigir um development build (Mac/Xcode), **pare e pergunte**.
+- **TypeScript strict** e **TDD** nas regras de negócio (catálogo, coleções, progresso, tinta, dados).
+- Textos do app em **português do Brasil**.
+- As telas falam com os dados só por `AuthService` e `SightingsRepository`, por meio do `ServicesProvider`. A Fase 2 troca as implementações, não as telas.
+- Commits pequenos e frequentes.
+
+## Design: igual ao portfólio do Gabriel
+- **Preto e branco, minimalista, um pouco brutalista:** bordas retas de 1px, grade visível, tipografia forte, sem sombras e sem cantos arredondados. Na Fase 1, só o tema escuro (fundo `#000000`, texto `#FFFFFF`).
+- **A cor aparece só na raridade.** Cada raridade tem uma cor e uma **tinta suminagashi feita de pontos** nessa cor, em volta do card. É a mesma ideia das animações de tinta em pontos do portfólio. Se o código do portfólio estiver acessível, reaproveite o algoritmo e as fontes de lá.
+- **Fontes:** pergunte ao Gabriel quais são as do portfólio. Até ele responder, use Space Grotesk + JetBrains Mono.
+- Raridades, cores e intensidades estão no spec (seção 6.4). Os nomes são: Comum, Raro, Épico, Lendário, Exótico e Mítico.
+
+## Decisões que o Gabriel ainda pode mudar
+Estão adotadas por padrão, mas confirme com ele quando forem aparecer na tela:
+- O progresso conta **gerações** (ex.: 911 993 e 911 996 são entradas separadas), não modelos.
+- Os nomes e as cores das 6 raridades.
