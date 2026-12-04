@@ -35,6 +35,8 @@ function RootNavigator() {
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="camera" />
         <Stack.Screen name="register" />
+        <Stack.Screen name="brand/[id]" />
+        <Stack.Screen name="collection/[id]" />
         <Stack.Screen name="card/[generationId]" />
         <Stack.Screen name="ink-lab" />
       </Stack.Protected>

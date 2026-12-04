@@ -1,0 +1,39 @@
+import { screen } from '@testing-library/react-native';
+import CardScreen from '../../src/app/card/[generationId]';
+import { makeSighting, renderWithProviders } from '../../src/test/providers';
+
+let mockParams: Record<string, string> = { generationId: 'porsche-911-993' };
+jest.mock('expo-router', () => ({
+  useRouter: () => ({ push: jest.fn(), replace: jest.fn(), back: jest.fn() }),
+  useLocalSearchParams: () => mockParams,
+}));
+
+describe('CardScreen', () => {
+  test('geração capturada 3x mostra "Visto 3x", a ficha e as capturas', async () => {
+    mockParams = { generationId: 'porsche-911-993' };
+    const sightings = [
+      makeSighting({ generationId: 'porsche-911-993' }),
+      makeSighting({ generationId: 'porsche-911-993' }),
+      makeSighting({ generationId: 'porsche-911-993' }),
+      makeSighting({ generationId: 'porsche-cayman-987' }),
+    ];
+    await renderWithProviders(<CardScreen />, { sightings });
+    expect(await screen.findByText('Visto 3x')).toBeTruthy();
+    expect(screen.getByText('993')).toBeTruthy();
+    expect(screen.getByText('LENDÁRIO')).toBeTruthy();
+    expect(screen.getAllByLabelText(/^Captura de /)).toHaveLength(3);
+  });
+
+  test('id inexistente mostra "Carro não encontrado no catálogo"', async () => {
+    mockParams = { generationId: 'nao-existe' };
+    await renderWithProviders(<CardScreen />);
+    expect(await screen.findByText('Carro não encontrado no catálogo')).toBeTruthy();
+  });
+
+  test('geração nunca capturada mostra "???" e "Visto 0x"', async () => {
+    mockParams = { generationId: 'ferrari-f40-f40' };
+    await renderWithProviders(<CardScreen />);
+    expect(await screen.findByText('Visto 0x')).toBeTruthy();
+    expect(screen.getByText('???')).toBeTruthy();
+  });
+});

@@ -14,7 +14,6 @@ jest.mock('expo-router', () => ({
   useRouter: () => ({ replace: mockReplace, push: jest.fn(), back: jest.fn() }),
   useLocalSearchParams: () => mockParams,
 }));
-jest.mock('expo-image', () => ({ Image: () => null }));
 
 const user = { id: 'u1', email: 'gabriel@example.com' };
 

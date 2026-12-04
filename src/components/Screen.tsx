@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { ScrollView, StyleSheet, View } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { tokens } from '../theme/tokens';
 import { AppText } from './AppText';
@@ -12,13 +12,22 @@ export interface ScreenProps {
   scroll?: boolean;
   /** Sem padding lateral, para grades que encostam nas bordas. */
   bleed?: boolean;
+  /** Mostra "← Voltar" no topo do cabeçalho e chama isto ao tocar. */
+  onBack?: () => void;
   children: ReactNode;
 }
 
-export function Screen({ eyebrow, title, scroll = false, bleed = false, children }: ScreenProps) {
+export function Screen({ eyebrow, title, scroll = false, bleed = false, onBack, children }: ScreenProps) {
   const header =
-    eyebrow || title ? (
+    eyebrow || title || onBack ? (
       <View style={styles.header}>
+        {onBack ? (
+          <Pressable onPress={onBack} accessibilityRole="button" accessibilityLabel="Voltar" hitSlop={8} style={styles.back}>
+            <AppText variant="label" uppercase>
+              ← Voltar
+            </AppText>
+          </Pressable>
+        ) : null}
         {eyebrow ? (
           <AppText variant="label" uppercase muted>
             {eyebrow}
@@ -59,6 +68,7 @@ const styles = StyleSheet.create({
     borderBottomWidth: tokens.border,
     borderBottomColor: tokens.colors.grid,
   },
+  back: { alignSelf: 'flex-start', paddingBottom: tokens.space.sm },
   body: { flex: 1, padding: tokens.space.lg, gap: tokens.space.lg },
   bleed: { paddingHorizontal: 0 },
 });

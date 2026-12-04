@@ -15,3 +15,22 @@ jest.mock('expo-crypto', () => {
     randomUUID: () => nodeCrypto.randomUUID(),
   };
 });
+
+// Skia não roda no Jest: Canvas vira View e o shader da tinta "compila" para um objeto vazio,
+// então Suminagashi renderiza sem desenhar nada.
+jest.mock('@shopify/react-native-skia', () => {
+  const { View } = require('react-native') as typeof import('react-native');
+  const Noop = () => null;
+  return {
+    Canvas: View,
+    Fill: Noop,
+    Shader: Noop,
+    Skia: { RuntimeEffect: { Make: () => ({}) } },
+  };
+});
+
+// expo-image é nativo; nos testes vira a Image do React Native.
+jest.mock('expo-image', () => {
+  const { Image } = require('react-native') as typeof import('react-native');
+  return { Image };
+});

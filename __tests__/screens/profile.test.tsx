@@ -1,0 +1,35 @@
+import { fireEvent, screen, waitFor } from '@testing-library/react-native';
+import ProfileScreen from '../../src/app/(tabs)/profile';
+import { makeSighting, renderWithProviders } from '../../src/test/providers';
+
+jest.mock('expo-router', () => ({ useRouter: () => ({ push: jest.fn(), replace: jest.fn(), back: jest.fn() }) }));
+
+describe('ProfileScreen', () => {
+  test('mostra e-mail, total, a mais rara e a lista fora do catálogo', async () => {
+    const sightings = [
+      makeSighting({ generationId: 'porsche-911-996' }),
+      makeSighting({ generationId: 'porsche-911-993' }),
+      makeSighting({ generationId: null, customName: 'Fusca azul' }),
+    ];
+    await renderWithProviders(<ProfileScreen />, { sightings });
+    expect(await screen.findByText('gabriel@example.com')).toBeTruthy();
+    expect(screen.getByText('3')).toBeTruthy();
+    expect(screen.getByText('Porsche · 911 · 993')).toBeTruthy();
+    expect(screen.getByText('Fusca azul')).toBeTruthy();
+  });
+
+  test('sem capturas mostra 0 e "—" na mais rara', async () => {
+    await renderWithProviders(<ProfileScreen />);
+    expect(await screen.findByText('0')).toBeTruthy();
+    expect(screen.getByText('—')).toBeTruthy();
+    expect(screen.getByText('Nenhuma captura fora do catálogo.')).toBeTruthy();
+  });
+
+  test('Sair chama signOut', async () => {
+    const signOut = jest.fn(async () => undefined);
+    await renderWithProviders(<ProfileScreen />, { auth: { signOut } });
+    await screen.findByText('gabriel@example.com');
+    await fireEvent.press(screen.getByText('SAIR'));
+    await waitFor(() => expect(signOut).toHaveBeenCalled());
+  });
+});
