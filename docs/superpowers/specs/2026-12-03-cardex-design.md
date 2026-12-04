@@ -1,7 +1,7 @@
 # Cardex — Documento de design
 
-**Status:** aprovado para a Fase 1 · **Data:** 2026-12-03
-**Escopo:** visão geral do projeto + detalhamento da **Fase 1 (app)**. As fases 2 a 4 ganham um plano próprio quando chegar a vez delas.
+**Status:** aprovado para a Fase 1 · **Data:** 2026-12-03 · **Atualizado:** 2026-12-04 (identificação por IA descartada, ver seção 9)
+**Escopo:** visão geral do projeto + detalhamento da **Fase 1 (app)**. As fases 2 e 3 ganham um plano próprio quando chegar a vez delas.
 
 Legenda: **[decidido]** = escolha do Gabriel · **[proposta]** = escolha do Claude, adotada por padrão; o Gabriel pode trocar.
 
@@ -27,6 +27,7 @@ App pessoal tipo "Pokédex de carros" para car spotting: fotografar um carro esp
 - Amigos, ranking social ou troca de cartas. **[decidido]**
 - Carros que não sejam esportivos. **[decidido]**
 - Antitrapaça (foto da galeria é permitida para testes). **[decidido]**
+- Identificação automática do carro pela foto (IA). O registro é sempre manual, pela busca no catálogo. **[decidido em 2026-12-04]**
 
 **Antiobjetivos (o projeto falha se acontecer, mesmo funcionando)**
 - Exigir gasto recorrente ou conta Apple paga.
@@ -38,7 +39,6 @@ App pessoal tipo "Pokédex de carros" para car spotting: fotografar um carro esp
 - **Expo (React Native + TypeScript)**, testado pelo **Expo Go** no iPhone, sem Mac e sem conta Apple. **[decidido]**
 - Usar **somente bibliotecas incluídas no Expo Go**, sempre instaladas com `npx expo install`. Se alguma faltar, parar e avisar o Gabriel antes de trocar de caminho, porque sair do Expo Go pode exigir um Mac.
 - **Supabase no plano Free** (a partir da Fase 2): 500 MB de banco, 1 GB de arquivos, pausa após 1 semana sem atividade. **[decidido]**
-- **IA (Fase 4):** Claude Haiku 5.5, pago com os US$ 100 mensais de crédito de API do plano Max. Custo efetivo zero. **[decidido]**
 - Textos do app em **português do Brasil**.
 
 ## 4. Abordagens consideradas
@@ -56,7 +56,6 @@ App pessoal tipo "Pokédex de carros" para car spotting: fotografar um carro esp
 | **1. App** | Design (visual do portfólio), telas de login e cadastro, câmera e galeria, registro **manual**, card com raridade e suminagashi, Cardex por marca e coleção com progresso, perfil. Os dados ficam **no próprio aparelho**, por trás de interfaces que a Fase 2 substitui. Usa um **catálogo de teste** pequeno. | App completo funcionando offline |
 | **2. Supabase** | Login real (e-mail e senha) e coleção (tabela `sightings` e fotos no Storage), **ainda sem o catálogo real de carros**. Troca as implementações locais pelas do Supabase, sem mudar as telas. | Dados na nuvem |
 | **3. Catálogo** | Feito em conjunto: JSON dos carros esportivos (≈10–15 marcas, modelos, gerações, raridade, ficha, coleções). A IA faz o rascunho e o Gabriel revisa. | `catalog.json` real |
-| **4. Identificação por IA** | Edge Function do Supabase que manda a foto para o Claude Haiku 5.5 e devolve as 3 opções mais prováveis; "nenhum desses" leva ao registro manual. | Scan automático |
 | **Depois** | Conquistas, XP, desafios semanais, compartilhar card como imagem, comparar dois carros, mapa (só para fotos tiradas pelo app), animação de revelação, **tema claro** (fundo branco, tinta cinza). **[decidido]** | Versão completa |
 
 ---
@@ -82,7 +81,7 @@ App pessoal tipo "Pokédex de carros" para car spotting: fotografar um carro esp
 2. **Cardex (início).** Abas **Marcas** e **Coleções**. Cada linha mostra o nome, uma barra de progresso e "capturados / total". Se o total for 0, mostra "—".
 3. **Marca / Coleção.** Grade agrupada por **modelo**, com as **gerações** como variações. As gerações não capturadas aparecem como silhueta "???" (sem cor e sem tinta).
 4. **Card.** Foto colorida **[decidido]**, marca + modelo + geração, anos, selo de raridade, suminagashi animado em volta **[decidido]**, ficha técnica, curiosidade, "visto Nx" e a lista de capturas (data + miniatura).
-5. **Capturar.** Botão central com duas opções: **Câmera** e **Galeria**. Depois vai para **Registrar**: busca no catálogo (marca, modelo ou geração, sem diferenciar acentos nem maiúsculas) e confirmação. A opção **"Não está na lista"** registra como **fora do catálogo**, digitando o nome: fica salvo, mas não conta no progresso. Na Fase 4, as 3 opções da IA aparecem no topo dessa mesma tela.
+5. **Capturar.** Botão central com duas opções: **Câmera** e **Galeria**. Depois vai para **Registrar**: busca no catálogo (marca, modelo ou geração, sem diferenciar acentos nem maiúsculas) e confirmação. A opção **"Não está na lista"** registra como **fora do catálogo**, digitando o nome: fica salvo, mas não conta no progresso.
 6. **Perfil.** E-mail, total de capturas, captura mais rara, lista "fora do catálogo" e botão **Sair**.
 
 Navegação **[proposta]:** barra inferior com **Cardex · Capturar (central) · Perfil**.
@@ -155,11 +154,7 @@ Estrutura interna dos componentes, detalhes do algoritmo de pontos (respeitando 
 - `SupabaseAuthService` e `SupabaseSightingsRepository` implementam as mesmas interfaces da Fase 1. Os dados locais de teste **não** são migrados **[proposta]**.
 
 ## 8. Fase 3: Catálogo (resumo)
-Montado em conjunto com o Gabriel. A IA gera o rascunho por marca, no formato da seção 6.5. O Gabriel revisa a raridade e os dados. Começa com ≈10–15 marcas esportivas. Os IDs seguem o padrão `marca-modelo-geracao`.
+Montado em conjunto com o Gabriel. O Claude (no Claude Code) gera o rascunho por marca, no formato da seção 6.5. O Gabriel revisa a raridade e os dados. Começa com ≈10–15 marcas esportivas. Os IDs seguem o padrão `marca-modelo-geracao`.
 
-## 9. Fase 4: Identificação por IA (resumo)
-- **Claude Haiku 5.5** via API da Anthropic, pago com os créditos do plano Max. **Manter a recarga automática desativada.**
-- Antes de começar: resgatar os créditos em claude.ai → Configurações → Cobrança → API credits (vinculando uma organização do Claude Console) e criar a chave de API.
-- O app manda a foto (já reduzida para 1600 px) para uma **Edge Function do Supabase**, que guarda a chave como secret e devolve até 3 `{ generationId, confidence }`.
-- O prompt recebe a lista de gerações do catálogo e responde **só** com IDs dessa lista, em JSON. Se nenhuma opção for confiável, responde "nenhum" e o app vai para o registro manual.
-- Reserva: Gemini na faixa gratuita.
+## 9. Identificação por IA: descartada **[decidido em 2026-12-04]**
+A antiga Fase 4 (foto enviada ao Claude Haiku por uma Edge Function do Supabase, com 3 sugestões) foi tirada do projeto. Motivo do Gabriel: o app é para spotters, e fotos de spotting nem sempre são nítidas (carro em movimento, de longe, à noite, parcialmente coberto), então a identificação erraria com frequência. O registro continua manual, pela busca no catálogo ou por "Não está na lista". Também deixa de existir qualquer dependência de chave de API ou créditos.

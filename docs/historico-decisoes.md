@@ -46,7 +46,7 @@ Pesquisa na App Store: MotorDex (níveis de raridade até Lendário e Mítico), 
 - O mesmo código do Expo roda no Android, e o TypeScript combina bem com o Claude Code.
 - A limitação aceita: só podem ser usadas as bibliotecas incluídas no Expo Go.
 
-## 6. IA de identificação
+## 6. IA de identificação (descartada em 04/12/2026, ver seção 9)
 - Opções avaliadas: Gemini (faixa gratuita, mas os dados são usados pelo Google) e Claude Haiku 5.5 (US$ 0,10 por milhão de tokens de entrada; menos de US$ 0,001 por scan).
 - O Gabriel tem o **plano Max**, que inclui **US$ 100 mensais de crédito de API**. Decisão: **Claude Haiku 5.5**, com custo efetivo zero. Os créditos expiram todo mês, não cobrem o Claude Code e devem ser resgatados em claude.ai → Configurações → Cobrança → API credits. **Recarga automática desativada.**
 
@@ -54,7 +54,7 @@ Pesquisa na App Store: MotorDex (níveis de raridade até Lendário e Mítico), 
 1. App: design, login e funcionalidades
 2. Supabase: login e coleção, ainda sem os carros
 3. Geração do JSON com a lista de carros (feita em conjunto)
-4. Identificação da foto por IA
+4. ~~Identificação da foto por IA~~ (descartada em 04/12/2026, ver seção 9)
 
 ## 8. Propostas do Claude adotadas por padrão (o Gabriel pode trocar)
 - O progresso conta **gerações** ("Porsche 12/48 gerações"). Capturas repetidas só aumentam o "visto Nx".
@@ -63,3 +63,6 @@ Pesquisa na App Store: MotorDex (níveis de raridade até Lendário e Mítico), 
 - Catálogo em um JSON dentro do app; capturas e fotos no Supabase a partir da Fase 2.
 - Fotos reduzidas para 1600 px antes de salvar ou enviar.
 - Na Fase 1, a foto ruim vai direto para o registro manual. O "não identificado" da resposta 8 entra junto com a IA na Fase 4.
+
+## 9. Mudanças depois da Fase 1
+- **04/12/2026: identificação por IA descartada.** Com a Fase 1 pronta, o Gabriel tirou a antiga Fase 4 do projeto. O app é para spotters, e as fotos nem sempre são nítidas (carro em movimento, de longe, à noite), então a IA erraria com frequência. O registro continua manual, pela busca no catálogo. Consequências: o projeto passa a ter 3 fases (App, Supabase, Catálogo); não há chave de API nem uso dos créditos do Max; o "não identificado" da resposta 8 não será feito.

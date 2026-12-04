@@ -1,6 +1,6 @@
 # Cardex — contexto do projeto para o Claude Code
 
-App pessoal do Gabriel: uma "Pokédex de carros" para car spotting. Você fotografa um carro esportivo, identifica o modelo e ele entra na **Cardex** com uma raridade. O app mostra o progresso por **marca** e por **coleção**. Não vai ser lançado nas lojas: é um projeto pessoal e de portfólio.
+App pessoal do Gabriel: uma "Pokédex de carros" para car spotting. Você fotografa um carro esportivo, escolhe o modelo no catálogo e ele entra na **Cardex** com uma raridade. O app mostra o progresso por **marca** e por **coleção**. Não vai ser lançado nas lojas: é um projeto pessoal e de portfólio.
 
 ## Leia antes de qualquer coisa
 1. `docs/superpowers/specs/2026-12-03-cardex-design.md`: o documento de design (fonte da verdade).
@@ -10,8 +10,9 @@ App pessoal do Gabriel: uma "Pokédex de carros" para car spotting. Você fotogr
 ## Fases (em ordem; não pule)
 1. **App.** Design, login e todas as funcionalidades, com dados locais. Plano: `docs/superpowers/plans/2026-12-03-cardex-fase-1-app.md`.
 2. **Supabase.** Login real e coleção na nuvem, ainda sem o catálogo real de carros.
-3. **Catálogo.** JSON dos carros esportivos, montado **junto com o Gabriel** (a IA rascunha e ele revisa).
-4. **Identificação por IA.** Claude Haiku 5.5 via Edge Function do Supabase.
+3. **Catálogo.** JSON dos carros esportivos, montado **junto com o Gabriel** (o Claude rascunha e ele revisa).
+
+A identificação automática por IA foi **descartada** em 2026-12-04: fotos de spotting nem sempre são nítidas e ela erraria muito. O registro é sempre manual (spec, seção 9).
 
 Depois: conquistas, XP, desafios, compartilhar card, comparar carros, mapa, animação de revelação e tema claro.
 
