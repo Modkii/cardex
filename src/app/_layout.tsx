@@ -38,7 +38,6 @@ function RootNavigator() {
         <Stack.Screen name="brand/[id]" />
         <Stack.Screen name="collection/[id]" />
         <Stack.Screen name="card/[generationId]" />
-        <Stack.Screen name="ink-lab" />
       </Stack.Protected>
       <Stack.Protected guard={!signedIn}>
         <Stack.Screen name="(auth)/login" />

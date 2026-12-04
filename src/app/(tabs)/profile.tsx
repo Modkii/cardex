@@ -1,6 +1,5 @@
 import { Image } from 'expo-image';
-import { useRouter } from 'expo-router';
-import { Pressable, StyleSheet, View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
 
 import { getGenerationRef } from '@/catalog/catalog';
 import { AppText } from '@/components/AppText';
@@ -14,7 +13,6 @@ import { useCardexData } from '@/state/useCardexData';
 import { tokens } from '@/theme/tokens';
 
 export default function ProfileScreen() {
-  const router = useRouter();
   const { user, signOut } = useAuth();
   const { catalog, sightings } = useCardexData();
 
@@ -81,13 +79,6 @@ export default function ProfileScreen() {
       </View>
 
       <Button label="Sair" variant="outline" onPress={() => void signOut()} />
-
-      {/* Temporário (Task 6): sai na Task 10. */}
-      <Pressable onPress={() => router.push('/ink-lab')} accessibilityRole="link">
-        <AppText variant="caption" muted>
-          Laboratório de tinta
-        </AppText>
-      </Pressable>
     </Screen>
   );
 }
