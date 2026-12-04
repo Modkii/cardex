@@ -3,6 +3,7 @@ import { StatusBar } from 'expo-status-bar';
 
 import { ServicesProvider } from '@/data/services';
 import { AuthProvider, useAuth } from '@/state/AuthContext';
+import { SightingsProvider } from '@/state/SightingsContext';
 import { useAppFonts } from '@/theme/fonts';
 import { tokens } from '@/theme/tokens';
 
@@ -13,8 +14,10 @@ export default function RootLayout() {
   return (
     <ServicesProvider>
       <AuthProvider>
-        <StatusBar style="light" />
-        <RootNavigator />
+        <SightingsProvider>
+          <StatusBar style="light" />
+          <RootNavigator />
+        </SightingsProvider>
       </AuthProvider>
     </ServicesProvider>
   );
@@ -30,6 +33,9 @@ function RootNavigator() {
     <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: tokens.colors.bg } }}>
       <Stack.Protected guard={signedIn}>
         <Stack.Screen name="(tabs)" />
+        <Stack.Screen name="camera" />
+        <Stack.Screen name="register" />
+        <Stack.Screen name="card/[generationId]" />
         <Stack.Screen name="ink-lab" />
       </Stack.Protected>
       <Stack.Protected guard={!signedIn}>

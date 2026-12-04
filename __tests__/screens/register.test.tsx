@@ -1,0 +1,124 @@
+import { fireEvent, render, screen, waitFor } from '@testing-library/react-native';
+import { testCatalog } from '../../src/catalog/fixture';
+import RegisterScreen from '../../src/app/register';
+import type { AuthService } from '../../src/data/AuthService';
+import { ServicesProvider, type Services } from '../../src/data/services';
+import type { SightingsRepository } from '../../src/data/SightingsRepository';
+import type { NewSighting, Sighting } from '../../src/domain/types';
+import { AuthProvider } from '../../src/state/AuthContext';
+import { SightingsProvider } from '../../src/state/SightingsContext';
+
+const mockReplace = jest.fn();
+let mockParams: Record<string, string> = { photoUri: 'file:///pic.jpg', source: 'gallery' };
+jest.mock('expo-router', () => ({
+  useRouter: () => ({ replace: mockReplace, push: jest.fn(), back: jest.fn() }),
+  useLocalSearchParams: () => mockParams,
+}));
+jest.mock('expo-image', () => ({ Image: () => null }));
+
+const user = { id: 'u1', email: 'gabriel@example.com' };
+
+function savedFrom(input: NewSighting): Sighting {
+  return {
+    id: 's-new',
+    userId: 'u1',
+    generationId: input.generationId,
+    customName: input.customName,
+    photoUri: 'file:///doc/sightings/s-new.jpg',
+    takenAt: input.takenAt,
+    source: input.source,
+    lat: null,
+    lng: null,
+    createdAt: '2026-03-01T00:00:00.000Z',
+  };
+}
+
+async function renderRegister(add: SightingsRepository['add']) {
+  const auth: AuthService = {
+    getCurrentUser: jest.fn(async () => user),
+    signUp: jest.fn(),
+    signIn: jest.fn(),
+    signOut: jest.fn(),
+  };
+  const sightings: SightingsRepository = { list: jest.fn(async () => []), add };
+  const services: Services = { auth, sightings, catalog: testCatalog };
+  await render(
+    <ServicesProvider services={services}>
+      <AuthProvider>
+        <SightingsProvider>
+          <RegisterScreen />
+        </SightingsProvider>
+      </AuthProvider>
+    </ServicesProvider>,
+  );
+  await screen.findByText('REGISTRAR');
+}
+
+beforeEach(() => {
+  jest.clearAllMocks();
+  mockParams = { photoUri: 'file:///pic.jpg', source: 'gallery' };
+});
+
+describe('RegisterScreen', () => {
+  test('registrar uma geração chama add uma vez com generationId e source e abre o card', async () => {
+    const add = jest.fn(async (_userId: string, input: NewSighting) => savedFrom(input));
+    await renderRegister(add);
+    expect(screen.getByRole('button', { name: 'REGISTRAR' })).toBeDisabled();
+    await fireEvent.changeText(screen.getByLabelText('Buscar no catálogo'), '993');
+    await fireEvent.press(await screen.findByText('Porsche · 911 · 993'));
+    await fireEvent.press(screen.getByText('REGISTRAR'));
+    await waitFor(() => expect(add).toHaveBeenCalledTimes(1));
+    expect(add).toHaveBeenCalledWith(
+      'u1',
+      expect.objectContaining({
+        generationId: 'porsche-911-993',
+        customName: null,
+        source: 'gallery',
+        sourcePhotoUri: 'file:///pic.jpg',
+        lat: null,
+        lng: null,
+      }),
+    );
+    await waitFor(() =>
+      expect(mockReplace).toHaveBeenCalledWith({ pathname: '/card/[generationId]', params: { generationId: 'porsche-911-993' } }),
+    );
+  });
+
+  test('toque duplo em Registrar chama add uma vez só', async () => {
+    let finish: ((s: Sighting) => void) | undefined;
+    const add = jest.fn(
+      (_userId: string, input: NewSighting) =>
+        new Promise<Sighting>((resolve) => {
+          finish = () => resolve(savedFrom(input));
+        }),
+    );
+    await renderRegister(add);
+    await fireEvent.changeText(screen.getByLabelText('Buscar no catálogo'), '993');
+    await fireEvent.press(await screen.findByText('Porsche · 911 · 993'));
+    const button = screen.getByText('REGISTRAR');
+    await fireEvent.press(button);
+    await fireEvent.press(button);
+    await waitFor(() => expect(add).toHaveBeenCalledTimes(1));
+    finish?.(savedFrom({ generationId: 'porsche-911-993', customName: null, sourcePhotoUri: '', takenAt: '', source: 'gallery', lat: null, lng: null }));
+    await waitFor(() => expect(mockReplace).toHaveBeenCalled());
+    expect(add).toHaveBeenCalledTimes(1);
+  });
+
+  test('fora do catálogo exige o nome do carro e salva com generationId nulo', async () => {
+    mockParams = { photoUri: 'file:///cam.jpg', source: 'camera' };
+    const add = jest.fn(async (_userId: string, input: NewSighting) => savedFrom(input));
+    await renderRegister(add);
+    await fireEvent.press(screen.getByText('Não está na lista'));
+    await fireEvent.press(screen.getByText('REGISTRAR'));
+    expect(await screen.findByText('Digite o nome do carro.')).toBeTruthy();
+    expect(add).not.toHaveBeenCalled();
+    await fireEvent.changeText(screen.getByLabelText('Nome do carro'), 'Fusca azul');
+    await fireEvent.press(screen.getByText('REGISTRAR'));
+    await waitFor(() => expect(add).toHaveBeenCalledTimes(1));
+    expect(add).toHaveBeenCalledWith(
+      'u1',
+      expect.objectContaining({ generationId: null, customName: 'Fusca azul', source: 'camera', sourcePhotoUri: 'file:///cam.jpg' }),
+    );
+    await waitFor(() => expect(mockReplace).toHaveBeenCalledWith('/(tabs)/profile'));
+  });
+});

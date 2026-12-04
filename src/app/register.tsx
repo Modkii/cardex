@@ -1,0 +1,141 @@
+import { Image } from 'expo-image';
+import { useLocalSearchParams, useRouter } from 'expo-router';
+import { useRef, useState } from 'react';
+import { Pressable, StyleSheet, View } from 'react-native';
+
+import { AppText } from '@/components/AppText';
+import { Button } from '@/components/Button';
+import { RarityBadge } from '@/components/RarityBadge';
+import { Screen } from '@/components/Screen';
+import { TextField } from '@/components/TextField';
+import { searchGenerations } from '@/catalog/catalog';
+import { useServices } from '@/data/services';
+import type { GenerationRef, Sighting } from '@/domain/types';
+import { useSightings } from '@/state/SightingsContext';
+import { tokens } from '@/theme/tokens';
+
+export default function RegisterScreen() {
+  const router = useRouter();
+  const params = useLocalSearchParams<{ photoUri?: string; source?: string }>();
+  const photoUri = params.photoUri ?? '';
+  const source: Sighting['source'] = params.source === 'camera' ? 'camera' : 'gallery';
+  const { catalog } = useServices();
+  const { add } = useSightings();
+
+  const [query, setQuery] = useState('');
+  const [selected, setSelected] = useState<GenerationRef | null>(null);
+  const [custom, setCustom] = useState(false);
+  const [customName, setCustomName] = useState('');
+  const [error, setError] = useState<string | null>(null);
+  const [saving, setSaving] = useState(false);
+  const savingRef = useRef(false);
+
+  const results = query.trim() ? searchGenerations(catalog, query) : [];
+  const canSubmit = custom || selected !== null;
+
+  async function save() {
+    if (savingRef.current) return;
+    const name = customName.trim();
+    if (custom && name === '') {
+      setError('Digite o nome do carro.');
+      return;
+    }
+    if (!custom && selected === null) return;
+    savingRef.current = true;
+    setSaving(true);
+    setError(null);
+    try {
+      const generationId = custom ? null : (selected?.generation.id ?? null);
+      await add({
+        generationId,
+        customName: custom ? name : null,
+        sourcePhotoUri: photoUri,
+        takenAt: new Date().toISOString(),
+        source,
+        lat: null,
+        lng: null,
+      });
+      if (generationId === null) router.replace('/(tabs)/profile');
+      else router.replace({ pathname: '/card/[generationId]', params: { generationId } });
+    } catch {
+      setError('Não foi possível salvar a captura. Tente de novo.');
+      savingRef.current = false;
+      setSaving(false);
+    }
+  }
+
+  return (
+    <Screen eyebrow="Nova captura" title={custom ? 'Fora do catálogo' : 'Qual carro é esse?'} scroll>
+      {photoUri ? <Image source={{ uri: photoUri }} style={styles.photo} contentFit="cover" accessibilityLabel="Foto do carro" /> : null}
+
+      {custom ? (
+        <>
+          <TextField label="Nome do carro" value={customName} onChangeText={setCustomName} autoCapitalize="sentences" />
+          <Pressable onPress={() => { setCustom(false); setError(null); }} accessibilityRole="link" style={styles.toggle}>
+            <AppText variant="caption" muted>
+              Voltar para a lista
+            </AppText>
+          </Pressable>
+        </>
+      ) : (
+        <>
+          <TextField label="Buscar no catálogo" value={query} onChangeText={setQuery} placeholder="Marca, modelo ou geração" />
+          <View style={styles.results}>
+            {results.map((ref) => {
+              const isSelected = selected?.generation.id === ref.generation.id;
+              return (
+                <Pressable
+                  key={ref.generation.id}
+                  onPress={() => setSelected(ref)}
+                  accessibilityRole="button"
+                  accessibilityState={{ selected: isSelected }}
+                  style={[styles.row, isSelected && styles.rowSelected]}
+                >
+                  <AppText style={styles.rowText}>{`${ref.brand.name} · ${ref.model.name} · ${ref.generation.name}`}</AppText>
+                  <RarityBadge rarity={ref.generation.rarity} />
+                </Pressable>
+              );
+            })}
+            {query.trim() && results.length === 0 ? (
+              <AppText variant="caption" muted>
+                Nenhum carro encontrado.
+              </AppText>
+            ) : null}
+          </View>
+          <Pressable onPress={() => { setCustom(true); setSelected(null); setError(null); }} accessibilityRole="link" style={styles.toggle}>
+            <AppText variant="caption" muted>
+              Não está na lista
+            </AppText>
+          </Pressable>
+        </>
+      )}
+
+      {error ? (
+        <View style={styles.error} accessibilityRole="alert">
+          <AppText variant="caption">{error}</AppText>
+        </View>
+      ) : null}
+      <Button label="Registrar" onPress={() => void save()} disabled={!canSubmit} loading={saving} />
+    </Screen>
+  );
+}
+
+const styles = StyleSheet.create({
+  photo: { height: 240, borderWidth: tokens.border, borderColor: tokens.colors.line, backgroundColor: tokens.colors.block },
+  results: { gap: 0 },
+  row: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    gap: tokens.space.md,
+    paddingVertical: tokens.space.md,
+    paddingHorizontal: tokens.space.sm,
+    borderWidth: tokens.border,
+    borderColor: tokens.colors.grid,
+    marginTop: -tokens.border,
+  },
+  rowSelected: { borderColor: tokens.colors.line, zIndex: 1 },
+  rowText: { flex: 1 },
+  toggle: { alignSelf: 'flex-start', paddingVertical: tokens.space.xs },
+  error: { borderWidth: tokens.border, borderColor: tokens.colors.line, padding: tokens.space.sm },
+});

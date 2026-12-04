@@ -1,0 +1,98 @@
+import { act, renderHook, waitFor } from '@testing-library/react-native';
+import type { ReactNode } from 'react';
+import { testCatalog } from '../catalog/fixture';
+import type { AuthService } from '../data/AuthService';
+import { ServicesProvider, type Services } from '../data/services';
+import type { SightingsRepository } from '../data/SightingsRepository';
+import type { NewSighting, Sighting } from '../domain/types';
+import { AuthProvider } from './AuthContext';
+import { SightingsProvider, useSightings } from './SightingsContext';
+
+const user = { id: 'u1', email: 'gabriel@example.com' };
+const saved: Sighting = {
+  id: 's1',
+  userId: 'u1',
+  generationId: 'porsche-911-993',
+  customName: null,
+  photoUri: 'file:///doc/sightings/s1.jpg',
+  takenAt: '2026-01-05T12:00:00.000Z',
+  source: 'camera',
+  lat: null,
+  lng: null,
+  createdAt: '2026-01-05T12:00:01.000Z',
+};
+const input: NewSighting = {
+  generationId: 'ferrari-f40-f40',
+  customName: null,
+  sourcePhotoUri: 'file:///tmp/f40.jpg',
+  takenAt: '2026-02-01T10:00:00.000Z',
+  source: 'gallery',
+  lat: null,
+  lng: null,
+};
+
+function makeWrapper(currentUser: typeof user | null, sightings: SightingsRepository) {
+  const auth: AuthService = {
+    getCurrentUser: jest.fn(async () => currentUser),
+    signUp: jest.fn(),
+    signIn: jest.fn(),
+    signOut: jest.fn(),
+  };
+  const services: Services = { auth, sightings, catalog: testCatalog };
+  return ({ children }: { children: ReactNode }) => (
+    <ServicesProvider services={services}>
+      <AuthProvider>
+        <SightingsProvider>{children}</SightingsProvider>
+      </AuthProvider>
+    </ServicesProvider>
+  );
+}
+
+describe('SightingsProvider', () => {
+  test('carrega as capturas do usuário logado', async () => {
+    const repo: SightingsRepository = { list: jest.fn(async () => [saved]), add: jest.fn() };
+    const { result } = await renderHook(() => useSightings(), { wrapper: makeWrapper(user, repo) });
+    await waitFor(() => expect(result.current.loading).toBe(false));
+    expect(repo.list).toHaveBeenCalledWith('u1');
+    expect(result.current.sightings).toEqual([saved]);
+  });
+
+  test('add grava no repositório com o id do usuário e coloca a captura no topo', async () => {
+    const created: Sighting = { ...saved, id: 's2', generationId: 'ferrari-f40-f40', source: 'gallery' };
+    const repo: SightingsRepository = { list: jest.fn(async () => [saved]), add: jest.fn(async () => created) };
+    const { result } = await renderHook(() => useSightings(), { wrapper: makeWrapper(user, repo) });
+    await waitFor(() => expect(result.current.loading).toBe(false));
+    let returned: Sighting | undefined;
+    await act(async () => {
+      returned = await result.current.add(input);
+    });
+    expect(repo.add).toHaveBeenCalledWith('u1', input);
+    expect(returned).toEqual(created);
+    expect(result.current.sightings.map((s) => s.id)).toEqual(['s2', 's1']);
+  });
+
+  test('reload lê o repositório de novo', async () => {
+    const list = jest.fn(async () => [saved]);
+    const repo: SightingsRepository = { list, add: jest.fn() };
+    const { result } = await renderHook(() => useSightings(), { wrapper: makeWrapper(user, repo) });
+    await waitFor(() => expect(result.current.loading).toBe(false));
+    list.mockResolvedValueOnce([]);
+    await act(() => result.current.reload());
+    expect(result.current.sightings).toEqual([]);
+  });
+
+  test('sem usuário a lista é vazia e add recusa', async () => {
+    const repo: SightingsRepository = { list: jest.fn(async () => [saved]), add: jest.fn() };
+    const { result } = await renderHook(() => useSightings(), { wrapper: makeWrapper(null, repo) });
+    await waitFor(() => expect(result.current.loading).toBe(false));
+    expect(repo.list).not.toHaveBeenCalled();
+    expect(result.current.sightings).toEqual([]);
+    await expect(result.current.add(input)).rejects.toThrow('login');
+  });
+
+  test('useSightings fora do SightingsProvider lança erro', async () => {
+    const silence = jest.spyOn(console, 'error').mockImplementation(() => undefined);
+    await expect(renderHook(() => useSightings())).rejects.toThrow('SightingsProvider');
+    silence.mockRestore();
+  });
+});
