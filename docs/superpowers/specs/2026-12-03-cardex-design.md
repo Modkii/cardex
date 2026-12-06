@@ -1,6 +1,6 @@
 # Cardex — Documento de design
 
-**Status:** aprovado para a Fase 1 · **Data:** 2026-12-03 · **Atualizado:** 2026-12-06 (Fase 2 detalhada na seção 7; identificação por IA descartada em 2026-12-04, ver seção 9)
+**Status:** Fases 1 e 2 prontas e aprovadas (Fase 2 em 2026-12-06); próxima: Fase 3 · **Data:** 2026-12-03 · **Atualizado:** 2026-12-06 (Fase 2 detalhada na seção 7; identificação por IA descartada em 2026-12-04, ver seção 9)
 **Escopo:** visão geral do projeto + detalhamento da **Fase 1 (app)**. As fases 2 e 3 ganham um plano próprio quando chegar a vez delas.
 
 Legenda: **[decidido]** = escolha do Gabriel · **[proposta]** = escolha do Claude, adotada por padrão; o Gabriel pode trocar.
@@ -164,6 +164,8 @@ Plano: `docs/superpowers/plans/2026-12-06-cardex-fase-2-supabase.md`.
 - `SupabaseAuthService` e `SupabaseSightingsRepository` implementam as mesmas interfaces da Fase 1; as telas não mudam de fonte de dados. Os dados locais de teste **não** são migrados **[proposta]**.
 
 ### 7.1 Pronto quando
+**Aprovada pelo Gabriel em 2026-12-06**, depois do teste no iPhone. No painel: 2 contas, a captura (com a foto na pasta da conta) só aparece para quem a registrou.
+
 1. Criar conta e entrar com e-mail e senha no Expo Go; fechar e reabrir já logado; sair.
 2. Registrar uma captura com foto: a linha aparece na tabela `sightings` e o arquivo aparece no bucket, na pasta do usuário.
 3. Apagar o app (ou entrar em outro aparelho) e entrar de novo: as capturas e as fotos voltam.

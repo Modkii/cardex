@@ -73,3 +73,4 @@ Pesquisa na App Store: MotorDex (níveis de raridade até Lendário e Mítico), 
 - Decisões tomadas pelo Claude e registradas na spec (seção 7): fotos por URL assinada com cache no aparelho, só ler e criar capturas, quem já entrou continua logado sem internet, sem fila offline.
 - Confirmação de e-mail no painel do Supabase: o Gabriel decidiu **desligar** (2026-12-06), para criar conta já entrar no app. Com ela ligada, o Supabase só mandava e-mail para membros da organização e o link caía numa página localhost.
 - Durante o teste da Fase 2, o Gabriel avisou que quer fazer várias mudanças de UI/UX no app, mas depois. Como nenhuma das 3 fases é de design, isso entrou no roteiro como uma etapa própria ("Depois").
+- **Fase 2 aprovada em 2026-12-06.** O Gabriel testou no iPhone (Expo Go): criou conta, registrou uma Lamborghini Huracán EVO com foto e criou uma segunda conta, que não vê a captura da primeira. Próximo passo: o plano da Fase 3 (catálogo).
