@@ -9,8 +9,10 @@ App pessoal do Gabriel: uma "Pokédex de carros" para car spotting. Você fotogr
 
 ## Fases (em ordem; não pule)
 1. **App.** Design, login e todas as funcionalidades, com dados locais. Plano: `docs/superpowers/plans/2026-12-03-cardex-fase-1-app.md`.
-2. **Supabase.** Login real e coleção na nuvem, ainda sem o catálogo real de carros.
-3. **Catálogo.** JSON dos carros esportivos, montado **junto com o Gabriel** (o Claude rascunha e ele revisa).
+2. **Supabase.** Login real e coleção na nuvem, ainda sem o catálogo real de carros. Plano: `docs/superpowers/plans/2026-12-06-cardex-fase-2-supabase.md`.
+3. **Catálogo.** JSON dos carros esportivos, montado **junto com o Gabriel** (o Claude rascunha e ele revisa). Plano: `docs/superpowers/plans/2026-12-06-cardex-fase-3-catalogo.md`.
+
+**Onde paramos (2026-12-06):** Fases 1 e 2 aprovadas. O plano da Fase 3 está escrito e commitado, mas **nenhuma tarefa começou**. Pausado a pedido do Gabriel. Ao voltar: perguntar se o plano cobre o que ele quer e como executar (recomendado: o Claude executa na própria conversa com a skill `superpowers:executing-plans`, porque metade do plano é revisão dele na planilha; a alternativa é `superpowers:subagent-driven-development`). Depois começar pela Task 1. Para testar no iPhone: `npx expo start` nesta pasta e escanear o QR com a Câmera (ou digitar `exp://<IP do PC>:8081` no Expo Go).
 
 A identificação automática por IA foi **descartada** em 2026-12-04: fotos de spotting nem sempre são nítidas e ela erraria muito. O registro é sempre manual (spec, seção 9).
 
