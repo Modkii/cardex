@@ -1,6 +1,6 @@
 # Cardex — Documento de design
 
-**Status:** aprovado para a Fase 1 · **Data:** 2026-12-03 · **Atualizado:** 2026-12-04 (identificação por IA descartada, ver seção 9)
+**Status:** aprovado para a Fase 1 · **Data:** 2026-12-03 · **Atualizado:** 2026-12-06 (Fase 2 detalhada na seção 7; identificação por IA descartada em 2026-12-04, ver seção 9)
 **Escopo:** visão geral do projeto + detalhamento da **Fase 1 (app)**. As fases 2 e 3 ganham um plano próprio quando chegar a vez delas.
 
 Legenda: **[decidido]** = escolha do Gabriel · **[proposta]** = escolha do Claude, adotada por padrão; o Gabriel pode trocar.
