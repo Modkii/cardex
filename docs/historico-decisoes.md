@@ -69,6 +69,6 @@ Pesquisa na App Store: MotorDex (níveis de raridade até Lendário e Mítico), 
 
 ## 10. Fase 2 (2026-12-06)
 - O Gabriel pediu para seguir com o app. A lista de carros continua em arquivos do projeto (fácil de editar, com várias versões por carro) e fica para a Fase 3; a Fase 2 cuida só de login e capturas na nuvem.
-- Projeto Supabase criado no plano Free (custo zero), em São Paulo.
+- Projeto Supabase criado no plano Free (custo zero), em São Paulo, na organização **"modkii's projects"** (conta modkii). Em 2026-12-06 o primeiro projeto tinha sido criado por engano na "ugguito's Org", uma organização de outra conta do Gabriel; ele pediu que o Cardex nunca ficasse lá. O banco foi recriado na conta modkii com as mesmas migrations, o app passou a apontar para o projeto novo e o antigo foi pausado para ser apagado (não tinha contas nem capturas de uso real).
 - Decisões tomadas pelo Claude e registradas na spec (seção 7): fotos por URL assinada com cache no aparelho, só ler e criar capturas, quem já entrou continua logado sem internet, sem fila offline.
-- Fica para o Gabriel decidir: desativar a confirmação de e-mail no painel do Supabase.
+- Confirmação de e-mail no painel do Supabase: o Gabriel decidiu **desligar** (2026-12-06), para criar conta já entrar no app. Com ela ligada, o Supabase só mandava e-mail para membros da organização e o link caía numa página localhost.
