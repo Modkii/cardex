@@ -73,6 +73,17 @@ describe('LoginScreen', () => {
     expect(await screen.findByText('E-mail ou senha incorretos.')).toBeTruthy();
   });
 
+  test('conta criada que pede confirmação mostra o aviso e volta para "Entrar"', async () => {
+    const auth = makeAuth({ signUp: jest.fn(async () => { throw new AuthError('confirmation_required'); }) });
+    await renderLogin(auth);
+    await fireEvent.press(screen.getByText('Não tem conta? Criar conta'));
+    await fillForm('novo@example.com', 'segredo');
+    await fireEvent.press(screen.getByText('CRIAR CONTA'));
+    expect(await screen.findByText('Conta criada. Confirme pelo link que enviamos ao seu e-mail e depois entre.')).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'ENTRAR' })).toBeTruthy();
+    expect(screen.queryByText('CRIAR CONTA')).toBeNull();
+  });
+
   test('o botão fica desabilitado enquanto envia', async () => {
     let finish: (() => void) | undefined;
     const pending = new Promise<typeof user>((resolve) => { finish = () => resolve(user); });

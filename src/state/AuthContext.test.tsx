@@ -64,7 +64,17 @@ describe('authErrorMessage', () => {
     expect(authErrorMessage(new AuthError('invalid_credentials'))).toBe('E-mail ou senha incorretos.');
   });
 
+  test('traduz os códigos que vieram com o Supabase', () => {
+    expect(authErrorMessage(new AuthError('email_not_confirmed'))).toBe('Confirme seu e-mail pelo link que enviamos e depois entre.');
+    expect(authErrorMessage(new AuthError('confirmation_required'))).toBe(
+      'Conta criada. Confirme pelo link que enviamos ao seu e-mail e depois entre.',
+    );
+    expect(authErrorMessage(new AuthError('network'))).toBe('Sem conexão. Verifique a internet e tente de novo.');
+    expect(authErrorMessage(new AuthError('rate_limited'))).toBe('Muitas tentativas. Espere um pouco e tente de novo.');
+    expect(authErrorMessage(new AuthError('unknown'))).toBe('Não foi possível concluir. Tente de novo.');
+  });
+
   test('erro desconhecido vira mensagem genérica', () => {
-    expect(authErrorMessage(new Error('boom'))).toBe('Não foi possível entrar. Tente de novo.');
+    expect(authErrorMessage(new Error('boom'))).toBe('Não foi possível concluir. Tente de novo.');
   });
 });

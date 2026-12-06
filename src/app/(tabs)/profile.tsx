@@ -1,4 +1,5 @@
 import { Image } from 'expo-image';
+import { useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 
 import { getGenerationRef } from '@/catalog/catalog';
@@ -8,7 +9,7 @@ import { RarityBadge } from '@/components/RarityBadge';
 import { Screen } from '@/components/Screen';
 import { formatDate } from '@/domain/format';
 import { rarestSighting } from '@/progress/progress';
-import { useAuth } from '@/state/AuthContext';
+import { authErrorMessage, useAuth } from '@/state/AuthContext';
 import { useCardexData } from '@/state/useCardexData';
 import { tokens } from '@/theme/tokens';
 
@@ -17,6 +18,16 @@ const REMOVED_LABEL = 'Removido do catálogo';
 export default function ProfileScreen() {
   const { user, signOut } = useAuth();
   const { catalog, sightings } = useCardexData();
+  const [signOutError, setSignOutError] = useState<string | null>(null);
+
+  async function leave() {
+    setSignOutError(null);
+    try {
+      await signOut();
+    } catch (e) {
+      setSignOutError(authErrorMessage(e));
+    }
+  }
 
   const rarest = rarestSighting(catalog, sightings);
   const rarestRef = rarest?.sighting.generationId ? getGenerationRef(catalog, rarest.sighting.generationId) : undefined;
@@ -81,7 +92,12 @@ export default function ProfileScreen() {
         )}
       </View>
 
-      <Button label="Sair" variant="outline" onPress={() => void signOut()} />
+      {signOutError ? (
+        <View style={styles.error} accessibilityRole="alert">
+          <AppText variant="caption">{signOutError}</AppText>
+        </View>
+      ) : null}
+      <Button label="Sair" variant="outline" onPress={() => void leave()} />
     </Screen>
   );
 }
@@ -105,5 +121,6 @@ const styles = StyleSheet.create({
     borderBottomColor: tokens.colors.grid,
   },
   rowText: { flex: 1, gap: 2 },
+  error: { borderWidth: tokens.border, borderColor: tokens.colors.line, padding: tokens.space.sm },
   thumb: { width: 56, height: 56, borderWidth: tokens.border, borderColor: tokens.colors.grid, backgroundColor: tokens.colors.block },
 });

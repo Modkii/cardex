@@ -5,6 +5,7 @@ import { AppText } from '@/components/AppText';
 import { Button } from '@/components/Button';
 import { Screen } from '@/components/Screen';
 import { TextField } from '@/components/TextField';
+import { AuthError } from '@/data/AuthService';
 import { authErrorMessage, useAuth } from '@/state/AuthContext';
 import { tokens } from '@/theme/tokens';
 
@@ -29,6 +30,8 @@ export default function LoginScreen() {
       else await signIn(email, password);
     } catch (e) {
       setError(authErrorMessage(e));
+      // A conta já existe; falta só confirmar o e-mail. O próximo passo da pessoa é entrar.
+      if (e instanceof AuthError && e.code === 'confirmation_required') setMode('signIn');
     } finally {
       setSubmitting(false);
     }

@@ -1,6 +1,17 @@
 import type { User } from '../domain/types';
 
-export type AuthErrorCode = 'invalid_email' | 'weak_password' | 'email_taken' | 'invalid_credentials';
+export type AuthErrorCode =
+  | 'invalid_email'
+  | 'weak_password'
+  | 'email_taken'
+  | 'invalid_credentials'
+  /** Entrar antes de confirmar o e-mail (só com a confirmação ligada no Supabase). */
+  | 'email_not_confirmed'
+  /** Conta criada, mas falta confirmar pelo e-mail antes de entrar. */
+  | 'confirmation_required'
+  | 'network'
+  | 'rate_limited'
+  | 'unknown';
 
 export class AuthError extends Error {
   constructor(public readonly code: AuthErrorCode) {

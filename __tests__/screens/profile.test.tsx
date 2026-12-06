@@ -1,5 +1,6 @@
 import { fireEvent, screen, waitFor } from '@testing-library/react-native';
 import ProfileScreen from '../../src/app/(tabs)/profile';
+import { AuthError } from '../../src/data/AuthService';
 import { makeSighting, renderWithProviders } from '../../src/test/providers';
 
 jest.mock('expo-router', () => ({ useRouter: () => ({ push: jest.fn(), replace: jest.fn(), back: jest.fn() }) }));
@@ -42,5 +43,14 @@ describe('ProfileScreen', () => {
     await screen.findByText('gabriel@example.com');
     await fireEvent.press(screen.getByText('SAIR'));
     await waitFor(() => expect(signOut).toHaveBeenCalled());
+  });
+
+  test('Sair sem internet mostra o aviso e continua no perfil', async () => {
+    const signOut = jest.fn(async () => { throw new AuthError('network'); });
+    await renderWithProviders(<ProfileScreen />, { auth: { signOut } });
+    await screen.findByText('gabriel@example.com');
+    await fireEvent.press(screen.getByText('SAIR'));
+    expect(await screen.findByText('Sem conexão. Verifique a internet e tente de novo.')).toBeTruthy();
+    expect(screen.getByText('gabriel@example.com')).toBeTruthy();
   });
 });
