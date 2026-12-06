@@ -1,6 +1,6 @@
 # Cardex — Documento de design
 
-**Status:** Fases 1 e 2 prontas e aprovadas (Fase 2 em 2026-12-06); próxima: Fase 3 · **Data:** 2026-12-03 · **Atualizado:** 2026-12-06 (Fase 2 detalhada na seção 7; identificação por IA descartada em 2026-12-04, ver seção 9)
+**Status:** Fases 1 e 2 prontas e aprovadas (Fase 2 em 2026-12-06); Fase 3 detalhada na seção 8 · **Data:** 2026-12-03 · **Atualizado:** 2026-12-06 (Fase 2 detalhada na seção 7; identificação por IA descartada em 2026-12-04, ver seção 9)
 **Escopo:** visão geral do projeto + detalhamento da **Fase 1 (app)**. As fases 2 e 3 ganham um plano próprio quando chegar a vez delas.
 
 Legenda: **[decidido]** = escolha do Gabriel · **[proposta]** = escolha do Claude, adotada por padrão; o Gabriel pode trocar.
@@ -131,7 +131,7 @@ Navegação **[proposta]:** barra inferior com **Cardex · Capturar (central) ·
 
 **Foto:** reduzida para no máximo **1600 px no lado maior**, JPEG com qualidade **0.8**, sem aumentar fotos menores. Na Fase 1 é copiada para `documentDirectory/sightings/<id>.jpg`.
 
-**Progresso [proposta]:** cada **geração** conta como 1 entrada. "Porsche 12/48" = 12 gerações de Porsche capturadas, de 48 no catálogo. Capturar de novo a mesma geração só soma no "visto Nx". Capturas fora do catálogo e capturas de gerações que não existem mais no catálogo não contam.
+**Progresso [decidido em 2026-12-06, ver seção 8]:** cada entrada do catálogo conta 1. Desde a Fase 3, a entrada é a **versão**: "Porsche 12/48" = 12 versões de Porsche capturadas, de 48 no catálogo. Capturar de novo a mesma geração só soma no "visto Nx". Capturas fora do catálogo e capturas de gerações que não existem mais no catálogo não contam.
 
 ### 6.6 Pronto quando
 1. O app abre no **Expo Go do iPhone**.
@@ -173,8 +173,29 @@ Plano: `docs/superpowers/plans/2026-12-06-cardex-fase-2-supabase.md`.
 5. Sem internet: a Cardex avisa e deixa tentar de novo; registrar mostra o erro e não perde a tela.
 6. `npm test` e `npx tsc --noEmit` passam, e os avisos de segurança do Supabase não acusam nada na tabela nem no bucket.
 
-## 8. Fase 3: Catálogo (resumo)
-Montado em conjunto com o Gabriel. O Claude (no Claude Code) gera o rascunho por marca, no formato da seção 6.5. O Gabriel revisa a raridade e os dados. Começa com ≈10–15 marcas esportivas. Os IDs seguem o padrão `marca-modelo-geracao`.
+## 8. Fase 3: Catálogo
+
+Plano: `docs/superpowers/plans/2026-12-06-cardex-fase-3-catalogo.md`.
+
+Montado em conjunto com o Gabriel: o Claude rascunha cada marca e o Gabriel revisa. **Decidido em 2026-12-06:**
+
+- **Cada versão é um card.** A entrada do catálogo deixa de ser só a geração e passa a ser a **versão** (ex.: 911 "992 Carrera", "992 GT3", "992 GT3 RS"; 917 de rua e 917K de Le Mans). Cada versão tem raridade própria e conta 1 no progresso ("Porsche 12/48 versões"). No código e no banco a entrada continua se chamando `Generation`/`generation_id`, para não mexer na Fase 2; só os textos do app passam a dizer "versões".
+- **Marcas do primeiro lote (15):** Porsche, Ferrari, Lamborghini, McLaren, Aston Martin, Bugatti, Pagani, Koenigsegg, Mercedes-AMG, BMW M, Audi, Nissan, Toyota, Chevrolet e Ford. Só carros esportivos (inclui carros de corrida e de rua).
+- **Raridades:** os 6 nomes e cores da seção 6.4 ficam como estão.
+- **Onde se edita:** numa planilha do Google Sheets do Gabriel, **"Cardex — Catálogo"**, com uma aba "Marcas", uma aba "Coleções" e uma aba por marca. O app não lê a planilha: o comando `npm run catalog:import -- <pasta com os CSV>` converte as abas (CSV) em arquivos do projeto, `src/catalog/data/brands/<marca>.json` e `src/catalog/data/collections.json`. O app continua funcionando sem internet e sem custo.
+- **Colunas da aba de cada marca:** Modelo, Versão, Anos, Raridade, Etiquetas, Potência (cv), 0–100 km/h (s), Vel. máx. (km/h), Unidades, Curiosidade, ID. Obrigatórias: Modelo, Versão, Anos e Raridade. Aceita vírgula decimal ("5,6") e ponto de milhar ("1.270"). A etiqueta da década (`anos-90`, `anos-2000`…) entra sozinha, pelo primeiro ano.
+- **IDs:** `marca-modelo-versao` em minúsculas e sem acento (ex.: `lamborghini-huracan-evo`). O ID de uma versão **nunca muda** depois de criado, mesmo se o nome mudar, porque as capturas apontam para ele. A importação avisa quando uma versão some, porque as capturas dela deixam de contar.
+- **Raridade no rascunho [proposta]:** o Claude usa a produção e a idade como guia: 20 mil ou mais, Comum; 5 a 20 mil, Raro; 1 a 5 mil, Épico; 100 a 999, Lendário; 10 a 99, Exótico; menos de 10, carro de corrida ou protótipo, Mítico. Carro com mais de 30 anos sobe um nível. A palavra final é do Gabriel.
+- **Coleções [proposta]:** uma por década (pela etiqueta automática), "Hipercarros" (etiqueta `hipercarro`), "Carros de corrida" (etiqueta `pista`) e curadas como "Trindade dos hipercarros" (918 Spyder, LaFerrari, P1) e "Ícones dos pôsteres". O Gabriel revisa na aba "Coleções".
+
+### 8.1 Pronto quando
+1. As 15 marcas estão no app, cada uma revisada pelo Gabriel na planilha, e as 6 raridades aparecem.
+2. A busca do registro acha versões por marca, modelo ou versão (ex.: "gt3 rs", "huracan evo").
+3. A Huracán EVO já registrada continua contando no progresso.
+4. As coleções aparecem com progresso e abrem a lista de versões.
+5. Mudar uma linha na planilha, baixar o CSV e rodar `npm run catalog:import` atualiza o app; um erro na planilha mostra a aba e a linha, sem estragar os arquivos.
+6. `npm test` e `npx tsc --noEmit` passam, e a validação do catálogo não acusa nada.
+7. O app abre no Expo Go do iPhone, e a tela da maior marca rola sem travar.
 
 ## 9. Identificação por IA: descartada **[decidido em 2026-12-04]**
 A antiga Fase 4 (foto enviada ao Claude Haiku por uma Edge Function do Supabase, com 3 sugestões) foi tirada do projeto. Motivo do Gabriel: o app é para spotters, e fotos de spotting nem sempre são nítidas (carro em movimento, de longe, à noite, parcialmente coberto), então a identificação erraria com frequência. O registro continua manual, pela busca no catálogo ou por "Não está na lista". Também deixa de existir qualquer dependência de chave de API ou créditos.

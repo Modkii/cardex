@@ -33,7 +33,7 @@ Ao terminar uma fase, mostre ao Gabriel o resultado dos critérios de "pronto" e
 - **Fontes:** pergunte ao Gabriel quais são as do portfólio. Até ele responder, use Space Grotesk + JetBrains Mono.
 - Raridades, cores e intensidades estão no spec (seção 6.4). Os nomes são: Comum, Raro, Épico, Lendário, Exótico e Mítico.
 
-## Decisões que o Gabriel ainda pode mudar
-Estão adotadas por padrão, mas confirme com ele quando forem aparecer na tela:
-- O progresso conta **gerações** (ex.: 911 993 e 911 996 são entradas separadas), não modelos.
-- Os nomes e as cores das 6 raridades.
+## Decisões tomadas na Fase 3 (2026-12-06)
+- O progresso conta **versões**: cada versão (ex.: 992 Carrera, 992 GT3) é um card. No código e no banco a entrada continua se chamando `Generation`/`generation_id`.
+- Os nomes e as cores das 6 raridades ficam como estão.
+- O catálogo é editado pelo Gabriel no Google Sheets ("Cardex — Catálogo") e importado com `npm run catalog:import`. Detalhes no spec, seção 8.
