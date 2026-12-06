@@ -32,6 +32,7 @@ export default function CardScreen() {
   const { brand, model, generation } = ref;
   const captures = sightings.filter((s) => s.generationId === generation.id);
   const latest = captures[0];
+  const latestPhoto = latest ? photoSource(latest.photoUri) : null;
   const hero = width - tokens.space.lg * 2;
   const photo = Math.round(hero * 0.6);
   const specs = formatSpecs(generation.specs);
@@ -44,12 +45,20 @@ export default function CardScreen() {
             <View style={StyleSheet.absoluteFill} pointerEvents="none">
               <Suminagashi rarity={generation.rarity} width={hero} height={hero} animated seed={seedFromId(generation.id)} />
             </View>
-            <Image
-              source={{ uri: latest.photoUri }}
-              style={[styles.photo, { width: photo, height: photo }]}
-              contentFit="cover"
-              accessibilityLabel={`Foto de ${generation.name}`}
-            />
+            {latestPhoto ? (
+              <Image
+                source={latestPhoto}
+                style={[styles.photo, { width: photo, height: photo }]}
+                contentFit="cover"
+                accessibilityLabel={`Foto de ${generation.name}`}
+              />
+            ) : (
+              <View style={[styles.photo, styles.noPhoto, { width: photo, height: photo }]}>
+                <AppText variant="caption" muted>
+                  Foto indisponível
+                </AppText>
+              </View>
+            )}
           </>
         ) : (
           <AppText variant="display" muted>
@@ -122,6 +131,7 @@ const styles = StyleSheet.create({
     overflow: 'hidden',
   },
   photo: { borderWidth: tokens.border, borderColor: tokens.colors.line, backgroundColor: tokens.colors.block },
+  noPhoto: { alignItems: 'center', justifyContent: 'center' },
   meta: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: tokens.space.md },
   table: { borderTopWidth: tokens.border, borderTopColor: tokens.colors.grid },
   specRow: {

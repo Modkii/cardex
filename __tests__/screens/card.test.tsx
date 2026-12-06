@@ -34,6 +34,26 @@ describe('CardScreen', () => {
     expect(photo.props.source).toEqual({ uri: 'https://x.supabase.co/storage/v1/object/sign/sightings/u1/a.jpg?token=abc', cacheKey: 'https://x.supabase.co/storage/v1/object/sign/sightings/u1/a.jpg' });
   });
 
+  test('a foto grande do card usa a URL sem o token como chave do cache', async () => {
+    mockParams = { generationId: 'porsche-911-993' };
+    await renderWithProviders(<CardScreen />, {
+      sightings: [makeSighting({ generationId: 'porsche-911-993', photoUri: 'https://x.supabase.co/storage/v1/object/sign/sightings/u1/a.jpg?token=abc' })],
+    });
+    const hero = await screen.findByLabelText('Foto de 993');
+    expect(hero.props.source).toEqual({ uri: 'https://x.supabase.co/storage/v1/object/sign/sightings/u1/a.jpg?token=abc', cacheKey: 'https://x.supabase.co/storage/v1/object/sign/sightings/u1/a.jpg' });
+  });
+
+  test('captura com a foto indisponível (photoUri vazia) mostra o card sem a foto grande', async () => {
+    mockParams = { generationId: 'porsche-911-993' };
+    await renderWithProviders(<CardScreen />, {
+      sightings: [makeSighting({ generationId: 'porsche-911-993', photoUri: '' })],
+    });
+    expect(await screen.findByText('Visto 1x')).toBeTruthy();
+    expect(screen.queryByLabelText('Foto de 993')).toBeNull();
+    expect(screen.getByText('Foto indisponível')).toBeTruthy();
+    expect(screen.queryByText('???')).toBeNull();
+  });
+
   test('id inexistente mostra "Carro não encontrado no catálogo"', async () => {
     mockParams = { generationId: 'nao-existe' };
     await renderWithProviders(<CardScreen />);
