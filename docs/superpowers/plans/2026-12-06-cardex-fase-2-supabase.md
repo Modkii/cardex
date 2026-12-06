@@ -36,7 +36,7 @@
 ### Task 1: Projeto Supabase, tabela, bucket e RLS
 
 **Files:**
-- Create: `supabase/migrations/20261206120000_sightings.sql`
+- Create: `supabase/migrations/20261206045346_sightings.sql` (o nome segue a versão que o Supabase registrou ao aplicar; a segunda migration, `20261206045437_sightings_least_privilege.sql`, revoga os grants automáticos e deixa só `select, insert` para `authenticated`)
 - Create: `.env.example`, `.env` (fora do git)
 - Modify: `.gitignore` (ignorar `.env`)
 
@@ -181,7 +181,8 @@ Mensagens novas: `email_not_confirmed` "Confirme seu e-mail pelo link que enviam
   - `signUp` com erro `user_already_exists` → `email_taken`; `over_email_send_rate_limit` → `rate_limited`; código desconhecido → `unknown`.
   - `getCurrentUser` com sessão → usuário (e atualiza `LAST_USER_KEY`); sem sessão e sem erro → `null` e apaga `LAST_USER_KEY`.
   - **Review Focus 1:** `getCurrentUser` quando `getSession` devolve `{ session: null, error: { name: 'AuthRetryableFetchError' } }` e há `LAST_USER_KEY` salvo → devolve o usuário salvo; o mesmo quando `getSession` rejeita.
-  - `signOut` chama `signOut({ scope: 'local' })` e apaga `LAST_USER_KEY`; com erro de rede → `AuthError('network')` e `LAST_USER_KEY` continua lá.
+  - `signOut` chama `signOut({ scope: 'local' })` e apaga `LAST_USER_KEY`. **Corrigido na revisão final:** se o gateway responde, mesmo com erro de rede, sair vale (o `supabase-js` apaga a sessão do aparelho antes de falar com o servidor); só uma chamada que lança vira `AuthError` e mantém `LAST_USER_KEY`.
+  - **Corrigido na revisão final:** `getCurrentUser` lê primeiro o `LAST_USER_KEY`; havendo usuário salvo, espera o `getSession` por no máximo `SESSION_WAIT_MS = 2500` e abre com o usuário salvo (sem internet o `supabase-js` insiste em renovar o token por ~25 s). Sem usuário salvo, espera o `getSession` o tempo que for. Enquanto isso, `src/navigation/RootNavigator.tsx` mostra "Carregando…" em vez de tela preta.
 
 - [ ] **Step 2: Rodar** `npx jest src/data/supabase/SupabaseAuthService.test.ts`. Expected: FAIL (módulo não existe).
 
@@ -192,7 +193,7 @@ Mensagens novas: `email_not_confirmed` "Confirme seu e-mail pelo link que enviam
 - [ ] **Step 5: Testes que falham** das telas:
   - `AuthContext.test.tsx`: as cinco mensagens novas e o novo texto do erro genérico.
   - `login.test.tsx`: depois de `signUp` rejeitar com `confirmation_required`, a tela mostra a mensagem e volta ao modo "Entrar" (o botão passa a ser "Entrar").
-  - `profile.test.tsx`: se `signOut` rejeitar com `AuthError('network')`, a tela mostra "Sem conexão. Verifique a internet e tente de novo."
+  - `profile.test.tsx`: se `signOut` rejeitar com `AuthError('unknown')`, a tela mostra "Não foi possível concluir. Tente de novo."
 
 - [ ] **Step 6: Rodar** os três arquivos (FAIL pelos motivos certos), implementar em `AuthContext.tsx`, `login.tsx` e `profile.tsx`, rodar de novo (PASS).
 
@@ -307,3 +308,14 @@ Mensagens novas: `email_not_confirmed` "Confirme seu e-mail pelo link que enviam
 
 - Testar no iPhone os itens 1 a 5 da seção 7.1 da spec.
 - Decidir se desativa a confirmação de e-mail no painel do Supabase (Authentication → Sign In / Providers → Email → Confirm email).
+
+---
+
+## Correções da revisão final (2026-12-06)
+
+A revisão independente da fase apontou quatro problemas importantes; cada um ganhou um teste que falhava antes da correção.
+
+1. **Abrir sem internet com o token vencido** deixava ~25 s de tela preta. `getCurrentUser` agora abre com o último usuário depois de `SESSION_WAIT_MS` (2,5 s), o `RootNavigator` mostra "Carregando…" e `SupabaseSightingsRepository.list` desiste depois de `LIST_TIMEOUT_MS` (10 s), para a Cardex mostrar o aviso com "Tentar de novo".
+2. **Sair sem internet** mostrava erro e deixava a tela logada com a sessão já apagada. Agora sair vale sempre que o `supabase-js` responde.
+3. **Foto grande do card** não usava `photoSource` (baixava de novo a cada dia e quebrava com `photoUri` vazia). Agora usa a chave de cache sem o token e mostra "Foto indisponível" quando não há URL.
+4. **Limpeza de foto órfã** podia apagar a foto de uma captura gravada quando a resposta do insert se perdia. O gateway ganhou `findById(id)`: linha encontrada → a captura vale; `null` → apaga a foto e propaga o erro; sem conseguir conferir → mantém a foto e propaga o erro.
