@@ -1,6 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { AuthError, type AuthErrorCode } from '../AuthService';
-import { LAST_USER_KEY, SupabaseAuthService, mapAuthError, type AuthGateway } from './SupabaseAuthService';
+import { LAST_USER_KEY, SESSION_WAIT_MS, SupabaseAuthService, mapAuthError, type AuthGateway } from './SupabaseAuthService';
 
 const remoteUser = { id: 'u1', email: 'gabriel@example.com', identities: [{}] };
 const user = { id: 'u1', email: 'gabriel@example.com' };
@@ -146,6 +146,52 @@ describe('SupabaseAuthService.getCurrentUser', () => {
     expect(await savedUser()).toEqual(user);
   });
 
+  test('renovação que não responde (sem internet o supabase-js insiste por ~25 s): com usuário salvo, responde em SESSION_WAIT_MS', async () => {
+    await AsyncStorage.setItem(LAST_USER_KEY, JSON.stringify(user));
+    const gateway = makeGateway({ getSession: jest.fn(() => new Promise<never>(() => undefined)) });
+    jest.useFakeTimers();
+    try {
+      let outcome: unknown = 'pendente';
+      void new SupabaseAuthService(gateway).getCurrentUser().then((value) => { outcome = value; });
+      await jest.advanceTimersByTimeAsync(SESSION_WAIT_MS - 1);
+      expect(outcome).toBe('pendente');
+      await jest.advanceTimersByTimeAsync(1);
+      expect(outcome).toEqual(user);
+      expect(SESSION_WAIT_MS).toBeLessThanOrEqual(3000);
+    } finally {
+      jest.useRealTimers();
+    }
+  });
+
+  test('sessão que chega antes do limite vale mais do que o usuário salvo', async () => {
+    await AsyncStorage.setItem(LAST_USER_KEY, JSON.stringify({ id: 'antigo', email: 'antigo@example.com' }));
+    const gateway = makeGateway({ getSession: jest.fn(async () => ({ data: { session: { user: remoteUser } }, error: null })) });
+    await expect(new SupabaseAuthService(gateway).getCurrentUser()).resolves.toEqual(user);
+    expect(await savedUser()).toEqual(user);
+  });
+
+  test('sem usuário salvo não há o que mostrar antes: espera o getSession o tempo que for', async () => {
+    const gateway = makeGateway({
+      getSession: jest.fn(
+        () =>
+          new Promise<Awaited<ReturnType<AuthGateway['getSession']>>>((resolve) => {
+            setTimeout(() => resolve({ data: { session: { user: remoteUser } }, error: null }), SESSION_WAIT_MS * 4);
+          }),
+      ),
+    });
+    jest.useFakeTimers();
+    try {
+      let outcome: unknown = 'pendente';
+      void new SupabaseAuthService(gateway).getCurrentUser().then((value) => { outcome = value; });
+      await jest.advanceTimersByTimeAsync(SESSION_WAIT_MS * 2);
+      expect(outcome).toBe('pendente');
+      await jest.advanceTimersByTimeAsync(SESSION_WAIT_MS * 2);
+      expect(outcome).toEqual(user);
+    } finally {
+      jest.useRealTimers();
+    }
+  });
+
   test('getSession que rejeita também cai no último usuário', async () => {
     await AsyncStorage.setItem(LAST_USER_KEY, JSON.stringify(user));
     const gateway = makeGateway({ getSession: jest.fn(async () => { throw new TypeError('Network request failed'); }) });
@@ -182,10 +228,17 @@ describe('SupabaseAuthService.signOut', () => {
     expect(await savedUser()).toBeNull();
   });
 
-  test('sem internet avisa e mantém a sessão', async () => {
+  test('sem internet sair vale do mesmo jeito: o supabase-js já apagou a sessão do aparelho', async () => {
     await AsyncStorage.setItem(LAST_USER_KEY, JSON.stringify(user));
     const gateway = makeGateway({ signOut: jest.fn(async () => ({ error: networkError })) });
-    expect(await codeOf(new SupabaseAuthService(gateway).signOut())).toBe('network');
+    await expect(new SupabaseAuthService(gateway).signOut()).resolves.toBeUndefined();
+    expect(await savedUser()).toBeNull();
+  });
+
+  test('se a chamada de sair lança (nem chegou a responder), avisa e mantém o último usuário', async () => {
+    await AsyncStorage.setItem(LAST_USER_KEY, JSON.stringify(user));
+    const gateway = makeGateway({ signOut: jest.fn(async () => { throw new Error('boom'); }) });
+    expect(await codeOf(new SupabaseAuthService(gateway).signOut())).toBe('unknown');
     expect(await savedUser()).toEqual(user);
   });
 });

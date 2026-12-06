@@ -69,12 +69,12 @@ describe('ProfileScreen', () => {
     await waitFor(() => expect(signOut).toHaveBeenCalled());
   });
 
-  test('Sair sem internet mostra o aviso e continua no perfil', async () => {
-    const signOut = jest.fn(async () => { throw new AuthError('network'); });
+  test('se sair falha, mostra o aviso e continua no perfil', async () => {
+    const signOut = jest.fn(async () => { throw new AuthError('unknown'); });
     await renderWithProviders(<ProfileScreen />, { auth: { signOut } });
     await screen.findByText('gabriel@example.com');
     await fireEvent.press(screen.getByText('SAIR'));
-    expect(await screen.findByText('Sem conexão. Verifique a internet e tente de novo.')).toBeTruthy();
+    expect(await screen.findByText('Não foi possível concluir. Tente de novo.')).toBeTruthy();
     expect(screen.getByText('gabriel@example.com')).toBeTruthy();
   });
 });

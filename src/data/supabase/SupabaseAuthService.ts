@@ -39,6 +39,11 @@ export interface AuthGateway {
 
 /** Último usuário que entrou neste aparelho; mantém o app logado quando abre sem internet. */
 export const LAST_USER_KEY = 'cardex.auth.lastUser';
+/**
+ * Quanto o app espera a sessão antes de abrir com o último usuário. Sem internet e com o token
+ * vencido, o supabase-js insiste em renovar por uns 25 s antes de responder ao `getSession`.
+ */
+export const SESSION_WAIT_MS = 2500;
 
 const CODES: Record<string, AuthErrorCode> = {
   invalid_credentials: 'invalid_credentials',
@@ -72,15 +77,34 @@ export class SupabaseAuthService implements AuthService {
   constructor(private readonly auth: AuthGateway) {}
 
   async getCurrentUser(): Promise<User | null> {
+    const saved = await this.lastUser();
+    const session = this.sessionUser(saved);
+    // Sem ninguém salvo não há o que mostrar antes da resposta: espera o tempo que for.
+    if (saved === null) return session;
+    // Se o limite ganhar, a resposta atrasada não tem mais quem a espere.
+    session.catch(() => undefined);
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const limit = new Promise<User>((resolve) => {
+      timer = setTimeout(() => resolve(saved), SESSION_WAIT_MS);
+    });
+    try {
+      return await Promise.race([session, limit]);
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  /** O usuário da sessão guardada pelo supabase-js; sem rede para conferir, vale o último que entrou. */
+  private async sessionUser(saved: User | null): Promise<User | null> {
     let result: Awaited<ReturnType<AuthGateway['getSession']>>;
     try {
       result = await this.auth.getSession();
     } catch {
-      return this.lastUser();
+      return saved;
     }
     if (result.data.session) return this.remember(toUser(result.data.session.user));
     // Token vencido e sem rede para renovar: a sessão continua guardada, então a pessoa continua logada.
-    if (result.error && mapAuthError(result.error) === 'network') return this.lastUser();
+    if (result.error && mapAuthError(result.error) === 'network') return saved;
     await AsyncStorage.removeItem(LAST_USER_KEY);
     return null;
   }
@@ -109,8 +133,9 @@ export class SupabaseAuthService implements AuthService {
   }
 
   async signOut(): Promise<void> {
-    const { error } = await this.call(() => this.auth.signOut({ scope: 'local' }));
-    if (error) throw new AuthError(mapAuthError(error));
+    // Com `scope: 'local'` o supabase-js apaga a sessão do aparelho antes de falar com o servidor.
+    // Se ele respondeu, mesmo com erro de rede, a pessoa já saiu; só uma chamada que lança deixa tudo como estava.
+    await this.call(() => this.auth.signOut({ scope: 'local' }));
     await AsyncStorage.removeItem(LAST_USER_KEY);
   }
 
