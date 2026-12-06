@@ -15,6 +15,27 @@ describe('CardexScreen', () => {
     expect(screen.getAllByText('0 / 2')).toHaveLength(2); // Lamborghini e Ferrari, 2 gerações cada
   });
 
+  test('enquanto as capturas carregam, o título é "Carregando…"', async () => {
+    const list = jest.fn(() => new Promise<never>(() => undefined));
+    await renderWithProviders(<CardexScreen />, { repository: { list } });
+    expect(await screen.findByText('Carregando…')).toBeTruthy();
+    expect(screen.queryByText('0 / 8')).toBeNull(); // 8 gerações no catálogo de teste
+  });
+
+  test('falha ao carregar mostra o aviso; "Tentar de novo" recarrega e mostra o progresso', async () => {
+    const list = jest
+      .fn()
+      .mockRejectedValueOnce(new Error('sem rede'))
+      .mockResolvedValueOnce([makeSighting({ generationId: 'porsche-911-993' })]);
+    await renderWithProviders(<CardexScreen />, { repository: { list } });
+    expect(await screen.findByText('Não foi possível carregar suas capturas. Verifique a conexão.')).toBeTruthy();
+    expect(screen.queryByText('Carregando…')).toBeNull();
+    await fireEvent.press(screen.getByText('TENTAR DE NOVO'));
+    expect(await screen.findByText('1 / 4')).toBeTruthy();
+    expect(list).toHaveBeenCalledTimes(2);
+    expect(screen.queryByText('Não foi possível carregar suas capturas. Verifique a conexão.')).toBeNull();
+  });
+
   test('tocar numa marca abre a tela da marca', async () => {
     await renderWithProviders(<CardexScreen />);
     await fireEvent.press(await screen.findByText('Porsche'));

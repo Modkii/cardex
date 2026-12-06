@@ -4,6 +4,7 @@ import { Pressable, StyleSheet, View } from 'react-native';
 
 import { getBrands, getGenerationsForBrand, getGenerationsForCollection } from '@/catalog/catalog';
 import { AppText } from '@/components/AppText';
+import { Button } from '@/components/Button';
 import { ProgressRow } from '@/components/ProgressRow';
 import { Screen } from '@/components/Screen';
 import { formatProgress, progressFor } from '@/progress/progress';
@@ -19,14 +20,23 @@ const TABS: readonly [Tab, string][] = [
 
 export default function CardexScreen() {
   const router = useRouter();
-  const { catalog, captured } = useCardexData();
+  const { catalog, captured, loading, error, reload } = useCardexData();
   const [tab, setTab] = useState<Tab>('brands');
 
   const allIds = useMemo(() => catalog.models.flatMap((m) => m.generations.map((g) => g.id)), [catalog]);
   const overall = progressFor(allIds, captured);
+  // Sem nada carregado, "0 / N" seria mentira: ou ainda está carregando, ou a carga falhou.
+  const nothingLoaded = captured.size === 0;
+  const title = nothingLoaded && loading ? 'Carregando…' : nothingLoaded && error ? '—' : formatProgress(overall);
 
   return (
-    <Screen eyebrow="Cardex · gerações capturadas" title={formatProgress(overall)} scroll bleed>
+    <Screen eyebrow="Cardex · gerações capturadas" title={title} scroll bleed>
+      {error ? (
+        <View style={styles.loadError} accessibilityRole="alert">
+          <AppText variant="caption">Não foi possível carregar suas capturas. Verifique a conexão.</AppText>
+          <Button label="Tentar de novo" variant="outline" onPress={() => void reload()} loading={loading} />
+        </View>
+      ) : null}
       <View style={styles.tabs} accessibilityRole="tablist">
         {TABS.map(([key, label]) => {
           const active = tab === key;
@@ -76,6 +86,12 @@ export default function CardexScreen() {
 }
 
 const styles = StyleSheet.create({
+  loadError: {
+    gap: tokens.space.sm,
+    padding: tokens.space.lg,
+    borderBottomWidth: tokens.border,
+    borderBottomColor: tokens.colors.grid,
+  },
   tabs: {
     flexDirection: 'row',
     borderBottomWidth: tokens.border,

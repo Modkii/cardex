@@ -7,7 +7,10 @@ export interface SightingsContextValue {
   /** Capturas do usuário logado, da mais recente para a mais antiga */
   sightings: Sighting[];
   loading: boolean;
+  /** true quando a última carga falhou (sem rede, por exemplo). */
+  error: boolean;
   add(input: NewSighting): Promise<Sighting>;
+  /** Lê de novo. Se falhar, liga `error` e mantém o que já estava na tela. */
   reload(): Promise<void>;
 }
 
@@ -19,25 +22,39 @@ export function SightingsProvider({ children }: { children: ReactNode }): ReactE
   const userId = user?.id ?? null;
   const [sightings, setSightings] = useState<Sighting[]>([]);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState(false);
 
   const reload = useCallback(async () => {
+    setError(false);
     if (userId === null) {
       setSightings([]);
       return;
     }
-    setSightings(await repository.list(userId));
+    setLoading(true);
+    try {
+      setSightings(await repository.list(userId));
+    } catch {
+      setError(true);
+    } finally {
+      setLoading(false);
+    }
   }, [repository, userId]);
 
   useEffect(() => {
     if (authLoading) return;
     let active = true;
     setLoading(true);
+    setError(false);
     (userId === null ? Promise.resolve([] as Sighting[]) : repository.list(userId))
       .then((list) => {
         if (active) setSightings(list);
       })
       .catch(() => {
-        if (active) setSightings([]);
+        // Usuário novo na tela: as capturas de quem estava antes não podem ficar.
+        if (active) {
+          setSightings([]);
+          setError(true);
+        }
       })
       .finally(() => {
         if (active) setLoading(false);
@@ -57,7 +74,7 @@ export function SightingsProvider({ children }: { children: ReactNode }): ReactE
     [repository, userId],
   );
 
-  const value = useMemo(() => ({ sightings, loading, add, reload }), [sightings, loading, add, reload]);
+  const value = useMemo(() => ({ sightings, loading, error, add, reload }), [sightings, loading, error, add, reload]);
   return <SightingsContext.Provider value={value}>{children}</SightingsContext.Provider>;
 }
 

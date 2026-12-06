@@ -81,6 +81,38 @@ describe('SightingsProvider', () => {
     expect(result.current.sightings).toEqual([]);
   });
 
+  test('falha ao carregar liga error, desliga loading e deixa a lista vazia', async () => {
+    const repo: SightingsRepository = { list: jest.fn(async () => { throw new Error('sem rede'); }), add: jest.fn() };
+    const { result } = await renderHook(() => useSightings(), { wrapper: makeWrapper(user, repo) });
+    await waitFor(() => expect(result.current.loading).toBe(false));
+    expect(result.current.error).toBe(true);
+    expect(result.current.sightings).toEqual([]);
+  });
+
+  test('reload depois de uma falha limpa o erro e traz as capturas', async () => {
+    const list = jest.fn(async (): Promise<Sighting[]> => { throw new Error('sem rede'); });
+    const repo: SightingsRepository = { list, add: jest.fn() };
+    const { result } = await renderHook(() => useSightings(), { wrapper: makeWrapper(user, repo) });
+    await waitFor(() => expect(result.current.error).toBe(true));
+    list.mockResolvedValueOnce([saved]);
+    await act(() => result.current.reload());
+    expect(result.current.error).toBe(false);
+    expect(result.current.loading).toBe(false);
+    expect(result.current.sightings).toEqual([saved]);
+  });
+
+  test('reload que falha avisa o erro sem apagar as capturas que já estavam na tela', async () => {
+    const list = jest.fn(async (): Promise<Sighting[]> => [saved]);
+    const repo: SightingsRepository = { list, add: jest.fn() };
+    const { result } = await renderHook(() => useSightings(), { wrapper: makeWrapper(user, repo) });
+    await waitFor(() => expect(result.current.loading).toBe(false));
+    expect(result.current.error).toBe(false);
+    list.mockRejectedValueOnce(new Error('sem rede'));
+    await act(() => result.current.reload());
+    expect(result.current.error).toBe(true);
+    expect(result.current.sightings).toEqual([saved]);
+  });
+
   test('sem usuário a lista é vazia e add recusa', async () => {
     const repo: SightingsRepository = { list: jest.fn(async () => [saved]), add: jest.fn() };
     const { result } = await renderHook(() => useSightings(), { wrapper: makeWrapper(null, repo) });

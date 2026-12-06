@@ -64,7 +64,7 @@ export default function RegisterScreen() {
       if (generationId === null) router.replace('/(tabs)/profile');
       else router.replace({ pathname: '/card/[generationId]', params: { generationId } });
     } catch {
-      setError('Não foi possível salvar a captura. Tente de novo.');
+      setError('Não foi possível salvar a captura. Verifique a conexão e tente de novo.');
       savingRef.current = false;
       setSaving(false);
     }

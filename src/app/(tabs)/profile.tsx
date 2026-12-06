@@ -18,7 +18,9 @@ const REMOVED_LABEL = 'Removido do catálogo';
 
 export default function ProfileScreen() {
   const { user, signOut } = useAuth();
-  const { catalog, sightings } = useCardexData();
+  const { catalog, sightings, loading, error } = useCardexData();
+  // Sem nada carregado (carregando ou falhou), o total ainda não é conhecido.
+  const totalUnknown = sightings.length === 0 && (loading || error);
   const [signOutError, setSignOutError] = useState<string | null>(null);
 
   async function leave() {
@@ -44,7 +46,9 @@ export default function ProfileScreen() {
           <AppText variant="label" uppercase muted>
             Total de capturas
           </AppText>
-          <AppText variant="display">{String(sightings.length)}</AppText>
+          <AppText variant="display" muted={totalUnknown}>
+            {totalUnknown ? '—' : String(sightings.length)}
+          </AppText>
         </View>
         <View style={styles.stat}>
           <AppText variant="label" uppercase muted>

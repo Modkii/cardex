@@ -6,7 +6,7 @@ import { useSightings } from './SightingsContext';
 /** Gerações capturadas e a foto mais recente de cada uma (as capturas já vêm da mais nova para a mais antiga). */
 export function useCardexData() {
   const { catalog } = useServices();
-  const { sightings } = useSightings();
+  const { sightings, loading, error, reload } = useSightings();
   const captured = useMemo(() => capturedGenerationIds(catalog, sightings), [catalog, sightings]);
   const latestPhoto = useMemo(() => {
     const map = new Map<string, string>();
@@ -15,5 +15,5 @@ export function useCardexData() {
     }
     return map;
   }, [sightings]);
-  return { catalog, sightings, captured, latestPhoto };
+  return { catalog, sightings, captured, latestPhoto, loading, error, reload };
 }

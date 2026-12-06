@@ -83,6 +83,23 @@ describe('RegisterScreen', () => {
     );
   });
 
+  test('se salvar falha, avisa para conferir a conexão e deixa tentar de novo', async () => {
+    const add = jest
+      .fn<Promise<Sighting>, [string, NewSighting]>()
+      .mockRejectedValueOnce(new Error('sem rede'))
+      .mockImplementation(async (_userId, input) => savedFrom(input));
+    await renderRegister(add);
+    await fireEvent.changeText(screen.getByLabelText('Buscar no catálogo'), '993');
+    await fireEvent.press(await screen.findByText('Porsche · 911 · 993'));
+    await fireEvent.press(screen.getByText('REGISTRAR'));
+    expect(await screen.findByText('Não foi possível salvar a captura. Verifique a conexão e tente de novo.')).toBeTruthy();
+    expect(mockReplace).not.toHaveBeenCalled();
+    await waitFor(() => expect(screen.getByRole('button', { name: 'REGISTRAR' })).toBeEnabled());
+    await fireEvent.press(screen.getByText('REGISTRAR'));
+    await waitFor(() => expect(mockReplace).toHaveBeenCalled());
+    expect(add).toHaveBeenCalledTimes(2);
+  });
+
   test('toque duplo em Registrar chama add uma vez só', async () => {
     let finish: ((s: Sighting) => void) | undefined;
     const add = jest.fn(

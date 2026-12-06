@@ -45,6 +45,14 @@ describe('ProfileScreen', () => {
     expect(screen.getByText('Nenhuma captura fora do catálogo.')).toBeTruthy();
   });
 
+  test('se as capturas não carregaram, o total mostra "—" em vez de 0', async () => {
+    const list = jest.fn(async () => { throw new Error('sem rede'); });
+    await renderWithProviders(<ProfileScreen />, { repository: { list } });
+    await screen.findByText('gabriel@example.com');
+    await waitFor(() => expect(screen.getAllByText('—')).toHaveLength(2));
+    expect(screen.queryByText('0')).toBeNull();
+  });
+
   test('Sair chama signOut', async () => {
     const signOut = jest.fn(async () => undefined);
     await renderWithProviders(<ProfileScreen />, { auth: { signOut } });
