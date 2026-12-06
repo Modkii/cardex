@@ -30,6 +30,14 @@ describe('ProfileScreen', () => {
     expect(screen.queryByText('Nenhuma captura fora do catálogo.')).toBeNull();
   });
 
+  test('a foto fora do catálogo usa a URL sem o token como chave do cache', async () => {
+    await renderWithProviders(<ProfileScreen />, {
+      sightings: [makeSighting({ generationId: null, customName: 'Fusca azul', photoUri: 'https://x.supabase.co/storage/v1/object/sign/sightings/u1/a.jpg?token=abc' })],
+    });
+    const photo = await screen.findByLabelText('Foto de Fusca azul');
+    expect(photo.props.source).toEqual({ uri: 'https://x.supabase.co/storage/v1/object/sign/sightings/u1/a.jpg?token=abc', cacheKey: 'https://x.supabase.co/storage/v1/object/sign/sightings/u1/a.jpg' });
+  });
+
   test('sem capturas mostra 0 e "—" na mais rara', async () => {
     await renderWithProviders(<ProfileScreen />);
     expect(await screen.findByText('0')).toBeTruthy();

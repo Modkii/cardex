@@ -6,6 +6,7 @@ import { getGenerationRef } from '@/catalog/catalog';
 import { AppText } from '@/components/AppText';
 import { RarityBadge } from '@/components/RarityBadge';
 import { Screen } from '@/components/Screen';
+import { photoSource } from '@/data/photoSource';
 import { formatDate, formatSpecs, seedFromId } from '@/domain/format';
 import { Suminagashi } from '@/ink/Suminagashi';
 import { useCardexData } from '@/state/useCardexData';
@@ -92,7 +93,7 @@ export default function CardScreen() {
           captures.map((s) => (
             <View key={s.id} style={styles.capture}>
               <Image
-                source={{ uri: s.photoUri }}
+                source={photoSource(s.photoUri)}
                 style={styles.thumb}
                 contentFit="cover"
                 accessibilityLabel={`Captura de ${formatDate(s.takenAt)}`}

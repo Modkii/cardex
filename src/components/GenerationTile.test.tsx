@@ -20,6 +20,20 @@ describe('GenerationTile', () => {
     expect(screen.queryByText('???')).toBeNull();
   });
 
+  test('a miniatura usa a URL sem o token como chave do cache', async () => {
+    await render(
+      <GenerationTile generation={porsche993} captured photoUri="https://x.supabase.co/storage/v1/object/sign/sightings/u1/a.jpg?token=abc" animated={false} onPress={() => undefined} />,
+    );
+    expect(screen.getByLabelText('Foto de 993').props.source).toEqual({ uri: 'https://x.supabase.co/storage/v1/object/sign/sightings/u1/a.jpg?token=abc', cacheKey: 'https://x.supabase.co/storage/v1/object/sign/sightings/u1/a.jpg' });
+  });
+
+  test('capturada com a foto indisponível (photoUri vazia) mostra o quadro sem imagem', async () => {
+    await render(<GenerationTile generation={porsche993} captured photoUri="" animated={false} onPress={() => undefined} />);
+    expect(screen.queryByLabelText('Foto de 993')).toBeNull();
+    expect(screen.getByText('993')).toBeTruthy();
+    expect(screen.queryByText('???')).toBeNull();
+  });
+
   test('toque chama onPress', async () => {
     const onPress = jest.fn();
     await render(<GenerationTile generation={porsche993} captured={false} photoUri={null} animated={false} onPress={onPress} />);

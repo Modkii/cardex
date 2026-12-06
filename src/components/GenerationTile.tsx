@@ -1,5 +1,6 @@
 import { Image } from 'expo-image';
 import { Pressable, StyleSheet, View } from 'react-native';
+import { photoSource } from '../data/photoSource';
 import { seedFromId } from '../domain/format';
 import type { Generation } from '../domain/types';
 import { Suminagashi } from '../ink/Suminagashi';
@@ -50,7 +51,7 @@ export function GenerationTile({
           </View>
           {photoUri ? (
             <Image
-              source={{ uri: photoUri }}
+              source={photoSource(photoUri)}
               style={[styles.photo, { width: photo, height: photo }]}
               contentFit="cover"
               accessibilityLabel={`Foto de ${generation.name}`}

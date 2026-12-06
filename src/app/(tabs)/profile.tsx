@@ -7,6 +7,7 @@ import { AppText } from '@/components/AppText';
 import { Button } from '@/components/Button';
 import { RarityBadge } from '@/components/RarityBadge';
 import { Screen } from '@/components/Screen';
+import { photoSource } from '@/data/photoSource';
 import { formatDate } from '@/domain/format';
 import { rarestSighting } from '@/progress/progress';
 import { authErrorMessage, useAuth } from '@/state/AuthContext';
@@ -76,7 +77,7 @@ export default function ProfileScreen() {
           outside.map((s) => (
             <View key={s.id} style={styles.row}>
               <Image
-                source={{ uri: s.photoUri }}
+                source={photoSource(s.photoUri)}
                 style={styles.thumb}
                 contentFit="cover"
                 accessibilityLabel={`Foto de ${s.customName ?? REMOVED_LABEL}`}
