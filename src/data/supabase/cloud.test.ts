@@ -112,6 +112,12 @@ function session(): { client: SupabaseClient; auth: SupabaseAuthService; gateway
     expect((await response.arrayBuffer()).byteLength).toBe(JPEG.byteLength);
   });
 
+  test('findById acha a captura de A; id que não existe e captura de outro usuário voltam null', async () => {
+    await expect(a!.gateway.findById(sightingId)).resolves.toMatchObject({ id: sightingId, user_id: idA, photo_path: pathA });
+    await expect(a!.gateway.findById('00000000-0000-4000-8000-000000000000')).resolves.toBeNull();
+    await expect(b!.gateway.findById(sightingId)).resolves.toBeNull();
+  });
+
   test('B não vê a captura de A, nem pedindo pelo id de A', async () => {
     await expect(b!.repository.list(idB)).resolves.toEqual([]);
     await expect(b!.gateway.selectPage(idA, 0, 9)).resolves.toEqual([]);

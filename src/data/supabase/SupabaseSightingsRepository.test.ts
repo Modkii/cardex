@@ -1,6 +1,11 @@
 import type { NewSighting } from '../../domain/types';
 import type { NewSightingRow, SightingRow } from './sightingRow';
-import { SIGNED_URL_TTL_SECONDS, SupabaseSightingsRepository, type SightingsGateway } from './SupabaseSightingsRepository';
+import {
+  LIST_TIMEOUT_MS,
+  SIGNED_URL_TTL_SECONDS,
+  SupabaseSightingsRepository,
+  type SightingsGateway,
+} from './SupabaseSightingsRepository';
 
 const input: NewSighting = {
   generationId: 'porsche-911-993',
@@ -39,6 +44,7 @@ function makeGateway(rows: SightingRow[] = []) {
       calls.push('insert');
       return { ...row, created_at: '2026-12-06T10:00:05.5+00:00' };
     }),
+    findById: jest.fn<Promise<SightingRow | null>, [string]>(async () => null),
     upload: jest.fn<Promise<void>, [string, ArrayBuffer]>(async (path, bytes) => {
       calls.push('upload');
       files.set(path, bytes);
@@ -104,12 +110,43 @@ describe('SupabaseSightingsRepository.add', () => {
     expect(calls).toEqual(['upload', 'insert']);
   });
 
-  test('se a linha não grava, apaga a foto enviada e propaga o erro', async () => {
+  test('se a linha não grava (o banco confirma que ela não existe), apaga a foto enviada e propaga o erro', async () => {
     const { gateway, files } = makeGateway();
     gateway.insert.mockRejectedValueOnce(new Error('insert falhou'));
     await expect(makeRepository(gateway).repository.add('u1', input)).rejects.toThrow('insert falhou');
+    expect(gateway.findById).toHaveBeenCalledWith('id-1');
     expect(gateway.remove).toHaveBeenCalledWith('u1/id-1.jpg');
     expect(files.size).toBe(0);
+  });
+
+  test('resposta perdida: a linha gravou mas o insert deu erro; a captura vale e a foto fica', async () => {
+    const { gateway, files } = makeGateway();
+    gateway.insert.mockRejectedValueOnce(new Error('resposta perdida'));
+    gateway.findById.mockResolvedValueOnce({
+      id: 'id-1',
+      user_id: 'u1',
+      generation_id: 'porsche-911-993',
+      custom_name: null,
+      photo_path: 'u1/id-1.jpg',
+      taken_at: '2026-12-06T10:00:00+00:00',
+      source: 'camera',
+      lat: null,
+      lng: null,
+      created_at: '2026-12-06T10:00:05+00:00',
+    });
+    const created = await makeRepository(gateway).repository.add('u1', input);
+    expect(created).toMatchObject({ id: 'id-1', photoUri: 'file:///cache/prepared.jpg', createdAt: '2026-12-06T10:00:05.000Z' });
+    expect(gateway.remove).not.toHaveBeenCalled();
+    expect(files.has('u1/id-1.jpg')).toBe(true);
+  });
+
+  test('sem conseguir conferir se a linha gravou, não apaga a foto (pode ser de uma captura salva)', async () => {
+    const { gateway, files } = makeGateway();
+    gateway.insert.mockRejectedValueOnce(new Error('insert falhou'));
+    gateway.findById.mockRejectedValueOnce(new Error('sem rede'));
+    await expect(makeRepository(gateway).repository.add('u1', input)).rejects.toThrow('insert falhou');
+    expect(gateway.remove).not.toHaveBeenCalled();
+    expect(files.has('u1/id-1.jpg')).toBe(true);
   });
 
   test('se nem a limpeza funciona, o erro continua sendo o da linha', async () => {
@@ -168,6 +205,26 @@ describe('SupabaseSightingsRepository.list', () => {
     gateway.signUrls.mockResolvedValueOnce(new Map([['u1/s2.jpg', 'https://signed.test/u1/s2.jpg?token=t']]));
     const list = await makeRepository(gateway).repository.list('u1');
     expect(list.map((s) => s.photoUri)).toEqual(['https://signed.test/u1/s2.jpg?token=t', '']);
+  });
+
+  test('leitura que não responde desiste depois de LIST_TIMEOUT_MS, para a tela poder avisar', async () => {
+    const { gateway } = makeGateway();
+    gateway.selectPage.mockReturnValueOnce(new Promise<never>(() => undefined));
+    jest.useFakeTimers();
+    try {
+      let outcome = 'pendente';
+      void makeRepository(gateway).repository.list('u1').then(
+        () => { outcome = 'ok'; },
+        (error: Error) => { outcome = error.message; },
+      );
+      await jest.advanceTimersByTimeAsync(LIST_TIMEOUT_MS - 1);
+      expect(outcome).toBe('pendente');
+      await jest.advanceTimersByTimeAsync(1);
+      expect(outcome).toContain('demorou');
+      expect(LIST_TIMEOUT_MS).toBeLessThanOrEqual(15000);
+    } finally {
+      jest.useRealTimers();
+    }
   });
 
   test('erro ao ler as capturas é propagado', async () => {

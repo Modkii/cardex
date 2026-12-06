@@ -10,6 +10,8 @@ export interface SightingsGateway {
   /** Capturas do usuário, da mais nova para a mais antiga, das posições `from` a `to` (inclusive). */
   selectPage(userId: string, from: number, to: number): Promise<SightingRow[]>;
   insert(row: NewSightingRow): Promise<SightingRow>;
+  /** A captura com esse id, ou `null` se o banco confirmar que ela não existe. */
+  findById(id: string): Promise<SightingRow | null>;
   upload(path: string, bytes: ArrayBuffer): Promise<void>;
   remove(path: string): Promise<void>;
   /** Caminho → URL assinada. Caminho sem arquivo fica de fora do mapa. */
@@ -20,6 +22,8 @@ export interface SightingsGateway {
 export const SIGNED_URL_TTL_SECONDS = 60 * 60 * 24;
 /** O Supabase devolve no máximo 1000 linhas por pedido. */
 export const PAGE_SIZE = 1000;
+/** Depois disso a leitura desiste, para a tela avisar e oferecer "Tentar de novo" em vez de carregar para sempre. */
+export const LIST_TIMEOUT_MS = 10_000;
 
 export interface SupabaseSightingsDeps {
   preparePhoto?: (uri: string) => Promise<{ uri: string }>;
@@ -46,6 +50,21 @@ export class SupabaseSightingsRepository implements SightingsRepository {
   }
 
   async list(userId: string): Promise<Sighting[]> {
+    const loading = this.loadAll(userId);
+    // Se o limite ganhar, o erro atrasado da leitura não tem mais quem o espere.
+    loading.catch(() => undefined);
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const limit = new Promise<never>((_, reject) => {
+      timer = setTimeout(() => reject(new Error('Supabase: ler as capturas demorou demais')), LIST_TIMEOUT_MS);
+    });
+    try {
+      return await Promise.race([loading, limit]);
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  private async loadAll(userId: string): Promise<Sighting[]> {
     const sightings: Sighting[] = [];
     for (let from = 0; ; from += this.pageSize) {
       const rows = await this.gateway.selectPage(userId, from, from + this.pageSize - 1);
@@ -80,8 +99,12 @@ export class SupabaseSightingsRepository implements SightingsRepository {
         lng: input.lng,
       });
     } catch (error) {
-      await this.gateway.remove(path).catch(() => undefined);
-      throw error;
+      // A resposta pode ter se perdido com a linha já gravada. Só o banco dizendo que ela não existe
+      // libera apagar a foto; sem conseguir conferir, a foto fica (pode ser de uma captura salva).
+      const saved = await this.gateway.findById(id).catch(() => undefined);
+      if (saved === null) await this.gateway.remove(path).catch(() => undefined);
+      if (!saved) throw error;
+      row = saved;
     }
     // A foto preparada ainda está no aparelho: mostrar ela evita baixar o que acabou de subir.
     return rowToSighting(row, prepared.uri);
