@@ -53,6 +53,14 @@ describe('ProfileScreen', () => {
     expect(screen.queryByText('0')).toBeNull();
   });
 
+  test('mostra onde as capturas ficam guardadas', async () => {
+    const local = await renderWithProviders(<ProfileScreen />);
+    expect(await screen.findByText('Capturas salvas só neste aparelho')).toBeTruthy();
+    await local.unmount();
+    await renderWithProviders(<ProfileScreen />, { storage: 'cloud' });
+    expect(await screen.findByText('Capturas salvas na nuvem')).toBeTruthy();
+  });
+
   test('Sair chama signOut', async () => {
     const signOut = jest.fn(async () => undefined);
     await renderWithProviders(<ProfileScreen />, { auth: { signOut } });

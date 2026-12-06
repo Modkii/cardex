@@ -37,12 +37,13 @@ export interface ProvidersOptions {
   auth?: Partial<AuthService>;
   /** Troca métodos do repositório (ex.: `list` que falha ou que nunca responde). */
   repository?: Partial<SightingsRepository>;
+  storage?: Services['storage'];
 }
 
 /** Renderiza uma tela com ServicesProvider (catálogo de teste) → AuthProvider → SightingsProvider. */
 export async function renderWithProviders(
   ui: ReactElement,
-  { sightings = [], user = testUser, auth = {}, repository: repositoryOverrides = {} }: ProvidersOptions = {},
+  { sightings = [], user = testUser, auth = {}, repository: repositoryOverrides = {}, storage = 'local' }: ProvidersOptions = {},
 ) {
   const authService: AuthService = {
     getCurrentUser: jest.fn(async () => user),
@@ -52,7 +53,7 @@ export async function renderWithProviders(
     ...auth,
   };
   const repository: SightingsRepository = { list: jest.fn(async () => sightings), add: jest.fn(), ...repositoryOverrides };
-  const services: Services = { auth: authService, sightings: repository, catalog: testCatalog };
+  const services: Services = { auth: authService, sightings: repository, catalog: testCatalog, storage };
   const result = await render(
     <ServicesProvider services={services}>
       <AuthProvider>

@@ -54,3 +54,28 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+## Supabase (login e capturas na nuvem)
+
+O app guarda o login e as capturas (com as fotos) no Supabase quando existe um arquivo `.env` na raiz:
+
+```
+EXPO_PUBLIC_SUPABASE_URL=https://seu-projeto.supabase.co
+EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY=sb_publishable_...
+```
+
+- Copie o `.env.example` para `.env` e preencha com os dados do projeto (painel do Supabase → **Connect**). Use a chave **publishable**; a chave secreta nunca entra no app.
+- Depois de criar ou mudar o `.env`, reinicie o servidor com `npx expo start --clear`.
+- Sem `.env`, o app funciona com os dados só no aparelho (é assim que os testes rodam). O Perfil mostra onde as capturas estão.
+- O banco está descrito em `supabase/migrations/`: tabela `sightings`, bucket privado `sightings` e as regras (RLS) que deixam cada usuário ver só o que é seu.
+
+### Teste contra o Supabase de verdade
+
+`npm test` não usa a rede. Para conferir login, upload e isolamento entre contas no projeto real, crie dois usuários de teste já confirmados e um `.env.test.local` (fora do git):
+
+```
+CARDEX_TEST_USER_A=email-a:senha-a
+CARDEX_TEST_USER_B=email-b:senha-b
+```
+
+Depois rode `npm run test:cloud`. O teste apaga a foto que envia; a linha de teste some quando os usuários de teste são apagados.

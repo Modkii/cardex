@@ -20,7 +20,7 @@ function makeAuth(overrides: Partial<AuthService> = {}): AuthService {
 }
 
 async function renderLogin(auth: AuthService) {
-  const services: Services = { auth, sightings, catalog: testCatalog };
+  const services: Services = { auth, sightings, catalog: testCatalog, storage: 'local' };
   await render(
     <ServicesProvider services={services}>
       <AuthProvider>

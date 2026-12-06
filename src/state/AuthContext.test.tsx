@@ -10,7 +10,7 @@ const user = { id: 'u1', email: 'gabriel@example.com' };
 const sightings: SightingsRepository = { list: jest.fn(async () => []), add: jest.fn() };
 
 function makeWrapper(auth: AuthService) {
-  const services: Services = { auth, sightings, catalog: testCatalog };
+  const services: Services = { auth, sightings, catalog: testCatalog, storage: 'local' };
   return ({ children }: { children: ReactNode }) => (
     <ServicesProvider services={services}>
       <AuthProvider>{children}</AuthProvider>

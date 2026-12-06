@@ -5,19 +5,35 @@ import type { AuthService } from './AuthService';
 import { LocalAuthService } from './local/LocalAuthService';
 import { LocalSightingsRepository } from './local/LocalSightingsRepository';
 import type { SightingsRepository } from './SightingsRepository';
+import { createSupabaseClient } from './supabase/client';
+import { getSupabaseConfig, type SupabaseConfig } from './supabase/config';
+import { createSightingsGateway } from './supabase/sightingsGateway';
+import { SupabaseAuthService } from './supabase/SupabaseAuthService';
+import { SupabaseSightingsRepository } from './supabase/SupabaseSightingsRepository';
 
 export interface Services {
   auth: AuthService;
   sightings: SightingsRepository;
   catalog: Catalog;
+  /** Onde o login e as capturas ficam: no Supabase ou só neste aparelho. */
+  storage: 'cloud' | 'local';
 }
 
-/** Fase 1: implementações locais. A Fase 2 troca aqui pelas do Supabase, sem mexer nas telas. */
-export function createServices(): Services {
+/**
+ * Com o `.env` do Supabase, login e capturas vão para a nuvem; sem ele, ficam no aparelho
+ * (implementações da Fase 1). As telas não sabem a diferença.
+ */
+export function createServices(config: SupabaseConfig | null = getSupabaseConfig()): Services {
+  const catalog = getCatalog();
+  if (config === null) {
+    return { auth: new LocalAuthService(), sightings: new LocalSightingsRepository(), catalog, storage: 'local' };
+  }
+  const client = createSupabaseClient(config);
   return {
-    auth: new LocalAuthService(),
-    sightings: new LocalSightingsRepository(),
-    catalog: getCatalog(),
+    auth: new SupabaseAuthService(client.auth),
+    sightings: new SupabaseSightingsRepository(createSightingsGateway(client)),
+    catalog,
+    storage: 'cloud',
   };
 }
 

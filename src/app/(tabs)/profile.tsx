@@ -8,6 +8,7 @@ import { Button } from '@/components/Button';
 import { RarityBadge } from '@/components/RarityBadge';
 import { Screen } from '@/components/Screen';
 import { photoSource } from '@/data/photoSource';
+import { useServices } from '@/data/services';
 import { formatDate } from '@/domain/format';
 import { rarestSighting } from '@/progress/progress';
 import { authErrorMessage, useAuth } from '@/state/AuthContext';
@@ -18,6 +19,7 @@ const REMOVED_LABEL = 'Removido do catálogo';
 
 export default function ProfileScreen() {
   const { user, signOut } = useAuth();
+  const { storage } = useServices();
   const { catalog, sightings, loading, error } = useCardexData();
   // Sem nada carregado (carregando ou falhou), o total ainda não é conhecido.
   const totalUnknown = sightings.length === 0 && (loading || error);
@@ -39,7 +41,12 @@ export default function ProfileScreen() {
 
   return (
     <Screen eyebrow="Cardex" title="Perfil" scroll>
-      <AppText>{user?.email ?? ''}</AppText>
+      <View style={styles.account}>
+        <AppText>{user?.email ?? ''}</AppText>
+        <AppText variant="caption" muted>
+          {storage === 'cloud' ? 'Capturas salvas na nuvem' : 'Capturas salvas só neste aparelho'}
+        </AppText>
+      </View>
 
       <View style={styles.stats}>
         <View style={styles.stat}>
@@ -108,6 +115,7 @@ export default function ProfileScreen() {
 }
 
 const styles = StyleSheet.create({
+  account: { gap: tokens.space.xs },
   stats: { borderTopWidth: tokens.border, borderTopColor: tokens.colors.grid },
   stat: {
     paddingVertical: tokens.space.md,

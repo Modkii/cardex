@@ -6,6 +6,8 @@ import { LocalAuthService } from './local/LocalAuthService';
 import { LocalSightingsRepository } from './local/LocalSightingsRepository';
 import { createServices, ServicesProvider, useServices, type Services } from './services';
 import type { SightingsRepository } from './SightingsRepository';
+import { SupabaseAuthService } from './supabase/SupabaseAuthService';
+import { SupabaseSightingsRepository } from './supabase/SupabaseSightingsRepository';
 
 const fakeAuth: AuthService = {
   getCurrentUser: jest.fn(async () => null),
@@ -22,7 +24,7 @@ test('useServices fora do ServicesProvider lança erro', async () => {
 });
 
 test('ServicesProvider entrega os serviços injetados', async () => {
-  const services: Services = { auth: fakeAuth, sightings: fakeSightings, catalog: testCatalog };
+  const services: Services = { auth: fakeAuth, sightings: fakeSightings, catalog: testCatalog, storage: 'local' };
   const wrapper = ({ children }: { children: ReactNode }) => (
     <ServicesProvider services={services}>{children}</ServicesProvider>
   );
@@ -37,9 +39,21 @@ test('sem services, o provider cria as implementações locais', async () => {
   expect(result.current.sightings).toBeInstanceOf(LocalSightingsRepository);
 });
 
-test('createServices usa o catálogo real da Fase 1', () => {
-  const services = createServices();
+test('sem configuração do Supabase, createServices usa as implementações locais', () => {
+  const services = createServices(null);
   expect(services.auth).toBeInstanceOf(LocalAuthService);
   expect(services.sightings).toBeInstanceOf(LocalSightingsRepository);
+  expect(services.storage).toBe('local');
+});
+
+test('com a configuração do Supabase, createServices usa a nuvem', () => {
+  const services = createServices({ url: 'https://abc.supabase.co', publishableKey: 'sb_publishable_x' });
+  expect(services.auth).toBeInstanceOf(SupabaseAuthService);
+  expect(services.sightings).toBeInstanceOf(SupabaseSightingsRepository);
+  expect(services.storage).toBe('cloud');
+});
+
+test('createServices usa o catálogo real da Fase 1', () => {
+  const services = createServices(null);
   expect(services.catalog.brands.map((b) => b.id).sort()).toEqual(['ferrari', 'lamborghini', 'porsche']);
 });
