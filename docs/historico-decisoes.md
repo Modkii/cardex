@@ -66,3 +66,9 @@ Pesquisa na App Store: MotorDex (níveis de raridade até Lendário e Mítico), 
 
 ## 9. Mudanças depois da Fase 1
 - **04/12/2026: identificação por IA descartada.** Com a Fase 1 pronta, o Gabriel tirou a antiga Fase 4 do projeto. O app é para spotters, e as fotos nem sempre são nítidas (carro em movimento, de longe, à noite), então a IA erraria com frequência. O registro continua manual, pela busca no catálogo. Consequências: o projeto passa a ter 3 fases (App, Supabase, Catálogo); não há chave de API nem uso dos créditos do Max; o "não identificado" da resposta 8 não será feito.
+
+## 10. Fase 2 (2026-12-06)
+- O Gabriel pediu para seguir com o app. A lista de carros continua em arquivos do projeto (fácil de editar, com várias versões por carro) e fica para a Fase 3; a Fase 2 cuida só de login e capturas na nuvem.
+- Projeto Supabase criado no plano Free (custo zero), em São Paulo.
+- Decisões tomadas pelo Claude e registradas na spec (seção 7): fotos por URL assinada com cache no aparelho, só ler e criar capturas, quem já entrou continua logado sem internet, sem fila offline.
+- Fica para o Gabriel decidir: desativar a confirmação de e-mail no painel do Supabase.

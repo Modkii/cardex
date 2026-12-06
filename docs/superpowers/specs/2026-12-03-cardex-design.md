@@ -147,11 +147,29 @@ Estrutura interna dos componentes, detalhes do algoritmo de pontos (respeitando 
 
 ---
 
-## 7. Fase 2: Supabase (resumo; plano próprio depois)
-- Supabase Auth com e-mail e senha. **[proposta]** Desativar a confirmação de e-mail no painel, já que o app é para uso próprio.
-- Tabela `sightings` com as colunas da seção 6.5 (`photo_path` no lugar de `photoUri`) e RLS para que cada usuário só leia e escreva as próprias linhas.
-- Bucket privado `sightings`, com o caminho `<user_id>/<id>.jpg` e RLS por usuário.
-- `SupabaseAuthService` e `SupabaseSightingsRepository` implementam as mesmas interfaces da Fase 1. Os dados locais de teste **não** são migrados **[proposta]**.
+## 7. Fase 2: Supabase
+
+Plano: `docs/superpowers/plans/2026-12-06-cardex-fase-2-supabase.md`.
+
+**Escopo [decidido em 2026-12-06]:** só o login e as capturas (com as fotos) vão para a nuvem. O catálogo continua em arquivos do projeto e é assunto da Fase 3.
+
+- **Projeto:** Supabase no plano Free, região `sa-east-1` (São Paulo). O schema fica versionado em `supabase/migrations/`.
+- **Login:** Supabase Auth com e-mail e senha. A sessão fica guardada no aparelho e é renovada sozinha. **[proposta]** Desativar a confirmação de e-mail no painel, já que o app é para uso próprio. O app funciona nos dois casos: com a confirmação ligada, criar conta mostra o aviso para confirmar pelo e-mail e a pessoa só entra depois. Atenção: no plano Free, sem SMTP próprio, o Supabase só envia e-mail para membros da organização; com a confirmação ligada, outras pessoas não conseguem criar conta.
+- **Abrir sem internet:** quem já entrou continua logado; a Cardex avisa que não conseguiu carregar e oferece "Tentar de novo".
+- **Tabela `sightings`:** colunas da seção 6.5 em snake_case (`photo_path` no lugar de `photoUri`), `user_id` ligado a `auth.users` com exclusão em cascata. RLS: cada usuário só lê e cria as próprias linhas. Editar e apagar ficam de fora, porque o app ainda não tem essas ações.
+- **Fotos:** bucket privado `sightings`, caminho `<user_id>/<id>.jpg`, só JPEG, até 5 MB por arquivo, RLS pela pasta do usuário. O app mostra cada foto por URL assinada (24 h) e a guarda em cache no aparelho pela chave do caminho, para não baixar de novo a cada abertura.
+- **Chaves:** o app usa só a URL do projeto e a chave *publishable* (`EXPO_PUBLIC_SUPABASE_URL` e `EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY`), num `.env` fora do git. A chave secreta nunca entra no app.
+- **Sem `.env`**, o app usa as implementações locais da Fase 1 (é o que os testes usam). O Perfil mostra onde as capturas estão: na nuvem ou só no aparelho.
+- **Rede:** registrar uma captura precisa de internet. Sem conexão, o app avisa e deixa tentar de novo sem perder a tela. Fila offline fica para depois.
+- `SupabaseAuthService` e `SupabaseSightingsRepository` implementam as mesmas interfaces da Fase 1; as telas não mudam de fonte de dados. Os dados locais de teste **não** são migrados **[proposta]**.
+
+### 7.1 Pronto quando
+1. Criar conta e entrar com e-mail e senha no Expo Go; fechar e reabrir já logado; sair.
+2. Registrar uma captura com foto: a linha aparece na tabela `sightings` e o arquivo aparece no bucket, na pasta do usuário.
+3. Apagar o app (ou entrar em outro aparelho) e entrar de novo: as capturas e as fotos voltam.
+4. Uma segunda conta não vê nem acessa as capturas e as fotos da primeira.
+5. Sem internet: a Cardex avisa e deixa tentar de novo; registrar mostra o erro e não perde a tela.
+6. `npm test` e `npx tsc --noEmit` passam, e os avisos de segurança do Supabase não acusam nada na tabela nem no bucket.
 
 ## 8. Fase 3: Catálogo (resumo)
 Montado em conjunto com o Gabriel. O Claude (no Claude Code) gera o rascunho por marca, no formato da seção 6.5. O Gabriel revisa a raridade e os dados. Começa com ≈10–15 marcas esportivas. Os IDs seguem o padrão `marca-modelo-geracao`.
