@@ -20,6 +20,7 @@ Ao terminar uma fase, mostre ao Gabriel o resultado dos critérios de "pronto" e
 
 ## Regras que não mudam
 - **Custo zero.** Nada de serviço pago, conta Apple paga ou recarga automática de créditos.
+- **Tudo nas contas modkii.** O código fica no GitHub `Modkii/cardex` e o Supabase na organização "modkii's projects" (a URL do projeto está no `.env`). Nunca crie nada na conta ugguito ("ugguito's Org"): lá só ficou, pausado, o projeto criado por engano em 2026-12-06. Antes de criar qualquer coisa com um conector ou uma CLI, confira em qual conta e organização ele está; se não for modkii, use o painel logado na modkii ou pergunte ao Gabriel.
 - **Expo Go no iPhone** é o alvo. Use só bibliotecas incluídas no Expo Go, instaladas com `npx expo install`. Se algo exigir um development build (Mac/Xcode), **pare e pergunte**.
 - **TypeScript strict** e **TDD** nas regras de negócio (catálogo, coleções, progresso, tinta, dados).
 - Textos do app em **português do Brasil**.
