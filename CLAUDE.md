@@ -14,7 +14,7 @@ App pessoal do Gabriel: uma "Pokédex de carros" para car spotting. Você fotogr
 
 A identificação automática por IA foi **descartada** em 2026-12-04: fotos de spotting nem sempre são nítidas e ela erraria muito. O registro é sempre manual (spec, seção 9).
 
-Depois: conquistas, XP, desafios, compartilhar card, comparar carros, mapa, animação de revelação e tema claro.
+Depois: **revisão de UI/UX** (o Gabriel quer várias mudanças na interface e na experiência; nenhuma das 3 fases cuida disso, então não misture mudanças de design nelas), conquistas, XP, desafios, compartilhar card, comparar carros, mapa, animação de revelação e tema claro.
 
 Ao terminar uma fase, mostre ao Gabriel o resultado dos critérios de "pronto" e espere a aprovação dele. Para a fase seguinte, escreva um plano novo com a skill `superpowers:writing-plans`, a partir do spec.
 
