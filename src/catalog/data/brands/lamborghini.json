@@ -1,0 +1,95 @@
+{
+  "brand": {
+    "id": "lamborghini",
+    "name": "Lamborghini",
+    "country": "IT"
+  },
+  "models": [
+    {
+      "id": "lamborghini-huracan",
+      "brandId": "lamborghini",
+      "name": "Huracán",
+      "generations": [
+        {
+          "id": "lamborghini-huracan-lp610",
+          "name": "LP610-4",
+          "years": "2014–2019",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010",
+            "v10"
+          ],
+          "specs": {
+            "hp": 610,
+            "zeroTo100": 3.2,
+            "topSpeedKmh": 325
+          },
+          "fact": "Substituiu o Gallardo mantendo o V10 aspirado."
+        },
+        {
+          "id": "lamborghini-huracan-evo",
+          "name": "EVO",
+          "years": "2019–2024",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010",
+            "atual",
+            "v10"
+          ],
+          "specs": {
+            "hp": 640,
+            "zeroTo100": 2.9,
+            "topSpeedKmh": 325
+          },
+          "fact": "Herdou o motor do Performante e ganhou direção nas quatro rodas."
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-diablo",
+      "brandId": "lamborghini",
+      "name": "Diablo",
+      "generations": [
+        {
+          "id": "lamborghini-diablo-vt",
+          "name": "VT",
+          "years": "1993–1998",
+          "rarity": "lendario",
+          "tags": [
+            "anos-90",
+            "v12"
+          ],
+          "specs": {
+            "hp": 492,
+            "zeroTo100": 4.5,
+            "topSpeedKmh": 325
+          },
+          "fact": "Primeiro Lamborghini a passar dos 320 km/h."
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-aventador",
+      "brandId": "lamborghini",
+      "name": "Aventador",
+      "generations": [
+        {
+          "id": "lamborghini-aventador-lp700",
+          "name": "LP700-4",
+          "years": "2011–2016",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010",
+            "v12"
+          ],
+          "specs": {
+            "hp": 700,
+            "zeroTo100": 2.9,
+            "topSpeedKmh": 350
+          },
+          "fact": "Primeiro Lamborghini com monocoque inteiro de fibra de carbono."
+        }
+      ]
+    }
+  ]
+}

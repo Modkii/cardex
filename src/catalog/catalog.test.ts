@@ -10,7 +10,10 @@ import {
   getModelsByBrand,
   searchGenerations,
 } from './catalog';
+import { assembleCatalog } from './assemble';
+import { brandFiles, collectionsFile } from './data';
 import { testCatalog } from './fixture';
+import { validateCatalog } from './validate';
 
 const ids = (gens: { id: string }[]) => gens.map((g) => g.id);
 
@@ -125,33 +128,29 @@ describe('busca', () => {
   });
 });
 
-describe('catalog.json real (Fase 1)', () => {
+describe('catálogo real', () => {
   const catalog = getCatalog();
   const allGenerations = catalog.models.flatMap((m) => m.generations);
 
-  test('tem 3 marcas, 2 coleções e cobre as 6 raridades', () => {
-    expect(catalog.brands).toHaveLength(3);
-    expect(catalog.collections).toHaveLength(2);
+  test('passa na validação', () => {
+    expect(validateCatalog(catalog)).toEqual([]);
+  });
+
+  test('é montado a partir de um arquivo por marca, e cada arquivo só tem modelos da própria marca', () => {
+    expect(catalog).toEqual(assembleCatalog(brandFiles, collectionsFile));
+    for (const file of brandFiles) {
+      for (const model of file.models) expect(model.brandId).toBe(file.brand.id);
+    }
+  });
+
+  test('os arquivos de marca estão em ordem de ID', () => {
+    const ids = brandFiles.map((file) => file.brand.id);
+    expect(ids).toEqual([...ids].sort());
+  });
+
+  test('cobre as 6 raridades', () => {
     const rarities = new Set<Rarity>(allGenerations.map((g) => g.rarity));
     expect([...rarities].sort()).toEqual([...RARITY_ORDER].sort());
-  });
-
-  test('ids únicos em marcas, modelos, gerações e coleções', () => {
-    for (const list of [catalog.brands, catalog.models, allGenerations, catalog.collections]) {
-      expect(new Set(list.map((x) => x.id)).size).toBe(list.length);
-    }
-  });
-
-  test('referências íntegras: brandId, generationIds e tags das coleções existem', () => {
-    const brandIds = new Set(catalog.brands.map((b) => b.id));
-    const generationIds = new Set(allGenerations.map((g) => g.id));
-    const tags = new Set(allGenerations.flatMap((g) => g.tags));
-    for (const model of catalog.models) expect(brandIds.has(model.brandId)).toBe(true);
-    for (const collection of catalog.collections) {
-      for (const id of collection.generationIds ?? []) expect(generationIds.has(id)).toBe(true);
-      if (collection.rule) expect(tags.has(collection.rule.tag)).toBe(true);
-      expect(getGenerationsForCollection(catalog, collection.id).length).toBeGreaterThan(0);
-    }
   });
 
   test('uma coleção por etiqueta e outra curada', () => {

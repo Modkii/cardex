@@ -1,0 +1,99 @@
+{
+  "brand": {
+    "id": "ferrari",
+    "name": "Ferrari",
+    "country": "IT"
+  },
+  "models": [
+    {
+      "id": "ferrari-458",
+      "brandId": "ferrari",
+      "name": "458",
+      "generations": [
+        {
+          "id": "ferrari-458-italia",
+          "name": "Italia",
+          "years": "2009–2015",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010",
+            "v8"
+          ],
+          "specs": {
+            "hp": 570,
+            "zeroTo100": 3.4,
+            "topSpeedKmh": 325
+          },
+          "fact": "O último Ferrari V8 de motor central sem turbo."
+        },
+        {
+          "id": "ferrari-458-speciale",
+          "name": "Speciale",
+          "years": "2013–2015",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010",
+            "v8"
+          ],
+          "specs": {
+            "hp": 605,
+            "zeroTo100": 3,
+            "topSpeedKmh": 325
+          },
+          "fact": "Versão leve e afiada do 458, com 605 cv aspirados."
+        }
+      ]
+    },
+    {
+      "id": "ferrari-f40",
+      "brandId": "ferrari",
+      "name": "F40",
+      "generations": [
+        {
+          "id": "ferrari-f40-f40",
+          "name": "F40",
+          "years": "1987–1992",
+          "rarity": "exotico",
+          "tags": [
+            "anos-80",
+            "hipercarro",
+            "v8"
+          ],
+          "specs": {
+            "hp": 478,
+            "zeroTo100": 4.1,
+            "topSpeedKmh": 324,
+            "unitsProduced": 1315
+          },
+          "fact": "Último Ferrari aprovado pessoalmente por Enzo Ferrari."
+        }
+      ]
+    },
+    {
+      "id": "ferrari-laferrari",
+      "brandId": "ferrari",
+      "name": "LaFerrari",
+      "generations": [
+        {
+          "id": "ferrari-laferrari-laferrari",
+          "name": "LaFerrari",
+          "years": "2013–2016",
+          "rarity": "mitico",
+          "tags": [
+            "anos-2010",
+            "hipercarro",
+            "hibrido",
+            "v12"
+          ],
+          "specs": {
+            "hp": 963,
+            "zeroTo100": 2.9,
+            "topSpeedKmh": 350,
+            "unitsProduced": 499
+          },
+          "fact": "Primeiro Ferrari híbrido de produção."
+        }
+      ]
+    }
+  ]
+}

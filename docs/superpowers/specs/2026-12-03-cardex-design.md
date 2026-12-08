@@ -55,7 +55,7 @@ App pessoal tipo "Pokédex de carros" para car spotting: fotografar um carro esp
 |---|---|---|
 | **1. App** | Design (visual do portfólio), telas de login e cadastro, câmera e galeria, registro **manual**, card com raridade e suminagashi, Cardex por marca e coleção com progresso, perfil. Os dados ficam **no próprio aparelho**, por trás de interfaces que a Fase 2 substitui. Usa um **catálogo de teste** pequeno. | App completo funcionando offline |
 | **2. Supabase** | Login real (e-mail e senha) e coleção (tabela `sightings` e fotos no Storage), **ainda sem o catálogo real de carros**. Troca as implementações locais pelas do Supabase, sem mudar as telas. | Dados na nuvem |
-| **3. Catálogo** | Feito em conjunto: JSON dos carros esportivos (≈10–15 marcas, modelos, gerações, raridade, ficha, coleções). A IA faz o rascunho e o Gabriel revisa. | `catalog.json` real |
+| **3. Catálogo** | Feito em conjunto: JSON dos carros esportivos (≈10–15 marcas, modelos, gerações, raridade, ficha, coleções). A IA faz o rascunho e o Gabriel revisa. | Catálogo real em `src/catalog/data/` |
 | **Depois** | **Revisão de UI/UX**: o Gabriel quer fazer várias mudanças na interface e na experiência depois que o app estiver funcionando (pedido de 2026-12-06; ordem a combinar). Conquistas, XP, desafios semanais, compartilhar card como imagem, comparar dois carros, mapa (só para fotos tiradas pelo app), animação de revelação, **tema claro** (fundo branco, tinta cinza). **[decidido]** | Versão completa |
 
 ---
@@ -104,7 +104,7 @@ Navegação **[proposta]:** barra inferior com **Cardex · Capturar (central) ·
 
 ### 6.5 Modelo de dados
 
-**Catálogo (`src/catalog/catalog.json`):**
+**Catálogo** (desde a Fase 3, guardado em `src/catalog/data/`: um arquivo por marca em `brands/<marca>.json`, com `{ "brand", "models" }`, e `collections.json`; o app junta tudo neste formato):
 ```json
 {
   "brands": [{ "id": "porsche", "name": "Porsche", "country": "DE" }],

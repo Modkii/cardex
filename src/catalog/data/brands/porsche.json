@@ -1,0 +1,114 @@
+{
+  "brand": {
+    "id": "porsche",
+    "name": "Porsche",
+    "country": "DE"
+  },
+  "models": [
+    {
+      "id": "porsche-911",
+      "brandId": "porsche",
+      "name": "911",
+      "generations": [
+        {
+          "id": "porsche-911-993",
+          "name": "993",
+          "years": "1994–1998",
+          "rarity": "lendario",
+          "tags": [
+            "anos-90",
+            "coupe"
+          ],
+          "specs": {
+            "hp": 272,
+            "zeroTo100": 5.6,
+            "topSpeedKmh": 270,
+            "unitsProduced": 68881
+          },
+          "fact": "Último 911 refrigerado a ar."
+        },
+        {
+          "id": "porsche-911-996",
+          "name": "996",
+          "years": "1998–2004",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000",
+            "coupe"
+          ],
+          "specs": {
+            "hp": 300,
+            "zeroTo100": 5.2,
+            "topSpeedKmh": 280,
+            "unitsProduced": 175262
+          },
+          "fact": "Primeiro 911 refrigerado a água, com os faróis 'ovo frito'."
+        },
+        {
+          "id": "porsche-911-992",
+          "name": "992",
+          "years": "2019–hoje",
+          "rarity": "comum",
+          "tags": [
+            "atual",
+            "coupe"
+          ],
+          "specs": {
+            "hp": 385,
+            "zeroTo100": 4.2,
+            "topSpeedKmh": 293
+          },
+          "fact": "A geração atual, a mais vista nas ruas."
+        }
+      ]
+    },
+    {
+      "id": "porsche-cayman",
+      "brandId": "porsche",
+      "name": "Cayman",
+      "generations": [
+        {
+          "id": "porsche-cayman-987",
+          "name": "987",
+          "years": "2005–2012",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000",
+            "coupe"
+          ],
+          "specs": {
+            "hp": 245,
+            "zeroTo100": 6.1,
+            "topSpeedKmh": 258
+          },
+          "fact": "Cupê de motor central derivado do Boxster."
+        }
+      ]
+    },
+    {
+      "id": "porsche-carrera-gt",
+      "brandId": "porsche",
+      "name": "Carrera GT",
+      "generations": [
+        {
+          "id": "porsche-carrera-gt-980",
+          "name": "980",
+          "years": "2003–2006",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2000",
+            "hipercarro",
+            "v10"
+          ],
+          "specs": {
+            "hp": 612,
+            "zeroTo100": 3.9,
+            "topSpeedKmh": 330,
+            "unitsProduced": 1270
+          },
+          "fact": "O V10 nasceu de um projeto de corrida que nunca chegou à pista."
+        }
+      ]
+    }
+  ]
+}

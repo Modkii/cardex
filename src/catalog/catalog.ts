@@ -6,13 +6,16 @@ import type {
   Generation,
   GenerationRef,
 } from '../domain/types';
-import catalogJson from './catalog.json';
+import { assembleCatalog } from './assemble';
+import { brandFiles, collectionsFile } from './data';
 
 export const SEARCH_LIMIT = 30;
 
-/** Catálogo da Fase 1 (dados ilustrativos, substituídos na Fase 3). */
+const catalog = assembleCatalog(brandFiles, collectionsFile);
+
+/** Catálogo do app: um arquivo por marca em `data/brands/`, gerados por `npm run catalog:import`. */
 export function getCatalog(): Catalog {
-  return catalogJson as Catalog;
+  return catalog;
 }
 
 /** Minúsculas, sem acentos e sem espaços nas pontas. */
