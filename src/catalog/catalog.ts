@@ -8,6 +8,9 @@ import type {
 } from '../domain/types';
 import { assembleCatalog } from './assemble';
 import { brandFiles, collectionsFile } from './data';
+import { normalizeText } from './text';
+
+export { normalizeText };
 
 export const SEARCH_LIMIT = 30;
 
@@ -16,15 +19,6 @@ const catalog = assembleCatalog(brandFiles, collectionsFile);
 /** Catálogo do app: um arquivo por marca em `data/brands/`, gerados por `npm run catalog:import`. */
 export function getCatalog(): Catalog {
   return catalog;
-}
-
-/** Minúsculas, sem acentos e sem espaços nas pontas. */
-export function normalizeText(text: string): string {
-  return text
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase()
-    .trim();
 }
 
 export function getBrands(catalog: Catalog): Brand[] {

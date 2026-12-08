@@ -20,7 +20,8 @@ function isBlank(text: string | undefined): boolean {
   return !text || text.trim() === '';
 }
 
-function validYears(years: string): boolean {
+/** Anos no formato do catálogo, com o fim depois do começo. */
+export function isValidYears(years: string): boolean {
   if (!YEARS_PATTERN.test(years)) return false;
   const [start, end] = years.split('–');
   return end === undefined || end === 'hoje' || Number(end) >= Number(start);
@@ -39,7 +40,7 @@ function checkGeneration(generation: Generation, brandId: string, errors: string
   const where = `Versão "${generation.id}"`;
   if (!generation.id.startsWith(`${brandId}-`)) errors.push(`${where}: o ID precisa começar com "${brandId}-"`);
   if (isBlank(generation.name)) errors.push(`${where}: sem nome`);
-  if (!validYears(generation.years ?? '')) errors.push(`${where}: anos "${generation.years}" fora do formato 1994–1998`);
+  if (!isValidYears(generation.years ?? '')) errors.push(`${where}: anos "${generation.years}" fora do formato 1994–1998`);
   if (!RARITY_ORDER.includes(generation.rarity)) errors.push(`${where}: raridade "${generation.rarity}" não existe`);
   for (const tag of generation.tags ?? []) {
     if (!ID_PATTERN.test(tag)) errors.push(`${where}: etiqueta "${tag}" inválida`);
