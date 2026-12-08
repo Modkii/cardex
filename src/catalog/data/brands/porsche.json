@@ -6,61 +6,1486 @@
   },
   "models": [
     {
+      "id": "porsche-356",
+      "brandId": "porsche",
+      "name": "356",
+      "generations": [
+        {
+          "id": "porsche-356-pre-a",
+          "name": "Pré-A",
+          "years": "1948–1955",
+          "rarity": "epico",
+          "tags": [
+            "anos-40"
+          ],
+          "specs": {
+            "unitsProduced": 7627
+          },
+          "fact": "Primeiro carro de série da Porsche; os primeiros foram feitos à mão em Gmünd, na Áustria."
+        },
+        {
+          "id": "porsche-356-speedster",
+          "name": "Speedster",
+          "years": "1954–1958",
+          "rarity": "lendario",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Versão simples e leve, criada a pedido do importador dos EUA, Max Hoffman."
+        },
+        {
+          "id": "porsche-356-a",
+          "name": "A",
+          "years": "1955–1959",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {
+            "unitsProduced": 21045
+          }
+        },
+        {
+          "id": "porsche-356-b",
+          "name": "B",
+          "years": "1959–1963",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {
+            "unitsProduced": 30963
+          }
+        },
+        {
+          "id": "porsche-356-c",
+          "name": "C",
+          "years": "1963–1965",
+          "rarity": "epico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "unitsProduced": 16678
+          },
+          "fact": "Último 356; já vinha com freio a disco nas quatro rodas."
+        }
+      ]
+    },
+    {
+      "id": "porsche-550-spyder",
+      "brandId": "porsche",
+      "name": "550 Spyder",
+      "generations": [
+        {
+          "id": "porsche-550-spyder",
+          "name": "550 Spyder",
+          "years": "1953–1956",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-50"
+          ],
+          "specs": {
+            "hp": 110,
+            "topSpeedKmh": 220,
+            "unitsProduced": 90
+          },
+          "fact": "James Dean morreu ao volante de um 550 Spyder em 1955."
+        }
+      ]
+    },
+    {
+      "id": "porsche-904",
+      "brandId": "porsche",
+      "name": "904",
+      "generations": [
+        {
+          "id": "porsche-904-carrera-gts",
+          "name": "Carrera GTS",
+          "years": "1964–1965",
+          "rarity": "exotico",
+          "tags": [
+            "pista",
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 180,
+            "unitsProduced": 106
+          },
+          "fact": "Primeiro Porsche com carroceria de fibra de vidro."
+        }
+      ]
+    },
+    {
+      "id": "porsche-906",
+      "brandId": "porsche",
+      "name": "906",
+      "generations": [
+        {
+          "id": "porsche-906-carrera-6",
+          "name": "Carrera 6",
+          "years": "1966",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 210,
+            "unitsProduced": 65
+          },
+          "fact": "Venceu a Targa Florio de 1966."
+        }
+      ]
+    },
+    {
+      "id": "porsche-917",
+      "brandId": "porsche",
+      "name": "917",
+      "generations": [
+        {
+          "id": "porsche-917-917-lh",
+          "name": "917 LH",
+          "years": "1969–1971",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "A versão de cauda longa passou de 380 km/h na reta Mulsanne, em Le Mans."
+        },
+        {
+          "id": "porsche-917-917k",
+          "name": "917K",
+          "years": "1970–1971",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-70"
+          ],
+          "specs": {
+            "hp": 600
+          },
+          "fact": "Deu à Porsche as duas primeiras vitórias gerais em Le Mans, em 1970 e 1971."
+        },
+        {
+          "id": "porsche-917-917-10",
+          "name": "917/10",
+          "years": "1971–1972",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Com turbo, venceu o campeonato Can-Am de 1972 com George Follmer."
+        },
+        {
+          "id": "porsche-917-917-30",
+          "name": "917/30",
+          "years": "1973",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-70"
+          ],
+          "specs": {
+            "hp": 1100
+          },
+          "fact": "Com cerca de 1.100 cv, dominou a Can-Am de 1973 com Mark Donohue."
+        },
+        {
+          "id": "porsche-917-917k-de-rua",
+          "name": "917K de rua",
+          "years": "1975",
+          "rarity": "mitico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {
+            "unitsProduced": 1
+          },
+          "fact": "Chassi 030, emplacado para a rua em 1975 pelo conde Gregorio Rossi, da família da Martini."
+        }
+      ]
+    },
+    {
       "id": "porsche-911",
       "brandId": "porsche",
       "name": "911",
       "generations": [
         {
-          "id": "porsche-911-993",
-          "name": "993",
-          "years": "1994–1998",
+          "id": "porsche-911-original-2-0",
+          "name": "Original 2.0",
+          "years": "1964–1969",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 130,
+            "topSpeedKmh": 210
+          },
+          "fact": "Apresentado em 1963 como 901; a Peugeot reclamou do zero no meio e ele virou 911."
+        },
+        {
+          "id": "porsche-911-carrera-rs-2-7",
+          "name": "Carrera RS 2.7",
+          "years": "1972–1973",
           "rarity": "lendario",
           "tags": [
-            "coupe",
+            "anos-70"
+          ],
+          "specs": {
+            "hp": 210,
+            "zeroTo100": 5.8,
+            "topSpeedKmh": 245,
+            "unitsProduced": 1580
+          },
+          "fact": "Primeiro 911 com o nome Carrera e a asa \"rabo de pato\"."
+        },
+        {
+          "id": "porsche-911-carrera-rsr-2-8",
+          "name": "Carrera RSR 2.8",
+          "years": "1973",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-70"
+          ],
+          "specs": {
+            "hp": 300
+          },
+          "fact": "Venceu as 24 Horas de Daytona e a Targa Florio em 1973."
+        },
+        {
+          "id": "porsche-911-carrera-rsr-turbo-2-1",
+          "name": "Carrera RSR Turbo 2.1",
+          "years": "1974",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-70"
+          ],
+          "specs": {
+            "hp": 500,
+            "unitsProduced": 4
+          },
+          "fact": "Segundo lugar em Le Mans em 1974; abriu caminho para os 911 turbo."
+        },
+        {
+          "id": "porsche-911-930-turbo",
+          "name": "930 Turbo",
+          "years": "1975–1989",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {
+            "hp": 300,
+            "zeroTo100": 5.4,
+            "topSpeedKmh": 260
+          },
+          "fact": "Primeiro 911 turbo de rua; a entrega brusca de potência rendeu o apelido de \"fazedor de viúvas\"."
+        },
+        {
+          "id": "porsche-911-sc",
+          "name": "SC",
+          "years": "1978–1983",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {
+            "hp": 204,
+            "unitsProduced": 58914
+          }
+        },
+        {
+          "id": "porsche-911-carrera-3-2",
+          "name": "Carrera 3.2",
+          "years": "1984–1989",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 231,
+            "zeroTo100": 6.1,
+            "topSpeedKmh": 245,
+            "unitsProduced": 76473
+          }
+        },
+        {
+          "id": "porsche-911-carrera-3-2-speedster",
+          "name": "Carrera 3.2 Speedster",
+          "years": "1989",
+          "rarity": "lendario",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 231,
+            "unitsProduced": 2104
+          }
+        },
+        {
+          "id": "porsche-911-964-carrera",
+          "name": "964 Carrera",
+          "years": "1989–1994",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 250,
+            "zeroTo100": 5.7,
+            "topSpeedKmh": 260
+          },
+          "fact": "Primeiro 911 com tração integral (Carrera 4), ABS e direção assistida."
+        },
+        {
+          "id": "porsche-911-964-carrera-rs",
+          "name": "964 Carrera RS",
+          "years": "1991–1992",
+          "rarity": "lendario",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 260,
+            "zeroTo100": 5.4,
+            "topSpeedKmh": 260
+          }
+        },
+        {
+          "id": "porsche-911-964-turbo-s-leichtbau",
+          "name": "964 Turbo S Leichtbau",
+          "years": "1992",
+          "rarity": "mitico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 381,
+            "zeroTo100": 4.6,
+            "topSpeedKmh": 290,
+            "unitsProduced": 86
+          }
+        },
+        {
+          "id": "porsche-911-964-turbo-3-6",
+          "name": "964 Turbo 3.6",
+          "years": "1993–1994",
+          "rarity": "lendario",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 360,
+            "zeroTo100": 4.8,
+            "topSpeedKmh": 280,
+            "unitsProduced": 1437
+          },
+          "fact": "É o Porsche do primeiro filme Bad Boys, de 1995."
+        },
+        {
+          "id": "porsche-911-964-carrera-rs-3-8",
+          "name": "964 Carrera RS 3.8",
+          "years": "1993",
+          "rarity": "mitico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 300,
+            "zeroTo100": 4.9,
+            "topSpeedKmh": 270,
+            "unitsProduced": 55
+          }
+        },
+        {
+          "id": "porsche-911-964-speedster",
+          "name": "964 Speedster",
+          "years": "1993–1994",
+          "rarity": "exotico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 250,
+            "unitsProduced": 936
+          }
+        },
+        {
+          "id": "porsche-911-993",
+          "name": "993 Carrera",
+          "years": "1994–1998",
+          "rarity": "raro",
+          "tags": [
             "anos-90"
           ],
           "specs": {
             "hp": 272,
             "zeroTo100": 5.6,
-            "topSpeedKmh": 270,
-            "unitsProduced": 68881
+            "topSpeedKmh": 270
           },
           "fact": "Último 911 refrigerado a ar."
         },
         {
-          "id": "porsche-911-996",
-          "name": "996",
-          "years": "1998–2004",
-          "rarity": "raro",
+          "id": "porsche-911-993-carrera-rs",
+          "name": "993 Carrera RS",
+          "years": "1995–1996",
+          "rarity": "lendario",
           "tags": [
-            "anos-2000",
-            "coupe",
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 300,
+            "zeroTo100": 5,
+            "topSpeedKmh": 277,
+            "unitsProduced": 1014
+          }
+        },
+        {
+          "id": "porsche-911-993-turbo",
+          "name": "993 Turbo",
+          "years": "1995–1998",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 408,
+            "zeroTo100": 4.5,
+            "topSpeedKmh": 290,
+            "unitsProduced": 5978
+          },
+          "fact": "Primeiro 911 Turbo com dois turbos e tração integral."
+        },
+        {
+          "id": "porsche-911-993-gt2",
+          "name": "993 GT2",
+          "years": "1995–1998",
+          "rarity": "mitico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 430,
+            "topSpeedKmh": 295,
+            "unitsProduced": 57
+          },
+          "fact": "Versão de homologação com tração traseira e para-lamas aparafusados."
+        },
+        {
+          "id": "porsche-911-993-turbo-s",
+          "name": "993 Turbo S",
+          "years": "1997–1998",
+          "rarity": "lendario",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 450,
+            "zeroTo100": 4.1,
+            "topSpeedKmh": 300,
+            "unitsProduced": 345
+          }
+        },
+        {
+          "id": "porsche-911-996",
+          "name": "996 Carrera",
+          "years": "1997–2004",
+          "rarity": "comum",
+          "tags": [
             "anos-90"
           ],
           "specs": {
             "hp": 300,
             "zeroTo100": 5.2,
-            "topSpeedKmh": 280,
-            "unitsProduced": 175262
+            "topSpeedKmh": 280
           },
-          "fact": "Primeiro 911 refrigerado a água, com os faróis 'ovo frito'."
+          "fact": "Primeiro 911 com motor refrigerado a água."
+        },
+        {
+          "id": "porsche-911-996-gt3",
+          "name": "996 GT3",
+          "years": "1999–2005",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 360,
+            "zeroTo100": 4.8,
+            "topSpeedKmh": 302
+          },
+          "fact": "Primeiro 911 a usar o nome GT3."
+        },
+        {
+          "id": "porsche-911-996-turbo",
+          "name": "996 Turbo",
+          "years": "2000–2005",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 420,
+            "zeroTo100": 4.2,
+            "topSpeedKmh": 305
+          }
+        },
+        {
+          "id": "porsche-911-996-gt2",
+          "name": "996 GT2",
+          "years": "2001–2005",
+          "rarity": "epico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 462,
+            "zeroTo100": 4.1,
+            "topSpeedKmh": 315,
+            "unitsProduced": 1287
+          }
+        },
+        {
+          "id": "porsche-911-996-gt3-rs",
+          "name": "996 GT3 RS",
+          "years": "2003–2004",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 381,
+            "zeroTo100": 4.4,
+            "topSpeedKmh": 306,
+            "unitsProduced": 682
+          },
+          "fact": "Primeiro GT3 RS; a pintura lembra o Carrera RS 2.7."
+        },
+        {
+          "id": "porsche-911-997-carrera",
+          "name": "997 Carrera",
+          "years": "2004–2012",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 325,
+            "zeroTo100": 5,
+            "topSpeedKmh": 285
+          }
+        },
+        {
+          "id": "porsche-911-997-carrera-s",
+          "name": "997 Carrera S",
+          "years": "2004–2012",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 355,
+            "zeroTo100": 4.8,
+            "topSpeedKmh": 293
+          }
+        },
+        {
+          "id": "porsche-911-997-turbo",
+          "name": "997 Turbo",
+          "years": "2006–2012",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 480,
+            "zeroTo100": 3.9,
+            "topSpeedKmh": 310
+          },
+          "fact": "Primeiro carro a gasolina de série com turbos de geometria variável."
+        },
+        {
+          "id": "porsche-911-997-gt3",
+          "name": "997 GT3",
+          "years": "2006–2011",
+          "rarity": "epico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 415,
+            "zeroTo100": 4.3,
+            "topSpeedKmh": 310
+          }
+        },
+        {
+          "id": "porsche-911-997-gt3-rs",
+          "name": "997 GT3 RS",
+          "years": "2006–2011",
+          "rarity": "epico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 450,
+            "zeroTo100": 4,
+            "topSpeedKmh": 310
+          }
+        },
+        {
+          "id": "porsche-911-997-gt2",
+          "name": "997 GT2",
+          "years": "2007–2009",
+          "rarity": "epico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 530,
+            "zeroTo100": 3.7,
+            "topSpeedKmh": 329
+          }
+        },
+        {
+          "id": "porsche-911-997-sport-classic",
+          "name": "997 Sport Classic",
+          "years": "2010",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 408,
+            "zeroTo100": 4.6,
+            "topSpeedKmh": 302,
+            "unitsProduced": 250
+          },
+          "fact": "Trouxe de volta a asa \"rabo de pato\" e as rodas Fuchs."
+        },
+        {
+          "id": "porsche-911-997-gt2-rs",
+          "name": "997 GT2 RS",
+          "years": "2010–2011",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 620,
+            "zeroTo100": 3.5,
+            "topSpeedKmh": 330,
+            "unitsProduced": 500
+          }
+        },
+        {
+          "id": "porsche-911-997-speedster",
+          "name": "997 Speedster",
+          "years": "2011",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 408,
+            "unitsProduced": 356
+          },
+          "fact": "Foram 356 unidades, em homenagem ao Porsche 356."
+        },
+        {
+          "id": "porsche-911-997-gt3-rs-4-0",
+          "name": "997 GT3 RS 4.0",
+          "years": "2011",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 500,
+            "zeroTo100": 3.9,
+            "topSpeedKmh": 310,
+            "unitsProduced": 600
+          },
+          "fact": "Último 911 com o motor Mezger, derivado dos de corrida."
+        },
+        {
+          "id": "porsche-911-991-carrera",
+          "name": "991 Carrera",
+          "years": "2011–2019",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 350,
+            "zeroTo100": 4.8,
+            "topSpeedKmh": 289
+          }
+        },
+        {
+          "id": "porsche-911-991-carrera-s",
+          "name": "991 Carrera S",
+          "years": "2011–2019",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 400,
+            "zeroTo100": 4.5,
+            "topSpeedKmh": 304
+          }
+        },
+        {
+          "id": "porsche-911-991-gt3",
+          "name": "991 GT3",
+          "years": "2013–2019",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 475,
+            "zeroTo100": 3.5,
+            "topSpeedKmh": 315
+          },
+          "fact": "Primeiro GT3 com câmbio PDK e eixo traseiro direcional."
+        },
+        {
+          "id": "porsche-911-991-turbo-s",
+          "name": "991 Turbo S",
+          "years": "2013–2019",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 560,
+            "zeroTo100": 3.1,
+            "topSpeedKmh": 318
+          }
+        },
+        {
+          "id": "porsche-911-991-gt3-rs",
+          "name": "991 GT3 RS",
+          "years": "2015–2019",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 520,
+            "zeroTo100": 3.2,
+            "topSpeedKmh": 312
+          }
+        },
+        {
+          "id": "porsche-911-991-r",
+          "name": "991 R",
+          "years": "2016",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 500,
+            "zeroTo100": 3.8,
+            "topSpeedKmh": 323,
+            "unitsProduced": 991
+          },
+          "fact": "Motor do GT3 RS com câmbio manual e sem asa fixa; foram 991 unidades."
+        },
+        {
+          "id": "porsche-911-991-gt2-rs",
+          "name": "991 GT2 RS",
+          "years": "2017–2019",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 700,
+            "zeroTo100": 2.8,
+            "topSpeedKmh": 340
+          },
+          "fact": "Fez 6min47s3 em Nürburgring em 2017, recorde para carros de rua na época."
+        },
+        {
+          "id": "porsche-911-991-turbo-s-exclusive-series",
+          "name": "991 Turbo S Exclusive Series",
+          "years": "2017",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 607,
+            "zeroTo100": 2.9,
+            "topSpeedKmh": 330,
+            "unitsProduced": 500
+          }
+        },
+        {
+          "id": "porsche-911-991-rsr",
+          "name": "991 RSR",
+          "years": "2017–2019",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 510
+          },
+          "fact": "Primeiro 911 de corrida com o motor à frente do eixo traseiro; venceu a classe GTE Pro em Le Mans em 2018."
+        },
+        {
+          "id": "porsche-911-991-speedster",
+          "name": "991 Speedster",
+          "years": "2019",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 510,
+            "zeroTo100": 4,
+            "topSpeedKmh": 310,
+            "unitsProduced": 1948
+          },
+          "fact": "Foram 1.948 unidades, o ano do primeiro Porsche."
         },
         {
           "id": "porsche-911-992",
-          "name": "992",
+          "name": "992 Carrera",
           "years": "2019–hoje",
           "rarity": "comum",
           "tags": [
-            "atual",
-            "coupe",
             "anos-2010"
           ],
           "specs": {
             "hp": 385,
             "zeroTo100": 4.2,
             "topSpeedKmh": 293
+          }
+        },
+        {
+          "id": "porsche-911-992-carrera-s",
+          "name": "992 Carrera S",
+          "years": "2019–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 450,
+            "zeroTo100": 3.7,
+            "topSpeedKmh": 308
+          }
+        },
+        {
+          "id": "porsche-911-992-turbo-s",
+          "name": "992 Turbo S",
+          "years": "2020–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 650,
+            "zeroTo100": 2.7,
+            "topSpeedKmh": 330
+          }
+        },
+        {
+          "id": "porsche-911-992-gt3",
+          "name": "992 GT3",
+          "years": "2021–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 510,
+            "zeroTo100": 3.4,
+            "topSpeedKmh": 318
           },
-          "fact": "A geração atual, a mais vista nas ruas."
+          "fact": "Usa suspensão dianteira de braços sobrepostos, vinda do 911 RSR de corrida."
+        },
+        {
+          "id": "porsche-911-992-gt3-cup",
+          "name": "992 GT3 Cup",
+          "years": "2021–hoje",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 510
+          },
+          "fact": "Carro da Porsche Supercup e das Carrera Cup, inclusive a do Brasil."
+        },
+        {
+          "id": "porsche-911-992-carrera-gts",
+          "name": "992 Carrera GTS",
+          "years": "2021–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 480,
+            "zeroTo100": 3.3,
+            "topSpeedKmh": 311
+          }
+        },
+        {
+          "id": "porsche-911-992-gt3-rs",
+          "name": "992 GT3 RS",
+          "years": "2022–hoje",
+          "rarity": "epico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 525,
+            "zeroTo100": 3.2,
+            "topSpeedKmh": 296
+          },
+          "fact": "A asa traseira é mais alta que o teto e tem DRS, como na Fórmula 1."
+        },
+        {
+          "id": "porsche-911-992-sport-classic",
+          "name": "992 Sport Classic",
+          "years": "2022–2023",
+          "rarity": "epico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 550,
+            "zeroTo100": 4.1,
+            "topSpeedKmh": 315,
+            "unitsProduced": 1250
+          }
+        },
+        {
+          "id": "porsche-911-992-dakar",
+          "name": "992 Dakar",
+          "years": "2022–2024",
+          "rarity": "epico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 480,
+            "zeroTo100": 3.4,
+            "topSpeedKmh": 240,
+            "unitsProduced": 2500
+          },
+          "fact": "Um 911 elevado para andar fora de estrada, em homenagem à vitória no Paris-Dakar de 1984."
+        },
+        {
+          "id": "porsche-911-992-gt3-r",
+          "name": "992 GT3 R",
+          "years": "2023–hoje",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 565
+          }
+        },
+        {
+          "id": "porsche-911-992-s-t",
+          "name": "992 S/T",
+          "years": "2023–2024",
+          "rarity": "epico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 525,
+            "zeroTo100": 3.7,
+            "topSpeedKmh": 300,
+            "unitsProduced": 1963
+          },
+          "fact": "Foram 1.963 unidades, o ano em que o 911 foi apresentado."
+        }
+      ]
+    },
+    {
+      "id": "porsche-914",
+      "brandId": "porsche",
+      "name": "914",
+      "generations": [
+        {
+          "id": "porsche-914",
+          "name": "914",
+          "years": "1969–1976",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Feito em parceria com a Volkswagen, com motor central."
+        },
+        {
+          "id": "porsche-914-914-6",
+          "name": "914/6",
+          "years": "1969–1972",
+          "rarity": "lendario",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 110,
+            "topSpeedKmh": 201,
+            "unitsProduced": 3351
+          },
+          "fact": "Usava o motor seis cilindros 2.0 do 911 T."
+        }
+      ]
+    },
+    {
+      "id": "porsche-935",
+      "brandId": "porsche",
+      "name": "935",
+      "generations": [
+        {
+          "id": "porsche-935-935-76",
+          "name": "935/76",
+          "years": "1976",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Derivado do 911 Turbo para o Grupo 5; deu à Porsche o mundial de marcas de 1976."
+        },
+        {
+          "id": "porsche-935-935-78-moby-dick",
+          "name": "935/78 Moby Dick",
+          "years": "1978",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-70"
+          ],
+          "specs": {
+            "hp": 845,
+            "topSpeedKmh": 366
+          },
+          "fact": "O apelido vem da carroceria branca e longa; chegou a 366 km/h em Le Mans."
+        },
+        {
+          "id": "porsche-935-935-k3",
+          "name": "935 K3",
+          "years": "1979",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Feito pela Kremer; venceu as 24 Horas de Le Mans de 1979."
+        },
+        {
+          "id": "porsche-935-935-2019",
+          "name": "935 (2019)",
+          "years": "2019",
+          "rarity": "exotico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 700,
+            "unitsProduced": 77
+          },
+          "fact": "Homenagem ao Moby Dick, feita sobre o 911 GT2 RS."
+        }
+      ]
+    },
+    {
+      "id": "porsche-924",
+      "brandId": "porsche",
+      "name": "924",
+      "generations": [
+        {
+          "id": "porsche-924",
+          "name": "924",
+          "years": "1976–1988",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {
+            "hp": 125,
+            "topSpeedKmh": 200
+          },
+          "fact": "Primeiro Porsche de série com motor dianteiro refrigerado a água."
+        },
+        {
+          "id": "porsche-924-carrera-gt",
+          "name": "Carrera GT",
+          "years": "1980–1981",
+          "rarity": "exotico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 210,
+            "zeroTo100": 6.9,
+            "topSpeedKmh": 240,
+            "unitsProduced": 406
+          }
+        }
+      ]
+    },
+    {
+      "id": "porsche-928",
+      "brandId": "porsche",
+      "name": "928",
+      "generations": [
+        {
+          "id": "porsche-928",
+          "name": "928",
+          "years": "1977–1982",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {
+            "hp": 240,
+            "topSpeedKmh": 230
+          },
+          "fact": "Único esportivo eleito Carro do Ano na Europa, em 1978."
+        },
+        {
+          "id": "porsche-928-s4",
+          "name": "S4",
+          "years": "1986–1991",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 320,
+            "zeroTo100": 5.9,
+            "topSpeedKmh": 270
+          }
+        },
+        {
+          "id": "porsche-928-gts",
+          "name": "GTS",
+          "years": "1992–1995",
+          "rarity": "lendario",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 350,
+            "zeroTo100": 5.7,
+            "topSpeedKmh": 275,
+            "unitsProduced": 2831
+          }
+        }
+      ]
+    },
+    {
+      "id": "porsche-944",
+      "brandId": "porsche",
+      "name": "944",
+      "generations": [
+        {
+          "id": "porsche-944",
+          "name": "944",
+          "years": "1982–1991",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 163,
+            "zeroTo100": 8.4,
+            "topSpeedKmh": 210
+          }
+        },
+        {
+          "id": "porsche-944-turbo",
+          "name": "Turbo",
+          "years": "1985–1991",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 220,
+            "zeroTo100": 6.3,
+            "topSpeedKmh": 245
+          }
+        }
+      ]
+    },
+    {
+      "id": "porsche-956",
+      "brandId": "porsche",
+      "name": "956",
+      "generations": [
+        {
+          "id": "porsche-956",
+          "name": "956",
+          "years": "1982–1984",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 620
+          },
+          "fact": "Stefan Bellof fez 6min11s13 em Nürburgring com um 956 em 1983; o recorde durou 35 anos."
+        }
+      ]
+    },
+    {
+      "id": "porsche-962",
+      "brandId": "porsche",
+      "name": "962",
+      "generations": [
+        {
+          "id": "porsche-962-962c",
+          "name": "962C",
+          "years": "1985–1991",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Com o 956, deu à Porsche seis vitórias seguidas em Le Mans, de 1982 a 1987."
+        }
+      ]
+    },
+    {
+      "id": "porsche-959",
+      "brandId": "porsche",
+      "name": "959",
+      "generations": [
+        {
+          "id": "porsche-959-paris-dakar",
+          "name": "Paris-Dakar",
+          "years": "1985–1986",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Venceu o Rali Paris-Dakar de 1986 com dobradinha."
+        },
+        {
+          "id": "porsche-959",
+          "name": "959",
+          "years": "1986–1988",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 450,
+            "zeroTo100": 3.7,
+            "topSpeedKmh": 317,
+            "unitsProduced": 292
+          },
+          "fact": "Era o carro de rua mais rápido do mundo em 1986, com dois turbos em sequência e tração integral eletrônica."
+        }
+      ]
+    },
+    {
+      "id": "porsche-968",
+      "brandId": "porsche",
+      "name": "968",
+      "generations": [
+        {
+          "id": "porsche-968",
+          "name": "968",
+          "years": "1991–1995",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 240,
+            "zeroTo100": 6.5,
+            "topSpeedKmh": 252
+          }
+        },
+        {
+          "id": "porsche-968-club-sport",
+          "name": "Club Sport",
+          "years": "1993–1995",
+          "rarity": "lendario",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 240,
+            "zeroTo100": 6.3,
+            "topSpeedKmh": 252
+          },
+          "fact": "Versão aliviada, sem banco traseiro nem vidros elétricos."
+        }
+      ]
+    },
+    {
+      "id": "porsche-boxster",
+      "brandId": "porsche",
+      "name": "Boxster",
+      "generations": [
+        {
+          "id": "porsche-boxster-986",
+          "name": "986",
+          "years": "1996–2004",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 204,
+            "zeroTo100": 6.9,
+            "topSpeedKmh": 240
+          },
+          "fact": "Dividia muitas peças com o 911 da época e ajudou a salvar a Porsche nos anos 90."
+        },
+        {
+          "id": "porsche-boxster-987",
+          "name": "987",
+          "years": "2004–2012",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 240,
+            "zeroTo100": 6.2,
+            "topSpeedKmh": 256
+          }
+        },
+        {
+          "id": "porsche-boxster-987-spyder",
+          "name": "987 Spyder",
+          "years": "2010–2011",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 320,
+            "zeroTo100": 5.1,
+            "topSpeedKmh": 267
+          }
+        },
+        {
+          "id": "porsche-boxster-981",
+          "name": "981",
+          "years": "2012–2016",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 265,
+            "zeroTo100": 5.8,
+            "topSpeedKmh": 264
+          }
+        },
+        {
+          "id": "porsche-boxster-981-spyder",
+          "name": "981 Spyder",
+          "years": "2015–2016",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 375,
+            "zeroTo100": 4.5,
+            "topSpeedKmh": 290
+          }
+        }
+      ]
+    },
+    {
+      "id": "porsche-911-gt1",
+      "brandId": "porsche",
+      "name": "911 GT1",
+      "generations": [
+        {
+          "id": "porsche-911-gt1-strassenversion",
+          "name": "Strassenversion",
+          "years": "1997–1998",
+          "rarity": "exotico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 544,
+            "zeroTo100": 3.9,
+            "topSpeedKmh": 310
+          },
+          "fact": "Versão de rua feita para homologar o carro de Le Mans."
+        },
+        {
+          "id": "porsche-911-gt1-gt1-98",
+          "name": "GT1-98",
+          "years": "1998",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Venceu as 24 Horas de Le Mans de 1998 com dobradinha."
+        }
+      ]
+    },
+    {
+      "id": "porsche-carrera-gt",
+      "brandId": "porsche",
+      "name": "Carrera GT",
+      "generations": [
+        {
+          "id": "porsche-carrera-gt-980",
+          "name": "Carrera GT",
+          "years": "2003–2006",
+          "rarity": "epico",
+          "tags": [
+            "hipercarro",
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 612,
+            "zeroTo100": 3.9,
+            "topSpeedKmh": 330,
+            "unitsProduced": 1270
+          },
+          "fact": "O V10 nasceu de um projeto de motor de corrida que não chegou a correr."
         }
       ]
     },
@@ -75,40 +1500,225 @@
           "years": "2005–2012",
           "rarity": "comum",
           "tags": [
-            "coupe",
             "anos-2000"
           ],
           "specs": {
             "hp": 245,
             "zeroTo100": 6.1,
             "topSpeedKmh": 258
+          }
+        },
+        {
+          "id": "porsche-cayman-987-r",
+          "name": "987 R",
+          "years": "2011–2012",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 330,
+            "zeroTo100": 5,
+            "topSpeedKmh": 282
+          }
+        },
+        {
+          "id": "porsche-cayman-981",
+          "name": "981",
+          "years": "2013–2016",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 275,
+            "zeroTo100": 5.7,
+            "topSpeedKmh": 266
+          }
+        },
+        {
+          "id": "porsche-cayman-981-gt4",
+          "name": "981 GT4",
+          "years": "2015–2016",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 385,
+            "zeroTo100": 4.4,
+            "topSpeedKmh": 295
           },
-          "fact": "Cupê de motor central derivado do Boxster."
+          "fact": "Primeiro Cayman da divisão GT; só com câmbio manual."
         }
       ]
     },
     {
-      "id": "porsche-carrera-gt",
+      "id": "porsche-918-spyder",
       "brandId": "porsche",
-      "name": "Carrera GT",
+      "name": "918 Spyder",
       "generations": [
         {
-          "id": "porsche-carrera-gt-980",
-          "name": "980",
-          "years": "2003–2006",
-          "rarity": "exotico",
+          "id": "porsche-918-spyder",
+          "name": "918 Spyder",
+          "years": "2013–2015",
+          "rarity": "lendario",
           "tags": [
             "hipercarro",
-            "v10",
-            "anos-2000"
+            "anos-2010"
           ],
           "specs": {
-            "hp": 612,
-            "zeroTo100": 3.9,
-            "topSpeedKmh": 330,
-            "unitsProduced": 1270
+            "hp": 887,
+            "zeroTo100": 2.6,
+            "topSpeedKmh": 345,
+            "unitsProduced": 918
           },
-          "fact": "O V10 nasceu de um projeto de corrida que nunca chegou à pista."
+          "fact": "Primeiro carro de série a baixar de 7 minutos em Nürburgring (6min57)."
+        }
+      ]
+    },
+    {
+      "id": "porsche-919-hybrid",
+      "brandId": "porsche",
+      "name": "919 Hybrid",
+      "generations": [
+        {
+          "id": "porsche-919-hybrid",
+          "name": "919 Hybrid",
+          "years": "2014–2017",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Venceu as 24 Horas de Le Mans três vezes seguidas, de 2015 a 2017."
+        },
+        {
+          "id": "porsche-919-hybrid-evo",
+          "name": "Evo",
+          "years": "2018",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 1160
+          },
+          "fact": "Fez 5min19s55 em Nürburgring em 2018, o recorde absoluto da pista."
+        }
+      ]
+    },
+    {
+      "id": "porsche-718",
+      "brandId": "porsche",
+      "name": "718",
+      "generations": [
+        {
+          "id": "porsche-718-boxster",
+          "name": "Boxster",
+          "years": "2016–2025",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 300,
+            "zeroTo100": 5.1,
+            "topSpeedKmh": 275
+          }
+        },
+        {
+          "id": "porsche-718-cayman",
+          "name": "Cayman",
+          "years": "2016–2025",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 300,
+            "zeroTo100": 5.1,
+            "topSpeedKmh": 275
+          }
+        },
+        {
+          "id": "porsche-718-cayman-gt4",
+          "name": "Cayman GT4",
+          "years": "2019–2023",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 420,
+            "zeroTo100": 4.4,
+            "topSpeedKmh": 304
+          }
+        },
+        {
+          "id": "porsche-718-cayman-gt4-rs",
+          "name": "Cayman GT4 RS",
+          "years": "2021–2025",
+          "rarity": "epico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 500,
+            "zeroTo100": 3.4,
+            "topSpeedKmh": 315
+          },
+          "fact": "Usa o motor 4.0 aspirado do 911 GT3, que gira a 9.000 rpm."
+        },
+        {
+          "id": "porsche-718-spyder-rs",
+          "name": "Spyder RS",
+          "years": "2023–2025",
+          "rarity": "epico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 500,
+            "zeroTo100": 3.4,
+            "topSpeedKmh": 308
+          }
+        }
+      ]
+    },
+    {
+      "id": "porsche-963",
+      "brandId": "porsche",
+      "name": "963",
+      "generations": [
+        {
+          "id": "porsche-963",
+          "name": "963",
+          "years": "2023–hoje",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 680
+          },
+          "fact": "Venceu as 24 Horas de Daytona em 2024 e 2025."
+        },
+        {
+          "id": "porsche-963-rsp",
+          "name": "RSP",
+          "years": "2025",
+          "rarity": "mitico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "unitsProduced": 1
+          },
+          "fact": "Único 963 emplacado para a rua, feito para Roger Penske em homenagem ao 917 do conde Rossi."
         }
       ]
     }

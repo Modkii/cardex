@@ -1,5 +1,77 @@
 ﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações
-Huracán;LP610-4;2014–2019;Épico;v10;610;3,2;325;;Substituiu o Gallardo mantendo o V10 aspirado.;lamborghini-huracan-lp610;
-Huracán;EVO;2019–2024;Raro;atual, v10;640;2,9;325;;Herdou o motor do Performante e ganhou direção nas quatro rodas.;lamborghini-huracan-evo;
-Diablo;VT;1993–1998;Lendário;v12;492;4,5;325;;Primeiro Lamborghini a passar dos 320 km/h.;lamborghini-diablo-vt;
-Aventador;LP700-4;2011–2016;Lendário;v12;700;2,9;350;;Primeiro Lamborghini com monocoque inteiro de fibra de carbono.;lamborghini-aventador-lp700;
+350 GT;350 GT;1964–1966;Exótico;;;;;120;Primeiro Lamborghini de série. Ferruccio fabricava tratores e decidiu fazer um GT melhor que os da Ferrari.;lamborghini-350-gt;
+400 GT;400 GT;1966–1968;Exótico;;320;;;224;;lamborghini-400-gt;Unidades do 400 GT 2+2.
+Miura;P400;1966–1969;Exótico;;350;;280;275;Com o V12 atravessado atrás dos bancos, é considerado o primeiro supercarro moderno.;lamborghini-miura-p400;
+Miura;P400 S;1968–1971;Exótico;;370;;;338;;lamborghini-miura-p400-s;
+Miura;Jota;1970;Mítico;;;;;1;"Protótipo único feito pelo piloto de testes Bob Wallace; foi destruído num acidente em 1971.";lamborghini-miura-jota;
+Miura;P400 SV;1971–1973;Exótico;;385;;;150;;lamborghini-miura-p400-sv;
+Urraco;P250;1972–1976;Exótico;;;;;;;lamborghini-urraco-p250;Cerca de 520 unidades, sem certeza.
+Countach;LP400;1974–1978;Exótico;;375;;;;O nome é uma exclamação de espanto no dialeto do Piemonte. As portas tesoura viraram marca da Lamborghini.;lamborghini-countach-lp400;151 ou 152 unidades, conforme a fonte.
+Countach;LP400 S;1978–1982;Exótico;;353;;;237;Ganhou os para-lamas alargados e a asa traseira opcional dos pôsteres.;lamborghini-countach-lp400-s;
+Countach;LP500 S;1982–1985;Exótico;;375;;;321;;lamborghini-countach-lp500-s;
+Countach;LP5000 Quattrovalvole;1985–1988;Exótico;;455;4,9;295;610;;lamborghini-countach-lp5000-quattrovalvole;
+Countach;25th Anniversary;1988–1990;Exótico;;455;;295;657;O redesenho dos 25 anos da marca foi obra de um jovem Horacio Pagani.;lamborghini-countach-25th-anniversary;
+Countach;LPI 800-4;2021–2022;Lendário;;814;2,8;355;112;Releitura híbrida do Countach. Foram 112 unidades, o código interno do projeto original (LP112).;lamborghini-countach-lpi-800-4;
+Silhouette;Silhouette;1976–1979;Mítico;;;;;54;Primeiro Lamborghini com teto targa.;lamborghini-silhouette;Há fontes com 52 ou 53 unidades.
+Jalpa;Jalpa;1981–1988;Exótico;;255;;;410;Último Lamborghini com motor V8 até a chegada do SUV Urus, em 2018.;lamborghini-jalpa;
+Diablo;Diablo;1990–1998;Exótico;;492;4,5;325;;Primeiro Lamborghini de série a passar dos 320 km/h.;lamborghini-diablo;Total da linha Diablo: cerca de 2.900.
+Diablo;VT;1993–1998;Exótico;;492;4,5;325;;"Primeiro Lamborghini esportivo com tração integral; VT quer dizer Viscous Traction.";lamborghini-diablo-vt;
+Diablo;SE30;1993–1995;Exótico;;525;;;150;Feito para os 30 anos da marca.;lamborghini-diablo-se30;
+Diablo;SV;1995–1999;Exótico;;510;;;;;lamborghini-diablo-sv;
+Diablo;VT Roadster;1995–1998;Exótico;;492;;;;;lamborghini-diablo-vt-roadster;Cerca de 200 unidades, sem certeza.
+Diablo;GT;1999–2000;Exótico;;575;;338;80;;lamborghini-diablo-gt;
+Diablo;GTR;1999–2000;Mítico;pista;590;;;30;Versão de corrida do Diablo GT, feita para a copa monomarca Supertrophy.;lamborghini-diablo-gtr;
+Diablo;VT 6.0;2000–2001;Lendário;;550;3,95;330;;Última evolução do Diablo, redesenhada já sob o comando da Audi.;lamborghini-diablo-vt-6-0;
+Murciélago;Murciélago;2001–2006;Épico;;580;3,8;330;;Primeiro modelo novo da Lamborghini sob o comando da Audi.;lamborghini-murcielago;Total da linha Murciélago: 4.099.
+Murciélago;R-GT;2003–2007;Mítico;pista;;;;;;lamborghini-murcielago-r-gt;
+Murciélago;Roadster;2004–2006;Épico;;580;3,8;320;;;lamborghini-murcielago-roadster;
+Murciélago;LP640;2006–2010;Épico;;640;3,4;340;;;lamborghini-murcielago-lp640;
+Murciélago;LP640 Roadster;2006–2010;Épico;;640;3,4;330;;;lamborghini-murcielago-lp640-roadster;
+Murciélago;LP670-4 SuperVeloce;2009–2010;Lendário;;670;3,2;342;186;A meta era fazer 350, mas a produção parou em 186 para dar lugar ao Aventador.;lamborghini-murcielago-lp670-4-superveloce;
+Gallardo;Gallardo;2003–2008;Raro;;500;4,2;309;;Com 14.022 unidades, foi o Lamborghini mais vendido até ser superado pelo Huracán.;lamborghini-gallardo;
+Gallardo;Spyder;2006–2008;Épico;;520;4,3;314;;;lamborghini-gallardo-spyder;
+Gallardo;Superleggera;2007–2008;Lendário;;530;3,8;315;;;lamborghini-gallardo-superleggera;Cerca de 600 unidades, sem certeza.
+Gallardo;LP560-4;2008–2013;Raro;;560;3,7;325;;;lamborghini-gallardo-lp560-4;
+Gallardo;LP550-2 Valentino Balboni;2009;Lendário;;550;3,9;320;250;"Homenagem ao piloto de testes Valentino Balboni; trouxe de volta a tração só traseira.";lamborghini-gallardo-lp550-2-valentino-balboni;
+Gallardo;Super Trofeo;2009–2014;Mítico;pista;570;;;;Carro da copa monomarca Lamborghini Super Trofeo, criada em 2009.;lamborghini-gallardo-super-trofeo;
+Gallardo;LP570-4 Superleggera;2010–2013;Épico;;570;3,4;325;;;lamborghini-gallardo-lp570-4-superleggera;
+Gallardo;LP570-4 Spyder Performante;2011–2013;Épico;;570;3,9;324;;;lamborghini-gallardo-lp570-4-spyder-performante;
+Reventón;Reventón;2008;Exótico;;650;3,4;340;20;"Desenho inspirado no caça F-22 Raptor; foram só 20 para clientes.";lamborghini-reventon;
+Reventón;Roadster;2009–2010;Exótico;;670;3,4;330;15;;lamborghini-reventon-roadster;
+Aventador;LP700-4;2011–2016;Épico;;700;2,9;350;;Primeiro Lamborghini de série com monocoque inteiro de fibra de carbono.;lamborghini-aventador-lp700;Total da linha Aventador: 11.465.
+Aventador;J;2012;Mítico;;700;;;1;Exemplar único, sem teto nem para-brisa, mostrado no Salão de Genebra de 2012.;lamborghini-aventador-j;
+Aventador;LP700-4 Roadster;2013–2016;Épico;;700;3;350;;;lamborghini-aventador-lp700-4-roadster;
+Aventador;LP720-4 50° Anniversario;2013;Lendário;;720;2,9;350;100;Feito para os 50 anos da marca: 100 cupês e 100 roadsters.;lamborghini-aventador-lp720-4-50-anniversario;
+Aventador;LP750-4 SuperVeloce;2015–2017;Lendário;;750;2,8;350;600;;lamborghini-aventador-lp750-4-superveloce;
+Aventador;LP750-4 SuperVeloce Roadster;2016–2017;Lendário;;750;2,9;350;500;;lamborghini-aventador-lp750-4-superveloce-roadster;
+Aventador;S;2017–2021;Épico;;740;2,9;350;;Ganhou direção nas quatro rodas.;lamborghini-aventador-s;
+Aventador;S Roadster;2018–2021;Épico;;740;3;350;;;lamborghini-aventador-s-roadster;
+Aventador;SVJ;2018–2021;Lendário;;770;2,8;350;900;Fez 6min44s97 em Nürburgring em 2018, recorde para carros de série na época.;lamborghini-aventador-svj;
+Aventador;SVJ Roadster;2019–2021;Lendário;;770;2,9;350;800;;lamborghini-aventador-svj-roadster;
+Aventador;LP780-4 Ultimae;2021–2022;Lendário;;780;2,8;355;350;Despedida do V12 aspirado sem ajuda elétrica nos Lamborghini de rua.;lamborghini-aventador-lp780-4-ultimae;Mais 250 roadsters.
+Sesto Elemento;Sesto Elemento;2011–2012;Exótico;pista;570;2,5;;20;Pesa 999 kg. O nome é o sexto elemento da tabela periódica, o carbono.;lamborghini-sesto-elemento;Só de pista.
+Veneno;Veneno;2013;Mítico;hipercarro;750;2,8;355;3;Feito para os 50 anos da marca: 3 cupês para clientes, a 3 milhões de euros cada.;lamborghini-veneno;Mais o carro número 0, que ficou com a fábrica.
+Veneno;Roadster;2014;Mítico;hipercarro;750;2,9;355;9;;lamborghini-veneno-roadster;
+Huracán;LP610-4;2014–2019;Raro;;610;3,2;325;;Substituiu o Gallardo mantendo o V10 aspirado.;lamborghini-huracan-lp610;
+Huracán;GT3;2015–2018;Mítico;pista;;;;;Venceu a classe GTD nas 24 Horas de Daytona de 2018.;lamborghini-huracan-gt3;
+Huracán;LP610-4 Spyder;2016–2019;Épico;;610;3,4;324;;;lamborghini-huracan-lp610-4-spyder;
+Huracán;LP580-2;2016–2019;Épico;;580;3,4;320;;Versão de tração só traseira.;lamborghini-huracan-lp580-2;
+Huracán;Performante;2017–2019;Épico;;640;2,9;325;;Fez 6min52s01 em Nürburgring com a aerodinâmica ativa ALA, recorde para carros de série quando foi lançado.;lamborghini-huracan-performante;
+Huracán;Performante Spyder;2018–2019;Épico;;640;3,1;325;;;lamborghini-huracan-performante-spyder;
+Huracán;EVO;2019–2024;Raro;;640;2,9;325;;Herdou o motor do Performante e ganhou direção nas quatro rodas.;lamborghini-huracan-evo;Você já tem uma captura desta versão: o ID não pode mudar.
+Huracán;EVO Spyder;2019–2024;Épico;;640;3,1;325;;;lamborghini-huracan-evo-spyder;
+Huracán;GT3 EVO;2019–2022;Mítico;pista;;;;;Venceu a classe GTD nas 24 Horas de Daytona em 2019 e 2020.;lamborghini-huracan-gt3-evo;
+Huracán;EVO RWD;2020–2024;Épico;;610;3,3;325;;;lamborghini-huracan-evo-rwd;
+Huracán;STO;2021–2024;Épico;;640;3;310;;STO é Super Trofeo Omologata: um carro de rua inspirado nos Huracán de corrida.;lamborghini-huracan-sto;
+Huracán;Tecnica;2022–2024;Épico;;640;3,2;325;;;lamborghini-huracan-tecnica;
+Huracán;Super Trofeo EVO2;2022–hoje;Mítico;pista;620;;;;Carro da copa monomarca Lamborghini Super Trofeo.;lamborghini-huracan-super-trofeo-evo2;
+Huracán;Sterrato;2023–2024;Épico;;610;3,4;260;1499;"Um Huracán elevado para andar na terra; foram 1.499 unidades.";lamborghini-huracan-sterrato;
+Centenario;Centenario;2016–2017;Exótico;;770;2,8;350;20;Comemora os 100 anos do nascimento de Ferruccio Lamborghini.;lamborghini-centenario;
+Centenario;Roadster;2016–2017;Exótico;;770;2,9;350;20;;lamborghini-centenario-roadster;
+Sián;FKP 37;2020–2021;Exótico;hipercarro;819;2,8;350;63;"Primeiro Lamborghini híbrido; usa um supercapacitor no lugar da bateria. Foram 63, do ano de fundação, 1963.";lamborghini-sian-fkp-37;
+Sián;Roadster;2020–2021;Exótico;hipercarro;819;2,9;350;19;;lamborghini-sian-roadster;
+Essenza SCV12;Essenza SCV12;2021;Exótico;pista;830;;;40;"Só de pista; tem o V12 aspirado mais potente que a Lamborghini já fez.";lamborghini-essenza-scv12;
+Revuelto;Revuelto;2023–hoje;Épico;;1015;2,5;350;;Primeiro Lamborghini híbrido plug-in: um V12 aspirado novo e três motores elétricos.;lamborghini-revuelto;
+SC63;SC63;2024–2025;Mítico;pista;680;;;;Protótipo LMDh que estreou no Mundial de Endurance e na IMSA em 2024.;lamborghini-sc63;
+Temerario;Temerario;2024–hoje;Raro;;920;2,7;343;;O V8 biturbo híbrido gira a 10.000 rpm.;lamborghini-temerario;"Substituiu o Huracán; a raridade é palpite."
+Fenomeno;Fenomeno;2025–hoje;Exótico;hipercarro;1080;;;29;;lamborghini-fenomeno;"Apresentado em 2025; confira a ficha."

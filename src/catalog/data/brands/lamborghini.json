@@ -6,42 +6,254 @@
   },
   "models": [
     {
-      "id": "lamborghini-huracan",
+      "id": "lamborghini-350-gt",
       "brandId": "lamborghini",
-      "name": "Huracán",
+      "name": "350 GT",
       "generations": [
         {
-          "id": "lamborghini-huracan-lp610",
-          "name": "LP610-4",
-          "years": "2014–2019",
-          "rarity": "epico",
+          "id": "lamborghini-350-gt",
+          "name": "350 GT",
+          "years": "1964–1966",
+          "rarity": "exotico",
           "tags": [
-            "v10",
-            "anos-2010"
+            "anos-60"
           ],
           "specs": {
-            "hp": 610,
-            "zeroTo100": 3.2,
-            "topSpeedKmh": 325
+            "unitsProduced": 120
           },
-          "fact": "Substituiu o Gallardo mantendo o V10 aspirado."
+          "fact": "Primeiro Lamborghini de série. Ferruccio fabricava tratores e decidiu fazer um GT melhor que os da Ferrari."
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-400-gt",
+      "brandId": "lamborghini",
+      "name": "400 GT",
+      "generations": [
+        {
+          "id": "lamborghini-400-gt",
+          "name": "400 GT",
+          "years": "1966–1968",
+          "rarity": "exotico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 320,
+            "unitsProduced": 224
+          }
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-miura",
+      "brandId": "lamborghini",
+      "name": "Miura",
+      "generations": [
+        {
+          "id": "lamborghini-miura-p400",
+          "name": "P400",
+          "years": "1966–1969",
+          "rarity": "exotico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 350,
+            "topSpeedKmh": 280,
+            "unitsProduced": 275
+          },
+          "fact": "Com o V12 atravessado atrás dos bancos, é considerado o primeiro supercarro moderno."
         },
         {
-          "id": "lamborghini-huracan-evo",
-          "name": "EVO",
-          "years": "2019–2024",
-          "rarity": "raro",
+          "id": "lamborghini-miura-p400-s",
+          "name": "P400 S",
+          "years": "1968–1971",
+          "rarity": "exotico",
           "tags": [
-            "atual",
-            "v10",
-            "anos-2010"
+            "anos-60"
           ],
           "specs": {
-            "hp": 640,
-            "zeroTo100": 2.9,
-            "topSpeedKmh": 325
+            "hp": 370,
+            "unitsProduced": 338
+          }
+        },
+        {
+          "id": "lamborghini-miura-jota",
+          "name": "Jota",
+          "years": "1970",
+          "rarity": "mitico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {
+            "unitsProduced": 1
           },
-          "fact": "Herdou o motor do Performante e ganhou direção nas quatro rodas."
+          "fact": "Protótipo único feito pelo piloto de testes Bob Wallace; foi destruído num acidente em 1971."
+        },
+        {
+          "id": "lamborghini-miura-p400-sv",
+          "name": "P400 SV",
+          "years": "1971–1973",
+          "rarity": "exotico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {
+            "hp": 385,
+            "unitsProduced": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-urraco",
+      "brandId": "lamborghini",
+      "name": "Urraco",
+      "generations": [
+        {
+          "id": "lamborghini-urraco-p250",
+          "name": "P250",
+          "years": "1972–1976",
+          "rarity": "exotico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-countach",
+      "brandId": "lamborghini",
+      "name": "Countach",
+      "generations": [
+        {
+          "id": "lamborghini-countach-lp400",
+          "name": "LP400",
+          "years": "1974–1978",
+          "rarity": "exotico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {
+            "hp": 375
+          },
+          "fact": "O nome é uma exclamação de espanto no dialeto do Piemonte. As portas tesoura viraram marca da Lamborghini."
+        },
+        {
+          "id": "lamborghini-countach-lp400-s",
+          "name": "LP400 S",
+          "years": "1978–1982",
+          "rarity": "exotico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {
+            "hp": 353,
+            "unitsProduced": 237
+          },
+          "fact": "Ganhou os para-lamas alargados e a asa traseira opcional dos pôsteres."
+        },
+        {
+          "id": "lamborghini-countach-lp500-s",
+          "name": "LP500 S",
+          "years": "1982–1985",
+          "rarity": "exotico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 375,
+            "unitsProduced": 321
+          }
+        },
+        {
+          "id": "lamborghini-countach-lp5000-quattrovalvole",
+          "name": "LP5000 Quattrovalvole",
+          "years": "1985–1988",
+          "rarity": "exotico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 455,
+            "zeroTo100": 4.9,
+            "topSpeedKmh": 295,
+            "unitsProduced": 610
+          }
+        },
+        {
+          "id": "lamborghini-countach-25th-anniversary",
+          "name": "25th Anniversary",
+          "years": "1988–1990",
+          "rarity": "exotico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 455,
+            "topSpeedKmh": 295,
+            "unitsProduced": 657
+          },
+          "fact": "O redesenho dos 25 anos da marca foi obra de um jovem Horacio Pagani."
+        },
+        {
+          "id": "lamborghini-countach-lpi-800-4",
+          "name": "LPI 800-4",
+          "years": "2021–2022",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 814,
+            "zeroTo100": 2.8,
+            "topSpeedKmh": 355,
+            "unitsProduced": 112
+          },
+          "fact": "Releitura híbrida do Countach. Foram 112 unidades, o código interno do projeto original (LP112)."
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-silhouette",
+      "brandId": "lamborghini",
+      "name": "Silhouette",
+      "generations": [
+        {
+          "id": "lamborghini-silhouette",
+          "name": "Silhouette",
+          "years": "1976–1979",
+          "rarity": "mitico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {
+            "unitsProduced": 54
+          },
+          "fact": "Primeiro Lamborghini com teto targa."
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-jalpa",
+      "brandId": "lamborghini",
+      "name": "Jalpa",
+      "generations": [
+        {
+          "id": "lamborghini-jalpa",
+          "name": "Jalpa",
+          "years": "1981–1988",
+          "rarity": "exotico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 255,
+            "unitsProduced": 410
+          },
+          "fact": "Último Lamborghini com motor V8 até a chegada do SUV Urus, em 2018."
         }
       ]
     },
@@ -51,12 +263,11 @@
       "name": "Diablo",
       "generations": [
         {
-          "id": "lamborghini-diablo-vt",
-          "name": "VT",
-          "years": "1993–1998",
-          "rarity": "lendario",
+          "id": "lamborghini-diablo",
+          "name": "Diablo",
+          "years": "1990–1998",
+          "rarity": "exotico",
           "tags": [
-            "v12",
             "anos-90"
           ],
           "specs": {
@@ -64,7 +275,355 @@
             "zeroTo100": 4.5,
             "topSpeedKmh": 325
           },
-          "fact": "Primeiro Lamborghini a passar dos 320 km/h."
+          "fact": "Primeiro Lamborghini de série a passar dos 320 km/h."
+        },
+        {
+          "id": "lamborghini-diablo-vt",
+          "name": "VT",
+          "years": "1993–1998",
+          "rarity": "exotico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 492,
+            "zeroTo100": 4.5,
+            "topSpeedKmh": 325
+          },
+          "fact": "Primeiro Lamborghini esportivo com tração integral; VT quer dizer Viscous Traction."
+        },
+        {
+          "id": "lamborghini-diablo-se30",
+          "name": "SE30",
+          "years": "1993–1995",
+          "rarity": "exotico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 525,
+            "unitsProduced": 150
+          },
+          "fact": "Feito para os 30 anos da marca."
+        },
+        {
+          "id": "lamborghini-diablo-sv",
+          "name": "SV",
+          "years": "1995–1999",
+          "rarity": "exotico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 510
+          }
+        },
+        {
+          "id": "lamborghini-diablo-vt-roadster",
+          "name": "VT Roadster",
+          "years": "1995–1998",
+          "rarity": "exotico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 492
+          }
+        },
+        {
+          "id": "lamborghini-diablo-gt",
+          "name": "GT",
+          "years": "1999–2000",
+          "rarity": "exotico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 575,
+            "topSpeedKmh": 338,
+            "unitsProduced": 80
+          }
+        },
+        {
+          "id": "lamborghini-diablo-gtr",
+          "name": "GTR",
+          "years": "1999–2000",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 590,
+            "unitsProduced": 30
+          },
+          "fact": "Versão de corrida do Diablo GT, feita para a copa monomarca Supertrophy."
+        },
+        {
+          "id": "lamborghini-diablo-vt-6-0",
+          "name": "VT 6.0",
+          "years": "2000–2001",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 550,
+            "zeroTo100": 3.95,
+            "topSpeedKmh": 330
+          },
+          "fact": "Última evolução do Diablo, redesenhada já sob o comando da Audi."
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-murcielago",
+      "brandId": "lamborghini",
+      "name": "Murciélago",
+      "generations": [
+        {
+          "id": "lamborghini-murcielago",
+          "name": "Murciélago",
+          "years": "2001–2006",
+          "rarity": "epico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 580,
+            "zeroTo100": 3.8,
+            "topSpeedKmh": 330
+          },
+          "fact": "Primeiro modelo novo da Lamborghini sob o comando da Audi."
+        },
+        {
+          "id": "lamborghini-murcielago-r-gt",
+          "name": "R-GT",
+          "years": "2003–2007",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2000"
+          ],
+          "specs": {}
+        },
+        {
+          "id": "lamborghini-murcielago-roadster",
+          "name": "Roadster",
+          "years": "2004–2006",
+          "rarity": "epico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 580,
+            "zeroTo100": 3.8,
+            "topSpeedKmh": 320
+          }
+        },
+        {
+          "id": "lamborghini-murcielago-lp640",
+          "name": "LP640",
+          "years": "2006–2010",
+          "rarity": "epico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 640,
+            "zeroTo100": 3.4,
+            "topSpeedKmh": 340
+          }
+        },
+        {
+          "id": "lamborghini-murcielago-lp640-roadster",
+          "name": "LP640 Roadster",
+          "years": "2006–2010",
+          "rarity": "epico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 640,
+            "zeroTo100": 3.4,
+            "topSpeedKmh": 330
+          }
+        },
+        {
+          "id": "lamborghini-murcielago-lp670-4-superveloce",
+          "name": "LP670-4 SuperVeloce",
+          "years": "2009–2010",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 670,
+            "zeroTo100": 3.2,
+            "topSpeedKmh": 342,
+            "unitsProduced": 186
+          },
+          "fact": "A meta era fazer 350, mas a produção parou em 186 para dar lugar ao Aventador."
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-gallardo",
+      "brandId": "lamborghini",
+      "name": "Gallardo",
+      "generations": [
+        {
+          "id": "lamborghini-gallardo",
+          "name": "Gallardo",
+          "years": "2003–2008",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 500,
+            "zeroTo100": 4.2,
+            "topSpeedKmh": 309
+          },
+          "fact": "Com 14.022 unidades, foi o Lamborghini mais vendido até ser superado pelo Huracán."
+        },
+        {
+          "id": "lamborghini-gallardo-spyder",
+          "name": "Spyder",
+          "years": "2006–2008",
+          "rarity": "epico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 520,
+            "zeroTo100": 4.3,
+            "topSpeedKmh": 314
+          }
+        },
+        {
+          "id": "lamborghini-gallardo-superleggera",
+          "name": "Superleggera",
+          "years": "2007–2008",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 530,
+            "zeroTo100": 3.8,
+            "topSpeedKmh": 315
+          }
+        },
+        {
+          "id": "lamborghini-gallardo-lp560-4",
+          "name": "LP560-4",
+          "years": "2008–2013",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 560,
+            "zeroTo100": 3.7,
+            "topSpeedKmh": 325
+          }
+        },
+        {
+          "id": "lamborghini-gallardo-lp550-2-valentino-balboni",
+          "name": "LP550-2 Valentino Balboni",
+          "years": "2009",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 550,
+            "zeroTo100": 3.9,
+            "topSpeedKmh": 320,
+            "unitsProduced": 250
+          },
+          "fact": "Homenagem ao piloto de testes Valentino Balboni; trouxe de volta a tração só traseira."
+        },
+        {
+          "id": "lamborghini-gallardo-super-trofeo",
+          "name": "Super Trofeo",
+          "years": "2009–2014",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 570
+          },
+          "fact": "Carro da copa monomarca Lamborghini Super Trofeo, criada em 2009."
+        },
+        {
+          "id": "lamborghini-gallardo-lp570-4-superleggera",
+          "name": "LP570-4 Superleggera",
+          "years": "2010–2013",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 570,
+            "zeroTo100": 3.4,
+            "topSpeedKmh": 325
+          }
+        },
+        {
+          "id": "lamborghini-gallardo-lp570-4-spyder-performante",
+          "name": "LP570-4 Spyder Performante",
+          "years": "2011–2013",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 570,
+            "zeroTo100": 3.9,
+            "topSpeedKmh": 324
+          }
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-reventon",
+      "brandId": "lamborghini",
+      "name": "Reventón",
+      "generations": [
+        {
+          "id": "lamborghini-reventon",
+          "name": "Reventón",
+          "years": "2008",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 650,
+            "zeroTo100": 3.4,
+            "topSpeedKmh": 340,
+            "unitsProduced": 20
+          },
+          "fact": "Desenho inspirado no caça F-22 Raptor; foram só 20 para clientes."
+        },
+        {
+          "id": "lamborghini-reventon-roadster",
+          "name": "Roadster",
+          "years": "2009–2010",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 670,
+            "zeroTo100": 3.4,
+            "topSpeedKmh": 330,
+            "unitsProduced": 15
+          }
         }
       ]
     },
@@ -77,9 +636,8 @@
           "id": "lamborghini-aventador-lp700",
           "name": "LP700-4",
           "years": "2011–2016",
-          "rarity": "lendario",
+          "rarity": "epico",
           "tags": [
-            "v12",
             "anos-2010"
           ],
           "specs": {
@@ -87,7 +645,612 @@
             "zeroTo100": 2.9,
             "topSpeedKmh": 350
           },
-          "fact": "Primeiro Lamborghini com monocoque inteiro de fibra de carbono."
+          "fact": "Primeiro Lamborghini de série com monocoque inteiro de fibra de carbono."
+        },
+        {
+          "id": "lamborghini-aventador-j",
+          "name": "J",
+          "years": "2012",
+          "rarity": "mitico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 700,
+            "unitsProduced": 1
+          },
+          "fact": "Exemplar único, sem teto nem para-brisa, mostrado no Salão de Genebra de 2012."
+        },
+        {
+          "id": "lamborghini-aventador-lp700-4-roadster",
+          "name": "LP700-4 Roadster",
+          "years": "2013–2016",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 700,
+            "zeroTo100": 3,
+            "topSpeedKmh": 350
+          }
+        },
+        {
+          "id": "lamborghini-aventador-lp720-4-50-anniversario",
+          "name": "LP720-4 50° Anniversario",
+          "years": "2013",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 720,
+            "zeroTo100": 2.9,
+            "topSpeedKmh": 350,
+            "unitsProduced": 100
+          },
+          "fact": "Feito para os 50 anos da marca: 100 cupês e 100 roadsters."
+        },
+        {
+          "id": "lamborghini-aventador-lp750-4-superveloce",
+          "name": "LP750-4 SuperVeloce",
+          "years": "2015–2017",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 750,
+            "zeroTo100": 2.8,
+            "topSpeedKmh": 350,
+            "unitsProduced": 600
+          }
+        },
+        {
+          "id": "lamborghini-aventador-lp750-4-superveloce-roadster",
+          "name": "LP750-4 SuperVeloce Roadster",
+          "years": "2016–2017",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 750,
+            "zeroTo100": 2.9,
+            "topSpeedKmh": 350,
+            "unitsProduced": 500
+          }
+        },
+        {
+          "id": "lamborghini-aventador-s",
+          "name": "S",
+          "years": "2017–2021",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 740,
+            "zeroTo100": 2.9,
+            "topSpeedKmh": 350
+          },
+          "fact": "Ganhou direção nas quatro rodas."
+        },
+        {
+          "id": "lamborghini-aventador-s-roadster",
+          "name": "S Roadster",
+          "years": "2018–2021",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 740,
+            "zeroTo100": 3,
+            "topSpeedKmh": 350
+          }
+        },
+        {
+          "id": "lamborghini-aventador-svj",
+          "name": "SVJ",
+          "years": "2018–2021",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 770,
+            "zeroTo100": 2.8,
+            "topSpeedKmh": 350,
+            "unitsProduced": 900
+          },
+          "fact": "Fez 6min44s97 em Nürburgring em 2018, recorde para carros de série na época."
+        },
+        {
+          "id": "lamborghini-aventador-svj-roadster",
+          "name": "SVJ Roadster",
+          "years": "2019–2021",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 770,
+            "zeroTo100": 2.9,
+            "topSpeedKmh": 350,
+            "unitsProduced": 800
+          }
+        },
+        {
+          "id": "lamborghini-aventador-lp780-4-ultimae",
+          "name": "LP780-4 Ultimae",
+          "years": "2021–2022",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 780,
+            "zeroTo100": 2.8,
+            "topSpeedKmh": 355,
+            "unitsProduced": 350
+          },
+          "fact": "Despedida do V12 aspirado sem ajuda elétrica nos Lamborghini de rua."
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-sesto-elemento",
+      "brandId": "lamborghini",
+      "name": "Sesto Elemento",
+      "generations": [
+        {
+          "id": "lamborghini-sesto-elemento",
+          "name": "Sesto Elemento",
+          "years": "2011–2012",
+          "rarity": "exotico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 570,
+            "zeroTo100": 2.5,
+            "unitsProduced": 20
+          },
+          "fact": "Pesa 999 kg. O nome é o sexto elemento da tabela periódica, o carbono."
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-veneno",
+      "brandId": "lamborghini",
+      "name": "Veneno",
+      "generations": [
+        {
+          "id": "lamborghini-veneno",
+          "name": "Veneno",
+          "years": "2013",
+          "rarity": "mitico",
+          "tags": [
+            "hipercarro",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 750,
+            "zeroTo100": 2.8,
+            "topSpeedKmh": 355,
+            "unitsProduced": 3
+          },
+          "fact": "Feito para os 50 anos da marca: 3 cupês para clientes, a 3 milhões de euros cada."
+        },
+        {
+          "id": "lamborghini-veneno-roadster",
+          "name": "Roadster",
+          "years": "2014",
+          "rarity": "mitico",
+          "tags": [
+            "hipercarro",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 750,
+            "zeroTo100": 2.9,
+            "topSpeedKmh": 355,
+            "unitsProduced": 9
+          }
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-huracan",
+      "brandId": "lamborghini",
+      "name": "Huracán",
+      "generations": [
+        {
+          "id": "lamborghini-huracan-lp610",
+          "name": "LP610-4",
+          "years": "2014–2019",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 610,
+            "zeroTo100": 3.2,
+            "topSpeedKmh": 325
+          },
+          "fact": "Substituiu o Gallardo mantendo o V10 aspirado."
+        },
+        {
+          "id": "lamborghini-huracan-gt3",
+          "name": "GT3",
+          "years": "2015–2018",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Venceu a classe GTD nas 24 Horas de Daytona de 2018."
+        },
+        {
+          "id": "lamborghini-huracan-lp610-4-spyder",
+          "name": "LP610-4 Spyder",
+          "years": "2016–2019",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 610,
+            "zeroTo100": 3.4,
+            "topSpeedKmh": 324
+          }
+        },
+        {
+          "id": "lamborghini-huracan-lp580-2",
+          "name": "LP580-2",
+          "years": "2016–2019",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 580,
+            "zeroTo100": 3.4,
+            "topSpeedKmh": 320
+          },
+          "fact": "Versão de tração só traseira."
+        },
+        {
+          "id": "lamborghini-huracan-performante",
+          "name": "Performante",
+          "years": "2017–2019",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 640,
+            "zeroTo100": 2.9,
+            "topSpeedKmh": 325
+          },
+          "fact": "Fez 6min52s01 em Nürburgring com a aerodinâmica ativa ALA, recorde para carros de série quando foi lançado."
+        },
+        {
+          "id": "lamborghini-huracan-performante-spyder",
+          "name": "Performante Spyder",
+          "years": "2018–2019",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 640,
+            "zeroTo100": 3.1,
+            "topSpeedKmh": 325
+          }
+        },
+        {
+          "id": "lamborghini-huracan-evo",
+          "name": "EVO",
+          "years": "2019–2024",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 640,
+            "zeroTo100": 2.9,
+            "topSpeedKmh": 325
+          },
+          "fact": "Herdou o motor do Performante e ganhou direção nas quatro rodas."
+        },
+        {
+          "id": "lamborghini-huracan-evo-spyder",
+          "name": "EVO Spyder",
+          "years": "2019–2024",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 640,
+            "zeroTo100": 3.1,
+            "topSpeedKmh": 325
+          }
+        },
+        {
+          "id": "lamborghini-huracan-gt3-evo",
+          "name": "GT3 EVO",
+          "years": "2019–2022",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Venceu a classe GTD nas 24 Horas de Daytona em 2019 e 2020."
+        },
+        {
+          "id": "lamborghini-huracan-evo-rwd",
+          "name": "EVO RWD",
+          "years": "2020–2024",
+          "rarity": "epico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 610,
+            "zeroTo100": 3.3,
+            "topSpeedKmh": 325
+          }
+        },
+        {
+          "id": "lamborghini-huracan-sto",
+          "name": "STO",
+          "years": "2021–2024",
+          "rarity": "epico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 640,
+            "zeroTo100": 3,
+            "topSpeedKmh": 310
+          },
+          "fact": "STO é Super Trofeo Omologata: um carro de rua inspirado nos Huracán de corrida."
+        },
+        {
+          "id": "lamborghini-huracan-tecnica",
+          "name": "Tecnica",
+          "years": "2022–2024",
+          "rarity": "epico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 640,
+            "zeroTo100": 3.2,
+            "topSpeedKmh": 325
+          }
+        },
+        {
+          "id": "lamborghini-huracan-super-trofeo-evo2",
+          "name": "Super Trofeo EVO2",
+          "years": "2022–hoje",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 620
+          },
+          "fact": "Carro da copa monomarca Lamborghini Super Trofeo."
+        },
+        {
+          "id": "lamborghini-huracan-sterrato",
+          "name": "Sterrato",
+          "years": "2023–2024",
+          "rarity": "epico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 610,
+            "zeroTo100": 3.4,
+            "topSpeedKmh": 260,
+            "unitsProduced": 1499
+          },
+          "fact": "Um Huracán elevado para andar na terra; foram 1.499 unidades."
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-centenario",
+      "brandId": "lamborghini",
+      "name": "Centenario",
+      "generations": [
+        {
+          "id": "lamborghini-centenario",
+          "name": "Centenario",
+          "years": "2016–2017",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 770,
+            "zeroTo100": 2.8,
+            "topSpeedKmh": 350,
+            "unitsProduced": 20
+          },
+          "fact": "Comemora os 100 anos do nascimento de Ferruccio Lamborghini."
+        },
+        {
+          "id": "lamborghini-centenario-roadster",
+          "name": "Roadster",
+          "years": "2016–2017",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 770,
+            "zeroTo100": 2.9,
+            "topSpeedKmh": 350,
+            "unitsProduced": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-sian",
+      "brandId": "lamborghini",
+      "name": "Sián",
+      "generations": [
+        {
+          "id": "lamborghini-sian-fkp-37",
+          "name": "FKP 37",
+          "years": "2020–2021",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 819,
+            "zeroTo100": 2.8,
+            "topSpeedKmh": 350,
+            "unitsProduced": 63
+          },
+          "fact": "Primeiro Lamborghini híbrido; usa um supercapacitor no lugar da bateria. Foram 63, do ano de fundação, 1963."
+        },
+        {
+          "id": "lamborghini-sian-roadster",
+          "name": "Roadster",
+          "years": "2020–2021",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 819,
+            "zeroTo100": 2.9,
+            "topSpeedKmh": 350,
+            "unitsProduced": 19
+          }
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-essenza-scv12",
+      "brandId": "lamborghini",
+      "name": "Essenza SCV12",
+      "generations": [
+        {
+          "id": "lamborghini-essenza-scv12",
+          "name": "Essenza SCV12",
+          "years": "2021",
+          "rarity": "exotico",
+          "tags": [
+            "pista",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 830,
+            "unitsProduced": 40
+          },
+          "fact": "Só de pista; tem o V12 aspirado mais potente que a Lamborghini já fez."
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-revuelto",
+      "brandId": "lamborghini",
+      "name": "Revuelto",
+      "generations": [
+        {
+          "id": "lamborghini-revuelto",
+          "name": "Revuelto",
+          "years": "2023–hoje",
+          "rarity": "epico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 1015,
+            "zeroTo100": 2.5,
+            "topSpeedKmh": 350
+          },
+          "fact": "Primeiro Lamborghini híbrido plug-in: um V12 aspirado novo e três motores elétricos."
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-sc63",
+      "brandId": "lamborghini",
+      "name": "SC63",
+      "generations": [
+        {
+          "id": "lamborghini-sc63",
+          "name": "SC63",
+          "years": "2024–2025",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 680
+          },
+          "fact": "Protótipo LMDh que estreou no Mundial de Endurance e na IMSA em 2024."
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-temerario",
+      "brandId": "lamborghini",
+      "name": "Temerario",
+      "generations": [
+        {
+          "id": "lamborghini-temerario",
+          "name": "Temerario",
+          "years": "2024–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 920,
+            "zeroTo100": 2.7,
+            "topSpeedKmh": 343
+          },
+          "fact": "O V8 biturbo híbrido gira a 10.000 rpm."
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-fenomeno",
+      "brandId": "lamborghini",
+      "name": "Fenomeno",
+      "generations": [
+        {
+          "id": "lamborghini-fenomeno",
+          "name": "Fenomeno",
+          "years": "2025–hoje",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 1080,
+            "unitsProduced": 29
+          }
         }
       ]
     }

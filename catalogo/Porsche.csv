@@ -1,6 +1,110 @@
 ﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações
-911;993;1994–1998;Lendário;coupe;272;5,6;270;68881;Último 911 refrigerado a ar.;porsche-911-993;
-911;996;1998–2004;Raro;anos-2000, coupe;300;5,2;280;175262;Primeiro 911 refrigerado a água, com os faróis 'ovo frito'.;porsche-911-996;
-911;992;2019–hoje;Comum;atual, coupe;385;4,2;293;;A geração atual, a mais vista nas ruas.;porsche-911-992;
-Cayman;987;2005–2012;Comum;coupe;245;6,1;258;;Cupê de motor central derivado do Boxster.;porsche-cayman-987;
-Carrera GT;980;2003–2006;Exótico;hipercarro, v10;612;3,9;330;1270;O V10 nasceu de um projeto de corrida que nunca chegou à pista.;porsche-carrera-gt-980;
+356;Pré-A;1948–1955;Épico;;;;;7627;"Primeiro carro de série da Porsche; os primeiros foram feitos à mão em Gmünd, na Áustria.";porsche-356-pre-a;
+356;Speedster;1954–1958;Lendário;;;;;;Versão simples e leve, criada a pedido do importador dos EUA, Max Hoffman.;porsche-356-speedster;Unidades: cerca de 4.100, sem certeza.
+356;A;1955–1959;Raro;;;;;21045;;porsche-356-a;
+356;B;1959–1963;Raro;;;;;30963;;porsche-356-b;
+356;C;1963–1965;Épico;;;;;16678;"Último 356; já vinha com freio a disco nas quatro rodas.";porsche-356-c;
+550 Spyder;550 Spyder;1953–1956;Mítico;pista;110;;220;90;James Dean morreu ao volante de um 550 Spyder em 1955.;porsche-550-spyder;
+904;Carrera GTS;1964–1965;Exótico;pista;180;;;106;Primeiro Porsche com carroceria de fibra de vidro.;porsche-904-carrera-gts;Há fontes com 108 unidades.
+906;Carrera 6;1966;Mítico;pista;210;;;65;Venceu a Targa Florio de 1966.;porsche-906-carrera-6;
+917;917 LH;1969–1971;Mítico;pista;;;;;A versão de cauda longa passou de 380 km/h na reta Mulsanne, em Le Mans.;porsche-917-917-lh;
+917;917K;1970–1971;Mítico;pista;600;;;;Deu à Porsche as duas primeiras vitórias gerais em Le Mans, em 1970 e 1971.;porsche-917-917k;"Potência do motor 4.9; o 4.5 tinha cerca de 580 cv."
+917;917/10;1971–1972;Mítico;pista;;;;;Com turbo, venceu o campeonato Can-Am de 1972 com George Follmer.;porsche-917-917-10;
+917;917/30;1973;Mítico;pista;1100;;;;Com cerca de 1.100 cv, dominou a Can-Am de 1973 com Mark Donohue.;porsche-917-917-30;Potência aproximada, em corrida.
+917;917K de rua;1975;Mítico;;;;;1;Chassi 030, emplacado para a rua em 1975 pelo conde Gregorio Rossi, da família da Martini.;porsche-917-917k-de-rua;
+911;Original 2.0;1964–1969;Raro;;130;;210;;"Apresentado em 1963 como 901; a Peugeot reclamou do zero no meio e ele virou 911.";porsche-911-original-2-0;
+911;Carrera RS 2.7;1972–1973;Lendário;;210;5,8;245;1580;"Primeiro 911 com o nome Carrera e a asa ""rabo de pato"".";porsche-911-carrera-rs-2-7;
+911;Carrera RSR 2.8;1973;Mítico;pista;300;;;;Venceu as 24 Horas de Daytona e a Targa Florio em 1973.;porsche-911-carrera-rsr-2-8;
+911;Carrera RSR Turbo 2.1;1974;Mítico;pista;500;;;4;"Segundo lugar em Le Mans em 1974; abriu caminho para os 911 turbo.";porsche-911-carrera-rsr-turbo-2-1;
+911;930 Turbo;1975–1989;Raro;;300;5,4;260;;"Primeiro 911 turbo de rua; a entrega brusca de potência rendeu o apelido de ""fazedor de viúvas"".";porsche-911-930-turbo;"Ficha do 3.3 (1978 em diante); o 3.0 tinha 260 cv. Cerca de 21 mil unidades."
+911;SC;1978–1983;Raro;;204;;;58914;;porsche-911-sc;"Potência de 1981 em diante; antes, 180 e 188 cv."
+911;Carrera 3.2;1984–1989;Raro;;231;6,1;245;76473;;porsche-911-carrera-3-2;
+911;Carrera 3.2 Speedster;1989;Lendário;;231;;;2104;;porsche-911-carrera-3-2-speedster;
+911;964 Carrera;1989–1994;Raro;;250;5,7;260;;Primeiro 911 com tração integral (Carrera 4), ABS e direção assistida.;porsche-911-964-carrera;
+911;964 Carrera RS;1991–1992;Lendário;;260;5,4;260;;;porsche-911-964-carrera-rs;Unidades: cerca de 2.280, sem certeza.
+911;964 Turbo S Leichtbau;1992;Mítico;;381;4,6;290;86;;porsche-911-964-turbo-s-leichtbau;
+911;964 Turbo 3.6;1993–1994;Lendário;;360;4,8;280;1437;É o Porsche do primeiro filme Bad Boys, de 1995.;porsche-911-964-turbo-3-6;
+911;964 Carrera RS 3.8;1993;Mítico;;300;4,9;270;55;;porsche-911-964-carrera-rs-3-8;
+911;964 Speedster;1993–1994;Exótico;;250;;;936;;porsche-911-964-speedster;
+911;993 Carrera;1994–1998;Raro;;272;5,6;270;;Último 911 refrigerado a ar.;porsche-911-993;"Potência de 1994 e 1995; depois, 285 cv."
+911;993 Carrera RS;1995–1996;Lendário;;300;5;277;1014;;porsche-911-993-carrera-rs;
+911;993 Turbo;1995–1998;Épico;;408;4,5;290;5978;Primeiro 911 Turbo com dois turbos e tração integral.;porsche-911-993-turbo;
+911;993 GT2;1995–1998;Mítico;;430;;295;57;Versão de homologação com tração traseira e para-lamas aparafusados.;porsche-911-993-gt2;"57 de rua; os de corrida não entram na conta."
+911;993 Turbo S;1997–1998;Lendário;;450;4,1;300;345;;porsche-911-993-turbo-s;
+911;996 Carrera;1997–2004;Comum;;300;5,2;280;;Primeiro 911 com motor refrigerado a água.;porsche-911-996;"Ficha do 3.4; a partir de 2001, 3.6 com 320 cv."
+911;996 GT3;1999–2005;Épico;;360;4,8;302;;Primeiro 911 a usar o nome GT3.;porsche-911-996-gt3;"Ficha da primeira série; a segunda tinha 381 cv."
+911;996 Turbo;2000–2005;Raro;;420;4,2;305;;;porsche-911-996-turbo;
+911;996 GT2;2001–2005;Épico;;462;4,1;315;1287;;porsche-911-996-gt2;
+911;996 GT3 RS;2003–2004;Lendário;;381;4,4;306;682;"Primeiro GT3 RS; a pintura lembra o Carrera RS 2.7.";porsche-911-996-gt3-rs;
+911;997 Carrera;2004–2012;Comum;;325;5;285;;;porsche-911-997-carrera;Ficha da primeira série (3.6).
+911;997 Carrera S;2004–2012;Comum;;355;4,8;293;;;porsche-911-997-carrera-s;Ficha da primeira série (3.8).
+911;997 Turbo;2006–2012;Raro;;480;3,9;310;;Primeiro carro a gasolina de série com turbos de geometria variável.;porsche-911-997-turbo;
+911;997 GT3;2006–2011;Épico;;415;4,3;310;;;porsche-911-997-gt3;Ficha da primeira série (3.6).
+911;997 GT3 RS;2006–2011;Épico;;450;4;310;;;porsche-911-997-gt3-rs;"Ficha do 3.8, de 2010; o primeiro tinha 415 cv."
+911;997 GT2;2007–2009;Épico;;530;3,7;329;;;porsche-911-997-gt2;
+911;997 Sport Classic;2010;Lendário;;408;4,6;302;250;"Trouxe de volta a asa ""rabo de pato"" e as rodas Fuchs.";porsche-911-997-sport-classic;
+911;997 GT2 RS;2010–2011;Lendário;;620;3,5;330;500;;porsche-911-997-gt2-rs;
+911;997 Speedster;2011;Lendário;;408;;;356;Foram 356 unidades, em homenagem ao Porsche 356.;porsche-911-997-speedster;
+911;997 GT3 RS 4.0;2011;Lendário;;500;3,9;310;600;Último 911 com o motor Mezger, derivado dos de corrida.;porsche-911-997-gt3-rs-4-0;
+911;991 Carrera;2011–2019;Comum;;350;4,8;289;;;porsche-911-991-carrera;Ficha da primeira série (3.4 aspirado).
+911;991 Carrera S;2011–2019;Comum;;400;4,5;304;;;porsche-911-991-carrera-s;Ficha da primeira série (3.8 aspirado).
+911;991 GT3;2013–2019;Raro;;475;3,5;315;;Primeiro GT3 com câmbio PDK e eixo traseiro direcional.;porsche-911-991-gt3;"Ficha da primeira série; a segunda tinha 500 cv."
+911;991 Turbo S;2013–2019;Raro;;560;3,1;318;;;porsche-911-991-turbo-s;"Ficha da primeira série; a segunda tinha 580 cv."
+911;991 GT3 RS;2015–2019;Épico;;520;3,2;312;;;porsche-911-991-gt3-rs;"Ficha da segunda série, de 2018; a primeira tinha 500 cv."
+911;991 R;2016;Lendário;;500;3,8;323;991;"Motor do GT3 RS com câmbio manual e sem asa fixa; foram 991 unidades.";porsche-911-991-r;
+911;991 GT2 RS;2017–2019;Épico;;700;2,8;340;;Fez 6min47s3 em Nürburgring em 2017, recorde para carros de rua na época.;porsche-911-991-gt2-rs;
+911;991 Turbo S Exclusive Series;2017;Lendário;;607;2,9;330;500;;porsche-911-991-turbo-s-exclusive-series;
+911;991 RSR;2017–2019;Mítico;pista;510;;;;"Primeiro 911 de corrida com o motor à frente do eixo traseiro; venceu a classe GTE Pro em Le Mans em 2018.";porsche-911-991-rsr;
+911;991 Speedster;2019;Épico;;510;4;310;1948;Foram 1.948 unidades, o ano do primeiro Porsche.;porsche-911-991-speedster;
+911;992 Carrera;2019–hoje;Comum;;385;4,2;293;;;porsche-911-992;
+911;992 Carrera S;2019–hoje;Comum;;450;3,7;308;;;porsche-911-992-carrera-s;
+911;992 Turbo S;2020–hoje;Raro;;650;2,7;330;;;porsche-911-992-turbo-s;
+911;992 GT3;2021–hoje;Raro;;510;3,4;318;;Usa suspensão dianteira de braços sobrepostos, vinda do 911 RSR de corrida.;porsche-911-992-gt3;
+911;992 GT3 Cup;2021–hoje;Mítico;pista;510;;;;Carro da Porsche Supercup e das Carrera Cup, inclusive a do Brasil.;porsche-911-992-gt3-cup;Pelo guia, carro de corrida é Mítico. Como há muitos, talvez Lendário.
+911;992 Carrera GTS;2021–hoje;Comum;;480;3,3;311;;;porsche-911-992-carrera-gts;"Ficha da primeira série; em 2024 virou híbrido, com 541 cv."
+911;992 GT3 RS;2022–hoje;Épico;;525;3,2;296;;A asa traseira é mais alta que o teto e tem DRS, como na Fórmula 1.;porsche-911-992-gt3-rs;
+911;992 Sport Classic;2022–2023;Épico;;550;4,1;315;1250;;porsche-911-992-sport-classic;
+911;992 Dakar;2022–2024;Épico;;480;3,4;240;2500;Um 911 elevado para andar fora de estrada, em homenagem à vitória no Paris-Dakar de 1984.;porsche-911-992-dakar;
+911;992 GT3 R;2023–hoje;Mítico;pista;565;;;;;porsche-911-992-gt3-r;
+911;992 S/T;2023–2024;Épico;;525;3,7;300;1963;Foram 1.963 unidades, o ano em que o 911 foi apresentado.;porsche-911-992-s-t;
+914;914;1969–1976;Raro;;;;;;Feito em parceria com a Volkswagen, com motor central.;porsche-914;Cerca de 115 mil unidades, sem certeza.
+914;914/6;1969–1972;Lendário;;110;;201;3351;Usava o motor seis cilindros 2.0 do 911 T.;porsche-914-914-6;Há fontes com 3.338 unidades.
+935;935/76;1976;Mítico;pista;;;;;"Derivado do 911 Turbo para o Grupo 5; deu à Porsche o mundial de marcas de 1976.";porsche-935-935-76;
+935;935/78 Moby Dick;1978;Mítico;pista;845;;366;;"O apelido vem da carroceria branca e longa; chegou a 366 km/h em Le Mans.";porsche-935-935-78-moby-dick;Unidades: 1 ou 2, conforme a fonte.
+935;935 K3;1979;Mítico;pista;;;;;"Feito pela Kremer; venceu as 24 Horas de Le Mans de 1979.";porsche-935-935-k3;
+935;935 (2019);2019;Exótico;pista;700;;;77;Homenagem ao Moby Dick, feita sobre o 911 GT2 RS.;porsche-935-935-2019;Só de pista.
+924;924;1976–1988;Raro;;125;;200;;Primeiro Porsche de série com motor dianteiro refrigerado a água.;porsche-924;
+924;Carrera GT;1980–1981;Exótico;;210;6,9;240;406;;porsche-924-carrera-gt;
+928;928;1977–1982;Raro;;240;;230;;Único esportivo eleito Carro do Ano na Europa, em 1978.;porsche-928;
+928;S4;1986–1991;Raro;;320;5,9;270;;;porsche-928-s4;
+928;GTS;1992–1995;Lendário;;350;5,7;275;2831;;porsche-928-gts;
+944;944;1982–1991;Raro;;163;8,4;210;;;porsche-944;Total da linha 944: cerca de 163 mil.
+944;Turbo;1985–1991;Raro;;220;6,3;245;;;porsche-944-turbo;
+956;956;1982–1984;Mítico;pista;620;;;;"Stefan Bellof fez 6min11s13 em Nürburgring com um 956 em 1983; o recorde durou 35 anos.";porsche-956;
+962;962C;1985–1991;Mítico;pista;;;;;Com o 956, deu à Porsche seis vitórias seguidas em Le Mans, de 1982 a 1987.;porsche-962-962c;
+959;Paris-Dakar;1985–1986;Mítico;pista;;;;;Venceu o Rali Paris-Dakar de 1986 com dobradinha.;porsche-959-paris-dakar;
+959;959;1986–1988;Exótico;hipercarro;450;3,7;317;292;Era o carro de rua mais rápido do mundo em 1986, com dois turbos em sequência e tração integral eletrônica.;porsche-959;
+968;968;1991–1995;Épico;;240;6,5;252;;;porsche-968;Total da linha 968: cerca de 12,8 mil.
+968;Club Sport;1993–1995;Lendário;;240;6,3;252;;Versão aliviada, sem banco traseiro nem vidros elétricos.;porsche-968-club-sport;Unidades: cerca de 1.500, sem certeza.
+Boxster;986;1996–2004;Comum;;204;6,9;240;;Dividia muitas peças com o 911 da época e ajudou a salvar a Porsche nos anos 90.;porsche-boxster-986;
+Boxster;987;2004–2012;Comum;;240;6,2;256;;;porsche-boxster-987;
+Boxster;987 Spyder;2010–2011;Épico;;320;5,1;267;;;porsche-boxster-987-spyder;
+Boxster;981;2012–2016;Comum;;265;5,8;264;;;porsche-boxster-981;
+Boxster;981 Spyder;2015–2016;Épico;;375;4,5;290;;;porsche-boxster-981-spyder;
+911 GT1;Strassenversion;1997–1998;Exótico;;544;3,9;310;;Versão de rua feita para homologar o carro de Le Mans.;porsche-911-gt1-strassenversion;Unidades: cerca de 21 a 25, sem certeza.
+911 GT1;GT1-98;1998;Mítico;pista;;;;;Venceu as 24 Horas de Le Mans de 1998 com dobradinha.;porsche-911-gt1-gt1-98;
+Carrera GT;Carrera GT;2003–2006;Épico;hipercarro;612;3,9;330;1270;O V10 nasceu de um projeto de motor de corrida que não chegou a correr.;porsche-carrera-gt-980;
+Cayman;987;2005–2012;Comum;;245;6,1;258;;;porsche-cayman-987;
+Cayman;987 R;2011–2012;Épico;;330;5;282;;;porsche-cayman-987-r;
+Cayman;981;2013–2016;Comum;;275;5,7;266;;;porsche-cayman-981;
+Cayman;981 GT4;2015–2016;Épico;;385;4,4;295;;"Primeiro Cayman da divisão GT; só com câmbio manual.";porsche-cayman-981-gt4;
+918 Spyder;918 Spyder;2013–2015;Lendário;hipercarro;887;2,6;345;918;Primeiro carro de série a baixar de 7 minutos em Nürburgring (6min57).;porsche-918-spyder;
+919 Hybrid;919 Hybrid;2014–2017;Mítico;pista;;;;;Venceu as 24 Horas de Le Mans três vezes seguidas, de 2015 a 2017.;porsche-919-hybrid;
+919 Hybrid;Evo;2018;Mítico;pista;1160;;;;Fez 5min19s55 em Nürburgring em 2018, o recorde absoluto da pista.;porsche-919-hybrid-evo;
+718;Boxster;2016–2025;Comum;;300;5,1;275;;;porsche-718-boxster;
+718;Cayman;2016–2025;Comum;;300;5,1;275;;;porsche-718-cayman;
+718;Cayman GT4;2019–2023;Épico;;420;4,4;304;;;porsche-718-cayman-gt4;
+718;Cayman GT4 RS;2021–2025;Épico;;500;3,4;315;;Usa o motor 4.0 aspirado do 911 GT3, que gira a 9.000 rpm.;porsche-718-cayman-gt4-rs;
+718;Spyder RS;2023–2025;Épico;;500;3,4;308;;;porsche-718-spyder-rs;
+963;963;2023–hoje;Mítico;pista;680;;;;Venceu as 24 Horas de Daytona em 2024 e 2025.;porsche-963;
+963;RSP;2025;Mítico;;;;;1;Único 963 emplacado para a rua, feito para Roger Penske em homenagem ao 917 do conde Rossi.;porsche-963-rsp;
