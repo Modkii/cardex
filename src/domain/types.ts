@@ -13,6 +13,7 @@ export interface Specs {
   unitsProduced?: number;
 }
 
+/** Uma entrada do catálogo. Desde a Fase 3, uma versão (ex.: 992 GT3). */
 export interface Generation {
   id: string;
   name: string;
@@ -40,6 +41,17 @@ export interface Collection {
 export interface Catalog {
   brands: Brand[];
   models: CarModel[];
+  collections: Collection[];
+}
+
+/** Arquivo de uma marca em `src/catalog/data/brands/`. */
+export interface BrandFile {
+  brand: Brand;
+  models: CarModel[];
+}
+
+/** Arquivo `src/catalog/data/collections.json`. */
+export interface CollectionsFile {
   collections: Collection[];
 }
 
