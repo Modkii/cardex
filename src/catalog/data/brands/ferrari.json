@@ -17,7 +17,8 @@
           "rarity": "epico",
           "tags": [
             "anos-2010",
-            "v8"
+            "v8",
+            "anos-2000"
           ],
           "specs": {
             "hp": 570,
@@ -32,8 +33,8 @@
           "years": "2013–2015",
           "rarity": "lendario",
           "tags": [
-            "anos-2010",
-            "v8"
+            "v8",
+            "anos-2010"
           ],
           "specs": {
             "hp": 605,
@@ -55,9 +56,9 @@
           "years": "1987–1992",
           "rarity": "exotico",
           "tags": [
-            "anos-80",
             "hipercarro",
-            "v8"
+            "v8",
+            "anos-80"
           ],
           "specs": {
             "hp": 478,
@@ -80,10 +81,10 @@
           "years": "2013–2016",
           "rarity": "mitico",
           "tags": [
-            "anos-2010",
             "hipercarro",
             "hibrido",
-            "v12"
+            "v12",
+            "anos-2010"
           ],
           "specs": {
             "hp": 963,

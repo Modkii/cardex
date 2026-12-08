@@ -1,5 +1,6 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { TextDecoder } from 'node:util';
 
 import { parseCsv } from '../../src/catalog/sheet/csv';
 import { brandIndexSource, planImport, tabKey, tabNameFromFile } from '../../src/catalog/sheet/importCatalog';
@@ -13,9 +14,33 @@ function cellText(cell: unknown): string {
   return typeof cell === 'number' ? String(cell).replace('.', ',') : String(cell);
 }
 
-/** Lê uma aba: CSV baixado do Sheets, ou JSON com as linhas (direto, ou em `values`). */
+/** Os bytes 0x80 a 0x9F do Windows-1252 (meia-risca em 0x96, aspas curvas, euro); o resto é igual ao Latin-1. */
+const WINDOWS_1252_HIGH = [
+  0x20ac, 0x81, 0x201a, 0x192, 0x201e, 0x2026, 0x2020, 0x2021, 0x2c6, 0x2030, 0x160, 0x2039, 0x152, 0x8d, 0x17d, 0x8f,
+  0x90, 0x2018, 0x2019, 0x201c, 0x201d, 0x2022, 0x2013, 0x2014, 0x2dc, 0x2122, 0x161, 0x203a, 0x153, 0x9d, 0x17e, 0x178,
+];
+
+/** Feito à mão porque o `TextDecoder('windows-1252')` do Node 22 lê esses bytes como Latin-1 e perde a meia-risca. */
+function decodeWindows1252(bytes: Uint8Array): string {
+  let text = '';
+  for (const byte of bytes) {
+    text += String.fromCharCode(byte >= 0x80 && byte <= 0x9f ? (WINDOWS_1252_HIGH[byte - 0x80] ?? byte) : byte);
+  }
+  return text;
+}
+
+/** UTF-8; se não for (o Excel grava "CSV separado por vírgulas" em Windows-1252), lê como Windows-1252. */
+function decodeText(bytes: Uint8Array): string {
+  try {
+    return new TextDecoder('utf-8', { fatal: true }).decode(bytes);
+  } catch {
+    return decodeWindows1252(bytes);
+  }
+}
+
+/** Lê uma aba: CSV (do Excel ou do Sheets), ou JSON com as linhas (direto, ou em `values`). */
 function readTab(path: string): string[][] {
-  const text = readFileSync(path, 'utf8');
+  const text = decodeText(readFileSync(path));
   if (/\.csv$/i.test(path)) return parseCsv(text);
   const parsed: unknown = JSON.parse(text);
   const rows: unknown = Array.isArray(parsed) ? parsed : (parsed as { values?: unknown } | null)?.values;
@@ -23,8 +48,22 @@ function readTab(path: string): string[][] {
   return rows.map((row: unknown) => (Array.isArray(row) ? row.map(cellText) : []));
 }
 
+/** Lê os arquivos .csv e .json de uma pasta, um por aba, pela `tabKey` do nome. Lança erro se algum não puder ser lido. */
+export function readTabs(dir: string): Map<string, string[][]> {
+  const tabs = new Map<string, string[][]>();
+  for (const file of readdirSync(dir).sort()) {
+    if (!/\.(csv|json)$/i.test(file)) continue;
+    try {
+      tabs.set(tabKey(tabNameFromFile(file)), readTab(join(dir, file)));
+    } catch (error) {
+      throw new Error(`Não consegui ler "${file}": ${error instanceof Error ? error.message : String(error)}`);
+    }
+  }
+  return tabs;
+}
+
 /**
- * Importa as abas da planilha (arquivos .csv ou .json de `dir`) para `dataDir`.
+ * Importa a pasta do catálogo (um .csv por aba; também aceita .json) para `dataDir`.
  * Com qualquer erro, mostra a aba e a linha e não grava nada. Devolve o código de saída.
  */
 export function runImport(dir: string, dataDir = 'src/catalog/data', log: (line: string) => void = console.log): number {
@@ -33,15 +72,12 @@ export function runImport(dir: string, dataDir = 'src/catalog/data', log: (line:
     return 1;
   }
 
-  const tabs = new Map<string, string[][]>();
-  for (const file of readdirSync(dir).sort()) {
-    if (!/\.(csv|json)$/i.test(file)) continue;
-    try {
-      tabs.set(tabKey(tabNameFromFile(file)), readTab(join(dir, file)));
-    } catch (error) {
-      log(`Não consegui ler "${file}": ${error instanceof Error ? error.message : String(error)}`);
-      return 1;
-    }
+  let tabs: Map<string, string[][]>;
+  try {
+    tabs = readTabs(dir);
+  } catch (error) {
+    log(error instanceof Error ? error.message : String(error));
+    return 1;
   }
 
   const brandsDir = join(dataDir, 'brands');

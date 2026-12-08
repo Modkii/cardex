@@ -13,9 +13,5 @@ require.extensions['.ts'] = (module, filename) => {
 
 const { runImport } = require('./catalog/runImport.ts');
 
-const dir = process.argv[2];
-if (!dir) {
-  console.error('Uso: npm run catalog:import -- <pasta com as abas da planilha em CSV>');
-  process.exit(1);
-}
-process.exit(runImport(dir));
+// Sem argumento, importa a pasta `catalogo/` do projeto. Outra pasta: npm run catalog:import -- <pasta>
+process.exit(runImport(process.argv[2] ?? 'catalogo'));

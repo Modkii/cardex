@@ -16,8 +16,8 @@
           "years": "1994–1998",
           "rarity": "lendario",
           "tags": [
-            "anos-90",
-            "coupe"
+            "coupe",
+            "anos-90"
           ],
           "specs": {
             "hp": 272,
@@ -34,7 +34,8 @@
           "rarity": "raro",
           "tags": [
             "anos-2000",
-            "coupe"
+            "coupe",
+            "anos-90"
           ],
           "specs": {
             "hp": 300,
@@ -51,7 +52,8 @@
           "rarity": "comum",
           "tags": [
             "atual",
-            "coupe"
+            "coupe",
+            "anos-2010"
           ],
           "specs": {
             "hp": 385,
@@ -73,8 +75,8 @@
           "years": "2005–2012",
           "rarity": "comum",
           "tags": [
-            "anos-2000",
-            "coupe"
+            "coupe",
+            "anos-2000"
           ],
           "specs": {
             "hp": 245,
@@ -96,9 +98,9 @@
           "years": "2003–2006",
           "rarity": "exotico",
           "tags": [
-            "anos-2000",
             "hipercarro",
-            "v10"
+            "v10",
+            "anos-2000"
           ],
           "specs": {
             "hp": 612,

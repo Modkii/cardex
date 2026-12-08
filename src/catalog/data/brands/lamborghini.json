@@ -16,8 +16,8 @@
           "years": "2014–2019",
           "rarity": "epico",
           "tags": [
-            "anos-2010",
-            "v10"
+            "v10",
+            "anos-2010"
           ],
           "specs": {
             "hp": 610,
@@ -32,9 +32,9 @@
           "years": "2019–2024",
           "rarity": "raro",
           "tags": [
-            "anos-2010",
             "atual",
-            "v10"
+            "v10",
+            "anos-2010"
           ],
           "specs": {
             "hp": 640,
@@ -56,8 +56,8 @@
           "years": "1993–1998",
           "rarity": "lendario",
           "tags": [
-            "anos-90",
-            "v12"
+            "v12",
+            "anos-90"
           ],
           "specs": {
             "hp": 492,
@@ -79,8 +79,8 @@
           "years": "2011–2016",
           "rarity": "lendario",
           "tags": [
-            "anos-2010",
-            "v12"
+            "v12",
+            "anos-2010"
           ],
           "specs": {
             "hp": 700,

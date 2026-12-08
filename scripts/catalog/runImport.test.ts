@@ -79,6 +79,54 @@ test('com erro na planilha, mostra a aba e a linha e não grava nada', () => {
   expect(existsSync(join(data, 'index.ts'))).toBe(false);
 });
 
+test('lê o CSV que o Excel em português salva: ponto e vírgula e vírgula decimal', () => {
+  writeFileSync(join(input, 'Marcas.csv'), '\uFEFFID;Nome;País\r\nporsche;Porsche;DE\r\n');
+  writeFileSync(
+    join(input, 'Porsche.csv'),
+    '\uFEFFModelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Unidades;Curiosidade;ID;Observações\r\n' +
+      '911;993;1994–1998;Lendário;;272;5,6;68881;"Último 911 a ar; o mais querido.";porsche-911-993;conferir\r\n' +
+      ';;;;;;;;;;\r\n',
+  );
+
+  expect(runImport(input, data, log)).toBe(0);
+
+  expect(JSON.parse(read('brands', 'porsche.json')).models[0].generations).toEqual([
+    {
+      id: 'porsche-911-993',
+      name: '993',
+      years: '1994–1998',
+      rarity: 'lendario',
+      tags: ['anos-90'],
+      specs: { hp: 272, zeroTo100: 5.6, unitsProduced: 68881 },
+      fact: 'Último 911 a ar; o mais querido.',
+    },
+  ]);
+});
+
+test('lê o CSV salvo sem UTF-8 (o "CSV separado por vírgulas" do Excel grava em Windows-1252)', () => {
+  // Windows-1252: ã = E3, í = ED, á = E1, ç = E7, ê = EA, ú = FA, meia-risca = 96.
+  const win1252 = (text: string) => Buffer.from([...text].map((ch) => (ch === '–' ? 0x96 : ch.charCodeAt(0))));
+  writeFileSync(join(input, 'Marcas.csv'), win1252('ID;Nome;País\r\nlamborghini;Lamborghini;IT\r\n'));
+  writeFileSync(
+    join(input, 'Lamborghini.csv'),
+    win1252('Modelo;Versão;Anos;Raridade;Potência (cv);Curiosidade\r\nHuracán;EVO;2019–2023;Épico;640;Aerodinâmica ativa.\r\n'),
+  );
+
+  expect(runImport(input, data, log)).toBe(0);
+
+  const file = JSON.parse(read('brands', 'lamborghini.json'));
+  expect(file.models[0].name).toBe('Huracán');
+  expect(file.models[0].generations[0]).toEqual({
+    id: 'lamborghini-huracan-evo',
+    name: 'EVO',
+    years: '2019–2023',
+    rarity: 'epico',
+    tags: ['anos-2010'],
+    specs: { hp: 640 },
+    fact: 'Aerodinâmica ativa.',
+  });
+});
+
 test('aceita abas em JSON (valores lidos pelo conector), com números de verdade', () => {
   writeFileSync(join(input, 'Marcas.json'), JSON.stringify([['ID', 'Nome', 'País'], ['ferrari', 'Ferrari', 'IT'], ['porsche', 'Porsche', 'DE']]));
   writeFileSync(
