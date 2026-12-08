@@ -52,6 +52,7 @@
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
+    "catalog:import": "node scripts/catalog-import.js",
     "lint": "expo lint",
     "test": "jest",
     "test:cloud": "node --env-file=.env --env-file-if-exists=.env.test.local node_modules/jest/bin/jest.js src/data/supabase/cloud.test.ts",
