@@ -1,5 +1,6 @@
 import { renderHook } from '@testing-library/react-native';
 import type { ReactNode } from 'react';
+import { getCatalog } from '../catalog/catalog';
 import { testCatalog } from '../catalog/fixture';
 import type { AuthService } from './AuthService';
 import { LocalAuthService } from './local/LocalAuthService';
@@ -53,7 +54,8 @@ test('com a configuração do Supabase, createServices usa a nuvem', () => {
   expect(services.storage).toBe('cloud');
 });
 
-test('createServices usa o catálogo real da Fase 1', () => {
+// A lista de marcas cresce a cada importação; quem confere o conteúdo é o teste do catálogo.
+test('createServices usa o catálogo empacotado no app', () => {
   const services = createServices(null);
-  expect(services.catalog.brands.map((b) => b.id).sort()).toEqual(['ferrari', 'lamborghini', 'porsche']);
+  expect(services.catalog).toBe(getCatalog());
 });
