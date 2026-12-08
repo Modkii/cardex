@@ -157,4 +157,67 @@ describe('catálogo real', () => {
     expect(catalog.collections.some((c) => c.rule && !c.generationIds)).toBe(true);
     expect(catalog.collections.some((c) => c.generationIds && !c.rule)).toBe(true);
   });
+
+  // Marcas novas podem entrar depois; as 15 do spec não podem sumir.
+  test('tem as 15 marcas do spec', () => {
+    expect(catalog.brands.map((b) => b.id)).toEqual(
+      expect.arrayContaining([
+        'porsche',
+        'ferrari',
+        'lamborghini',
+        'mclaren',
+        'aston-martin',
+        'bugatti',
+        'pagani',
+        'koenigsegg',
+        'mercedes-amg',
+        'bmw-m',
+        'audi',
+        'nissan',
+        'toyota',
+        'chevrolet',
+        'ford',
+      ]),
+    );
+  });
+
+  test('a versão que já tem captura na nuvem continua no catálogo', () => {
+    const ref = getGenerationRef(catalog, 'lamborghini-huracan-evo');
+    expect(ref?.brand.id).toBe('lamborghini');
+    expect(ref?.model.name).toBe('Huracán');
+  });
+
+  test('a busca "gt3 rs" acha uma versão da Porsche', () => {
+    expect(searchGenerations(catalog, 'gt3 rs').some((r) => r.brand.id === 'porsche')).toBe(true);
+  });
+
+  test('a busca "huracan evo" traz o Huracán EVO primeiro', () => {
+    expect(searchGenerations(catalog, 'huracan evo')[0]?.generation.id).toBe('lamborghini-huracan-evo');
+  });
+
+  test('toda década que tem versões tem a sua coleção', () => {
+    const tagsWithCollection = new Set(catalog.collections.flatMap((c) => (c.rule ? [c.rule.tag] : [])));
+    const decadeTags = new Set(allGenerations.flatMap((g) => g.tags.filter((tag) => /^anos-\d+$/.test(tag))));
+    expect([...decadeTags].filter((tag) => !tagsWithCollection.has(tag))).toEqual([]);
+  });
+
+  test('hipercarros e carros de corrida são coleções por etiqueta', () => {
+    const tagOf = (id: string) => catalog.collections.find((c) => c.id === id)?.rule?.tag;
+    expect(tagOf('hipercarros')).toBe('hipercarro');
+    expect(tagOf('carros-de-corrida')).toBe('pista');
+  });
+
+  test('a trindade dos hipercarros é 918 Spyder, LaFerrari e P1', () => {
+    expect(ids(getGenerationsForCollection(catalog, 'trindade-dos-hipercarros')).sort()).toEqual([
+      'ferrari-laferrari-laferrari',
+      'mclaren-p1',
+      'porsche-918-spyder',
+    ]);
+  });
+
+  // Quais carros entram é escolha do Gabriel; o teste só garante que a coleção curada existe.
+  test('os ícones dos pôsteres são uma coleção curada, com versões', () => {
+    expect(catalog.collections.find((c) => c.id === 'icones-dos-posteres')?.rule).toBeUndefined();
+    expect(getGenerationsForCollection(catalog, 'icones-dos-posteres').length).toBeGreaterThan(0);
+  });
 });

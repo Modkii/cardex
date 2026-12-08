@@ -55,6 +55,8 @@ Cada linha de `Colecoes.csv` é uma coleção. Ela junta carros de um destes jei
 - **Etiqueta:** todas as versões que têm aquela etiqueta (`anos-90`, `hipercarro`, `pista`).
 - **Versões (IDs):** uma lista escolhida à mão, com os IDs separados por vírgula.
 
+Cada década tem a sua coleção, pela etiqueta automática. Se entrar um carro de uma década que ainda não tem coleção (por exemplo, dos anos 10), acrescente a linha dela: `anos-10;Esportivos dos anos 10;anos-10;`. Os testes avisam quando falta.
+
 ## Marca nova
 
 1. Acrescente uma linha em `Marcas.csv`.

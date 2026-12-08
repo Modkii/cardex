@@ -1,6 +1,55 @@
 {
   "collections": [
     {
+      "id": "anos-20",
+      "name": "Esportivos dos anos 20",
+      "rule": {
+        "tag": "anos-20"
+      }
+    },
+    {
+      "id": "anos-30",
+      "name": "Esportivos dos anos 30",
+      "rule": {
+        "tag": "anos-30"
+      }
+    },
+    {
+      "id": "anos-40",
+      "name": "Esportivos dos anos 40",
+      "rule": {
+        "tag": "anos-40"
+      }
+    },
+    {
+      "id": "anos-50",
+      "name": "Esportivos dos anos 50",
+      "rule": {
+        "tag": "anos-50"
+      }
+    },
+    {
+      "id": "anos-60",
+      "name": "Esportivos dos anos 60",
+      "rule": {
+        "tag": "anos-60"
+      }
+    },
+    {
+      "id": "anos-70",
+      "name": "Esportivos dos anos 70",
+      "rule": {
+        "tag": "anos-70"
+      }
+    },
+    {
+      "id": "anos-80",
+      "name": "Esportivos dos anos 80",
+      "rule": {
+        "tag": "anos-80"
+      }
+    },
+    {
       "id": "anos-90",
       "name": "Esportivos dos anos 90",
       "rule": {
@@ -8,12 +57,80 @@
       }
     },
     {
+      "id": "anos-2000",
+      "name": "Esportivos dos anos 2000",
+      "rule": {
+        "tag": "anos-2000"
+      }
+    },
+    {
+      "id": "anos-2010",
+      "name": "Esportivos dos anos 2010",
+      "rule": {
+        "tag": "anos-2010"
+      }
+    },
+    {
+      "id": "anos-2020",
+      "name": "Esportivos dos anos 2020",
+      "rule": {
+        "tag": "anos-2020"
+      }
+    },
+    {
       "id": "hipercarros",
       "name": "Hipercarros",
+      "rule": {
+        "tag": "hipercarro"
+      }
+    },
+    {
+      "id": "carros-de-corrida",
+      "name": "Carros de corrida",
+      "rule": {
+        "tag": "pista"
+      }
+    },
+    {
+      "id": "trindade-dos-hipercarros",
+      "name": "Trindade dos hipercarros",
       "generationIds": [
+        "porsche-918-spyder",
+        "ferrari-laferrari-laferrari",
+        "mclaren-p1"
+      ]
+    },
+    {
+      "id": "icones-dos-posteres",
+      "name": "Ícones dos pôsteres",
+      "generationIds": [
+        "mercedes-amg-300-sl-gullwing-w198",
+        "ferrari-250-gto",
+        "aston-martin-db5",
+        "chevrolet-corvette-c2-sting-ray",
+        "ford-gt40-mk-ii",
+        "ford-shelby-cobra-427",
+        "lamborghini-miura-p400-sv",
+        "porsche-911-930-turbo",
+        "bmw-m-m1",
+        "audi-quattro-sport-quattro",
+        "ferrari-288-gto",
+        "ferrari-testarossa",
+        "lamborghini-countach-lp5000-quattrovalvole",
+        "porsche-959",
         "ferrari-f40-f40",
+        "lamborghini-diablo",
+        "bugatti-eb110-gt",
+        "mclaren-f1",
+        "toyota-supra-a80",
+        "ferrari-f50",
+        "mercedes-amg-clk-gtr-strassenversion",
+        "nissan-skyline-gt-r-r34",
+        "ferrari-enzo",
         "porsche-carrera-gt-980",
-        "ferrari-laferrari-laferrari"
+        "pagani-zonda-f",
+        "bugatti-veyron-veyron-16-4",
+        "koenigsegg-ccx"
       ]
     }
   ]
