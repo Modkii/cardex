@@ -1,0 +1,593 @@
+{
+  "brand": {
+    "id": "chevrolet",
+    "name": "Chevrolet",
+    "country": "US"
+  },
+  "models": [
+    {
+      "id": "chevrolet-corvette",
+      "brandId": "chevrolet",
+      "name": "Corvette",
+      "generations": [
+        {
+          "id": "chevrolet-corvette-c1",
+          "name": "C1",
+          "years": "1953–1962",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {
+            "unitsProduced": 69015
+          },
+          "fact": "As 300 primeiras, de 1953, saíram todas brancas com interior vermelho; a carroceria de fibra de vidro era novidade."
+        },
+        {
+          "id": "chevrolet-corvette-c2-sting-ray",
+          "name": "C2 Sting Ray",
+          "years": "1963–1967",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "unitsProduced": 117964
+          },
+          "fact": "O vidro traseiro dividido do cupê existiu só em 1963 e virou a marca do modelo."
+        },
+        {
+          "id": "chevrolet-corvette-c2-grand-sport",
+          "name": "C2 Grand Sport",
+          "years": "1963",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-60"
+          ],
+          "specs": {
+            "unitsProduced": 5
+          },
+          "fact": "Zora Arkus-Duntov queria fazer 125 para enfrentar o Shelby Cobra; a GM cancelou o projeto depois de cinco."
+        },
+        {
+          "id": "chevrolet-corvette-c2-l88",
+          "name": "C2 L88",
+          "years": "1967",
+          "rarity": "mitico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 436,
+            "unitsProduced": 20
+          },
+          "fact": "A fábrica declarava 430 hp para afastar curiosos; o V8 7.0 de corrida passava de 500."
+        },
+        {
+          "id": "chevrolet-corvette-c3",
+          "name": "C3",
+          "years": "1968–1982",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "unitsProduced": 542741
+          },
+          "fact": "A carroceria de cintura fina veio do conceito Mako Shark II."
+        },
+        {
+          "id": "chevrolet-corvette-c3-zl1",
+          "name": "C3 ZL1",
+          "years": "1969",
+          "rarity": "mitico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "unitsProduced": 2
+          },
+          "fact": "Só dois foram vendidos com o V8 427 todo de alumínio, opção que quase dobrava o preço do carro."
+        },
+        {
+          "id": "chevrolet-corvette-c4",
+          "name": "C4",
+          "years": "1984–1996",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "unitsProduced": 358180
+          },
+          "fact": "Não houve Corvette modelo 1983; dos protótipos daquele ano sobrou um só, hoje no museu do carro."
+        },
+        {
+          "id": "chevrolet-corvette-c4-zr-1",
+          "name": "C4 ZR-1",
+          "years": "1990–1995",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 380,
+            "unitsProduced": 6939
+          },
+          "fact": "O V8 de 32 válvulas foi projetado com a Lotus e montado pela Mercury Marine, fábrica de motores de barco."
+        },
+        {
+          "id": "chevrolet-corvette-c4-grand-sport",
+          "name": "C4 Grand Sport",
+          "years": "1996",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 335,
+            "unitsProduced": 1000
+          },
+          "fact": "Série de mil unidades, todas azuis com uma faixa branca."
+        },
+        {
+          "id": "chevrolet-corvette-c5",
+          "name": "C5",
+          "years": "1997–2004",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 350,
+            "unitsProduced": 248715
+          },
+          "fact": "Levou o câmbio para o eixo traseiro para equilibrar o peso."
+        },
+        {
+          "id": "chevrolet-corvette-c5-r",
+          "name": "C5-R",
+          "years": "1999–2004",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Venceu as 24 Horas de Daytona de 2001 na geral e a classe em Le Mans em 2001, 2002 e 2004."
+        },
+        {
+          "id": "chevrolet-corvette-c5-z06",
+          "name": "C5 Z06",
+          "years": "2001–2004",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 411,
+            "unitsProduced": 28388
+          }
+        },
+        {
+          "id": "chevrolet-corvette-c6",
+          "name": "C6",
+          "years": "2005–2013",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 404
+          },
+          "fact": "Primeiro Corvette com faróis fixos desde 1962."
+        },
+        {
+          "id": "chevrolet-corvette-c6-r",
+          "name": "C6.R",
+          "years": "2005–2013",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Venceu a classe em Le Mans em 2005, 2006, 2009 e 2011."
+        },
+        {
+          "id": "chevrolet-corvette-c6-z06",
+          "name": "C6 Z06",
+          "years": "2006–2013",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 512,
+            "zeroTo100": 3.9,
+            "topSpeedKmh": 320,
+            "unitsProduced": 27995
+          },
+          "fact": "O V8 7.0 aspirado era montado à mão; o chassi é de alumínio."
+        },
+        {
+          "id": "chevrolet-corvette-c6-zr1",
+          "name": "C6 ZR1",
+          "years": "2009–2013",
+          "rarity": "epico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 647,
+            "topSpeedKmh": 330,
+            "unitsProduced": 4684
+          },
+          "fact": "Primeiro Corvette de série a passar de 200 milhas por hora; o capô tem uma janela para ver o motor."
+        },
+        {
+          "id": "chevrolet-corvette-c7-stingray",
+          "name": "C7 Stingray",
+          "years": "2014–2019",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 466
+          },
+          "fact": "Trouxe de volta o nome Stingray, fora de linha desde 1976."
+        },
+        {
+          "id": "chevrolet-corvette-c7-r",
+          "name": "C7.R",
+          "years": "2014–2019",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Em 2015 venceu a classe nas 24 Horas de Daytona e nas de Le Mans."
+        },
+        {
+          "id": "chevrolet-corvette-c7-z06",
+          "name": "C7 Z06",
+          "years": "2015–2019",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 659
+          }
+        },
+        {
+          "id": "chevrolet-corvette-c7-zr1",
+          "name": "C7 ZR1",
+          "years": "2019",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 765,
+            "topSpeedKmh": 341,
+            "unitsProduced": 2953
+          },
+          "fact": "Último Corvette topo de linha com motor dianteiro."
+        },
+        {
+          "id": "chevrolet-corvette-c8-stingray",
+          "name": "C8 Stingray",
+          "years": "2020–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 482,
+            "zeroTo100": 3.5,
+            "topSpeedKmh": 296
+          },
+          "fact": "Primeiro Corvette de série com motor central, sonho de Zora Arkus-Duntov desde os anos 60."
+        },
+        {
+          "id": "chevrolet-corvette-c8-r",
+          "name": "C8.R",
+          "years": "2020–2023",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Venceu a classe GTE Am em Le Mans em 2023."
+        },
+        {
+          "id": "chevrolet-corvette-c8-z06",
+          "name": "C8 Z06",
+          "years": "2023–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 679
+          },
+          "fact": "O V8 5.5 de virabrequim plano gira a 8.600 rpm e é o V8 aspirado de série mais potente já feito."
+        },
+        {
+          "id": "chevrolet-corvette-c8-e-ray",
+          "name": "C8 E-Ray",
+          "years": "2023–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 664,
+            "zeroTo100": 2.9
+          },
+          "fact": "Primeiro Corvette híbrido e com tração integral: o V8 move as rodas de trás e um motor elétrico, as da frente."
+        },
+        {
+          "id": "chevrolet-corvette-z06-gt3-r",
+          "name": "Z06 GT3.R",
+          "years": "2024–hoje",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2020"
+          ],
+          "specs": {}
+        },
+        {
+          "id": "chevrolet-corvette-c8-zr1",
+          "name": "C8 ZR1",
+          "years": "2025–hoje",
+          "rarity": "epico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 1079,
+            "topSpeedKmh": 375
+          },
+          "fact": "Com dois turbos e 1.079 cv, chegou a 375 km/h numa pista de testes na Alemanha."
+        },
+        {
+          "id": "chevrolet-corvette-c8-zr1x",
+          "name": "C8 ZR1X",
+          "years": "2026–hoje",
+          "rarity": "epico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 1267
+          },
+          "fact": "Junta o V8 biturbo do ZR1 ao motor elétrico dianteiro do E-Ray."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-camaro",
+      "brandId": "chevrolet",
+      "name": "Camaro",
+      "generations": [
+        {
+          "id": "chevrolet-camaro-ss-1-geracao",
+          "name": "SS (1ª geração)",
+          "years": "1967–1969",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Resposta da Chevrolet ao Mustang; foi carro-madrinha das 500 Milhas de Indianápolis em 1967 e 1969."
+        },
+        {
+          "id": "chevrolet-camaro-z-28-1-geracao",
+          "name": "Z/28 (1ª geração)",
+          "years": "1967–1969",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 294,
+            "unitsProduced": 28103
+          },
+          "fact": "O V8 de 5 litros foi feito sob medida para o limite de cilindrada da Trans-Am."
+        },
+        {
+          "id": "chevrolet-camaro-zl1-1969",
+          "name": "ZL1 (1969)",
+          "years": "1969",
+          "rarity": "mitico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 436,
+            "unitsProduced": 69
+          },
+          "fact": "Só 69 saíram com o V8 427 de alumínio, encomendados pelo COPO, o sistema de pedidos especiais da fábrica."
+        },
+        {
+          "id": "chevrolet-camaro-2-geracao",
+          "name": "2ª geração",
+          "years": "1970–1981",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "A geração mais longa do Camaro: 12 anos em linha."
+        },
+        {
+          "id": "chevrolet-camaro-iroc-z-3-geracao",
+          "name": "IROC-Z (3ª geração)",
+          "years": "1985–1990",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Leva o nome da International Race of Champions, que usava Camaros iguais para todos os pilotos."
+        },
+        {
+          "id": "chevrolet-camaro-z28-4-geracao",
+          "name": "Z28 (4ª geração)",
+          "years": "1993–2002",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 279
+          }
+        },
+        {
+          "id": "chevrolet-camaro-ss-5-geracao",
+          "name": "SS (5ª geração)",
+          "years": "2010–2015",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 432,
+            "topSpeedKmh": 250
+          },
+          "fact": "Apareceu antes do lançamento como Bumblebee, no filme Transformers, de 2007."
+        },
+        {
+          "id": "chevrolet-camaro-zl1-5-geracao",
+          "name": "ZL1 (5ª geração)",
+          "years": "2012–2015",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 588
+          }
+        },
+        {
+          "id": "chevrolet-camaro-z-28-5-geracao",
+          "name": "Z/28 (5ª geração)",
+          "years": "2014–2015",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 512,
+            "unitsProduced": 1801
+          },
+          "fact": "Para perder peso, vinha com um alto-falante só, e o ar-condicionado era opcional."
+        },
+        {
+          "id": "chevrolet-camaro-ss-6-geracao",
+          "name": "SS (6ª geração)",
+          "years": "2016–2024",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 461
+          },
+          "fact": "Com esta geração, o Camaro saiu de linha."
+        },
+        {
+          "id": "chevrolet-camaro-zl1-6-geracao",
+          "name": "ZL1 (6ª geração)",
+          "years": "2017–2024",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 659,
+            "topSpeedKmh": 318
+          }
+        },
+        {
+          "id": "chevrolet-camaro-zl1-1le-6-geracao",
+          "name": "ZL1 1LE (6ª geração)",
+          "years": "2018–2024",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 659
+          },
+          "fact": "Fez 7min16s04 em Nürburgring em 2017."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-chevelle",
+      "brandId": "chevrolet",
+      "name": "Chevelle",
+      "generations": [
+        {
+          "id": "chevrolet-chevelle-ss-454-ls6",
+          "name": "SS 454 LS6",
+          "years": "1970",
+          "rarity": "lendario",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {
+            "hp": 456,
+            "unitsProduced": 4475
+          },
+          "fact": "Com 450 hp declarados, foi o auge da era dos muscle cars."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-opala",
+      "brandId": "chevrolet",
+      "name": "Opala",
+      "generations": [
+        {
+          "id": "chevrolet-opala-ss",
+          "name": "SS",
+          "years": "1971–1980",
+          "rarity": "epico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "A Stock Car brasileira nasceu em 1979 com um grid só de Opalas."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-corvette-daytona-prototype",
+      "brandId": "chevrolet",
+      "name": "Corvette Daytona Prototype",
+      "generations": [
+        {
+          "id": "chevrolet-corvette-daytona-prototype",
+          "name": "Corvette Daytona Prototype",
+          "years": "2012–2016",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Venceu as 24 Horas de Daytona de 2014 com o brasileiro Christian Fittipaldi no trio."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações
+Corvette;C1;1953–1962;Raro;;;;;69015;"As 300 primeiras, de 1953, saíram todas brancas com interior vermelho; a carroceria de fibra de vidro era novidade.";chevrolet-corvette-c1;
+Corvette;C2 Sting Ray;1963–1967;Raro;;;;;117964;O vidro traseiro dividido do cupê existiu só em 1963 e virou a marca do modelo.;chevrolet-corvette-c2-sting-ray;
+Corvette;C2 Grand Sport;1963;Mítico;pista;;;;5;"Zora Arkus-Duntov queria fazer 125 para enfrentar o Shelby Cobra; a GM cancelou o projeto depois de cinco.";chevrolet-corvette-c2-grand-sport;
+Corvette;C2 L88;1967;Mítico;;436;;;20;"A fábrica declarava 430 hp para afastar curiosos; o V8 7.0 de corrida passava de 500.";chevrolet-corvette-c2-l88;Potência declarada.
+Corvette;C3;1968–1982;Raro;;;;;542741;A carroceria de cintura fina veio do conceito Mako Shark II.;chevrolet-corvette-c3;
+Corvette;C3 ZL1;1969;Mítico;;;;;2;Só dois foram vendidos com o V8 427 todo de alumínio, opção que quase dobrava o preço do carro.;chevrolet-corvette-c3-zl1;
+Corvette;C4;1984–1996;Raro;;;;;358180;"Não houve Corvette modelo 1983; dos protótipos daquele ano sobrou um só, hoje no museu do carro.";chevrolet-corvette-c4;
+Corvette;C4 ZR-1;1990–1995;Épico;;380;;;6939;O V8 de 32 válvulas foi projetado com a Lotus e montado pela Mercury Marine, fábrica de motores de barco.;chevrolet-corvette-c4-zr-1;"Ficha de 1990; a partir de 1993, 411 cv."
+Corvette;C4 Grand Sport;1996;Épico;;335;;;1000;Série de mil unidades, todas azuis com uma faixa branca.;chevrolet-corvette-c4-grand-sport;
+Corvette;C5;1997–2004;Comum;;350;;;248715;Levou o câmbio para o eixo traseiro para equilibrar o peso.;chevrolet-corvette-c5;
+Corvette;C5-R;1999–2004;Mítico;pista;;;;;Venceu as 24 Horas de Daytona de 2001 na geral e a classe em Le Mans em 2001, 2002 e 2004.;chevrolet-corvette-c5-r;
+Corvette;C5 Z06;2001–2004;Comum;;411;;;28388;;chevrolet-corvette-c5-z06;Ficha de 2002 em diante.
+Corvette;C6;2005–2013;Comum;;404;;;;Primeiro Corvette com faróis fixos desde 1962.;chevrolet-corvette-c6;Cerca de 215 mil unidades.
+Corvette;C6.R;2005–2013;Mítico;pista;;;;;Venceu a classe em Le Mans em 2005, 2006, 2009 e 2011.;chevrolet-corvette-c6-r;
+Corvette;C6 Z06;2006–2013;Comum;;512;3,9;320;27995;"O V8 7.0 aspirado era montado à mão; o chassi é de alumínio.";chevrolet-corvette-c6-z06;
+Corvette;C6 ZR1;2009–2013;Épico;;647;;330;4684;"Primeiro Corvette de série a passar de 200 milhas por hora; o capô tem uma janela para ver o motor.";chevrolet-corvette-c6-zr1;
+Corvette;C7 Stingray;2014–2019;Comum;;466;;;;Trouxe de volta o nome Stingray, fora de linha desde 1976.;chevrolet-corvette-c7-stingray;
+Corvette;C7.R;2014–2019;Mítico;pista;;;;;Em 2015 venceu a classe nas 24 Horas de Daytona e nas de Le Mans.;chevrolet-corvette-c7-r;
+Corvette;C7 Z06;2015–2019;Comum;;659;;;;;chevrolet-corvette-c7-z06;Raridade é palpite.
+Corvette;C7 ZR1;2019;Épico;;765;;341;2953;Último Corvette topo de linha com motor dianteiro.;chevrolet-corvette-c7-zr1;
+Corvette;C8 Stingray;2020–hoje;Comum;;482;3,5;296;;Primeiro Corvette de série com motor central, sonho de Zora Arkus-Duntov desde os anos 60.;chevrolet-corvette-c8-stingray;Ficha da versão europeia.
+Corvette;C8.R;2020–2023;Mítico;pista;;;;;Venceu a classe GTE Am em Le Mans em 2023.;chevrolet-corvette-c8-r;
+Corvette;C8 Z06;2023–hoje;Raro;;679;;;;O V8 5.5 de virabrequim plano gira a 8.600 rpm e é o V8 aspirado de série mais potente já feito.;chevrolet-corvette-c8-z06;Na Europa, 645 cv. Raridade é palpite.
+Corvette;C8 E-Ray;2023–hoje;Raro;;664;2,9;;;Primeiro Corvette híbrido e com tração integral: o V8 move as rodas de trás e um motor elétrico, as da frente.;chevrolet-corvette-c8-e-ray;Raridade é palpite.
+Corvette;Z06 GT3.R;2024–hoje;Mítico;pista;;;;;;chevrolet-corvette-z06-gt3-r;
+Corvette;C8 ZR1;2025–hoje;Épico;;1079;;375;;Com dois turbos e 1.079 cv, chegou a 375 km/h numa pista de testes na Alemanha.;chevrolet-corvette-c8-zr1;Raridade é palpite.
+Corvette;C8 ZR1X;2026–hoje;Épico;;1267;;;;Junta o V8 biturbo do ZR1 ao motor elétrico dianteiro do E-Ray.;chevrolet-corvette-c8-zr1x;"Apresentado em 2025; confira a ficha. Raridade é palpite."
+Camaro;SS (1ª geração);1967–1969;Raro;;;;;;"Resposta da Chevrolet ao Mustang; foi carro-madrinha das 500 Milhas de Indianápolis em 1967 e 1969.";chevrolet-camaro-ss-1-geracao;
+Camaro;Z/28 (1ª geração);1967–1969;Raro;;294;;;28103;O V8 de 5 litros foi feito sob medida para o limite de cilindrada da Trans-Am.;chevrolet-camaro-z-28-1-geracao;Potência declarada.
+Camaro;ZL1 (1969);1969;Mítico;;436;;;69;Só 69 saíram com o V8 427 de alumínio, encomendados pelo COPO, o sistema de pedidos especiais da fábrica.;chevrolet-camaro-zl1-1969;Potência declarada.
+Camaro;2ª geração;1970–1981;Raro;;;;;;A geração mais longa do Camaro: 12 anos em linha.;chevrolet-camaro-2-geracao;
+Camaro;IROC-Z (3ª geração);1985–1990;Raro;;;;;;Leva o nome da International Race of Champions, que usava Camaros iguais para todos os pilotos.;chevrolet-camaro-iroc-z-3-geracao;
+Camaro;Z28 (4ª geração);1993–2002;Raro;;279;;;;;chevrolet-camaro-z28-4-geracao;
+Camaro;SS (5ª geração);2010–2015;Comum;;432;;250;;Apareceu antes do lançamento como Bumblebee, no filme Transformers, de 2007.;chevrolet-camaro-ss-5-geracao;
+Camaro;ZL1 (5ª geração);2012–2015;Raro;;588;;;;;chevrolet-camaro-zl1-5-geracao;Raridade é palpite.
+Camaro;Z/28 (5ª geração);2014–2015;Épico;;512;;;1801;Para perder peso, vinha com um alto-falante só, e o ar-condicionado era opcional.;chevrolet-camaro-z-28-5-geracao;
+Camaro;SS (6ª geração);2016–2024;Comum;;461;;;;Com esta geração, o Camaro saiu de linha.;chevrolet-camaro-ss-6-geracao;
+Camaro;ZL1 (6ª geração);2017–2024;Raro;;659;;318;;;chevrolet-camaro-zl1-6-geracao;Raridade é palpite.
+Camaro;ZL1 1LE (6ª geração);2018–2024;Épico;;659;;;;Fez 7min16s04 em Nürburgring em 2017.;chevrolet-camaro-zl1-1le-6-geracao;Raridade é palpite.
+Chevelle;SS 454 LS6;1970;Lendário;;456;;;4475;Com 450 hp declarados, foi o auge da era dos muscle cars.;chevrolet-chevelle-ss-454-ls6;
+Opala;SS;1971–1980;Épico;;;;;;A Stock Car brasileira nasceu em 1979 com um grid só de Opalas.;chevrolet-opala-ss;"Clássico brasileiro; tire se quiser só os americanos. Raridade é palpite."
+Corvette Daytona Prototype;Corvette Daytona Prototype;2012–2016;Mítico;pista;;;;;Venceu as 24 Horas de Daytona de 2014 com o brasileiro Christian Fittipaldi no trio.;chevrolet-corvette-daytona-prototype;

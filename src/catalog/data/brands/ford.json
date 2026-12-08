@@ -1,0 +1,840 @@
+{
+  "brand": {
+    "id": "ford",
+    "name": "Ford",
+    "country": "US"
+  },
+  "models": [
+    {
+      "id": "ford-thunderbird",
+      "brandId": "ford",
+      "name": "Thunderbird",
+      "generations": [
+        {
+          "id": "ford-thunderbird-thunderbird-1955",
+          "name": "Thunderbird (1955)",
+          "years": "1955–1957",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {
+            "unitsProduced": 53166
+          },
+          "fact": "Resposta da Ford ao Corvette, com dois lugares; vendeu muito mais que o rival nos primeiros anos."
+        }
+      ]
+    },
+    {
+      "id": "ford-shelby-cobra",
+      "brandId": "ford",
+      "name": "Shelby Cobra",
+      "generations": [
+        {
+          "id": "ford-shelby-cobra-289",
+          "name": "289",
+          "years": "1962–1965",
+          "rarity": "exotico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 275
+          },
+          "fact": "Carroll Shelby pôs um V8 Ford num roadster inglês, o AC Ace, e criou um dos esportivos mais copiados do mundo."
+        },
+        {
+          "id": "ford-shelby-cobra-daytona-coupe",
+          "name": "Daytona Coupe",
+          "years": "1964–1965",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-60"
+          ],
+          "specs": {
+            "unitsProduced": 6
+          },
+          "fact": "Só seis foram feitos; em 1965 deram aos Estados Unidos o primeiro título mundial de GT."
+        },
+        {
+          "id": "ford-shelby-cobra-427",
+          "name": "427",
+          "years": "1965–1967",
+          "rarity": "exotico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 431
+          },
+          "fact": "Com o V8 7.0, ia de 0 a 160 km/h e freava até parar em menos de 14 segundos."
+        }
+      ]
+    },
+    {
+      "id": "ford-gt40",
+      "brandId": "ford",
+      "name": "GT40",
+      "generations": [
+        {
+          "id": "ford-gt40-mk-i",
+          "name": "Mk I",
+          "years": "1964–1969",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "O mesmo carro, o chassi 1075, venceu Le Mans em 1968 e 1969; o 40 do nome é a altura em polegadas."
+        },
+        {
+          "id": "ford-gt40-mk-ii",
+          "name": "Mk II",
+          "years": "1966",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Fez 1-2-3 em Le Mans em 1966 e encerrou o domínio da Ferrari, história contada no filme Ford vs Ferrari."
+        },
+        {
+          "id": "ford-gt40-mk-iii",
+          "name": "Mk III",
+          "years": "1967–1969",
+          "rarity": "mitico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 310,
+            "unitsProduced": 7
+          },
+          "fact": "Versão de rua, com quatro faróis e porta-malas; só sete foram feitas."
+        },
+        {
+          "id": "ford-gt40-mk-iv",
+          "name": "Mk IV",
+          "years": "1967",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Venceu Le Mans em 1967 com Dan Gurney e A. J. Foyt; no pódio, Gurney inventou o banho de champanhe."
+        }
+      ]
+    },
+    {
+      "id": "ford-mustang",
+      "brandId": "ford",
+      "name": "Mustang",
+      "generations": [
+        {
+          "id": "ford-mustang-1-geracao",
+          "name": "1ª geração",
+          "years": "1964–1973",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Lançado em abril de 1964, teve 22 mil pedidos no primeiro dia e criou a categoria dos pony cars."
+        },
+        {
+          "id": "ford-mustang-shelby-gt350-1965",
+          "name": "Shelby GT350 (1965)",
+          "years": "1965–1966",
+          "rarity": "lendario",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 310,
+            "unitsProduced": 2940
+          },
+          "fact": "Carroll Shelby transformou o Mustang em carro de corrida para a rua; os de 1965 eram todos brancos."
+        },
+        {
+          "id": "ford-mustang-shelby-gt350r-1965",
+          "name": "Shelby GT350R (1965)",
+          "years": "1965",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-60"
+          ],
+          "specs": {
+            "unitsProduced": 36
+          },
+          "fact": "Na primeira corrida, com Ken Miles, saltou com as quatro rodas no ar e ganhou o apelido de Flying Mustang."
+        },
+        {
+          "id": "ford-mustang-shelby-gt500-1967",
+          "name": "Shelby GT500 (1967)",
+          "years": "1967",
+          "rarity": "lendario",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 360,
+            "unitsProduced": 2048
+          },
+          "fact": "O Eleanor do filme 60 Segundos, de 2000, é um Mustang 1967 caracterizado como GT500."
+        },
+        {
+          "id": "ford-mustang-gt-390-fastback-1968",
+          "name": "GT 390 Fastback (1968)",
+          "years": "1968",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 329
+          },
+          "fact": "É o carro de Steve McQueen na perseguição do filme Bullitt."
+        },
+        {
+          "id": "ford-mustang-shelby-gt500kr",
+          "name": "Shelby GT500KR",
+          "years": "1968",
+          "rarity": "lendario",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 340
+          },
+          "fact": "KR é King of the Road, rei da estrada."
+        },
+        {
+          "id": "ford-mustang-mach-1-1969",
+          "name": "Mach 1 (1969)",
+          "years": "1969–1970",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Tinha capô preto fosco e podia vir com uma tomada de ar que vibrava junto com o motor."
+        },
+        {
+          "id": "ford-mustang-boss-302",
+          "name": "Boss 302",
+          "years": "1969–1970",
+          "rarity": "epico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 294,
+            "unitsProduced": 8641
+          },
+          "fact": "Feito para homologar o carro da Trans-Am, campeão em 1970 com Parnelli Jones."
+        },
+        {
+          "id": "ford-mustang-boss-429",
+          "name": "Boss 429",
+          "years": "1969–1970",
+          "rarity": "lendario",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 380,
+            "unitsProduced": 1358
+          },
+          "fact": "Existiu para homologar um motor da NASCAR; o V8 era tão largo que o cofre precisou ser refeito."
+        },
+        {
+          "id": "ford-mustang-fox-body-3-geracao",
+          "name": "Fox Body (3ª geração)",
+          "years": "1979–1993",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Ficou 15 anos em linha; o 5.0 leve e barato fez dele o queridinho das arrancadas."
+        },
+        {
+          "id": "ford-mustang-svt-cobra-r-1993",
+          "name": "SVT Cobra R (1993)",
+          "years": "1993",
+          "rarity": "exotico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 238,
+            "unitsProduced": 107
+          }
+        },
+        {
+          "id": "ford-mustang-sn95-4-geracao",
+          "name": "SN95 (4ª geração)",
+          "years": "1994–2004",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
+        },
+        {
+          "id": "ford-mustang-svt-cobra-r-2000",
+          "name": "SVT Cobra R (2000)",
+          "years": "2000",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 390,
+            "unitsProduced": 300
+          },
+          "fact": "Sem banco traseiro, rádio nem ar-condicionado; as 300 unidades eram vermelhas."
+        },
+        {
+          "id": "ford-mustang-svt-cobra-2003",
+          "name": "SVT Cobra (2003)",
+          "years": "2003–2004",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 395
+          },
+          "fact": "O V8 com compressor rendeu o apelido de Terminator."
+        },
+        {
+          "id": "ford-mustang-s197-5-geracao",
+          "name": "S197 (5ª geração)",
+          "years": "2005–2014",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 304
+          },
+          "fact": "O desenho retrô retomou as linhas dos fastbacks dos anos 60."
+        },
+        {
+          "id": "ford-mustang-shelby-gt500-s197",
+          "name": "Shelby GT500 (S197)",
+          "years": "2007–2014",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 507
+          },
+          "fact": "A versão de 2013, com 671 cv, passava de 320 km/h."
+        },
+        {
+          "id": "ford-mustang-boss-302-2012",
+          "name": "Boss 302 (2012)",
+          "years": "2012–2013",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 450
+          }
+        },
+        {
+          "id": "ford-mustang-s550-6-geracao",
+          "name": "S550 (6ª geração)",
+          "years": "2015–2023",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 421,
+            "zeroTo100": 4.8,
+            "topSpeedKmh": 250
+          },
+          "fact": "Primeiro Mustang vendido oficialmente no mundo todo, com suspensão traseira independente."
+        },
+        {
+          "id": "ford-mustang-shelby-gt350-s550",
+          "name": "Shelby GT350 (S550)",
+          "years": "2015–2020",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 533
+          },
+          "fact": "O V8 5.2 de virabrequim plano, apelidado de Voodoo, gira a 8.250 rpm."
+        },
+        {
+          "id": "ford-mustang-shelby-gt350r-s550",
+          "name": "Shelby GT350R (S550)",
+          "years": "2015–2020",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 533
+          },
+          "fact": "Primeiro carro de grande série com rodas de fibra de carbono."
+        },
+        {
+          "id": "ford-mustang-shelby-gt500-s550",
+          "name": "Shelby GT500 (S550)",
+          "years": "2020–2022",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 771,
+            "topSpeedKmh": 290
+          },
+          "fact": "Com 771 cv, era o Ford de rua mais potente até então."
+        },
+        {
+          "id": "ford-mustang-mach-1-s550",
+          "name": "Mach 1 (S550)",
+          "years": "2021–2023",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 483
+          }
+        },
+        {
+          "id": "ford-mustang-s650-7-geracao",
+          "name": "S650 (7ª geração)",
+          "years": "2024–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 488
+          }
+        },
+        {
+          "id": "ford-mustang-dark-horse",
+          "name": "Dark Horse",
+          "years": "2024–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 507
+          },
+          "fact": "Primeiro nome novo entre as versões esportivas do Mustang em mais de vinte anos."
+        },
+        {
+          "id": "ford-mustang-gt3",
+          "name": "GT3",
+          "years": "2024–hoje",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Levou o Mustang de volta às 24 Horas de Le Mans em 2024."
+        },
+        {
+          "id": "ford-mustang-gtd",
+          "name": "GTD",
+          "years": "2025–hoje",
+          "rarity": "epico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 826,
+            "topSpeedKmh": 325
+          },
+          "fact": "Primeiro carro de série americano a baixar de 7 minutos em Nürburgring."
+        }
+      ]
+    },
+    {
+      "id": "ford-capri",
+      "brandId": "ford",
+      "name": "Capri",
+      "generations": [
+        {
+          "id": "ford-capri-rs2600",
+          "name": "RS2600",
+          "years": "1970–1974",
+          "rarity": "lendario",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {
+            "hp": 150,
+            "unitsProduced": 3532
+          },
+          "fact": "Campeão europeu de turismo em 1971 e 1972."
+        },
+        {
+          "id": "ford-capri-zakspeed-turbo",
+          "name": "Zakspeed Turbo",
+          "years": "1978–1983",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Campeão do DRM alemão em 1981 com Klaus Ludwig."
+        }
+      ]
+    },
+    {
+      "id": "ford-escort",
+      "brandId": "ford",
+      "name": "Escort",
+      "generations": [
+        {
+          "id": "ford-escort-rs1600-mk1",
+          "name": "RS1600 (Mk1)",
+          "years": "1970–1974",
+          "rarity": "lendario",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Estreou o motor Cosworth BDA de 16 válvulas, que dominaria os ralis dos anos 70."
+        },
+        {
+          "id": "ford-escort-rs1800-mk2",
+          "name": "RS1800 (Mk2)",
+          "years": "1975–1977",
+          "rarity": "exotico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {}
+        },
+        {
+          "id": "ford-escort-rs1800-rali",
+          "name": "RS1800 (rali)",
+          "years": "1975–1981",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Deu à Ford o título de construtores do Mundial de Rali em 1979 e os de pilotos a Björn Waldegård, em 1979, e Ari Vatanen, em 1981."
+        },
+        {
+          "id": "ford-escort-xr3",
+          "name": "XR3",
+          "years": "1980–1995",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Foi o esportivo dos sonhos no Brasil dos anos 80, onde ganhou também uma versão conversível."
+        },
+        {
+          "id": "ford-escort-rs-cosworth",
+          "name": "RS Cosworth",
+          "years": "1992–1996",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 227,
+            "unitsProduced": 7145
+          },
+          "fact": "Por baixo da carroceria está a mecânica encurtada do Sierra Cosworth 4x4; o aerofólio duplo virou sua marca."
+        }
+      ]
+    },
+    {
+      "id": "ford-maverick",
+      "brandId": "ford",
+      "name": "Maverick",
+      "generations": [
+        {
+          "id": "ford-maverick-gt",
+          "name": "GT",
+          "years": "1973–1979",
+          "rarity": "epico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {
+            "hp": 197
+          },
+          "fact": "Com o V8 302, de 5 litros, é o muscle car brasileiro mais lembrado."
+        }
+      ]
+    },
+    {
+      "id": "ford-rs200",
+      "brandId": "ford",
+      "name": "RS200",
+      "generations": [
+        {
+          "id": "ford-rs200",
+          "name": "RS200",
+          "years": "1984–1986",
+          "rarity": "exotico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 250,
+            "unitsProduced": 200
+          },
+          "fact": "Motor central e tração integral para o Grupo B, que acabou em 1986, antes de o carro mostrar serviço."
+        },
+        {
+          "id": "ford-rs200-evolution",
+          "name": "Evolution",
+          "years": "1986",
+          "rarity": "mitico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "unitsProduced": 24
+          },
+          "fact": "Por 12 anos teve o recorde de aceleração do Guinness: de 0 a 96 km/h em cerca de 3 segundos."
+        }
+      ]
+    },
+    {
+      "id": "ford-sierra",
+      "brandId": "ford",
+      "name": "Sierra",
+      "generations": [
+        {
+          "id": "ford-sierra-rs-cosworth",
+          "name": "RS Cosworth",
+          "years": "1986–1987",
+          "rarity": "epico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 204,
+            "topSpeedKmh": 240,
+            "unitsProduced": 5545
+          },
+          "fact": "Hatch familiar com motor turbo Cosworth e um aerofólio enorme, feito para homologar o carro de turismo."
+        },
+        {
+          "id": "ford-sierra-rs500-cosworth",
+          "name": "RS500 Cosworth",
+          "years": "1987",
+          "rarity": "exotico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 227,
+            "unitsProduced": 500
+          },
+          "fact": "Dominou os campeonatos de turismo do fim dos anos 80 e venceu Bathurst em 1988 e 1989."
+        }
+      ]
+    },
+    {
+      "id": "ford-focus-rs",
+      "brandId": "ford",
+      "name": "Focus RS",
+      "generations": [
+        {
+          "id": "ford-focus-rs-rs-wrc",
+          "name": "RS WRC",
+          "years": "1999–2010",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Deu à Ford os títulos de construtores do Mundial de Rali em 2006 e 2007."
+        },
+        {
+          "id": "ford-focus-rs-mk1",
+          "name": "Mk1",
+          "years": "2002–2003",
+          "rarity": "epico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 215,
+            "unitsProduced": 4501
+          },
+          "fact": "Todas as unidades saíram no mesmo azul."
+        },
+        {
+          "id": "ford-focus-rs-mk2",
+          "name": "Mk2",
+          "years": "2009–2010",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 305,
+            "zeroTo100": 5.9,
+            "topSpeedKmh": 263,
+            "unitsProduced": 11500
+          },
+          "fact": "Usa um cinco cilindros turbo de origem Volvo."
+        },
+        {
+          "id": "ford-focus-rs-mk2-rs500",
+          "name": "Mk2 RS500",
+          "years": "2010",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 350,
+            "zeroTo100": 5.6,
+            "topSpeedKmh": 265,
+            "unitsProduced": 500
+          },
+          "fact": "Série final de 500 unidades, todas em preto fosco."
+        },
+        {
+          "id": "ford-focus-rs-mk3",
+          "name": "Mk3",
+          "years": "2016–2018",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 350,
+            "zeroTo100": 4.7,
+            "topSpeedKmh": 266
+          },
+          "fact": "Primeiro Focus RS com tração integral; tinha um modo Drift de fábrica."
+        }
+      ]
+    },
+    {
+      "id": "ford-gt",
+      "brandId": "ford",
+      "name": "GT",
+      "generations": [
+        {
+          "id": "ford-gt-gt-2005",
+          "name": "GT (2005)",
+          "years": "2004–2006",
+          "rarity": "epico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 558,
+            "topSpeedKmh": 330,
+            "unitsProduced": 4038
+          },
+          "fact": "Feito para o centenário da Ford; o desenho é quase um GT40 ampliado."
+        },
+        {
+          "id": "ford-gt-gt-2017",
+          "name": "GT (2017)",
+          "years": "2016–2022",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 656,
+            "zeroTo100": 2.8,
+            "topSpeedKmh": 347,
+            "unitsProduced": 1350
+          },
+          "fact": "Quem queria um precisava se candidatar, e a Ford escolhia os compradores."
+        },
+        {
+          "id": "ford-gt-gt-lm-gte",
+          "name": "GT LM GTE",
+          "years": "2016–2019",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Venceu a classe em Le Mans em 2016, exatos 50 anos depois do 1-2-3 do GT40."
+        },
+        {
+          "id": "ford-gt-gt-mk-ii",
+          "name": "GT Mk II",
+          "years": "2019–2022",
+          "rarity": "exotico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 710,
+            "unitsProduced": 45
+          }
+        },
+        {
+          "id": "ford-gt-gt-mk-iv",
+          "name": "GT Mk IV",
+          "years": "2023",
+          "rarity": "exotico",
+          "tags": [
+            "pista",
+            "anos-2020"
+          ],
+          "specs": {
+            "unitsProduced": 67
+          },
+          "fact": "Despedida do GT: foram 67, em referência à vitória de 1967 em Le Mans."
+        }
+      ]
+    },
+    {
+      "id": "ford-fiesta-wrc",
+      "brandId": "ford",
+      "name": "Fiesta WRC",
+      "generations": [
+        {
+          "id": "ford-fiesta-wrc",
+          "name": "Fiesta WRC",
+          "years": "2017–2021",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Com ele Sébastien Ogier foi campeão mundial de rali em 2017 e 2018."
+        }
+      ]
+    }
+  ]
+}

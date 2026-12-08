@@ -1,0 +1,550 @@
+{
+  "brand": {
+    "id": "nissan",
+    "name": "Nissan",
+    "country": "JP"
+  },
+  "models": [
+    {
+      "id": "nissan-z",
+      "brandId": "nissan",
+      "name": "Z",
+      "generations": [
+        {
+          "id": "nissan-z-240z-s30",
+          "name": "240Z (S30)",
+          "years": "1969–1973",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 151
+          },
+          "fact": "Mostrou que um esportivo japonês podia ser bonito, rápido e barato; foi sucesso imediato nos Estados Unidos."
+        },
+        {
+          "id": "nissan-z-fairlady-z432-s30",
+          "name": "Fairlady Z432 (S30)",
+          "years": "1969–1972",
+          "rarity": "exotico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 160,
+            "topSpeedKmh": 210,
+            "unitsProduced": 420
+          },
+          "fact": "Usa o motor do Skyline GT-R; 432 quer dizer 4 válvulas por cilindro, 3 carburadores e 2 comandos."
+        },
+        {
+          "id": "nissan-z-240z-safari",
+          "name": "240Z Safari",
+          "years": "1971–1973",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Venceu o Rali Safari, no Quênia, em 1971 e 1973."
+        },
+        {
+          "id": "nissan-z-300zx-z31",
+          "name": "300ZX (Z31)",
+          "years": "1983–1989",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Estreou o motor V6 na linha Z."
+        },
+        {
+          "id": "nissan-z-300zx-twin-turbo-z32",
+          "name": "300ZX Twin Turbo (Z32)",
+          "years": "1989–2000",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 280,
+            "topSpeedKmh": 250
+          },
+          "fact": "Um dos primeiros carros de série projetados em computador."
+        },
+        {
+          "id": "nissan-z-350z-z33",
+          "name": "350Z (Z33)",
+          "years": "2002–2009",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 280,
+            "zeroTo100": 5.9,
+            "topSpeedKmh": 250
+          },
+          "fact": "Trouxe o Z de volta depois de alguns anos fora do mercado americano."
+        },
+        {
+          "id": "nissan-z-370z-z34",
+          "name": "370Z (Z34)",
+          "years": "2008–2020",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 331,
+            "zeroTo100": 5.3,
+            "topSpeedKmh": 250
+          },
+          "fact": "Primeiro carro de câmbio manual que acerta sozinho o giro do motor nas reduções."
+        },
+        {
+          "id": "nissan-z-370z-nismo",
+          "name": "370Z Nismo",
+          "years": "2009–2020",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 344,
+            "zeroTo100": 5.2,
+            "topSpeedKmh": 250
+          }
+        },
+        {
+          "id": "nissan-z-z-rz34",
+          "name": "Z (RZ34)",
+          "years": "2022–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 405,
+            "topSpeedKmh": 250
+          },
+          "fact": "Voltou ao V6 biturbo e manteve o câmbio manual; o desenho cita o 240Z na frente e o 300ZX na traseira."
+        },
+        {
+          "id": "nissan-z-z-nismo-rz34",
+          "name": "Z Nismo (RZ34)",
+          "years": "2023–hoje",
+          "rarity": "epico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 426
+          }
+        }
+      ]
+    },
+    {
+      "id": "nissan-skyline-gt-r",
+      "brandId": "nissan",
+      "name": "Skyline GT-R",
+      "generations": [
+        {
+          "id": "nissan-skyline-gt-r-hakosuka-kpgc10",
+          "name": "Hakosuka (KPGC10)",
+          "years": "1969–1972",
+          "rarity": "lendario",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 160,
+            "topSpeedKmh": 200,
+            "unitsProduced": 1945
+          },
+          "fact": "Hakosuka junta hako, caixa em japonês, e suka, de Skyline."
+        },
+        {
+          "id": "nissan-skyline-gt-r-kenmeri-kpgc110",
+          "name": "Kenmeri (KPGC110)",
+          "years": "1973",
+          "rarity": "exotico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {
+            "hp": 160,
+            "unitsProduced": 197
+          },
+          "fact": "Só 197 foram feitos antes de as leis de emissões encerrarem a produção; o GT-R só voltaria em 1989."
+        },
+        {
+          "id": "nissan-skyline-gt-r-r32",
+          "name": "R32",
+          "years": "1989–1994",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 280,
+            "unitsProduced": 43937
+          },
+          "fact": "A imprensa australiana o apelidou de Godzilla depois de ele dominar as corridas de turismo de lá."
+        },
+        {
+          "id": "nissan-skyline-gt-r-r32-nismo",
+          "name": "R32 Nismo",
+          "years": "1990",
+          "rarity": "exotico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 280,
+            "unitsProduced": 560
+          },
+          "fact": "Série de homologação para o Grupo A: 500 de rua e 60 que viraram carros de corrida."
+        },
+        {
+          "id": "nissan-skyline-gt-r-r32-grupo-a",
+          "name": "R32 Grupo A",
+          "years": "1990–1993",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Venceu as 29 corridas do campeonato japonês de turismo entre 1990 e 1993."
+        },
+        {
+          "id": "nissan-skyline-gt-r-r33",
+          "name": "R33",
+          "years": "1995–1998",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 280,
+            "unitsProduced": 16668
+          },
+          "fact": "Fez 7min59s em Nürburgring, a primeira volta abaixo de 8 minutos de um carro de série."
+        },
+        {
+          "id": "nissan-skyline-gt-r-r33-lm",
+          "name": "R33 LM",
+          "years": "1995",
+          "rarity": "mitico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "unitsProduced": 1
+          },
+          "fact": "Único exemplar de rua, feito para homologar o carro de Le Mans; nunca foi vendido."
+        },
+        {
+          "id": "nissan-skyline-gt-r-r33-nismo-400r",
+          "name": "R33 Nismo 400R",
+          "years": "1996–1998",
+          "rarity": "exotico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 400,
+            "unitsProduced": 44
+          },
+          "fact": "O motor 2.8 veio do programa de Le Mans; a meta era fazer 100, mas só 44 saíram."
+        },
+        {
+          "id": "nissan-skyline-gt-r-r34",
+          "name": "R34",
+          "years": "1999–2002",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 280,
+            "unitsProduced": 11578
+          },
+          "fact": "Ficou famoso nos jogos Gran Turismo e no filme + Velozes + Furiosos, de 2003."
+        },
+        {
+          "id": "nissan-skyline-gt-r-r34-v-spec-ii-nur",
+          "name": "R34 V-Spec II Nür",
+          "years": "2002",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 280,
+            "unitsProduced": 718
+          },
+          "fact": "Despedida do R34; Nür é de Nürburgring, onde o GT-R foi desenvolvido."
+        },
+        {
+          "id": "nissan-skyline-gt-r-r34-nismo-z-tune",
+          "name": "R34 Nismo Z-Tune",
+          "years": "2003–2005",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 500,
+            "unitsProduced": 19
+          },
+          "fact": "A Nismo comprou carros usados com menos de 30 mil km e os refez à mão, com um motor 2.8 de 500 cv."
+        }
+      ]
+    },
+    {
+      "id": "nissan-gt-r",
+      "brandId": "nissan",
+      "name": "GT-R",
+      "generations": [
+        {
+          "id": "nissan-gt-r-r35",
+          "name": "R35",
+          "years": "2007–2025",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 480,
+            "zeroTo100": 3.5,
+            "topSpeedKmh": 310
+          },
+          "fact": "Cada motor é montado à mão por um só artesão, chamado takumi, que assina uma plaquinha no bloco."
+        },
+        {
+          "id": "nissan-gt-r-nismo-gt500",
+          "name": "Nismo GT500",
+          "years": "2008–2021",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Campeão do Super GT em 2008, 2011, 2012, 2014 e 2015."
+        },
+        {
+          "id": "nissan-gt-r-nismo-gt3",
+          "name": "Nismo GT3",
+          "years": "2012–hoje",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Venceu as 12 Horas de Bathurst de 2015."
+        },
+        {
+          "id": "nissan-gt-r-r35-nismo",
+          "name": "R35 Nismo",
+          "years": "2014–2025",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 600,
+            "topSpeedKmh": 315
+          },
+          "fact": "Fez 7min08s679 em Nürburgring em 2013."
+        },
+        {
+          "id": "nissan-gt-r-gt-r50-by-italdesign",
+          "name": "GT-R50 by Italdesign",
+          "years": "2020–2022",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 720,
+            "unitsProduced": 50
+          },
+          "fact": "Comemora os 50 anos do GT-R e da Italdesign; cada um custava cerca de 1 milhão de euros."
+        }
+      ]
+    },
+    {
+      "id": "nissan-silvia",
+      "brandId": "nissan",
+      "name": "Silvia",
+      "generations": [
+        {
+          "id": "nissan-silvia-s13",
+          "name": "S13",
+          "years": "1988–1994",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Leve, de tração traseira e fácil de preparar, virou o carro símbolo do drift."
+        },
+        {
+          "id": "nissan-silvia-180sx",
+          "name": "180SX",
+          "years": "1989–1998",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Versão hatch do S13, com faróis escamoteáveis; na Europa chamava-se 200SX."
+        },
+        {
+          "id": "nissan-silvia-s14",
+          "name": "S14",
+          "years": "1993–1998",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 220
+          }
+        },
+        {
+          "id": "nissan-silvia-s15",
+          "name": "S15",
+          "years": "1999–2002",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 250
+          },
+          "fact": "Última geração do Silvia; a Spec-R tinha 250 cv e câmbio de seis marchas."
+        }
+      ]
+    },
+    {
+      "id": "nissan-pulsar",
+      "brandId": "nissan",
+      "name": "Pulsar",
+      "generations": [
+        {
+          "id": "nissan-pulsar-gti-r",
+          "name": "GTI-R",
+          "years": "1990–1994",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 230
+          },
+          "fact": "Hatch com tração integral e 230 cv, feito para homologar o carro do Mundial de Rali."
+        }
+      ]
+    },
+    {
+      "id": "nissan-r91cp",
+      "brandId": "nissan",
+      "name": "R91CP",
+      "generations": [
+        {
+          "id": "nissan-r91cp",
+          "name": "R91CP",
+          "years": "1991–1992",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Venceu as 24 Horas de Daytona de 1992."
+        }
+      ]
+    },
+    {
+      "id": "nissan-r390-gt1",
+      "brandId": "nissan",
+      "name": "R390 GT1",
+      "generations": [
+        {
+          "id": "nissan-r390-gt1",
+          "name": "R390 GT1",
+          "years": "1997–1998",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Em Le Mans de 1998, os quatro carros terminaram entre os dez primeiros, com um terceiro lugar."
+        },
+        {
+          "id": "nissan-r390-gt1-r390-gt1-rua",
+          "name": "R390 GT1 (rua)",
+          "years": "1998",
+          "rarity": "mitico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 550,
+            "zeroTo100": 3.9,
+            "topSpeedKmh": 354,
+            "unitsProduced": 1
+          },
+          "fact": "Versão de rua feita para homologar o carro de Le Mans; ficou no acervo da Nissan."
+        }
+      ]
+    },
+    {
+      "id": "nissan-deltawing",
+      "brandId": "nissan",
+      "name": "DeltaWing",
+      "generations": [
+        {
+          "id": "nissan-deltawing",
+          "name": "DeltaWing",
+          "years": "2012",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Correu em Le Mans em 2012 como carro experimental, com metade do peso e da potência dos outros protótipos."
+        }
+      ]
+    },
+    {
+      "id": "nissan-gt-r-lm-nismo",
+      "brandId": "nissan",
+      "name": "GT-R LM Nismo",
+      "generations": [
+        {
+          "id": "nissan-gt-r-lm-nismo",
+          "name": "GT-R LM Nismo",
+          "years": "2015",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Protótipo de Le Mans com motor dianteiro e tração dianteira; correu uma só vez, em 2015."
+        }
+      ]
+    }
+  ]
+}

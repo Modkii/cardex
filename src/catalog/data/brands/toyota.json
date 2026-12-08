@@ -1,0 +1,598 @@
+{
+  "brand": {
+    "id": "toyota",
+    "name": "Toyota",
+    "country": "JP"
+  },
+  "models": [
+    {
+      "id": "toyota-sports-800",
+      "brandId": "toyota",
+      "name": "Sports 800",
+      "generations": [
+        {
+          "id": "toyota-sports-800",
+          "name": "Sports 800",
+          "years": "1965–1969",
+          "rarity": "lendario",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 45,
+            "topSpeedKmh": 155,
+            "unitsProduced": 3131
+          },
+          "fact": "Primeiro esportivo da Toyota; pesava só 580 kg e tinha teto removível antes do Porsche 911 Targa."
+        }
+      ]
+    },
+    {
+      "id": "toyota-2000gt",
+      "brandId": "toyota",
+      "name": "2000GT",
+      "generations": [
+        {
+          "id": "toyota-2000gt",
+          "name": "2000GT",
+          "years": "1967–1970",
+          "rarity": "exotico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 150,
+            "topSpeedKmh": 220,
+            "unitsProduced": 351
+          },
+          "fact": "Feito com a Yamaha; uma versão conversível aparece no filme Com 007 Só Se Vive Duas Vezes, de 1967."
+        }
+      ]
+    },
+    {
+      "id": "toyota-ae86",
+      "brandId": "toyota",
+      "name": "AE86",
+      "generations": [
+        {
+          "id": "toyota-ae86-sprinter-trueno",
+          "name": "Sprinter Trueno",
+          "years": "1983–1987",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 130
+          },
+          "fact": "É o carro de Takumi Fujiwara no mangá Initial D; hachi-roku, como é chamado, quer dizer oito-seis."
+        },
+        {
+          "id": "toyota-ae86-corolla-levin",
+          "name": "Corolla Levin",
+          "years": "1983–1987",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 130
+          },
+          "fact": "Irmão do Trueno com faróis fixos; foi com um AE86 que Keiichi Tsuchiya, o Drift King, ficou famoso."
+        }
+      ]
+    },
+    {
+      "id": "toyota-mr2",
+      "brandId": "toyota",
+      "name": "MR2",
+      "generations": [
+        {
+          "id": "toyota-mr2-aw11",
+          "name": "AW11",
+          "years": "1984–1989",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Primeiro carro de série japonês com motor central."
+        },
+        {
+          "id": "toyota-mr2-222d",
+          "name": "222D",
+          "years": "1985–1986",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Protótipo do Grupo S de rali, que nunca correu: a categoria foi cancelada em 1986."
+        },
+        {
+          "id": "toyota-mr2-sw20",
+          "name": "SW20",
+          "years": "1989–1999",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "As linhas lembravam as dos esportivos italianos e renderam o apelido de Ferrari dos pobres."
+        },
+        {
+          "id": "toyota-mr2-mr-s-zzw30",
+          "name": "MR-S (ZZW30)",
+          "years": "1999–2007",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 140,
+            "topSpeedKmh": 210
+          },
+          "fact": "Conversível que pesava menos de uma tonelada."
+        }
+      ]
+    },
+    {
+      "id": "toyota-celica",
+      "brandId": "toyota",
+      "name": "Celica",
+      "generations": [
+        {
+          "id": "toyota-celica-gt-four-st165",
+          "name": "GT-Four (ST165)",
+          "years": "1986–1989",
+          "rarity": "epico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 185
+          },
+          "fact": "Com ele Carlos Sainz deu à Toyota o primeiro título de pilotos do Mundial de Rali, em 1990."
+        },
+        {
+          "id": "toyota-celica-gt-four-st185",
+          "name": "GT-Four (ST185)",
+          "years": "1989–1993",
+          "rarity": "epico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Teve uma série de 5 mil unidades de homologação, chamada Carlos Sainz na Europa."
+        },
+        {
+          "id": "toyota-celica-gt-four-st185-grupo-a",
+          "name": "GT-Four ST185 Grupo A",
+          "years": "1992–1994",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Deu à Toyota os títulos de pilotos do Mundial de Rali em 1992, 1993 e 1994."
+        },
+        {
+          "id": "toyota-celica-gt-four-st205",
+          "name": "GT-Four (ST205)",
+          "years": "1994–1999",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 242
+          },
+          "fact": "A versão de rali levou a Toyota a ser excluída do Mundial de 1995 por um turbo fora do regulamento."
+        }
+      ]
+    },
+    {
+      "id": "toyota-supra",
+      "brandId": "toyota",
+      "name": "Supra",
+      "generations": [
+        {
+          "id": "toyota-supra-a70",
+          "name": "A70",
+          "years": "1986–1993",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 235
+          },
+          "fact": "Primeira geração vendida só como Supra, separada do Celica."
+        },
+        {
+          "id": "toyota-supra-a70-turbo-a",
+          "name": "A70 Turbo A",
+          "years": "1988",
+          "rarity": "exotico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 270,
+            "unitsProduced": 500
+          },
+          "fact": "Série de 500 unidades para homologar o carro do Grupo A; todas pretas."
+        },
+        {
+          "id": "toyota-supra-a80",
+          "name": "A80",
+          "years": "1993–2002",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 330,
+            "zeroTo100": 5.1,
+            "topSpeedKmh": 250
+          },
+          "fact": "O motor 2JZ aguenta preparações de mais de mil cavalos; o carro laranja de Velozes e Furiosos, de 2001, fez dele um ícone."
+        },
+        {
+          "id": "toyota-supra-a80-gt500",
+          "name": "A80 GT500",
+          "years": "1995–2005",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Campeão japonês de GT em 1997 com o Castrol TOM'S, pintura que ficou famosa em Gran Turismo."
+        },
+        {
+          "id": "toyota-supra-gr-supra-a90",
+          "name": "GR Supra (A90)",
+          "years": "2019–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 340,
+            "zeroTo100": 4.3,
+            "topSpeedKmh": 250
+          },
+          "fact": "Desenvolvido com a BMW, que fornece o seis cilindros; é feito na Áustria, ao lado do Z4."
+        },
+        {
+          "id": "toyota-supra-gr-supra-gt4",
+          "name": "GR Supra GT4",
+          "years": "2020–hoje",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2020"
+          ],
+          "specs": {}
+        },
+        {
+          "id": "toyota-supra-gr-supra-a90-final-edition",
+          "name": "GR Supra A90 Final Edition",
+          "years": "2025",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 441
+          },
+          "fact": "Despedida da geração A90."
+        }
+      ]
+    },
+    {
+      "id": "toyota-gt-one",
+      "brandId": "toyota",
+      "name": "GT-One",
+      "generations": [
+        {
+          "id": "toyota-gt-one-gt-one-ts020",
+          "name": "GT-One (TS020)",
+          "years": "1998–1999",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Liderou Le Mans em 1998 e 1999 e terminou em segundo em 1999."
+        },
+        {
+          "id": "toyota-gt-one-gt-one-rua",
+          "name": "GT-One (rua)",
+          "years": "1998",
+          "rarity": "mitico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 600,
+            "unitsProduced": 2
+          },
+          "fact": "Para homologar o carro, a Toyota convenceu os fiscais de que o tanque de combustível vazio servia de porta-malas."
+        }
+      ]
+    },
+    {
+      "id": "toyota-lexus-lfa",
+      "brandId": "toyota",
+      "name": "Lexus LFA",
+      "generations": [
+        {
+          "id": "toyota-lexus-lfa-lfa",
+          "name": "LFA",
+          "years": "2010–2012",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 560,
+            "zeroTo100": 3.7,
+            "topSpeedKmh": 325,
+            "unitsProduced": 500
+          },
+          "fact": "O V10 feito com a Yamaha sobe de giro tão rápido que o conta-giros teve de ser digital."
+        },
+        {
+          "id": "toyota-lexus-lfa-nurburgring-package",
+          "name": "Nürburgring Package",
+          "years": "2012",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 571,
+            "zeroTo100": 3.7,
+            "topSpeedKmh": 325
+          },
+          "fact": "Fez 7min14s64 em Nürburgring em 2011."
+        }
+      ]
+    },
+    {
+      "id": "toyota-gt86",
+      "brandId": "toyota",
+      "name": "GT86",
+      "generations": [
+        {
+          "id": "toyota-gt86",
+          "name": "GT86",
+          "years": "2012–2021",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 200,
+            "zeroTo100": 7.6,
+            "topSpeedKmh": 226
+          },
+          "fact": "Feito com a Subaru, que fornece o motor boxer; o nome homenageia o AE86."
+        }
+      ]
+    },
+    {
+      "id": "toyota-gr86",
+      "brandId": "toyota",
+      "name": "GR86",
+      "generations": [
+        {
+          "id": "toyota-gr86",
+          "name": "GR86",
+          "years": "2021–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 234,
+            "zeroTo100": 6.3,
+            "topSpeedKmh": 226
+          }
+        }
+      ]
+    },
+    {
+      "id": "toyota-yaris-grmn",
+      "brandId": "toyota",
+      "name": "Yaris GRMN",
+      "generations": [
+        {
+          "id": "toyota-yaris-grmn",
+          "name": "Yaris GRMN",
+          "years": "2018",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 212,
+            "zeroTo100": 6.3,
+            "topSpeedKmh": 230,
+            "unitsProduced": 400
+          },
+          "fact": "Hatch com um 1.8 com compressor; foram 400 para a Europa."
+        }
+      ]
+    },
+    {
+      "id": "toyota-gr-yaris",
+      "brandId": "toyota",
+      "name": "GR Yaris",
+      "generations": [
+        {
+          "id": "toyota-gr-yaris",
+          "name": "GR Yaris",
+          "years": "2020–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 261,
+            "zeroTo100": 5.5,
+            "topSpeedKmh": 230
+          },
+          "fact": "Feito para homologar um carro de rali; o 1.6 turbo era o três cilindros de série mais potente do mundo."
+        },
+        {
+          "id": "toyota-gr-yaris-grmn",
+          "name": "GRMN",
+          "years": "2022",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 272,
+            "unitsProduced": 500
+          },
+          "fact": "Série de 500 unidades só para o Japão, sem banco traseiro."
+        }
+      ]
+    },
+    {
+      "id": "toyota-gr-corolla",
+      "brandId": "toyota",
+      "name": "GR Corolla",
+      "generations": [
+        {
+          "id": "toyota-gr-corolla",
+          "name": "GR Corolla",
+          "years": "2022–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 304
+          },
+          "fact": "Usa o três cilindros turbo e a tração integral do GR Yaris."
+        },
+        {
+          "id": "toyota-gr-corolla-morizo-edition",
+          "name": "Morizo Edition",
+          "years": "2023",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 304
+          },
+          "fact": "Sem banco traseiro; Morizo é o apelido que Akio Toyoda, da família fundadora, usa nas corridas."
+        }
+      ]
+    },
+    {
+      "id": "toyota-corolla-wrc",
+      "brandId": "toyota",
+      "name": "Corolla WRC",
+      "generations": [
+        {
+          "id": "toyota-corolla-wrc",
+          "name": "Corolla WRC",
+          "years": "1997–1999",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Deu à Toyota o título de construtores do Mundial de Rali em 1999."
+        }
+      ]
+    },
+    {
+      "id": "toyota-ts050-hybrid",
+      "brandId": "toyota",
+      "name": "TS050 Hybrid",
+      "generations": [
+        {
+          "id": "toyota-ts050-hybrid",
+          "name": "TS050 Hybrid",
+          "years": "2016–2020",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Perdeu Le Mans em 2016 a três minutos do fim; depois venceu em 2018, 2019 e 2020."
+        }
+      ]
+    },
+    {
+      "id": "toyota-yaris-wrc",
+      "brandId": "toyota",
+      "name": "Yaris WRC",
+      "generations": [
+        {
+          "id": "toyota-yaris-wrc",
+          "name": "Yaris WRC",
+          "years": "2017–2021",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Campeão de pilotos do Mundial de Rali em 2019, 2020 e 2021."
+        }
+      ]
+    },
+    {
+      "id": "toyota-gr010-hybrid",
+      "brandId": "toyota",
+      "name": "GR010 Hybrid",
+      "generations": [
+        {
+          "id": "toyota-gr010-hybrid",
+          "name": "GR010 Hybrid",
+          "years": "2021–hoje",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Venceu as 24 Horas de Le Mans em 2021 e 2022, as duas primeiras da era dos hipercarros."
+        }
+      ]
+    },
+    {
+      "id": "toyota-gr-yaris-rally1",
+      "brandId": "toyota",
+      "name": "GR Yaris Rally1",
+      "generations": [
+        {
+          "id": "toyota-gr-yaris-rally1",
+          "name": "GR Yaris Rally1",
+          "years": "2022–hoje",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Com ele Kalle Rovanperä foi, aos 22 anos, o campeão mais jovem do Mundial de Rali, em 2022."
+        }
+      ]
+    }
+  ]
+}
