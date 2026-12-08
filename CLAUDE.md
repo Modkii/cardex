@@ -38,4 +38,5 @@ Ao terminar uma fase, mostre ao Gabriel o resultado dos critérios de "pronto" e
 ## Decisões tomadas na Fase 3 (2026-12-06)
 - O progresso conta **versões**: cada versão (ex.: 992 Carrera, 992 GT3) é um card. No código e no banco a entrada continua se chamando `Generation`/`generation_id`.
 - Os nomes e as cores das 6 raridades ficam como estão.
-- O catálogo é editado pelo Gabriel no Google Sheets ("Cardex — Catálogo") e importado com `npm run catalog:import`. Detalhes no spec, seção 8.
+- O catálogo é editado pelo Gabriel em arquivos CSV na pasta `catalogo/` (abre no Excel; guia em `catalogo/LEIA-ME.md`) e importado com `npm run catalog:import`. Detalhes no spec, seção 8. **Decidido em 2026-12-08:** sem Google Sheets, porque o conector do Google do Claude está na conta "Hugo coelho", que não é modkii, e não dá para trocar a conta só num chat. Não crie nada no Google Drive por esse conector.
+- Não rode `npx expo lint`: o projeto não tem ESLint instalado e o comando instala o ESLint sozinho (biblioteca nova, que a Fase 3 não permite).

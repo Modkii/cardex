@@ -2,19 +2,21 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Trocar o catálogo de teste pelo catálogo real de carros esportivos (15 marcas, cada versão um card), editado pelo Gabriel no Google Sheets e importado para arquivos do projeto.
+**Goal:** Trocar o catálogo de teste pelo catálogo real de carros esportivos (15 marcas, cada versão um card), editado pelo Gabriel em arquivos CSV na pasta `catalogo/` (Excel) e importado para os dados do app.
 
-**Architecture:** O app continua lendo o catálogo de arquivos JSON empacotados, agora um por marca (`src/catalog/data/brands/<marca>.json`) mais `collections.json`, montados por `assembleCatalog` e conferidos por `validateCatalog`. A planilha é só o editor: o comando `npm run catalog:import -- <pasta>` lê as abas (CSV baixado do Sheets ou JSON de valores), valida tudo e só então reescreve os arquivos. As regras de leitura e validação são funções puras testadas com Jest; o comando é um runner fino em Node.
+> **Mudança em 2026-12-08:** o plano foi escrito para uma planilha no Google Sheets. O conector do Google está numa conta que não é a modkii e não dá para trocar a conta só num chat, então o Gabriel escolheu arquivos CSV no projeto. As Tasks 1 a 5 ficaram como estavam; a Task 6 e os passos das Tasks 7 a 11 foram reescritos abaixo. Onde as Tasks 3 e 4 dizem "aba", leia "arquivo CSV".
 
-**Tech Stack:** Expo SDK 58 (Expo Go), TypeScript strict, Jest. O comando roda em Node 22 com o `typescript` que já está instalado (sem dependência nova). Conectores Google Sheets/Drive para criar e ler a planilha.
+**Architecture:** O app continua lendo o catálogo de arquivos JSON empacotados, agora um por marca (`src/catalog/data/brands/<marca>.json`) mais `collections.json`, montados por `assembleCatalog` e conferidos por `validateCatalog`. A pasta `catalogo/` é a fonte: o comando `npm run catalog:import` lê os CSV (do Excel em português ou do Sheets), valida tudo e só então reescreve os arquivos. As regras de leitura e validação são funções puras testadas com Jest; o comando é um runner fino em Node.
+
+**Tech Stack:** Expo SDK 58 (Expo Go), TypeScript strict, Jest. O comando roda em Node 22 com o `typescript` que já está instalado (sem dependência nova).
 
 **Spec:** `docs/superpowers/specs/2026-12-03-cardex-design.md` (seção 8 e 8.1; modelo de dados na 6.5; raridades na 6.4).
 
 ## Global Constraints
 
-- **Custo zero:** Google Sheets na conta do Gabriel; nenhum serviço pago. Os rascunhos saem do conhecimento do Claude, sem gastar créditos de busca ou scraping (Firecrawl etc.). Dado sem certeza fica em branco e vai para a coluna "Observações".
-- **Contas:** antes de criar a planilha, conferir em qual conta Google o conector está e confirmar com o Gabriel. Nada na conta ugguito.
-- **Expo Go:** nenhuma biblioteca nova. O catálogo é JSON empacotado; o app não acessa a planilha.
+- **Custo zero:** arquivos CSV no próprio projeto; nenhum serviço pago e nenhuma conta. Os rascunhos saem do conhecimento do Claude, sem gastar créditos de busca ou scraping (Firecrawl etc.). Dado sem certeza fica em branco e vai para a coluna "Observações".
+- **Contas:** nada no Google Drive (o conector está na conta "Hugo coelho", que não é modkii). Nada na conta ugguito.
+- **Expo Go:** nenhuma biblioteca nova. O catálogo é JSON empacotado; o app não lê os CSV.
 - **TypeScript strict** e **TDD** na leitura da planilha, na validação e na importação.
 - Textos do app e mensagens de erro em **português do Brasil**.
 - O banco não muda: a entrada continua sendo `Generation` no código e `generation_id` na tabela `sightings`.
@@ -23,7 +25,7 @@
 - Anos: `AAAA`, `AAAA–AAAA` ou `AAAA–hoje`, com meia-risca (–).
 - Curiosidade: até 200 caracteres.
 - Commits pequenos, autor Gabriel (`91396608+Modkii@users.noreply.github.com`), **sem** atribuição ao Claude; push para `origin main` ao fim de cada tarefa.
-- **Pontos de parada:** a Task 6 espera o Gabriel confirmar a conta Google, e as Tasks 7 a 11 esperam a revisão dele na planilha antes de importar. Ali a execução para e só continua quando ele responder.
+- **Pontos de parada:** as Tasks 7 a 11 param depois do rascunho e esperam a revisão do Gabriel nos CSV. Ali a execução para e só continua quando ele responder.
 
 ## Review Focus
 
@@ -199,20 +201,19 @@ Mensagens exatas:
 - [ ] **Step 4: Rodar** `npx jest` e `npx tsc --noEmit`. Expected: PASS.
 - [ ] **Step 5: Commit** `feat: count versions in the progress labels`.
 
-### Task 6: A planilha "Cardex — Catálogo"
+### Task 6: A pasta `catalogo/` e a leitura do CSV do Excel
 
-Sem TDD (é um arquivo do Google). Carregar a skill `anthropic-skills:google-workspace` antes da primeira chamada que cria ou muda a planilha.
+**Files:**
+- Modify: `src/catalog/sheet/csv.ts`, `src/catalog/sheet/csv.test.ts` (`detectDelimiter`, `parseCsv(text, delimiter?)`, `formatCsv(rows, delimiter = ';')`)
+- Modify: `scripts/catalog/runImport.ts`, `scripts/catalog/runImport.test.ts` (`readTabs(dir)`, leitura em Windows-1252 quando o arquivo não é UTF-8), `scripts/catalog-import.js` (pasta padrão `catalogo`)
+- Create: `scripts/catalog/catalogFolder.test.ts`, `catalogo/LEIA-ME.md`, `catalogo/Marcas.csv`, `catalogo/Colecoes.csv`, um CSV por marca
 
-- [ ] **Step 1: Conferir a conta:** ver em qual conta Google o conector está (por exemplo, o dono de um arquivo recente no Drive) e perguntar ao Gabriel se é a conta certa. Só seguir com o sim dele.
-- [ ] **Step 2: Criar a planilha** "Cardex — Catálogo" no Drive dele. Se o conector não criar planilha, pedir ao Gabriel uma planilha vazia com esse nome e o link.
-- [ ] **Step 3: Abas e cabeçalhos:**
-  - "Como editar": as colunas, o guia de raridade da seção 8 do spec, a regra "não mude o ID de uma versão que já existe", que linha nova pode ficar sem ID, e como importar (baixar cada aba em CSV numa pasta e rodar `npm run catalog:import -- <pasta>`, ou pedir ao Claude).
-  - "Marcas" (ID, Nome, País) com as 15: porsche/Porsche/DE, ferrari/Ferrari/IT, lamborghini/Lamborghini/IT, mclaren/McLaren/GB, aston-martin/Aston Martin/GB, bugatti/Bugatti/FR, pagani/Pagani/IT, koenigsegg/Koenigsegg/SE, mercedes-amg/Mercedes-AMG/DE, bmw-m/BMW M/DE, audi/Audi/DE, nissan/Nissan/JP, toyota/Toyota/JP, chevrolet/Chevrolet/US, ford/Ford/US.
-  - "Coleções" (ID, Nome, Etiqueta, Versões (IDs)), vazia por enquanto.
-  - Uma aba por marca, com o nome da marca, o cabeçalho da seção 8 e a coluna extra "Observações" (o importador ignora).
-  - Linha 1 congelada e em negrito; lista suspensa com os 6 nomes de raridade na coluna Raridade.
-- [ ] **Step 4: Anotar o link** da planilha na seção 8 do spec e na memória do projeto.
-- [ ] **Step 5: Commit** `docs: catalog spreadsheet link`.
+- [ ] **Step 1: Testes que falham:** `;` descoberto pela primeira linha (fora de aspas); vírgula decimal preservada na célula; `formatCsv` grava BOM + `;` + CRLF e `parseCsv(formatCsv(rows))` devolve `rows`; `runImport` lê um CSV com `;` e outro salvo em Windows-1252 (acentos e meia-risca 0x96).
+- [ ] **Step 2: Implementar** e rodar. Expected: PASS.
+- [ ] **Step 3: Teste que falha** em `catalogFolder.test.ts`: `planImport` com os CSV de `catalogo/` e os dados do app não tem erros, `updatedBrandIds` e `removedBrandIds` vazios e `collectionsUpdated` falso.
+- [ ] **Step 4: Criar a pasta** com os dados atuais (3 marcas e 2 coleções), no formato do Excel em português, e o `LEIA-ME.md` (colunas, guia de raridade, regra do ID, como salvar e importar, cuidados com o Excel). `Marcas.csv` ganha as outras marcas a cada lote, porque marca listada sem arquivo é erro.
+- [ ] **Step 5: Rodar** `npm run catalog:import`, `npx jest` e `npx tsc --noEmit`. Expected: PASS.
+- [ ] **Step 6: Commit** `feat(catalog): catalog folder with CSV files for Excel`.
 
 ### Tasks 7 a 10: Rascunho, revisão e importação por lote
 
@@ -222,19 +223,19 @@ Mesmos passos para cada lote:
 - **Task 9:** Mercedes-AMG, BMW M, Audi.
 - **Task 10:** Nissan, Toyota, Chevrolet, Ford.
 
-- [ ] **Step 1: Rascunho** nas abas do lote, pelo conector: só esportivos (de rua e de corrida), uma linha por versão, em ordem cronológica dentro do modelo. Raridade pelo guia da seção 8; ID preenchido pela regra de slug; ficha só com números de que há certeza; curiosidade verdadeira, curta e em pt-BR; etiquetas `pista` (carro de corrida) e `hipercarro` quando couber. Dúvidas vão para "Observações".
-- [ ] **Step 2: Parar e chamar o Gabriel:** mandar o link, quantas versões por marca e por raridade, e as linhas com observação. **Esperar** ele dizer que revisou.
-- [ ] **Step 3: Importar:** ler a aba "Marcas" e as do lote com `get_values`, salvar cada uma como `<Aba>.json` numa pasta do scratchpad e rodar `npm run catalog:import -- <pasta>`. Expected: resumo sem erros. Com erro, mostrar ao Gabriel aba, linha e mensagem; formato (número, anos) o Claude corrige e avisa; conteúdo só com o sim dele. Repetir até passar.
-- [ ] **Step 4: Rodar** `npx jest` e `npx tsc --noEmit`. Expected: PASS. Conferir que `git diff --stat` só mexe em `src/catalog/data/`.
-- [ ] **Step 5: Commit** `feat(catalog): <marcas do lote>` e push.
+- [ ] **Step 1: Rascunho** nos CSV do lote (e as linhas novas em `Marcas.csv`): só esportivos (de rua e de corrida), uma linha por versão, em ordem cronológica dentro do modelo. Raridade pelo guia da seção 8; ID preenchido pela regra de slug; ficha só com números de que há certeza; curiosidade verdadeira, curta e em pt-BR; etiquetas `pista` (carro de corrida) e `hipercarro` quando couber. Dúvidas vão para "Observações".
+- [ ] **Step 2: Importar o rascunho:** `npm run catalog:import`. Expected: resumo sem erros. Rodar `npx jest` e `npx tsc --noEmit`. Expected: PASS. Conferir que `git diff --stat` só mexe em `catalogo/` e `src/catalog/data/`. Commit `feat(catalog): draft of <marcas do lote>` e push. (O rascunho entra no app na hora para o Gabriel ver enquanto revisa, e para o teste de sincronia continuar passando.)
+- [ ] **Step 3: Parar e chamar o Gabriel:** dizer quais arquivos abrir, quantas versões por marca e por raridade, e as linhas com observação. **Esperar** ele dizer que revisou.
+- [ ] **Step 4: Importar a revisão:** `npm run catalog:import`. Com erro, mostrar ao Gabriel arquivo, linha e mensagem; formato (número, anos) o Claude corrige e avisa; conteúdo só com o sim dele. Repetir até passar; depois `npx jest` e `npx tsc --noEmit`.
+- [ ] **Step 5: Commit** `feat(catalog): <marcas do lote> reviewed` e push.
 
 ### Task 11: Coleções e fechamento da fase
 
 **Files:**
-- Modify: `src/catalog/data/collections.json` (pela importação), `src/catalog/catalog.test.ts`
+- Modify: `catalogo/Colecoes.csv`, `src/catalog/data/collections.json` (pela importação), `src/catalog/catalog.test.ts`
 
-- [ ] **Step 1: Rascunho da aba "Coleções"** com os IDs já importados: uma por década que tenha versões, "Hipercarros" (`hipercarro`), "Carros de corrida" (`pista`), "Trindade dos hipercarros" (918 Spyder, LaFerrari, P1) e "Ícones dos pôsteres" (curada). **Parar e esperar** a revisão do Gabriel, como no Step 2 dos lotes; depois importar como no Step 3.
-- [ ] **Step 2: Testes do catálogo real** em `catalog.test.ts`: as 15 marcas com os IDs da Task 6; as 6 raridades presentes; `getGenerationRef(getCatalog(), 'lamborghini-huracan-evo')` definido; `searchGenerations(getCatalog(), 'gt3 rs')` acha ao menos uma versão da Porsche; `searchGenerations(getCatalog(), 'huracan evo')[0].generation.id` é `lamborghini-huracan-evo`; `validateCatalog(getCatalog())` é `[]`.
+- [ ] **Step 1: Rascunho de `Colecoes.csv`** com os IDs já importados: uma por década que tenha versões, "Hipercarros" (`hipercarro`), "Carros de corrida" (`pista`), "Trindade dos hipercarros" (918 Spyder, LaFerrari, P1) e "Ícones dos pôsteres" (curada). Importar e commitar o rascunho, **parar e esperar** a revisão do Gabriel e importar a revisão, como nos lotes.
+- [ ] **Step 2: Testes do catálogo real** em `catalog.test.ts`: as 15 marcas (porsche, ferrari, lamborghini, mclaren, aston-martin, bugatti, pagani, koenigsegg, mercedes-amg, bmw-m, audi, nissan, toyota, chevrolet, ford); as 6 raridades presentes; `getGenerationRef(getCatalog(), 'lamborghini-huracan-evo')` definido; `searchGenerations(getCatalog(), 'gt3 rs')` acha ao menos uma versão da Porsche; `searchGenerations(getCatalog(), 'huracan evo')[0].generation.id` é `lamborghini-huracan-evo`; `validateCatalog(getCatalog())` é `[]`.
 - [ ] **Step 3: Rodar** `npx jest` e `npx tsc --noEmit`. Expected: PASS.
 - [ ] **Step 4: Conferir as capturas na nuvem:** no SQL editor do painel (conta modkii), listar os `generation_id` de `sightings` que não estão no catálogo. Expected: nenhum.
 - [ ] **Step 5: Commit** `feat(catalog): collections and real catalog checks` e push.
@@ -243,4 +244,4 @@ Mesmos passos para cada lote:
 ## Depois do plano (fica com o Gabriel)
 
 - A revisão de UI/UX que ele pediu (roteiro, "Depois").
-- Novas marcas ou versões: editar a planilha e importar (ele mesmo, pelo CSV, ou pedindo ao Claude).
+- Novas marcas ou versões: editar os CSV de `catalogo/` e rodar `npm run catalog:import` (ele mesmo, ou pedindo ao Claude).
