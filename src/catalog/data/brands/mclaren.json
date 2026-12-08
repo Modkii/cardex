@@ -1,0 +1,752 @@
+{
+  "brand": {
+    "id": "mclaren",
+    "name": "McLaren",
+    "country": "GB"
+  },
+  "models": [
+    {
+      "id": "mclaren-m6gt",
+      "brandId": "mclaren",
+      "name": "M6GT",
+      "generations": [
+        {
+          "id": "mclaren-m6gt",
+          "name": "M6GT",
+          "years": "1969–1970",
+          "rarity": "mitico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "unitsProduced": 3
+          },
+          "fact": "Projeto de carro de rua de Bruce McLaren, que usava um no dia a dia; parou com a morte dele em 1970."
+        }
+      ]
+    },
+    {
+      "id": "mclaren-f1",
+      "brandId": "mclaren",
+      "name": "F1",
+      "generations": [
+        {
+          "id": "mclaren-f1",
+          "name": "F1",
+          "years": "1992–1998",
+          "rarity": "mitico",
+          "tags": [
+            "hipercarro",
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 627,
+            "zeroTo100": 3.2,
+            "topSpeedKmh": 386,
+            "unitsProduced": 64
+          },
+          "fact": "O motorista senta no meio, com um passageiro de cada lado. Com 386 km/h, foi o carro de série mais rápido do mundo."
+        },
+        {
+          "id": "mclaren-f1-gtr",
+          "name": "GTR",
+          "years": "1995–1996",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 600,
+            "unitsProduced": 18
+          },
+          "fact": "Venceu as 24 Horas de Le Mans de 1995 na estreia, à frente dos protótipos."
+        },
+        {
+          "id": "mclaren-f1-lm",
+          "name": "LM",
+          "years": "1995",
+          "rarity": "mitico",
+          "tags": [
+            "hipercarro",
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 680,
+            "unitsProduced": 5
+          },
+          "fact": "Cinco unidades, uma para cada F1 GTR que terminou Le Mans em 1995."
+        },
+        {
+          "id": "mclaren-f1-gt",
+          "name": "GT",
+          "years": "1997",
+          "rarity": "mitico",
+          "tags": [
+            "hipercarro",
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 627,
+            "unitsProduced": 3
+          },
+          "fact": "Versão de rua de cauda longa, feita para homologar o GTR de 1997."
+        },
+        {
+          "id": "mclaren-f1-gtr-longtail",
+          "name": "GTR Longtail",
+          "years": "1997",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 600,
+            "unitsProduced": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "mclaren-12c",
+      "brandId": "mclaren",
+      "name": "12C",
+      "generations": [
+        {
+          "id": "mclaren-12c-mp4-12c",
+          "name": "MP4-12C",
+          "years": "2011–2014",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 600,
+            "zeroTo100": 3.3,
+            "topSpeedKmh": 330
+          },
+          "fact": "Primeiro carro de série da McLaren Automotive, com chassi monobloco de fibra de carbono."
+        },
+        {
+          "id": "mclaren-12c-12c-gt3",
+          "name": "12C GT3",
+          "years": "2011–2014",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {}
+        },
+        {
+          "id": "mclaren-12c-12c-spider",
+          "name": "12C Spider",
+          "years": "2012–2014",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 625,
+            "zeroTo100": 3.1,
+            "topSpeedKmh": 329
+          }
+        }
+      ]
+    },
+    {
+      "id": "mclaren-p1",
+      "brandId": "mclaren",
+      "name": "P1",
+      "generations": [
+        {
+          "id": "mclaren-p1",
+          "name": "P1",
+          "years": "2013–2015",
+          "rarity": "lendario",
+          "tags": [
+            "hipercarro",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 916,
+            "zeroTo100": 2.8,
+            "topSpeedKmh": 350,
+            "unitsProduced": 375
+          },
+          "fact": "Formou com a LaFerrari e o Porsche 918 Spyder a trindade dos hipercarros híbridos."
+        },
+        {
+          "id": "mclaren-p1-gtr",
+          "name": "GTR",
+          "years": "2015–2016",
+          "rarity": "exotico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 1000,
+            "unitsProduced": 58
+          }
+        },
+        {
+          "id": "mclaren-p1-lm",
+          "name": "LM",
+          "years": "2016–2017",
+          "rarity": "mitico",
+          "tags": [
+            "hipercarro",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 1000,
+            "unitsProduced": 5
+          },
+          "fact": "Conversão da Lanzante que tornou o P1 GTR emplacável; fez 6min43s2 em Nürburgring em 2017."
+        }
+      ]
+    },
+    {
+      "id": "mclaren-650s",
+      "brandId": "mclaren",
+      "name": "650S",
+      "generations": [
+        {
+          "id": "mclaren-650s",
+          "name": "650S",
+          "years": "2014–2017",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 650,
+            "zeroTo100": 3,
+            "topSpeedKmh": 333
+          }
+        },
+        {
+          "id": "mclaren-650s-spider",
+          "name": "Spider",
+          "years": "2014–2017",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 650,
+            "zeroTo100": 3,
+            "topSpeedKmh": 329
+          }
+        },
+        {
+          "id": "mclaren-650s-gt3",
+          "name": "GT3",
+          "years": "2014–2018",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {}
+        },
+        {
+          "id": "mclaren-650s-675lt",
+          "name": "675LT",
+          "years": "2015–2017",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 675,
+            "zeroTo100": 2.9,
+            "topSpeedKmh": 330,
+            "unitsProduced": 500
+          },
+          "fact": "LT é Longtail, homenagem ao F1 GTR de cauda longa de 1997."
+        },
+        {
+          "id": "mclaren-650s-675lt-spider",
+          "name": "675LT Spider",
+          "years": "2016–2017",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 675,
+            "zeroTo100": 2.9,
+            "topSpeedKmh": 326,
+            "unitsProduced": 500
+          }
+        }
+      ]
+    },
+    {
+      "id": "mclaren-sports-series",
+      "brandId": "mclaren",
+      "name": "Sports Series",
+      "generations": [
+        {
+          "id": "mclaren-sports-series-570s",
+          "name": "570S",
+          "years": "2015–2021",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 570,
+            "zeroTo100": 3.2,
+            "topSpeedKmh": 328
+          }
+        },
+        {
+          "id": "mclaren-sports-series-540c",
+          "name": "540C",
+          "years": "2015–2021",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 540,
+            "zeroTo100": 3.5,
+            "topSpeedKmh": 320
+          }
+        },
+        {
+          "id": "mclaren-sports-series-570gt",
+          "name": "570GT",
+          "years": "2016–2021",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 570,
+            "zeroTo100": 3.4,
+            "topSpeedKmh": 328
+          }
+        },
+        {
+          "id": "mclaren-sports-series-570s-gt4",
+          "name": "570S GT4",
+          "years": "2016–2021",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {}
+        },
+        {
+          "id": "mclaren-sports-series-570s-spider",
+          "name": "570S Spider",
+          "years": "2017–2021",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 570,
+            "zeroTo100": 3.2,
+            "topSpeedKmh": 328
+          }
+        },
+        {
+          "id": "mclaren-sports-series-600lt",
+          "name": "600LT",
+          "years": "2018–2020",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 600,
+            "zeroTo100": 2.9,
+            "topSpeedKmh": 328
+          },
+          "fact": "Os escapamentos saem por cima, logo atrás da cabine."
+        },
+        {
+          "id": "mclaren-sports-series-600lt-spider",
+          "name": "600LT Spider",
+          "years": "2019–2020",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 600,
+            "zeroTo100": 2.9,
+            "topSpeedKmh": 324
+          }
+        },
+        {
+          "id": "mclaren-sports-series-620r",
+          "name": "620R",
+          "years": "2020",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 620,
+            "zeroTo100": 2.9,
+            "topSpeedKmh": 322
+          },
+          "fact": "Versão de rua do 570S GT4 de corrida."
+        }
+      ]
+    },
+    {
+      "id": "mclaren-720s",
+      "brandId": "mclaren",
+      "name": "720S",
+      "generations": [
+        {
+          "id": "mclaren-720s",
+          "name": "720S",
+          "years": "2017–2023",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 720,
+            "zeroTo100": 2.9,
+            "topSpeedKmh": 341
+          },
+          "fact": "As portas levam parte do teto ao abrir."
+        },
+        {
+          "id": "mclaren-720s-spider",
+          "name": "Spider",
+          "years": "2019–2023",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 720,
+            "zeroTo100": 2.9,
+            "topSpeedKmh": 341
+          }
+        },
+        {
+          "id": "mclaren-720s-gt3",
+          "name": "GT3",
+          "years": "2019–2023",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {}
+        },
+        {
+          "id": "mclaren-720s-765lt",
+          "name": "765LT",
+          "years": "2020–2021",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 765,
+            "zeroTo100": 2.8,
+            "topSpeedKmh": 330,
+            "unitsProduced": 765
+          }
+        },
+        {
+          "id": "mclaren-720s-765lt-spider",
+          "name": "765LT Spider",
+          "years": "2021–2022",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 765,
+            "zeroTo100": 2.8,
+            "topSpeedKmh": 330,
+            "unitsProduced": 765
+          }
+        }
+      ]
+    },
+    {
+      "id": "mclaren-senna",
+      "brandId": "mclaren",
+      "name": "Senna",
+      "generations": [
+        {
+          "id": "mclaren-senna",
+          "name": "Senna",
+          "years": "2018–2019",
+          "rarity": "lendario",
+          "tags": [
+            "hipercarro",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 800,
+            "zeroTo100": 2.8,
+            "topSpeedKmh": 335,
+            "unitsProduced": 500
+          },
+          "fact": "Leva o nome de Ayrton Senna, tricampeão de Fórmula 1 pela McLaren."
+        },
+        {
+          "id": "mclaren-senna-gtr",
+          "name": "GTR",
+          "years": "2019–2020",
+          "rarity": "exotico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 825,
+            "unitsProduced": 75
+          }
+        },
+        {
+          "id": "mclaren-senna-lm",
+          "name": "LM",
+          "years": "2020",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 825
+          }
+        }
+      ]
+    },
+    {
+      "id": "mclaren-gt",
+      "brandId": "mclaren",
+      "name": "GT",
+      "generations": [
+        {
+          "id": "mclaren-gt",
+          "name": "GT",
+          "years": "2019–2023",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 620,
+            "zeroTo100": 3.2,
+            "topSpeedKmh": 326
+          }
+        },
+        {
+          "id": "mclaren-gt-gts",
+          "name": "GTS",
+          "years": "2024–hoje",
+          "rarity": "epico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 635,
+            "zeroTo100": 3.2,
+            "topSpeedKmh": 326
+          }
+        }
+      ]
+    },
+    {
+      "id": "mclaren-speedtail",
+      "brandId": "mclaren",
+      "name": "Speedtail",
+      "generations": [
+        {
+          "id": "mclaren-speedtail",
+          "name": "Speedtail",
+          "years": "2020–2021",
+          "rarity": "lendario",
+          "tags": [
+            "hipercarro",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 1070,
+            "topSpeedKmh": 403,
+            "unitsProduced": 106
+          },
+          "fact": "Três lugares com o motorista no meio, como no F1. Foram 106, o total de F1 produzidos."
+        }
+      ]
+    },
+    {
+      "id": "mclaren-elva",
+      "brandId": "mclaren",
+      "name": "Elva",
+      "generations": [
+        {
+          "id": "mclaren-elva",
+          "name": "Elva",
+          "years": "2020–2021",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 815,
+            "unitsProduced": 149
+          },
+          "fact": "Roadster sem teto e sem vidros laterais; o para-brisa era opcional."
+        }
+      ]
+    },
+    {
+      "id": "mclaren-sabre",
+      "brandId": "mclaren",
+      "name": "Sabre",
+      "generations": [
+        {
+          "id": "mclaren-sabre",
+          "name": "Sabre",
+          "years": "2020–2021",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 835,
+            "unitsProduced": 15
+          },
+          "fact": "Feito pela divisão MSO só para os Estados Unidos."
+        }
+      ]
+    },
+    {
+      "id": "mclaren-artura",
+      "brandId": "mclaren",
+      "name": "Artura",
+      "generations": [
+        {
+          "id": "mclaren-artura",
+          "name": "Artura",
+          "years": "2021–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 680,
+            "zeroTo100": 3,
+            "topSpeedKmh": 330
+          },
+          "fact": "Primeiro McLaren híbrido plug-in de produção normal, com um V6 no lugar do V8."
+        },
+        {
+          "id": "mclaren-artura-spider",
+          "name": "Spider",
+          "years": "2024–hoje",
+          "rarity": "epico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 700,
+            "zeroTo100": 3,
+            "topSpeedKmh": 330
+          }
+        }
+      ]
+    },
+    {
+      "id": "mclaren-solus-gt",
+      "brandId": "mclaren",
+      "name": "Solus GT",
+      "generations": [
+        {
+          "id": "mclaren-solus-gt",
+          "name": "Solus GT",
+          "years": "2023",
+          "rarity": "exotico",
+          "tags": [
+            "pista",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 840,
+            "unitsProduced": 25
+          },
+          "fact": "Nasceu como carro virtual do jogo Gran Turismo Sport; tem um só lugar e motor V10."
+        }
+      ]
+    },
+    {
+      "id": "mclaren-750s",
+      "brandId": "mclaren",
+      "name": "750S",
+      "generations": [
+        {
+          "id": "mclaren-750s",
+          "name": "750S",
+          "years": "2023–hoje",
+          "rarity": "epico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 750,
+            "zeroTo100": 2.8,
+            "topSpeedKmh": 332
+          }
+        },
+        {
+          "id": "mclaren-750s-spider",
+          "name": "Spider",
+          "years": "2023–hoje",
+          "rarity": "epico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 750,
+            "zeroTo100": 2.8,
+            "topSpeedKmh": 332
+          }
+        }
+      ]
+    },
+    {
+      "id": "mclaren-w1",
+      "brandId": "mclaren",
+      "name": "W1",
+      "generations": [
+        {
+          "id": "mclaren-w1",
+          "name": "W1",
+          "years": "2025–hoje",
+          "rarity": "lendario",
+          "tags": [
+            "hipercarro",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 1275,
+            "zeroTo100": 2.7,
+            "topSpeedKmh": 350,
+            "unitsProduced": 399
+          },
+          "fact": "Sucessor do F1 e do P1 na linhagem dos hipercarros da McLaren."
+        }
+      ]
+    }
+  ]
+}

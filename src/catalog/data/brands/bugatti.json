@@ -1,0 +1,397 @@
+{
+  "brand": {
+    "id": "bugatti",
+    "name": "Bugatti",
+    "country": "FR"
+  },
+  "models": [
+    {
+      "id": "bugatti-type-35",
+      "brandId": "bugatti",
+      "name": "Type 35",
+      "generations": [
+        {
+          "id": "bugatti-type-35",
+          "name": "Type 35",
+          "years": "1924–1930",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-20"
+          ],
+          "specs": {},
+          "fact": "Um dos carros de corrida mais vitoriosos da história, com mais de mil vitórias nos anos 1920."
+        }
+      ]
+    },
+    {
+      "id": "bugatti-type-57",
+      "brandId": "bugatti",
+      "name": "Type 57",
+      "generations": [
+        {
+          "id": "bugatti-type-57-sc-atlantic",
+          "name": "SC Atlantic",
+          "years": "1936–1938",
+          "rarity": "mitico",
+          "tags": [
+            "anos-30"
+          ],
+          "specs": {
+            "hp": 200,
+            "unitsProduced": 4
+          },
+          "fact": "Só quatro foram feitos; um deles, La Voiture Noire, sumiu na Segunda Guerra e nunca foi achado."
+        },
+        {
+          "id": "bugatti-type-57-g-tank",
+          "name": "G Tank",
+          "years": "1936–1937",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-30"
+          ],
+          "specs": {
+            "unitsProduced": 3
+          },
+          "fact": "Venceu as 24 Horas de Le Mans de 1937."
+        }
+      ]
+    },
+    {
+      "id": "bugatti-eb110",
+      "brandId": "bugatti",
+      "name": "EB110",
+      "generations": [
+        {
+          "id": "bugatti-eb110-gt",
+          "name": "GT",
+          "years": "1991–1995",
+          "rarity": "mitico",
+          "tags": [
+            "hipercarro",
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 560,
+            "zeroTo100": 3.46,
+            "topSpeedKmh": 342
+          },
+          "fact": "V12 3.5 com quatro turbos e tração integral; lançado em 1991, nos 110 anos de nascimento de Ettore Bugatti."
+        },
+        {
+          "id": "bugatti-eb110-super-sport",
+          "name": "Super Sport",
+          "years": "1992–1995",
+          "rarity": "mitico",
+          "tags": [
+            "hipercarro",
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 611,
+            "zeroTo100": 3.26,
+            "topSpeedKmh": 351
+          },
+          "fact": "Michael Schumacher comprou uma EB110 Super Sport amarela em 1994."
+        }
+      ]
+    },
+    {
+      "id": "bugatti-veyron",
+      "brandId": "bugatti",
+      "name": "Veyron",
+      "generations": [
+        {
+          "id": "bugatti-veyron-veyron-16-4",
+          "name": "Veyron 16.4",
+          "years": "2005–2011",
+          "rarity": "lendario",
+          "tags": [
+            "hipercarro",
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 1001,
+            "zeroTo100": 2.5,
+            "topSpeedKmh": 407,
+            "unitsProduced": 252
+          },
+          "fact": "Primeiro carro de série a passar de 1.000 cv e de 400 km/h."
+        },
+        {
+          "id": "bugatti-veyron-grand-sport",
+          "name": "Grand Sport",
+          "years": "2009–2015",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 1001,
+            "zeroTo100": 2.7,
+            "topSpeedKmh": 407,
+            "unitsProduced": 58
+          }
+        },
+        {
+          "id": "bugatti-veyron-super-sport",
+          "name": "Super Sport",
+          "years": "2010–2011",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 1200,
+            "zeroTo100": 2.5,
+            "topSpeedKmh": 415,
+            "unitsProduced": 48
+          },
+          "fact": "Chegou a 431 km/h em 2010, recorde de carro de série na época; os de rua são limitados a 415 km/h."
+        },
+        {
+          "id": "bugatti-veyron-grand-sport-vitesse",
+          "name": "Grand Sport Vitesse",
+          "years": "2012–2015",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 1200,
+            "zeroTo100": 2.6,
+            "topSpeedKmh": 410,
+            "unitsProduced": 92
+          },
+          "fact": "Com 408,84 km/h em 2013, foi o conversível mais rápido do mundo."
+        }
+      ]
+    },
+    {
+      "id": "bugatti-chiron",
+      "brandId": "bugatti",
+      "name": "Chiron",
+      "generations": [
+        {
+          "id": "bugatti-chiron",
+          "name": "Chiron",
+          "years": "2016–2022",
+          "rarity": "lendario",
+          "tags": [
+            "hipercarro",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 1500,
+            "zeroTo100": 2.4,
+            "topSpeedKmh": 420
+          },
+          "fact": "Foram 500 Chiron ao todo, somando as versões; a velocidade máxima é limitada a 420 km/h."
+        },
+        {
+          "id": "bugatti-chiron-sport",
+          "name": "Sport",
+          "years": "2018–2022",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 1500,
+            "zeroTo100": 2.4,
+            "topSpeedKmh": 420
+          }
+        },
+        {
+          "id": "bugatti-chiron-super-sport-300",
+          "name": "Super Sport 300+",
+          "years": "2019–2022",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 1600,
+            "unitsProduced": 30
+          },
+          "fact": "O protótipo chegou a 490,484 km/h em 2019, primeiro carro de um fabricante a passar das 300 milhas por hora."
+        },
+        {
+          "id": "bugatti-chiron-pur-sport",
+          "name": "Pur Sport",
+          "years": "2020–2022",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 1500,
+            "zeroTo100": 2.3,
+            "topSpeedKmh": 350,
+            "unitsProduced": 60
+          }
+        },
+        {
+          "id": "bugatti-chiron-super-sport",
+          "name": "Super Sport",
+          "years": "2021–2022",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 1600,
+            "zeroTo100": 2.4,
+            "topSpeedKmh": 440
+          }
+        }
+      ]
+    },
+    {
+      "id": "bugatti-divo",
+      "brandId": "bugatti",
+      "name": "Divo",
+      "generations": [
+        {
+          "id": "bugatti-divo",
+          "name": "Divo",
+          "years": "2019–2021",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 1500,
+            "zeroTo100": 2.4,
+            "topSpeedKmh": 380,
+            "unitsProduced": 40
+          },
+          "fact": "Leva o nome de Albert Divo, que venceu a Targa Florio duas vezes pela Bugatti nos anos 1920."
+        }
+      ]
+    },
+    {
+      "id": "bugatti-la-voiture-noire",
+      "brandId": "bugatti",
+      "name": "La Voiture Noire",
+      "generations": [
+        {
+          "id": "bugatti-la-voiture-noire",
+          "name": "La Voiture Noire",
+          "years": "2019",
+          "rarity": "mitico",
+          "tags": [
+            "hipercarro",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 1500,
+            "unitsProduced": 1
+          },
+          "fact": "Exemplar único, vendido por 11 milhões de euros antes dos impostos; era o carro novo mais caro do mundo."
+        }
+      ]
+    },
+    {
+      "id": "bugatti-centodieci",
+      "brandId": "bugatti",
+      "name": "Centodieci",
+      "generations": [
+        {
+          "id": "bugatti-centodieci",
+          "name": "Centodieci",
+          "years": "2022",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 1600,
+            "zeroTo100": 2.4,
+            "topSpeedKmh": 380,
+            "unitsProduced": 10
+          },
+          "fact": "Homenagem à EB110: centodieci é 110 em italiano."
+        }
+      ]
+    },
+    {
+      "id": "bugatti-bolide",
+      "brandId": "bugatti",
+      "name": "Bolide",
+      "generations": [
+        {
+          "id": "bugatti-bolide",
+          "name": "Bolide",
+          "years": "2024–2025",
+          "rarity": "exotico",
+          "tags": [
+            "pista",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 1600,
+            "unitsProduced": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "bugatti-w16-mistral",
+      "brandId": "bugatti",
+      "name": "W16 Mistral",
+      "generations": [
+        {
+          "id": "bugatti-w16-mistral",
+          "name": "W16 Mistral",
+          "years": "2024–2025",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 1600,
+            "unitsProduced": 99
+          },
+          "fact": "Último Bugatti de rua com o motor W16; em 2024 chegou a 453,91 km/h, recorde para conversíveis."
+        }
+      ]
+    },
+    {
+      "id": "bugatti-tourbillon",
+      "brandId": "bugatti",
+      "name": "Tourbillon",
+      "generations": [
+        {
+          "id": "bugatti-tourbillon",
+          "name": "Tourbillon",
+          "years": "2026–hoje",
+          "rarity": "lendario",
+          "tags": [
+            "hipercarro",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 1800,
+            "zeroTo100": 2,
+            "topSpeedKmh": 445,
+            "unitsProduced": 250
+          },
+          "fact": "Troca o W16 por um V16 aspirado feito com a Cosworth, ajudado por três motores elétricos."
+        }
+      ]
+    }
+  ]
+}

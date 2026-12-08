@@ -1,0 +1,965 @@
+{
+  "brand": {
+    "id": "aston-martin",
+    "name": "Aston Martin",
+    "country": "GB"
+  },
+  "models": [
+    {
+      "id": "aston-martin-dbr1",
+      "brandId": "aston-martin",
+      "name": "DBR1",
+      "generations": [
+        {
+          "id": "aston-martin-dbr1",
+          "name": "DBR1",
+          "years": "1956–1959",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-50"
+          ],
+          "specs": {
+            "unitsProduced": 5
+          },
+          "fact": "Venceu as 24 Horas de Le Mans e o Mundial de Carros Esporte em 1959."
+        }
+      ]
+    },
+    {
+      "id": "aston-martin-db4",
+      "brandId": "aston-martin",
+      "name": "DB4",
+      "generations": [
+        {
+          "id": "aston-martin-db4",
+          "name": "DB4",
+          "years": "1958–1963",
+          "rarity": "lendario",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {
+            "hp": 240
+          }
+        },
+        {
+          "id": "aston-martin-db4-gt",
+          "name": "GT",
+          "years": "1959–1963",
+          "rarity": "mitico",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {
+            "unitsProduced": 75
+          }
+        },
+        {
+          "id": "aston-martin-db4-gt-zagato",
+          "name": "GT Zagato",
+          "years": "1960–1963",
+          "rarity": "mitico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "unitsProduced": 19
+          },
+          "fact": "Só 19 foram feitos na época; décadas depois, a fábrica fez séries de continuação."
+        }
+      ]
+    },
+    {
+      "id": "aston-martin-db5",
+      "brandId": "aston-martin",
+      "name": "DB5",
+      "generations": [
+        {
+          "id": "aston-martin-db5",
+          "name": "DB5",
+          "years": "1963–1965",
+          "rarity": "lendario",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 286
+          },
+          "fact": "É o carro de James Bond desde 007 contra Goldfinger, de 1964."
+        }
+      ]
+    },
+    {
+      "id": "aston-martin-db6",
+      "brandId": "aston-martin",
+      "name": "DB6",
+      "generations": [
+        {
+          "id": "aston-martin-db6",
+          "name": "DB6",
+          "years": "1965–1970",
+          "rarity": "lendario",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 286
+          },
+          "fact": "A traseira cortada, com um pequeno spoiler, deixou o carro mais estável em alta velocidade."
+        }
+      ]
+    },
+    {
+      "id": "aston-martin-dbs-1967",
+      "brandId": "aston-martin",
+      "name": "DBS (1967)",
+      "generations": [
+        {
+          "id": "aston-martin-dbs-1967",
+          "name": "DBS (1967)",
+          "years": "1967–1972",
+          "rarity": "lendario",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "É o carro de James Bond em 007 a Serviço Secreto de Sua Majestade, de 1969."
+        }
+      ]
+    },
+    {
+      "id": "aston-martin-v8-vantage-1977",
+      "brandId": "aston-martin",
+      "name": "V8 Vantage (1977)",
+      "generations": [
+        {
+          "id": "aston-martin-v8-vantage-1977",
+          "name": "V8 Vantage (1977)",
+          "years": "1977–1989",
+          "rarity": "exotico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Chamado de primeiro supercarro britânico; aparece em 007 Marcado para a Morte, de 1987."
+        }
+      ]
+    },
+    {
+      "id": "aston-martin-db7",
+      "brandId": "aston-martin",
+      "name": "DB7",
+      "generations": [
+        {
+          "id": "aston-martin-db7",
+          "name": "DB7",
+          "years": "1994–1999",
+          "rarity": "lendario",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 340
+          },
+          "fact": "Salvou a Aston Martin: com cerca de 7 mil unidades, vendeu mais que todos os DB anteriores somados."
+        },
+        {
+          "id": "aston-martin-db7-vantage",
+          "name": "Vantage",
+          "years": "1999–2003",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 420,
+            "zeroTo100": 5,
+            "topSpeedKmh": 298
+          },
+          "fact": "Estreou o V12 que equiparia os Aston Martin por mais de vinte anos."
+        },
+        {
+          "id": "aston-martin-db7-zagato",
+          "name": "Zagato",
+          "years": "2002–2003",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 441,
+            "unitsProduced": 99
+          }
+        }
+      ]
+    },
+    {
+      "id": "aston-martin-v12-vanquish",
+      "brandId": "aston-martin",
+      "name": "V12 Vanquish",
+      "generations": [
+        {
+          "id": "aston-martin-v12-vanquish",
+          "name": "V12 Vanquish",
+          "years": "2001–2005",
+          "rarity": "epico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 466,
+            "zeroTo100": 5,
+            "topSpeedKmh": 306,
+            "unitsProduced": 1492
+          },
+          "fact": "É o carro de James Bond em 007 Um Novo Dia para Morrer, de 2002."
+        },
+        {
+          "id": "aston-martin-v12-vanquish-s",
+          "name": "S",
+          "years": "2004–2007",
+          "rarity": "epico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 528,
+            "zeroTo100": 4.8,
+            "topSpeedKmh": 321,
+            "unitsProduced": 1086
+          }
+        }
+      ]
+    },
+    {
+      "id": "aston-martin-db9",
+      "brandId": "aston-martin",
+      "name": "DB9",
+      "generations": [
+        {
+          "id": "aston-martin-db9",
+          "name": "DB9",
+          "years": "2004–2016",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 456,
+            "zeroTo100": 4.9,
+            "topSpeedKmh": 300
+          },
+          "fact": "Primeiro modelo feito na fábrica de Gaydon."
+        },
+        {
+          "id": "aston-martin-db9-volante",
+          "name": "Volante",
+          "years": "2005–2016",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 456
+          }
+        },
+        {
+          "id": "aston-martin-db9-dbr9",
+          "name": "DBR9",
+          "years": "2005–2008",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Venceu a classe GT1 em Le Mans em 2007 e 2008."
+        }
+      ]
+    },
+    {
+      "id": "aston-martin-vantage-2005",
+      "brandId": "aston-martin",
+      "name": "Vantage (2005)",
+      "generations": [
+        {
+          "id": "aston-martin-vantage-2005-v8-vantage",
+          "name": "V8 Vantage",
+          "years": "2005–2017",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 385,
+            "zeroTo100": 5,
+            "topSpeedKmh": 280
+          }
+        },
+        {
+          "id": "aston-martin-vantage-2005-v8-vantage-roadster",
+          "name": "V8 Vantage Roadster",
+          "years": "2007–2017",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 385
+          }
+        },
+        {
+          "id": "aston-martin-vantage-2005-v12-vantage",
+          "name": "V12 Vantage",
+          "years": "2009–2013",
+          "rarity": "epico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 517,
+            "zeroTo100": 4.2,
+            "topSpeedKmh": 305
+          },
+          "fact": "O V12 do DBS no menor carro da marca, só com câmbio manual."
+        },
+        {
+          "id": "aston-martin-vantage-2005-v8-vantage-s",
+          "name": "V8 Vantage S",
+          "years": "2011–2017",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 436,
+            "topSpeedKmh": 305
+          }
+        },
+        {
+          "id": "aston-martin-vantage-2005-v12-zagato",
+          "name": "V12 Zagato",
+          "years": "2012–2013",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 517
+          }
+        },
+        {
+          "id": "aston-martin-vantage-2005-gte",
+          "name": "GTE",
+          "years": "2012–2017",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Venceu a classe GTE Pro em Le Mans em 2017, com o brasileiro Daniel Serra no trio."
+        },
+        {
+          "id": "aston-martin-vantage-2005-v12-vantage-s",
+          "name": "V12 Vantage S",
+          "years": "2013–2018",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 573,
+            "zeroTo100": 3.9,
+            "topSpeedKmh": 330
+          }
+        },
+        {
+          "id": "aston-martin-vantage-2005-gt12",
+          "name": "GT12",
+          "years": "2015",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 600,
+            "unitsProduced": 100
+          }
+        },
+        {
+          "id": "aston-martin-vantage-2005-gt8",
+          "name": "GT8",
+          "years": "2016–2017",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 446,
+            "unitsProduced": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "aston-martin-dbs-v12",
+      "brandId": "aston-martin",
+      "name": "DBS V12",
+      "generations": [
+        {
+          "id": "aston-martin-dbs-v12",
+          "name": "DBS V12",
+          "years": "2007–2012",
+          "rarity": "epico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 517,
+            "zeroTo100": 4.3,
+            "topSpeedKmh": 307
+          },
+          "fact": "Estreou com James Bond em 007 Cassino Royale, de 2006, antes de chegar às lojas."
+        }
+      ]
+    },
+    {
+      "id": "aston-martin-one-77",
+      "brandId": "aston-martin",
+      "name": "One-77",
+      "generations": [
+        {
+          "id": "aston-martin-one-77",
+          "name": "One-77",
+          "years": "2009–2012",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 760,
+            "zeroTo100": 3.7,
+            "topSpeedKmh": 354,
+            "unitsProduced": 77
+          },
+          "fact": "Foram 77 unidades; o V12 7.3 era o motor aspirado de rua mais potente do mundo na época."
+        }
+      ]
+    },
+    {
+      "id": "aston-martin-vanquish",
+      "brandId": "aston-martin",
+      "name": "Vanquish",
+      "generations": [
+        {
+          "id": "aston-martin-vanquish",
+          "name": "Vanquish",
+          "years": "2012–2018",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 573,
+            "zeroTo100": 4.1,
+            "topSpeedKmh": 295
+          },
+          "fact": "Carroceria toda de fibra de carbono."
+        },
+        {
+          "id": "aston-martin-vanquish-zagato",
+          "name": "Zagato",
+          "years": "2016–2018",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 603,
+            "zeroTo100": 3.5,
+            "topSpeedKmh": 323,
+            "unitsProduced": 99
+          }
+        },
+        {
+          "id": "aston-martin-vanquish-s",
+          "name": "S",
+          "years": "2016–2018",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 603,
+            "zeroTo100": 3.5,
+            "topSpeedKmh": 323
+          }
+        },
+        {
+          "id": "aston-martin-vanquish-vanquish-2024",
+          "name": "Vanquish (2024)",
+          "years": "2024–hoje",
+          "rarity": "epico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 835,
+            "zeroTo100": 3.3,
+            "topSpeedKmh": 345
+          },
+          "fact": "V12 biturbo de 835 cv; a produção é limitada a menos de mil carros por ano."
+        }
+      ]
+    },
+    {
+      "id": "aston-martin-vulcan",
+      "brandId": "aston-martin",
+      "name": "Vulcan",
+      "generations": [
+        {
+          "id": "aston-martin-vulcan",
+          "name": "Vulcan",
+          "years": "2015–2016",
+          "rarity": "exotico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 831,
+            "unitsProduced": 24
+          },
+          "fact": "Só de pista, com um V12 7.0 aspirado; foram 24 unidades."
+        }
+      ]
+    },
+    {
+      "id": "aston-martin-db10",
+      "brandId": "aston-martin",
+      "name": "DB10",
+      "generations": [
+        {
+          "id": "aston-martin-db10",
+          "name": "DB10",
+          "years": "2015",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "unitsProduced": 10
+          },
+          "fact": "Feito só para o filme 007 contra Spectre: foram 10 unidades."
+        }
+      ]
+    },
+    {
+      "id": "aston-martin-db11",
+      "brandId": "aston-martin",
+      "name": "DB11",
+      "generations": [
+        {
+          "id": "aston-martin-db11-v12",
+          "name": "V12",
+          "years": "2016–2018",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 608,
+            "zeroTo100": 3.9,
+            "topSpeedKmh": 322
+          },
+          "fact": "Primeiro Aston Martin da era dos motores turbo."
+        },
+        {
+          "id": "aston-martin-db11-v8",
+          "name": "V8",
+          "years": "2017–2023",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 510,
+            "zeroTo100": 4,
+            "topSpeedKmh": 300
+          },
+          "fact": "Usa o V8 biturbo fornecido pela Mercedes-AMG."
+        },
+        {
+          "id": "aston-martin-db11-volante",
+          "name": "Volante",
+          "years": "2018–2023",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 510,
+            "zeroTo100": 4.1,
+            "topSpeedKmh": 300
+          }
+        },
+        {
+          "id": "aston-martin-db11-amr",
+          "name": "AMR",
+          "years": "2018–2023",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 639,
+            "zeroTo100": 3.7,
+            "topSpeedKmh": 334
+          }
+        }
+      ]
+    },
+    {
+      "id": "aston-martin-vantage",
+      "brandId": "aston-martin",
+      "name": "Vantage",
+      "generations": [
+        {
+          "id": "aston-martin-vantage",
+          "name": "Vantage",
+          "years": "2018–2023",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 510,
+            "zeroTo100": 3.6,
+            "topSpeedKmh": 314
+          }
+        },
+        {
+          "id": "aston-martin-vantage-gte",
+          "name": "GTE",
+          "years": "2018–2023",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Venceu a classe GTE Pro em Le Mans em 2020."
+        },
+        {
+          "id": "aston-martin-vantage-amr",
+          "name": "AMR",
+          "years": "2019–2020",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 510,
+            "zeroTo100": 4,
+            "topSpeedKmh": 314,
+            "unitsProduced": 200
+          },
+          "fact": "Série de 200 unidades com câmbio manual de sete marchas."
+        },
+        {
+          "id": "aston-martin-vantage-f1-edition",
+          "name": "F1 Edition",
+          "years": "2021–2023",
+          "rarity": "epico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 535,
+            "zeroTo100": 3.6,
+            "topSpeedKmh": 314
+          },
+          "fact": "Derivado do safety car da Fórmula 1."
+        },
+        {
+          "id": "aston-martin-vantage-v12-vantage",
+          "name": "V12 Vantage",
+          "years": "2022",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 700,
+            "zeroTo100": 3.5,
+            "topSpeedKmh": 322,
+            "unitsProduced": 333
+          }
+        },
+        {
+          "id": "aston-martin-vantage-vantage-2024",
+          "name": "Vantage (2024)",
+          "years": "2024–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 665,
+            "zeroTo100": 3.5,
+            "topSpeedKmh": 325
+          }
+        },
+        {
+          "id": "aston-martin-vantage-gt3",
+          "name": "GT3",
+          "years": "2024–hoje",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Venceu as 24 Horas de Spa de 2024."
+        }
+      ]
+    },
+    {
+      "id": "aston-martin-dbs-superleggera",
+      "brandId": "aston-martin",
+      "name": "DBS Superleggera",
+      "generations": [
+        {
+          "id": "aston-martin-dbs-superleggera",
+          "name": "DBS Superleggera",
+          "years": "2018–2023",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 725,
+            "zeroTo100": 3.4,
+            "topSpeedKmh": 340
+          }
+        },
+        {
+          "id": "aston-martin-dbs-superleggera-volante",
+          "name": "Volante",
+          "years": "2019–2023",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 725,
+            "zeroTo100": 3.6,
+            "topSpeedKmh": 340
+          }
+        },
+        {
+          "id": "aston-martin-dbs-superleggera-770-ultimate",
+          "name": "770 Ultimate",
+          "years": "2023",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 770,
+            "zeroTo100": 3.4,
+            "topSpeedKmh": 340,
+            "unitsProduced": 300
+          },
+          "fact": "Despedida do DBS: 300 cupês e 199 Volantes."
+        }
+      ]
+    },
+    {
+      "id": "aston-martin-valkyrie",
+      "brandId": "aston-martin",
+      "name": "Valkyrie",
+      "generations": [
+        {
+          "id": "aston-martin-valkyrie",
+          "name": "Valkyrie",
+          "years": "2021–2024",
+          "rarity": "lendario",
+          "tags": [
+            "hipercarro",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 1155,
+            "unitsProduced": 150
+          },
+          "fact": "Projetado com Adrian Newey, da Red Bull; o V12 Cosworth aspirado gira a 11.100 rpm."
+        },
+        {
+          "id": "aston-martin-valkyrie-amr-pro",
+          "name": "AMR Pro",
+          "years": "2022–2023",
+          "rarity": "exotico",
+          "tags": [
+            "pista",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 1014,
+            "unitsProduced": 40
+          }
+        },
+        {
+          "id": "aston-martin-valkyrie-spider",
+          "name": "Spider",
+          "years": "2022–2024",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 1155,
+            "unitsProduced": 85
+          }
+        },
+        {
+          "id": "aston-martin-valkyrie-amr-lmh",
+          "name": "AMR-LMH",
+          "years": "2025–hoje",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Corre na classe principal do Mundial de Endurance e da IMSA; é derivado do Valkyrie de rua."
+        }
+      ]
+    },
+    {
+      "id": "aston-martin-v12-speedster",
+      "brandId": "aston-martin",
+      "name": "V12 Speedster",
+      "generations": [
+        {
+          "id": "aston-martin-v12-speedster",
+          "name": "V12 Speedster",
+          "years": "2021",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 700,
+            "unitsProduced": 88
+          }
+        }
+      ]
+    },
+    {
+      "id": "aston-martin-valour",
+      "brandId": "aston-martin",
+      "name": "Valour",
+      "generations": [
+        {
+          "id": "aston-martin-valour",
+          "name": "Valour",
+          "years": "2023–2024",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 715,
+            "unitsProduced": 110
+          },
+          "fact": "V12 biturbo com câmbio manual; foram 110, pelos 110 anos da marca."
+        }
+      ]
+    },
+    {
+      "id": "aston-martin-db12",
+      "brandId": "aston-martin",
+      "name": "DB12",
+      "generations": [
+        {
+          "id": "aston-martin-db12",
+          "name": "DB12",
+          "years": "2023–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 680,
+            "zeroTo100": 3.6,
+            "topSpeedKmh": 325
+          }
+        },
+        {
+          "id": "aston-martin-db12-volante",
+          "name": "Volante",
+          "years": "2023–hoje",
+          "rarity": "epico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 680,
+            "zeroTo100": 3.7,
+            "topSpeedKmh": 325
+          }
+        }
+      ]
+    },
+    {
+      "id": "aston-martin-valiant",
+      "brandId": "aston-martin",
+      "name": "Valiant",
+      "generations": [
+        {
+          "id": "aston-martin-valiant",
+          "name": "Valiant",
+          "years": "2024–2025",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 745,
+            "unitsProduced": 38
+          },
+          "fact": "Nasceu de um pedido de Fernando Alonso por um Valour mais leve e voltado para a pista."
+        }
+      ]
+    },
+    {
+      "id": "aston-martin-valhalla",
+      "brandId": "aston-martin",
+      "name": "Valhalla",
+      "generations": [
+        {
+          "id": "aston-martin-valhalla",
+          "name": "Valhalla",
+          "years": "2025–hoje",
+          "rarity": "lendario",
+          "tags": [
+            "hipercarro",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 1079,
+            "zeroTo100": 2.5,
+            "topSpeedKmh": 350,
+            "unitsProduced": 999
+          },
+          "fact": "Primeiro Aston Martin de série com motor central e o primeiro híbrido plug-in da marca."
+        }
+      ]
+    }
+  ]
+}

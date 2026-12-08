@@ -1,0 +1,306 @@
+{
+  "brand": {
+    "id": "koenigsegg",
+    "name": "Koenigsegg",
+    "country": "SE"
+  },
+  "models": [
+    {
+      "id": "koenigsegg-cc8s",
+      "brandId": "koenigsegg",
+      "name": "CC8S",
+      "generations": [
+        {
+          "id": "koenigsegg-cc8s",
+          "name": "CC8S",
+          "years": "2002–2003",
+          "rarity": "mitico",
+          "tags": [
+            "hipercarro",
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 655,
+            "unitsProduced": 6
+          },
+          "fact": "Primeiro Koenigsegg de série; estreou as portas que giram para fora e para cima."
+        }
+      ]
+    },
+    {
+      "id": "koenigsegg-ccr",
+      "brandId": "koenigsegg",
+      "name": "CCR",
+      "generations": [
+        {
+          "id": "koenigsegg-ccr",
+          "name": "CCR",
+          "years": "2004–2006",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 806,
+            "unitsProduced": 14
+          },
+          "fact": "Chegou a 387,87 km/h em Nardò em 2005 e tirou do McLaren F1 o recorde de carro de série mais rápido."
+        }
+      ]
+    },
+    {
+      "id": "koenigsegg-ccx",
+      "brandId": "koenigsegg",
+      "name": "CCX",
+      "generations": [
+        {
+          "id": "koenigsegg-ccx",
+          "name": "CCX",
+          "years": "2006–2010",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 806,
+            "zeroTo100": 3.2,
+            "topSpeedKmh": 395
+          },
+          "fact": "Primeiro Koenigsegg com motor próprio e homologado para os Estados Unidos."
+        },
+        {
+          "id": "koenigsegg-ccx-ccxr",
+          "name": "CCXR",
+          "years": "2007–2010",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 1018
+          },
+          "fact": "Rende 1.018 cv com etanol E85."
+        },
+        {
+          "id": "koenigsegg-ccx-ccxr-trevita",
+          "name": "CCXR Trevita",
+          "years": "2009",
+          "rarity": "mitico",
+          "tags": [
+            "hipercarro",
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 1018,
+            "unitsProduced": 2
+          },
+          "fact": "Só duas existem; a fibra de carbono tem um acabamento branco que brilha como diamante."
+        }
+      ]
+    },
+    {
+      "id": "koenigsegg-agera",
+      "brandId": "koenigsegg",
+      "name": "Agera",
+      "generations": [
+        {
+          "id": "koenigsegg-agera",
+          "name": "Agera",
+          "years": "2010–2013",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 960
+          }
+        },
+        {
+          "id": "koenigsegg-agera-r",
+          "name": "R",
+          "years": "2011–2014",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 1140,
+            "zeroTo100": 2.8,
+            "unitsProduced": 18
+          }
+        },
+        {
+          "id": "koenigsegg-agera-s",
+          "name": "S",
+          "years": "2012–2014",
+          "rarity": "mitico",
+          "tags": [
+            "hipercarro",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 1030,
+            "unitsProduced": 5
+          }
+        },
+        {
+          "id": "koenigsegg-agera-one-1",
+          "name": "One:1",
+          "years": "2014–2015",
+          "rarity": "mitico",
+          "tags": [
+            "hipercarro",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 1360,
+            "unitsProduced": 6
+          },
+          "fact": "O nome vem da relação de 1 cv por quilo: 1.360 cv para 1.360 kg."
+        },
+        {
+          "id": "koenigsegg-agera-rs",
+          "name": "RS",
+          "years": "2015–2018",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 1176,
+            "unitsProduced": 25
+          },
+          "fact": "Em 2017 fez média de 447 km/h numa estrada de Nevada, recorde de carro de série."
+        }
+      ]
+    },
+    {
+      "id": "koenigsegg-regera",
+      "brandId": "koenigsegg",
+      "name": "Regera",
+      "generations": [
+        {
+          "id": "koenigsegg-regera",
+          "name": "Regera",
+          "years": "2016–2022",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 1500,
+            "zeroTo100": 2.8,
+            "unitsProduced": 80
+          },
+          "fact": "Híbrido sem caixa de câmbio: o V8 se liga direto ao eixo traseiro por um acoplamento hidráulico."
+        }
+      ]
+    },
+    {
+      "id": "koenigsegg-jesko",
+      "brandId": "koenigsegg",
+      "name": "Jesko",
+      "generations": [
+        {
+          "id": "koenigsegg-jesko",
+          "name": "Jesko",
+          "years": "2021–hoje",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 1600
+          },
+          "fact": "Leva o nome de Jesko von Koenigsegg, pai do fundador."
+        },
+        {
+          "id": "koenigsegg-jesko-absolut",
+          "name": "Absolut",
+          "years": "2021–hoje",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 1600
+          },
+          "fact": "Versão de baixo arrasto, feita para ser o Koenigsegg mais rápido de todos."
+        }
+      ]
+    },
+    {
+      "id": "koenigsegg-gemera",
+      "brandId": "koenigsegg",
+      "name": "Gemera",
+      "generations": [
+        {
+          "id": "koenigsegg-gemera",
+          "name": "Gemera",
+          "years": "2024–hoje",
+          "rarity": "lendario",
+          "tags": [
+            "hipercarro",
+            "anos-2020"
+          ],
+          "specs": {
+            "unitsProduced": 300
+          },
+          "fact": "Quatro lugares e apenas duas portas, enormes."
+        }
+      ]
+    },
+    {
+      "id": "koenigsegg-cc850",
+      "brandId": "koenigsegg",
+      "name": "CC850",
+      "generations": [
+        {
+          "id": "koenigsegg-cc850",
+          "name": "CC850",
+          "years": "2024–hoje",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 1385,
+            "unitsProduced": 70
+          },
+          "fact": "Homenagem ao CC8S; o câmbio funciona como manual de seis marchas ou automático de nove."
+        }
+      ]
+    },
+    {
+      "id": "koenigsegg-sadair-s-spear",
+      "brandId": "koenigsegg",
+      "name": "Sadair's Spear",
+      "generations": [
+        {
+          "id": "koenigsegg-sadair-s-spear",
+          "name": "Sadair's Spear",
+          "years": "2025–hoje",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 1625,
+            "unitsProduced": 30
+          }
+        }
+      ]
+    }
+  ]
+}
