@@ -16,7 +16,7 @@ export default function CollectionScreen() {
   const { catalog, captured, latestPhoto } = useCardexData();
   const collection = catalog.collections.find((c) => c.id === id);
 
-  // Agrupa por modelo, na ordem em que as gerações aparecem na coleção.
+  // Agrupa por modelo, na ordem em que as versões aparecem na coleção.
   const groups = useMemo<GenerationGroup[]>(() => {
     if (!collection) return [];
     const byModel = new Map<string, GenerationGroup>();
@@ -47,7 +47,7 @@ export default function CollectionScreen() {
     <Screen eyebrow="Coleção" title={collection.name} bleed onBack={() => router.back()}>
       <View style={styles.progress}>
         <AppText variant="label" uppercase muted>
-          {`${formatProgress(progress)} gerações`}
+          {`${formatProgress(progress)} versões`}
         </AppText>
       </View>
       {groups.length === 0 ? (

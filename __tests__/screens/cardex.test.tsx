@@ -12,14 +12,19 @@ describe('CardexScreen', () => {
     await renderWithProviders(<CardexScreen />, { sightings: [makeSighting({ generationId: 'porsche-911-993' })] });
     expect(await screen.findByText('1 / 4')).toBeTruthy();
     expect(screen.getByText('Porsche')).toBeTruthy();
-    expect(screen.getAllByText('0 / 2')).toHaveLength(2); // Lamborghini e Ferrari, 2 gerações cada
+    expect(screen.getAllByText('0 / 2')).toHaveLength(2); // Lamborghini e Ferrari, 2 versões cada
+  });
+
+  test('o cabeçalho fala em versões capturadas', async () => {
+    await renderWithProviders(<CardexScreen />);
+    expect(await screen.findByText('CARDEX · VERSÕES CAPTURADAS')).toBeTruthy();
   });
 
   test('enquanto as capturas carregam, o título é "Carregando…"', async () => {
     const list = jest.fn(() => new Promise<never>(() => undefined));
     await renderWithProviders(<CardexScreen />, { repository: { list } });
     expect(await screen.findByText('Carregando…')).toBeTruthy();
-    expect(screen.queryByText('0 / 8')).toBeNull(); // 8 gerações no catálogo de teste
+    expect(screen.queryByText('0 / 8')).toBeNull(); // 8 versões no catálogo de teste
   });
 
   test('falha ao carregar mostra o aviso; "Tentar de novo" recarrega e mostra o progresso', async () => {

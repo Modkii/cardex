@@ -59,7 +59,12 @@ beforeEach(() => {
 });
 
 describe('RegisterScreen', () => {
-  test('registrar uma geração chama add uma vez com generationId e source e abre o card', async () => {
+  test('a busca pede marca, modelo ou versão', async () => {
+    await renderRegister(jest.fn());
+    expect(screen.getByPlaceholderText('Marca, modelo ou versão')).toBeTruthy();
+  });
+
+  test('registrar uma versão chama add uma vez com generationId e source e abre o card', async () => {
     const add = jest.fn(async (_userId: string, input: NewSighting) => savedFrom(input));
     await renderRegister(add);
     expect(screen.getByRole('button', { name: 'REGISTRAR' })).toBeDisabled();

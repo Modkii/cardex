@@ -30,7 +30,7 @@ export default function CardexScreen() {
   const title = nothingLoaded && loading ? 'Carregando…' : nothingLoaded && error ? '—' : formatProgress(overall);
 
   return (
-    <Screen eyebrow="Cardex · gerações capturadas" title={title} scroll bleed>
+    <Screen eyebrow="Cardex · versões capturadas" title={title} scroll bleed>
       {error ? (
         <View style={styles.loadError} accessibilityRole="alert">
           <AppText variant="caption">Não foi possível carregar suas capturas. Verifique a conexão.</AppText>

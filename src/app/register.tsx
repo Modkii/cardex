@@ -85,7 +85,7 @@ export default function RegisterScreen() {
         </>
       ) : (
         <>
-          <TextField label="Buscar no catálogo" value={query} onChangeText={changeQuery} placeholder="Marca, modelo ou geração" />
+          <TextField label="Buscar no catálogo" value={query} onChangeText={changeQuery} placeholder="Marca, modelo ou versão" />
           <View style={styles.results}>
             {results.map((ref) => {
               const isSelected = selected?.generation.id === ref.generation.id;

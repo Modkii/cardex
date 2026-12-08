@@ -14,7 +14,7 @@ export interface GenerationGroup {
 export interface GenerationGridProps {
   groups: GenerationGroup[];
   captured: Set<string>;
-  /** Foto mais recente por geração capturada. */
+  /** Foto mais recente por versão capturada. */
   latestPhoto: Map<string, string>;
   onPressGeneration: (generationId: string) => void;
 }

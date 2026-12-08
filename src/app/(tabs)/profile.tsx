@@ -36,7 +36,7 @@ export default function ProfileScreen() {
 
   const rarest = rarestSighting(catalog, sightings);
   const rarestRef = rarest?.sighting.generationId ? getGenerationRef(catalog, rarest.sighting.generationId) : undefined;
-  // Fora do catálogo = digitadas à mão + as de gerações que saíram do catálogo (não contam no progresso).
+  // Fora do catálogo = digitadas à mão + as de versões que saíram do catálogo (não contam no progresso).
   const outside = sightings.filter((s) => s.generationId === null || getGenerationRef(catalog, s.generationId) === undefined);
 
   return (

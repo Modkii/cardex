@@ -12,7 +12,7 @@ const MaskedView = MaskedViewImport as unknown as ComponentType<{ maskElement: R
 
 export interface RarityBadgeProps {
   rarity: Rarity;
-  /** Cinza e sem degradê, para gerações ainda não capturadas (sem cor). */
+  /** Cinza e sem degradê, para versões ainda não capturadas (sem cor). */
   muted?: boolean;
 }
 

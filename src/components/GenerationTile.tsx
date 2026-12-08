@@ -10,7 +10,7 @@ import { AppText } from './AppText';
 export interface GenerationTileProps {
   generation: Generation;
   captured: boolean;
-  /** Foto mais recente desta geração (quando capturada). */
+  /** Foto mais recente desta versão (quando capturada). */
   photoUri: string | null;
   /** Tinta animada só nos quadros visíveis. */
   animated: boolean;
@@ -20,7 +20,7 @@ export interface GenerationTileProps {
   showName?: boolean;
 }
 
-/** Quadro de uma geração na grade: capturada = miniatura sobre a tinta da raridade; senão "???" em cinza. */
+/** Quadro de uma versão na grade: capturada = miniatura sobre a tinta da raridade; senão "???" em cinza. */
 export function GenerationTile({
   generation,
   captured,

@@ -37,7 +37,7 @@ export default function BrandScreen() {
     <Screen eyebrow="Marca" title={brand.name} bleed onBack={() => router.back()}>
       <View style={styles.progress}>
         <AppText variant="label" uppercase muted>
-          {`${formatProgress(progress)} gerações`}
+          {`${formatProgress(progress)} versões`}
         </AppText>
       </View>
       <GenerationGrid
