@@ -1,0 +1,728 @@
+{
+  "brand": {
+    "id": "audi",
+    "name": "Audi",
+    "country": "DE"
+  },
+  "models": [
+    {
+      "id": "audi-quattro",
+      "brandId": "audi",
+      "name": "Quattro",
+      "generations": [
+        {
+          "id": "audi-quattro",
+          "name": "Quattro",
+          "years": "1980–1991",
+          "rarity": "epico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 200,
+            "zeroTo100": 7.1,
+            "topSpeedKmh": 220,
+            "unitsProduced": 11452
+          },
+          "fact": "Levou a tração integral permanente aos carros esportivos e mudou os ralis para sempre."
+        },
+        {
+          "id": "audi-quattro-quattro-a2",
+          "name": "Quattro A2",
+          "years": "1983–1984",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Deu à Audi o título mundial de construtores de rali em 1984."
+        },
+        {
+          "id": "audi-quattro-sport-quattro",
+          "name": "Sport Quattro",
+          "years": "1984–1985",
+          "rarity": "exotico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 306,
+            "zeroTo100": 4.9,
+            "topSpeedKmh": 250,
+            "unitsProduced": 214
+          },
+          "fact": "Entre-eixos 32 cm mais curto, feito para homologar o carro do Grupo B."
+        },
+        {
+          "id": "audi-quattro-sport-quattro-s1-e2",
+          "name": "Sport Quattro S1 E2",
+          "years": "1985–1987",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Walter Röhrl venceu a subida de Pikes Peak em 1987 com um S1."
+        }
+      ]
+    },
+    {
+      "id": "audi-90-quattro-imsa-gto",
+      "brandId": "audi",
+      "name": "90 quattro IMSA GTO",
+      "generations": [
+        {
+          "id": "audi-90-quattro-imsa-gto",
+          "name": "90 quattro IMSA GTO",
+          "years": "1989",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 720
+          },
+          "fact": "Com um cinco cilindros turbo de cerca de 720 cv, venceu 7 corridas da IMSA GTO em 1989."
+        }
+      ]
+    },
+    {
+      "id": "audi-v8-quattro-dtm",
+      "brandId": "audi",
+      "name": "V8 quattro DTM",
+      "generations": [
+        {
+          "id": "audi-v8-quattro-dtm",
+          "name": "V8 quattro DTM",
+          "years": "1990–1992",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Campeão do DTM em 1990 e 1991."
+        }
+      ]
+    },
+    {
+      "id": "audi-rs2-avant",
+      "brandId": "audi",
+      "name": "RS2 Avant",
+      "generations": [
+        {
+          "id": "audi-rs2-avant",
+          "name": "RS2 Avant",
+          "years": "1994–1995",
+          "rarity": "lendario",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 315,
+            "zeroTo100": 5.4,
+            "topSpeedKmh": 262,
+            "unitsProduced": 2891
+          },
+          "fact": "Primeiro Audi RS, feito com a Porsche; rodas, freios e retrovisores vieram do 911."
+        }
+      ]
+    },
+    {
+      "id": "audi-tt",
+      "brandId": "audi",
+      "name": "TT",
+      "generations": [
+        {
+          "id": "audi-tt-8n",
+          "name": "8N",
+          "years": "1998–2006",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 225,
+            "zeroTo100": 6.4,
+            "topSpeedKmh": 243
+          },
+          "fact": "O desenho inspirado na Bauhaus chegou às ruas quase igual ao do conceito de 1995."
+        },
+        {
+          "id": "audi-tt-8n-quattro-sport",
+          "name": "8N quattro Sport",
+          "years": "2005",
+          "rarity": "epico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 240,
+            "zeroTo100": 5.9,
+            "topSpeedKmh": 250
+          }
+        },
+        {
+          "id": "audi-tt-8j",
+          "name": "8J",
+          "years": "2006–2014",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        },
+        {
+          "id": "audi-tt-rs-8j",
+          "name": "RS (8J)",
+          "years": "2009–2014",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 340,
+            "zeroTo100": 4.6,
+            "topSpeedKmh": 250
+          },
+          "fact": "Trouxe de volta o cinco cilindros turbo à Audi."
+        },
+        {
+          "id": "audi-tt-8s",
+          "name": "8S",
+          "years": "2014–2023",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        },
+        {
+          "id": "audi-tt-rs-8s",
+          "name": "RS (8S)",
+          "years": "2016–2023",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 400,
+            "zeroTo100": 3.7,
+            "topSpeedKmh": 250
+          }
+        }
+      ]
+    },
+    {
+      "id": "audi-rs4",
+      "brandId": "audi",
+      "name": "RS4",
+      "generations": [
+        {
+          "id": "audi-rs4-b5-avant",
+          "name": "B5 Avant",
+          "years": "2000–2001",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 380,
+            "zeroTo100": 4.9,
+            "topSpeedKmh": 250,
+            "unitsProduced": 6030
+          },
+          "fact": "V6 biturbo preparado pela Cosworth; só existiu como perua."
+        },
+        {
+          "id": "audi-rs4-b7",
+          "name": "B7",
+          "years": "2006–2008",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 420,
+            "zeroTo100": 4.8,
+            "topSpeedKmh": 250
+          },
+          "fact": "V8 4.2 aspirado que gira a 8.250 rpm, base do motor do primeiro R8."
+        },
+        {
+          "id": "audi-rs4-b8-avant",
+          "name": "B8 Avant",
+          "years": "2012–2015",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 450,
+            "zeroTo100": 4.7,
+            "topSpeedKmh": 250
+          }
+        },
+        {
+          "id": "audi-rs4-b9-avant",
+          "name": "B9 Avant",
+          "years": "2018–2025",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 450,
+            "zeroTo100": 4.1,
+            "topSpeedKmh": 250
+          }
+        }
+      ]
+    },
+    {
+      "id": "audi-r8-lmp",
+      "brandId": "audi",
+      "name": "R8 LMP",
+      "generations": [
+        {
+          "id": "audi-r8-lmp",
+          "name": "R8 LMP",
+          "years": "2000–2005",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Venceu as 24 Horas de Le Mans cinco vezes, entre 2000 e 2005."
+        }
+      ]
+    },
+    {
+      "id": "audi-rs6",
+      "brandId": "audi",
+      "name": "RS6",
+      "generations": [
+        {
+          "id": "audi-rs6-c5",
+          "name": "C5",
+          "years": "2002–2004",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 450,
+            "zeroTo100": 4.7,
+            "topSpeedKmh": 250,
+            "unitsProduced": 8081
+          }
+        },
+        {
+          "id": "audi-rs6-c6",
+          "name": "C6",
+          "years": "2008–2010",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 580,
+            "zeroTo100": 4.6,
+            "topSpeedKmh": 250
+          },
+          "fact": "V10 5.0 biturbo de 580 cv, o Audi de série mais potente até então."
+        },
+        {
+          "id": "audi-rs6-c7-avant",
+          "name": "C7 Avant",
+          "years": "2013–2018",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 560,
+            "zeroTo100": 3.9,
+            "topSpeedKmh": 250
+          }
+        },
+        {
+          "id": "audi-rs6-c8-avant",
+          "name": "C8 Avant",
+          "years": "2019–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 600,
+            "zeroTo100": 3.6,
+            "topSpeedKmh": 250
+          }
+        },
+        {
+          "id": "audi-rs6-c8-avant-gt",
+          "name": "C8 Avant GT",
+          "years": "2024",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 630,
+            "zeroTo100": 3.3,
+            "topSpeedKmh": 305,
+            "unitsProduced": 660
+          },
+          "fact": "Homenagem ao 90 quattro IMSA GTO: foram 660 unidades."
+        }
+      ]
+    },
+    {
+      "id": "audi-r10-tdi",
+      "brandId": "audi",
+      "name": "R10 TDI",
+      "generations": [
+        {
+          "id": "audi-r10-tdi",
+          "name": "R10 TDI",
+          "years": "2006–2008",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Primeiro carro a diesel a vencer as 24 Horas de Le Mans, em 2006."
+        }
+      ]
+    },
+    {
+      "id": "audi-r8",
+      "brandId": "audi",
+      "name": "R8",
+      "generations": [
+        {
+          "id": "audi-r8-v8-typ-42",
+          "name": "V8 (Typ 42)",
+          "years": "2006–2015",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 420,
+            "zeroTo100": 4.6,
+            "topSpeedKmh": 301
+          },
+          "fact": "Primeiro superesportivo de motor central da Audi; é o carro de Tony Stark em Homem de Ferro."
+        },
+        {
+          "id": "audi-r8-v10-typ-42",
+          "name": "V10 (Typ 42)",
+          "years": "2009–2015",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 525,
+            "zeroTo100": 3.9,
+            "topSpeedKmh": 316
+          },
+          "fact": "O V10 5.2 é aparentado com o do Lamborghini Gallardo."
+        },
+        {
+          "id": "audi-r8-lms",
+          "name": "LMS",
+          "years": "2009–hoje",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Venceu as 24 Horas de Nürburgring seis vezes entre 2012 e 2022."
+        },
+        {
+          "id": "audi-r8-gt-typ-42",
+          "name": "GT (Typ 42)",
+          "years": "2010–2012",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 560,
+            "zeroTo100": 3.6,
+            "topSpeedKmh": 320,
+            "unitsProduced": 333
+          }
+        },
+        {
+          "id": "audi-r8-v10-typ-4s",
+          "name": "V10 (Typ 4S)",
+          "years": "2015–2024",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 540,
+            "zeroTo100": 3.5,
+            "topSpeedKmh": 320
+          }
+        },
+        {
+          "id": "audi-r8-v10-plus-typ-4s",
+          "name": "V10 plus (Typ 4S)",
+          "years": "2015–2024",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 610,
+            "zeroTo100": 3.2,
+            "topSpeedKmh": 330
+          }
+        },
+        {
+          "id": "audi-r8-v10-rwd-typ-4s",
+          "name": "V10 RWD (Typ 4S)",
+          "years": "2018–2024",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 540,
+            "zeroTo100": 3.7,
+            "topSpeedKmh": 320
+          },
+          "fact": "Primeiro R8 de série com tração só traseira."
+        },
+        {
+          "id": "audi-r8-gt-typ-4s",
+          "name": "GT (Typ 4S)",
+          "years": "2023–2024",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 620,
+            "zeroTo100": 3.4,
+            "topSpeedKmh": 320,
+            "unitsProduced": 333
+          },
+          "fact": "Despedida do R8: 333 unidades com tração traseira."
+        }
+      ]
+    },
+    {
+      "id": "audi-r15-tdi",
+      "brandId": "audi",
+      "name": "R15 TDI",
+      "generations": [
+        {
+          "id": "audi-r15-tdi",
+          "name": "R15 TDI",
+          "years": "2009–2010",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Venceu Le Mans em 2010 com recorde de distância: 5.410 km."
+        }
+      ]
+    },
+    {
+      "id": "audi-rs5",
+      "brandId": "audi",
+      "name": "RS5",
+      "generations": [
+        {
+          "id": "audi-rs5-b8",
+          "name": "B8",
+          "years": "2010–2015",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 450,
+            "zeroTo100": 4.6,
+            "topSpeedKmh": 250
+          }
+        },
+        {
+          "id": "audi-rs5-b9",
+          "name": "B9",
+          "years": "2017–2024",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 450,
+            "zeroTo100": 3.9,
+            "topSpeedKmh": 250
+          },
+          "fact": "Trocou o V8 aspirado por um V6 biturbo."
+        }
+      ]
+    },
+    {
+      "id": "audi-rs3",
+      "brandId": "audi",
+      "name": "RS3",
+      "generations": [
+        {
+          "id": "audi-rs3-8p",
+          "name": "8P",
+          "years": "2011–2012",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 340,
+            "zeroTo100": 4.6,
+            "topSpeedKmh": 250
+          }
+        },
+        {
+          "id": "audi-rs3-8v",
+          "name": "8V",
+          "years": "2015–2020",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 367,
+            "zeroTo100": 4.3,
+            "topSpeedKmh": 250
+          }
+        },
+        {
+          "id": "audi-rs3-8y",
+          "name": "8Y",
+          "years": "2021–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 400,
+            "zeroTo100": 3.8,
+            "topSpeedKmh": 250
+          },
+          "fact": "O cinco cilindros turbo tem a ordem de ignição 1-2-4-5-3, a mesma do Quattro original."
+        }
+      ]
+    },
+    {
+      "id": "audi-r18",
+      "brandId": "audi",
+      "name": "R18",
+      "generations": [
+        {
+          "id": "audi-r18",
+          "name": "R18",
+          "years": "2011–2016",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "O R18 e-tron quattro foi o primeiro híbrido a vencer as 24 Horas de Le Mans, em 2012."
+        }
+      ]
+    },
+    {
+      "id": "audi-rs7",
+      "brandId": "audi",
+      "name": "RS7",
+      "generations": [
+        {
+          "id": "audi-rs7-c7",
+          "name": "C7",
+          "years": "2013–2018",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 560,
+            "zeroTo100": 3.9,
+            "topSpeedKmh": 250
+          }
+        },
+        {
+          "id": "audi-rs7-c8",
+          "name": "C8",
+          "years": "2019–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 600,
+            "zeroTo100": 3.6,
+            "topSpeedKmh": 250
+          }
+        }
+      ]
+    },
+    {
+      "id": "audi-rs-e-tron-gt",
+      "brandId": "audi",
+      "name": "RS e-tron GT",
+      "generations": [
+        {
+          "id": "audi-rs-e-tron-gt",
+          "name": "RS e-tron GT",
+          "years": "2021–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 646,
+            "zeroTo100": 3.3,
+            "topSpeedKmh": 250
+          },
+          "fact": "Primeiro RS elétrico; divide a plataforma com o Porsche Taycan."
+        }
+      ]
+    },
+    {
+      "id": "audi-rs-q-e-tron",
+      "brandId": "audi",
+      "name": "RS Q e-tron",
+      "generations": [
+        {
+          "id": "audi-rs-q-e-tron",
+          "name": "RS Q e-tron",
+          "years": "2022–2024",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Venceu o Rali Dakar de 2024 com Carlos Sainz."
+        }
+      ]
+    }
+  ]
+}

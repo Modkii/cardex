@@ -1,0 +1,838 @@
+{
+  "brand": {
+    "id": "mercedes-amg",
+    "name": "Mercedes-AMG",
+    "country": "DE"
+  },
+  "models": [
+    {
+      "id": "mercedes-amg-300-sl",
+      "brandId": "mercedes-amg",
+      "name": "300 SL",
+      "generations": [
+        {
+          "id": "mercedes-amg-300-sl-gullwing-w198",
+          "name": "Gullwing (W198)",
+          "years": "1954–1957",
+          "rarity": "lendario",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {
+            "hp": 215,
+            "unitsProduced": 1400
+          },
+          "fact": "As portas asa de gaivota nasceram do chassi tubular alto; foi o primeiro carro de série com injeção direta de gasolina."
+        },
+        {
+          "id": "mercedes-amg-300-sl-roadster",
+          "name": "Roadster",
+          "years": "1957–1963",
+          "rarity": "lendario",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {
+            "hp": 215,
+            "unitsProduced": 1858
+          }
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-300-slr",
+      "brandId": "mercedes-amg",
+      "name": "300 SLR",
+      "generations": [
+        {
+          "id": "mercedes-amg-300-slr",
+          "name": "300 SLR",
+          "years": "1955",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-50"
+          ],
+          "specs": {
+            "hp": 310
+          },
+          "fact": "Stirling Moss venceu a Mille Miglia de 1955 com média de quase 158 km/h, recorde que nunca foi batido."
+        },
+        {
+          "id": "mercedes-amg-300-slr-uhlenhaut-coupe",
+          "name": "Uhlenhaut Coupé",
+          "years": "1955",
+          "rarity": "mitico",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {
+            "hp": 310,
+            "unitsProduced": 2
+          },
+          "fact": "Um dos dois foi vendido em 2022 por 135 milhões de euros, o carro mais caro da história."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-300-sel-6-8-amg",
+      "brandId": "mercedes-amg",
+      "name": "300 SEL 6.8 AMG",
+      "generations": [
+        {
+          "id": "mercedes-amg-300-sel-6-8-amg",
+          "name": "300 SEL 6.8 AMG",
+          "years": "1971",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-70"
+          ],
+          "specs": {
+            "hp": 428
+          },
+          "fact": "A Porca Vermelha: um sedã de luxo que chegou em segundo nas 24 Horas de Spa de 1971 e deu fama à AMG."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-hammer",
+      "brandId": "mercedes-amg",
+      "name": "Hammer",
+      "generations": [
+        {
+          "id": "mercedes-amg-hammer",
+          "name": "Hammer",
+          "years": "1986–1988",
+          "rarity": "mitico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 360
+          },
+          "fact": "Sedã Classe E com V8 de 32 válvulas preparado pela AMG; passava de 300 km/h."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-sauber-mercedes-c9",
+      "brandId": "mercedes-amg",
+      "name": "Sauber-Mercedes C9",
+      "generations": [
+        {
+          "id": "mercedes-amg-sauber-mercedes-c9",
+          "name": "Sauber-Mercedes C9",
+          "years": "1987–1989",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Venceu as 24 Horas de Le Mans de 1989 e passou de 400 km/h na reta Mulsanne."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-190-e",
+      "brandId": "mercedes-amg",
+      "name": "190 E",
+      "generations": [
+        {
+          "id": "mercedes-amg-190-e-2-5-16-evolution-ii",
+          "name": "2.5-16 Evolution II",
+          "years": "1990",
+          "rarity": "exotico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 235,
+            "zeroTo100": 7.1,
+            "topSpeedKmh": 250,
+            "unitsProduced": 502
+          },
+          "fact": "Feito para homologar o carro do DTM; as 502 unidades saíram na mesma cor, um azul quase preto."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-c-36-amg",
+      "brandId": "mercedes-amg",
+      "name": "C 36 AMG",
+      "generations": [
+        {
+          "id": "mercedes-amg-c-36-amg",
+          "name": "C 36 AMG",
+          "years": "1993–1997",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 280,
+            "zeroTo100": 6.7,
+            "topSpeedKmh": 250,
+            "unitsProduced": 5200
+          },
+          "fact": "Primeiro carro desenvolvido em conjunto por Mercedes-Benz e AMG e vendido nas concessionárias da marca."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-clk-gtr",
+      "brandId": "mercedes-amg",
+      "name": "CLK GTR",
+      "generations": [
+        {
+          "id": "mercedes-amg-clk-gtr-clk-gtr-corrida",
+          "name": "CLK GTR (corrida)",
+          "years": "1997–1998",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Campeão do FIA GT em 1997."
+        },
+        {
+          "id": "mercedes-amg-clk-gtr-strassenversion",
+          "name": "Strassenversion",
+          "years": "1998–1999",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 612,
+            "zeroTo100": 3.8,
+            "topSpeedKmh": 320,
+            "unitsProduced": 20
+          },
+          "fact": "Versão de rua do carro de corrida; era o carro de série mais caro do mundo na época."
+        },
+        {
+          "id": "mercedes-amg-clk-gtr-roadster",
+          "name": "Roadster",
+          "years": "2002",
+          "rarity": "mitico",
+          "tags": [
+            "hipercarro",
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 612,
+            "unitsProduced": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-sl-73-amg",
+      "brandId": "mercedes-amg",
+      "name": "SL 73 AMG",
+      "generations": [
+        {
+          "id": "mercedes-amg-sl-73-amg",
+          "name": "SL 73 AMG",
+          "years": "1999–2001",
+          "rarity": "exotico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 525,
+            "unitsProduced": 85
+          },
+          "fact": "O V12 7.3 dele foi usado depois no Pagani Zonda."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-clr",
+      "brandId": "mercedes-amg",
+      "name": "CLR",
+      "generations": [
+        {
+          "id": "mercedes-amg-clr",
+          "name": "CLR",
+          "years": "1999",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Ficou famoso por decolar três vezes em Le Mans, em 1999."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-classe-e-amg",
+      "brandId": "mercedes-amg",
+      "name": "Classe E AMG",
+      "generations": [
+        {
+          "id": "mercedes-amg-classe-e-amg-e-55-amg-w211",
+          "name": "E 55 AMG (W211)",
+          "years": "2003–2006",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 476,
+            "zeroTo100": 4.7,
+            "topSpeedKmh": 250
+          },
+          "fact": "Com o V8 com compressor, era o sedã de série mais rápido do mundo no lançamento."
+        },
+        {
+          "id": "mercedes-amg-classe-e-amg-e-63-amg-w212",
+          "name": "E 63 AMG (W212)",
+          "years": "2009–2016",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 525,
+            "zeroTo100": 4.5,
+            "topSpeedKmh": 250
+          }
+        },
+        {
+          "id": "mercedes-amg-classe-e-amg-e-63-s-w213",
+          "name": "E 63 S (W213)",
+          "years": "2017–2023",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 612,
+            "zeroTo100": 3.4,
+            "topSpeedKmh": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-slr-mclaren",
+      "brandId": "mercedes-amg",
+      "name": "SLR McLaren",
+      "generations": [
+        {
+          "id": "mercedes-amg-slr-mclaren",
+          "name": "SLR McLaren",
+          "years": "2003–2009",
+          "rarity": "epico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 626,
+            "zeroTo100": 3.8,
+            "topSpeedKmh": 334
+          },
+          "fact": "Feito na Inglaterra em parceria com a McLaren; o V8 com compressor era montado à mão pela AMG."
+        },
+        {
+          "id": "mercedes-amg-slr-mclaren-722-edition",
+          "name": "722 Edition",
+          "years": "2006–2007",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 650,
+            "zeroTo100": 3.6,
+            "topSpeedKmh": 337,
+            "unitsProduced": 150
+          },
+          "fact": "O número é o da largada de Stirling Moss na Mille Miglia de 1955: 7h22 da manhã."
+        },
+        {
+          "id": "mercedes-amg-slr-mclaren-roadster",
+          "name": "Roadster",
+          "years": "2007–2009",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 626,
+            "zeroTo100": 3.8,
+            "topSpeedKmh": 332
+          }
+        },
+        {
+          "id": "mercedes-amg-slr-mclaren-stirling-moss",
+          "name": "Stirling Moss",
+          "years": "2009",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 650,
+            "topSpeedKmh": 350,
+            "unitsProduced": 75
+          },
+          "fact": "Sem teto nem para-brisa; foram 75 unidades."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-clk-dtm-amg",
+      "brandId": "mercedes-amg",
+      "name": "CLK DTM AMG",
+      "generations": [
+        {
+          "id": "mercedes-amg-clk-dtm-amg",
+          "name": "CLK DTM AMG",
+          "years": "2004–2006",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 582,
+            "zeroTo100": 3.9,
+            "topSpeedKmh": 320,
+            "unitsProduced": 100
+          }
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-clk-63-amg-black-series",
+      "brandId": "mercedes-amg",
+      "name": "CLK 63 AMG Black Series",
+      "generations": [
+        {
+          "id": "mercedes-amg-clk-63-amg-black-series",
+          "name": "CLK 63 AMG Black Series",
+          "years": "2007–2009",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 507,
+            "zeroTo100": 4.3,
+            "topSpeedKmh": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-c-63",
+      "brandId": "mercedes-amg",
+      "name": "C 63",
+      "generations": [
+        {
+          "id": "mercedes-amg-c-63-w204",
+          "name": "W204",
+          "years": "2007–2015",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 457,
+            "zeroTo100": 4.5,
+            "topSpeedKmh": 250
+          },
+          "fact": "O V8 6.2 aspirado foi o primeiro motor projetado inteiramente pela AMG."
+        },
+        {
+          "id": "mercedes-amg-c-63-w204-coupe-black-series",
+          "name": "W204 Coupé Black Series",
+          "years": "2011–2013",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 517,
+            "zeroTo100": 4.2,
+            "topSpeedKmh": 300,
+            "unitsProduced": 800
+          }
+        },
+        {
+          "id": "mercedes-amg-c-63-w205",
+          "name": "W205",
+          "years": "2015–2021",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 476,
+            "zeroTo100": 4.1,
+            "topSpeedKmh": 250
+          }
+        },
+        {
+          "id": "mercedes-amg-c-63-w206-s-e-performance",
+          "name": "W206 S E Performance",
+          "years": "2022–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 680,
+            "zeroTo100": 3.4,
+            "topSpeedKmh": 280
+          },
+          "fact": "Trocou o V8 por um 2.0 de quatro cilindros híbrido."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-sl-65-amg-black-series",
+      "brandId": "mercedes-amg",
+      "name": "SL 65 AMG Black Series",
+      "generations": [
+        {
+          "id": "mercedes-amg-sl-65-amg-black-series",
+          "name": "SL 65 AMG Black Series",
+          "years": "2008–2010",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 670,
+            "zeroTo100": 3.8,
+            "topSpeedKmh": 320,
+            "unitsProduced": 350
+          }
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-sls-amg",
+      "brandId": "mercedes-amg",
+      "name": "SLS AMG",
+      "generations": [
+        {
+          "id": "mercedes-amg-sls-amg",
+          "name": "SLS AMG",
+          "years": "2010–2014",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 571,
+            "zeroTo100": 3.8,
+            "topSpeedKmh": 317
+          },
+          "fact": "Primeiro carro desenvolvido do zero pela AMG; trouxe de volta as portas asa de gaivota."
+        },
+        {
+          "id": "mercedes-amg-sls-amg-roadster",
+          "name": "Roadster",
+          "years": "2011–2014",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 571,
+            "zeroTo100": 3.8,
+            "topSpeedKmh": 317
+          }
+        },
+        {
+          "id": "mercedes-amg-sls-amg-gt3",
+          "name": "GT3",
+          "years": "2011–2015",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Venceu as 24 Horas de Nürburgring e as 24 Horas de Spa em 2013."
+        },
+        {
+          "id": "mercedes-amg-sls-amg-gt",
+          "name": "GT",
+          "years": "2012–2014",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 591,
+            "zeroTo100": 3.7,
+            "topSpeedKmh": 320
+          }
+        },
+        {
+          "id": "mercedes-amg-sls-amg-black-series",
+          "name": "Black Series",
+          "years": "2013–2014",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 631,
+            "zeroTo100": 3.6,
+            "topSpeedKmh": 315
+          }
+        },
+        {
+          "id": "mercedes-amg-sls-amg-electric-drive",
+          "name": "Electric Drive",
+          "years": "2013–2014",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 751,
+            "zeroTo100": 3.9,
+            "topSpeedKmh": 250
+          },
+          "fact": "Elétrico com quatro motores, um por roda; menos de cem foram feitos."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-a-45",
+      "brandId": "mercedes-amg",
+      "name": "A 45",
+      "generations": [
+        {
+          "id": "mercedes-amg-a-45-w176",
+          "name": "W176",
+          "years": "2013–2018",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 360,
+            "zeroTo100": 4.6,
+            "topSpeedKmh": 250
+          }
+        },
+        {
+          "id": "mercedes-amg-a-45-s-w177",
+          "name": "S (W177)",
+          "years": "2019–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 421,
+            "zeroTo100": 3.9,
+            "topSpeedKmh": 270
+          },
+          "fact": "O 2.0 de 421 cv era o quatro cilindros de série mais potente do mundo no lançamento."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-amg-gt",
+      "brandId": "mercedes-amg",
+      "name": "AMG GT",
+      "generations": [
+        {
+          "id": "mercedes-amg-amg-gt-gt-s",
+          "name": "GT S",
+          "years": "2014–2020",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 510,
+            "zeroTo100": 3.8,
+            "topSpeedKmh": 310
+          },
+          "fact": "Segundo carro desenvolvido inteiramente pela AMG, depois do SLS."
+        },
+        {
+          "id": "mercedes-amg-amg-gt-gt",
+          "name": "GT",
+          "years": "2015–2021",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 462,
+            "zeroTo100": 4,
+            "topSpeedKmh": 304
+          }
+        },
+        {
+          "id": "mercedes-amg-amg-gt-gt3",
+          "name": "GT3",
+          "years": "2016–hoje",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Venceu as 24 Horas de Nürburgring de 2016, com quatro AMG GT3 nos quatro primeiros lugares."
+        },
+        {
+          "id": "mercedes-amg-amg-gt-gt-r",
+          "name": "GT R",
+          "years": "2016–2021",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 585,
+            "zeroTo100": 3.6,
+            "topSpeedKmh": 318
+          },
+          "fact": "O verde do lançamento lembra o apelido de Nürburgring, Inferno Verde, onde o carro foi desenvolvido."
+        },
+        {
+          "id": "mercedes-amg-amg-gt-gt-r-pro",
+          "name": "GT R Pro",
+          "years": "2019",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 585,
+            "zeroTo100": 3.6,
+            "topSpeedKmh": 318,
+            "unitsProduced": 750
+          }
+        },
+        {
+          "id": "mercedes-amg-amg-gt-black-series",
+          "name": "Black Series",
+          "years": "2020–2021",
+          "rarity": "epico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 730,
+            "zeroTo100": 3.2,
+            "topSpeedKmh": 325
+          },
+          "fact": "Fez 6min43s616 em Nürburgring em 2020, recorde para carros de série na época."
+        },
+        {
+          "id": "mercedes-amg-amg-gt-gt-63-c192",
+          "name": "GT 63 (C192)",
+          "years": "2023–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 585,
+            "zeroTo100": 3.2,
+            "topSpeedKmh": 315
+          },
+          "fact": "A segunda geração ganhou tração integral e dois bancos traseiros."
+        },
+        {
+          "id": "mercedes-amg-amg-gt-gt-63-s-e-performance-c192",
+          "name": "GT 63 S E Performance (C192)",
+          "years": "2024–hoje",
+          "rarity": "epico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 816,
+            "zeroTo100": 2.8,
+            "topSpeedKmh": 320
+          }
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-amg-gt-4-portas",
+      "brandId": "mercedes-amg",
+      "name": "AMG GT 4 portas",
+      "generations": [
+        {
+          "id": "mercedes-amg-amg-gt-4-portas-gt-63-s",
+          "name": "GT 63 S",
+          "years": "2018–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 639,
+            "zeroTo100": 3.2,
+            "topSpeedKmh": 315
+          }
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-sl-63",
+      "brandId": "mercedes-amg",
+      "name": "SL 63",
+      "generations": [
+        {
+          "id": "mercedes-amg-sl-63-sl-63-r232",
+          "name": "SL 63 (R232)",
+          "years": "2021–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 585,
+            "zeroTo100": 3.6,
+            "topSpeedKmh": 315
+          },
+          "fact": "Primeiro SL desenvolvido pela AMG."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-amg-one",
+      "brandId": "mercedes-amg",
+      "name": "AMG ONE",
+      "generations": [
+        {
+          "id": "mercedes-amg-amg-one",
+          "name": "AMG ONE",
+          "years": "2022–2024",
+          "rarity": "lendario",
+          "tags": [
+            "hipercarro",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 1063,
+            "zeroTo100": 2.9,
+            "topSpeedKmh": 352,
+            "unitsProduced": 275
+          },
+          "fact": "Usa o V6 1.6 turbo híbrido do Mercedes de Fórmula 1; fez 6min35s183 em Nürburgring em 2022."
+        }
+      ]
+    }
+  ]
+}
