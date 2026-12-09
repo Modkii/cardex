@@ -56,6 +56,7 @@
     "catalog:import": "node scripts/catalog-import.js",
     "catalog:import:remove": "node scripts/catalog-import.js --remover",
     "scene:build": "node scripts/scene-build.js",
+    "ink:build": "node scripts/ink-build.js",
     "lint": "expo lint",
     "test": "jest",
     "test:cloud": "node --env-file=.env --env-file-if-exists=.env.test.local node_modules/jest/bin/jest.js src/data/supabase/cloud.test.ts",
