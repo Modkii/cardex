@@ -8,7 +8,7 @@ import type { RgbaImage } from './png';
 export interface ImageAnalysis {
   width: number;
   height: number;
-  /** A imagem tem fundo transparente; senão o fundo é o branco ligado à borda. */
+  /** A imagem tem fundo transparente; senão o fundo é a cor lisa da borda, ligada a ela. */
   hasAlpha: boolean;
   /** Luminância 0–1, composta sobre branco. */
   lum: Float32Array;
@@ -25,7 +25,57 @@ export interface ImageAnalysis {
   white: number;
 }
 
-const WHITE_BACKGROUND = 0.965;
+/**
+ * Quanto um pixel pode se afastar da cor do fundo, em cada canal (0–255), e
+ * ainda ser fundo. As fotos de catálogo têm o fundo liso (ex.: 247, 247, 247)
+ * com um pouco de ruído de compressão perto do carro.
+ */
+const BACKGROUND_TOLERANCE = 8;
+/** Pedaços da máscara menores que esta fração do maior são ruído, não carro. */
+const SPECK_FRACTION = 0.001;
+
+/** A cor do fundo: a mediana de cada canal nos pixels da borda da imagem. */
+function borderColor(image: RgbaImage): [number, number, number] {
+  const { width, height, data } = image;
+  const channels: number[][] = [[], [], []];
+  const add = (x: number, y: number) => {
+    const i = (y * width + x) * 4;
+    for (let c = 0; c < 3; c++) channels[c].push(data[i + c]);
+  };
+  for (let x = 0; x < width; x++) {
+    add(x, 0);
+    add(x, height - 1);
+  }
+  for (let y = 0; y < height; y++) {
+    add(0, y);
+    add(width - 1, y);
+  }
+  const median = (values: number[]) => values.sort((a, b) => a - b)[values.length >> 1];
+  return [median(channels[0]), median(channels[1]), median(channels[2])];
+}
+
+/** Os pedaços da máscara (4 vizinhos), cada um como a lista dos seus pixels. */
+function maskPieces(mask: Uint8Array, width: number, height: number): number[][] {
+  const seen = new Uint8Array(mask.length);
+  const pieces: number[][] = [];
+  for (let start = 0; start < mask.length; start++) {
+    if (mask[start] === 0 || seen[start] === 1) continue;
+    seen[start] = 1;
+    const piece = [start];
+    for (let k = 0; k < piece.length; k++) {
+      const i = piece[k];
+      const x = i % width;
+      const near = [x > 0 ? i - 1 : -1, x < width - 1 ? i + 1 : -1, i - width, i + width];
+      for (const j of near) {
+        if (j < 0 || j >= mask.length || mask[j] === 0 || seen[j] === 1) continue;
+        seen[j] = 1;
+        piece.push(j);
+      }
+    }
+    pieces.push(piece);
+  }
+  return pieces;
+}
 
 function blur3(src: Float32Array, width: number, height: number): Float32Array {
   const out = new Float32Array(src.length);
@@ -78,11 +128,17 @@ export function analyzeImage(image: RgbaImage): ImageAnalysis {
   }
 
   if (!hasAlpha) {
-    // Fundo = branco ligado à borda da imagem (4 vizinhos).
+    // Fundo = a cor lisa da borda, ligada à borda da imagem (4 vizinhos). O que tem a cor do
+    // fundo mas fica cercado pelo carro (um detalhe branco, um reflexo) continua sendo carro.
+    const [r0, g0, b0] = borderColor(image);
+    const isBackground = (i: number) =>
+      Math.abs(data[i * 4] - r0) <= BACKGROUND_TOLERANCE &&
+      Math.abs(data[i * 4 + 1] - g0) <= BACKGROUND_TOLERANCE &&
+      Math.abs(data[i * 4 + 2] - b0) <= BACKGROUND_TOLERANCE;
     const stack: number[] = [];
     const visit = (x: number, y: number) => {
       const i = y * width + x;
-      if (mask[i] === 0 || lum[i] < WHITE_BACKGROUND) return;
+      if (mask[i] === 0 || !isBackground(i)) return;
       mask[i] = 0;
       stack.push(i);
     };
@@ -105,6 +161,18 @@ export function analyzeImage(image: RgbaImage): ImageAnalysis {
     }
   }
 
+  if (!hasAlpha) {
+    // Pontinhos soltos em volta do carro (ruído do fundo) saem; pedaços de verdade, como um
+    // retrovisor, ficam. Um recorte transparente fica como veio: lá, um pedaço pequeno é de
+    // propósito (a antena do Bronco é uma fileira de pixels soltos).
+    const pieces = maskPieces(mask, width, height);
+    const largest = pieces.reduce((max, piece) => Math.max(max, piece.length), 0);
+    for (const piece of pieces) {
+      if (piece.length >= largest * SPECK_FRACTION) continue;
+      for (const i of piece) mask[i] = 0;
+    }
+  }
+
   const box = { x0: width, y0: height, x1: -1, y1: -1 };
   const inside: number[] = [];
   for (let y = 0; y < height; y++) {
@@ -119,7 +187,7 @@ export function analyzeImage(image: RgbaImage): ImageAnalysis {
     }
   }
   if (inside.length === 0) {
-    throw new Error('não encontrei o carro na imagem: ela precisa ter o carro recortado, com fundo transparente ou branco');
+    throw new Error('não encontrei o carro na imagem: ela precisa ter o carro recortado, com fundo transparente ou de uma cor lisa');
   }
 
   // Para as bordas internas o fundo vale cinza médio: o contorno entra pela máscara, não pelo branco.
