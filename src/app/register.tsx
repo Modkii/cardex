@@ -11,9 +11,11 @@ import { Screen } from '@/components/Screen';
 import { TextField } from '@/components/TextField';
 import { GALLERY_DENIED } from '@/capture/useCapture';
 import { searchGenerations } from '@/catalog/catalog';
-import { useServices } from '@/data/services';
 import type { GenerationRef, Sighting } from '@/domain/types';
+import { captureGain } from '@/progress/level';
+import { captureNotice } from '@/progress/levelText';
 import { useSightings } from '@/state/SightingsContext';
+import { useCardexData } from '@/state/useCardexData';
 import { themedStyles } from '@/theme/theme';
 import { tokens } from '@/theme/tokens';
 
@@ -23,7 +25,7 @@ export default function RegisterScreen() {
   const params = useLocalSearchParams<{ photoUri?: string; source?: string }>();
   const photoUri = params.photoUri ?? '';
   const source: Sighting['source'] = params.source === 'camera' ? 'camera' : 'gallery';
-  const { catalog } = useServices();
+  const { catalog, captured, loading, error: loadError } = useCardexData();
   const { add } = useSightings();
 
   const [query, setQuery] = useState('');
@@ -92,6 +94,9 @@ export default function RegisterScreen() {
     setError(null);
     try {
       const generationId = custom ? null : (selected?.generation.id ?? null);
+      // O aviso de XP do card é calculado antes de salvar, com as capturas de antes (spec, 12.4).
+      // Sem as capturas carregadas, a conta anunciaria nível e borda errados: o card abre sem aviso.
+      const gain = generationId !== null && !loading && !loadError ? captureGain(catalog, captured, generationId) : null;
       await add({
         generationId,
         customName: custom ? name : null,
@@ -102,7 +107,11 @@ export default function RegisterScreen() {
         lng: null,
       });
       if (generationId === null) router.replace('/(tabs)/profile');
-      else router.replace({ pathname: '/card/[generationId]', params: { generationId } });
+      else
+        router.replace({
+          pathname: '/card/[generationId]',
+          params: gain ? { generationId, notice: captureNotice(gain) } : { generationId },
+        });
     } catch {
       setError('Não foi possível salvar a captura. Verifique a conexão e tente de novo.');
       savingRef.current = false;

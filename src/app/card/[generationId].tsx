@@ -26,7 +26,8 @@ const SOURCE_LABEL = { camera: 'Câmera', gallery: 'Galeria' } as const;
 export default function CardScreen() {
   const router = useRouter();
   const styles = useStyles();
-  const { generationId } = useLocalSearchParams<{ generationId: string }>();
+  // `notice`: o aviso de XP, só quando o card abre logo depois de registrar (spec, 12.4).
+  const { generationId, notice } = useLocalSearchParams<{ generationId: string; notice?: string }>();
   const { catalog, sightings } = useCardexData();
   const { remove } = useSightings();
   const { width } = useWindowDimensions();
@@ -36,6 +37,8 @@ export default function CardScreen() {
   const [deleting, setDeleting] = useState(false);
   const [deleteMessage, setDeleteMessage] = useState<string | null>(null);
   const [deleteDetail, setDeleteDetail] = useState<string | null>(null);
+  // Apagar uma captura aqui deixa o aviso de XP desatualizado: ele some.
+  const [noticeHidden, setNoticeHidden] = useState(false);
   const ref = generationId ? getGenerationRef(catalog, generationId) : undefined;
 
   if (!ref) {
@@ -74,6 +77,7 @@ export default function CardScreen() {
     setDeleteDetail(null);
     try {
       await remove(sighting.id);
+      setNoticeHidden(true);
       setToDelete(null);
       setViewing(null);
     } catch (error) {
@@ -91,6 +95,15 @@ export default function CardScreen() {
 
   return (
     <Screen eyebrow={`${brand.name} · ${model.name}`} title={generation.name} scroll onBack={() => router.back()}>
+      {notice && !noticeHidden ? (
+        <View style={styles.notice} accessibilityRole="alert">
+          {notice.split(/\r?\n/).map((line) => (
+            <AppText key={line} variant="caption">
+              {line}
+            </AppText>
+          ))}
+        </View>
+      ) : null}
       <Pressable
         style={[styles.hero, { width: hero, height: hero }]}
         disabled={!latest}
@@ -212,6 +225,14 @@ export default function CardScreen() {
 }
 
 const useStyles = themedStyles((theme) => ({
+  notice: {
+    gap: tokens.space.xs,
+    padding: tokens.space.md,
+    borderRadius: tokens.radii.sm,
+    borderWidth: tokens.border,
+    borderColor: theme.colors.hairline,
+    backgroundColor: theme.colors.surface,
+  },
   hero: {
     alignSelf: 'center',
     alignItems: 'center',

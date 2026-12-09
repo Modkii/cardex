@@ -215,3 +215,30 @@ describe('CardScreen · deletar foto', () => {
     expect(await screen.findByText('O Supabase ainda não deixa apagar capturas: falta rodar o SQL de permissão no painel.')).toBeTruthy();
   });
 });
+
+describe('CardScreen · aviso de XP', () => {
+  test('o aviso de XP aparece no alto do card', async () => {
+    mockParams = { generationId: 'porsche-911-993', notice: ['+20 XP · Subiu para o nível 14', 'Nova borda: Rara'].join(String.fromCharCode(10)) };
+    await renderWithProviders(<CardScreen />, { sightings: [makeSighting({ generationId: 'porsche-911-993' })] });
+    expect(await screen.findByText('+20 XP · Subiu para o nível 14')).toBeTruthy();
+    expect(screen.getByText('Nova borda: Rara')).toBeTruthy();
+  });
+
+  test('sem aviso, o card não fala de XP', async () => {
+    mockParams = { generationId: 'porsche-911-993' };
+    await renderWithProviders(<CardScreen />, { sightings: [makeSighting({ generationId: 'porsche-911-993' })] });
+    await screen.findByText('Visto 1x');
+    expect(screen.queryByText(/XP/)).toBeNull();
+  });
+
+  test('apagar a captura no card esconde o aviso', async () => {
+    mockParams = { generationId: 'porsche-911-993', notice: '+80 XP · Subiu para o nível 6' };
+    const remove = jest.fn(async () => undefined);
+    await renderWithProviders(<CardScreen />, { sightings: [makeSighting({ generationId: 'porsche-911-993' })], repository: { remove } });
+    expect(await screen.findByText('+80 XP · Subiu para o nível 6')).toBeTruthy();
+    await fireEvent.press(screen.getByText('DELETAR FOTO'));
+    await fireEvent.press(screen.getByText('DELETAR'));
+    expect(await screen.findByText('Visto 0x')).toBeTruthy();
+    expect(screen.queryByText('+80 XP · Subiu para o nível 6')).toBeNull();
+  });
+});

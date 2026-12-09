@@ -43,7 +43,7 @@ function savedFrom(input: NewSighting): Sighting {
   };
 }
 
-async function renderRegister(add: SightingsRepository['add']) {
+async function renderRegister(add: SightingsRepository['add'], { list = async () => [] }: { list?: SightingsRepository['list'] } = {}) {
   const auth: AuthService = {
     getCurrentUser: jest.fn(async () => user),
     signUp: jest.fn(),
@@ -51,7 +51,7 @@ async function renderRegister(add: SightingsRepository['add']) {
     signOut: jest.fn(),
     updateName: jest.fn(),
   };
-  const sightings: SightingsRepository = { list: jest.fn(async () => []), add, remove: jest.fn(async () => undefined) };
+  const sightings: SightingsRepository = { list: jest.fn(list), add, remove: jest.fn(async () => undefined) };
   const services: Services = { auth, sightings, catalog: testCatalog, storage: 'local', profilePhoto: noProfilePhoto, showroom: noShowroom };
   await render(
     <ServicesProvider services={services}>
@@ -139,6 +139,34 @@ describe('RegisterScreen', () => {
         lng: null,
       }),
     );
+    await waitFor(() =>
+      expect(mockReplace).toHaveBeenCalledWith({
+        pathname: '/card/[generationId]',
+        params: { generationId: 'porsche-911-993', notice: '+80 XP · Subiu para o nível 6' },
+      }),
+    );
+  });
+
+  test('versão que já estava na Cardex: o aviso diz que não deu XP', async () => {
+    const add = jest.fn(async (_userId: string, input: NewSighting) => savedFrom(input));
+    await renderRegister(add, { list: async () => [savedFrom({ generationId: 'porsche-911-993', customName: null, sourcePhotoUri: '', takenAt: '2026-01-01T00:00:00.000Z', source: 'camera', lat: null, lng: null })] });
+    await fireEvent.changeText(screen.getByLabelText('Buscar no catálogo'), '993');
+    await fireEvent.press(await screen.findByText('Porsche · 911 · 993'));
+    await fireEvent.press(screen.getByText('REGISTRAR'));
+    await waitFor(() =>
+      expect(mockReplace).toHaveBeenCalledWith({
+        pathname: '/card/[generationId]',
+        params: { generationId: 'porsche-911-993', notice: 'Já estava na sua Cardex: sem XP novo' },
+      }),
+    );
+  });
+
+  test('sem as capturas carregadas, o card abre sem aviso', async () => {
+    const add = jest.fn(async (_userId: string, input: NewSighting) => savedFrom(input));
+    await renderRegister(add, { list: async () => { throw new Error('sem rede'); } });
+    await fireEvent.changeText(screen.getByLabelText('Buscar no catálogo'), '993');
+    await fireEvent.press(await screen.findByText('Porsche · 911 · 993'));
+    await fireEvent.press(screen.getByText('REGISTRAR'));
     await waitFor(() =>
       expect(mockReplace).toHaveBeenCalledWith({ pathname: '/card/[generationId]', params: { generationId: 'porsche-911-993' } }),
     );
