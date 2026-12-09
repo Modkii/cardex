@@ -12,10 +12,12 @@ export interface SceneVehicle {
 }
 
 /**
- * Os veículos da cena: o Jesko e o Bronco e depois os doze que o Gabriel mandou
- * em 2026-12-09, na ordem da lista dele. Desde 2026-12-09 a cena não segue mais
- * esta ordem: ela é sorteada (`shuffledOrder`). O Focus RS, de um pedido
- * anterior, ainda não tem imagem e fica de fora até ganhar uma.
+ * Os veículos da cena: o Jesko e o Bronco, os doze que o Gabriel mandou em
+ * 2026-12-09, na ordem da lista dele, e os vinte e dois que ele mandou depois,
+ * no mesmo dia, só com as fotos (nomes e classes são escolha do Claude, pelas
+ * fotos). Desde 2026-12-09 a cena não segue mais esta ordem: ela é sorteada
+ * (`shuffledOrder`). O Focus RS, de um pedido anterior, ainda não tem imagem e
+ * fica de fora até ganhar uma.
  */
 export const SCENE_CYCLE: readonly SceneVehicle[] = [
   { id: 'jesko', name: 'Koenigsegg Jesko', classLabel: 'Hipercarro' },
@@ -32,6 +34,28 @@ export const SCENE_CYCLE: readonly SceneVehicle[] = [
   { id: 'laferrari', name: 'Ferrari LaFerrari', classLabel: 'Hipercarro' },
   { id: 'p1', name: 'McLaren P1', classLabel: 'Hipercarro' },
   { id: 'wraith', name: 'Rolls-Royce Wraith', classLabel: 'Grã-turismo' },
+  { id: 'one-1', name: 'Koenigsegg One:1', classLabel: 'Hipercarro' },
+  { id: 'veyron', name: 'Bugatti Veyron', classLabel: 'Hipercarro' },
+  { id: 'r8', name: 'Audi R8', classLabel: 'Supercarro' },
+  { id: 'rs6-avant', name: 'Audi RS 6 Avant', classLabel: 'Perua' },
+  { id: 'rx-7', name: 'Mazda RX-7', classLabel: 'Esportivo' },
+  { id: 'amg-gt', name: 'Mercedes-AMG GT Coupé', classLabel: 'Esportivo' },
+  { id: 'm8', name: 'BMW M8', classLabel: 'Grã-turismo' },
+  { id: 'm4', name: 'BMW M4', classLabel: 'Esportivo' },
+  { id: 'viper', name: 'Dodge Viper', classLabel: 'Esportivo' },
+  { id: 'challenger', name: 'Dodge Challenger', classLabel: 'Muscle car' },
+  { id: 'camaro', name: 'Chevrolet Camaro', classLabel: 'Muscle car' },
+  { id: 'continental-gt', name: 'Bentley Continental GT', classLabel: 'Grã-turismo' },
+  { id: 'civic-type-r', name: 'Honda Civic Type R', classLabel: 'Hatch' },
+  { id: 'lfa', name: 'Lexus LFA', classLabel: 'Supercarro' },
+  { id: 'valkyrie', name: 'Aston Martin Valkyrie', classLabel: 'Hipercarro' },
+  { id: 'db5', name: 'Aston Martin DB5', classLabel: 'Clássico' },
+  { id: 'ferrari-812', name: 'Ferrari 812 Superfast', classLabel: 'Grã-turismo' },
+  { id: 'amg-one', name: 'Mercedes-AMG One', classLabel: 'Hipercarro' },
+  { id: 'senna', name: 'McLaren Senna', classLabel: 'Pista' },
+  { id: 'murcielago', name: 'Lamborghini Murciélago', classLabel: 'Supercarro' },
+  { id: 'elise', name: 'Lotus Elise', classLabel: 'Roadster' },
+  { id: 'purosangue', name: 'Ferrari Purosangue', classLabel: 'SUV' },
   { id: 'focus-rs', name: 'Ford Focus RS', classLabel: 'Hatch' },
 ];
 

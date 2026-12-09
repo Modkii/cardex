@@ -144,7 +144,7 @@ describe('cena de pontos na tela Cardex', () => {
     expect(screen.getByText('KOENIGSEGG JESKO')).toBeTruthy();
   });
 
-  test('os doze carros de 2026-12-09 estão no ciclo, depois do Jesko e do Bronco', () => {
+  test('os doze e os vinte e dois carros de 2026-12-09 estão no ciclo, depois do Jesko e do Bronco', () => {
     expect(CYCLE.map((v) => v.id)).toEqual([
       'jesko',
       'bronco',
@@ -160,6 +160,28 @@ describe('cena de pontos na tela Cardex', () => {
       'laferrari',
       'p1',
       'wraith',
+      'one-1',
+      'veyron',
+      'r8',
+      'rs6-avant',
+      'rx-7',
+      'amg-gt',
+      'm8',
+      'm4',
+      'viper',
+      'challenger',
+      'camaro',
+      'continental-gt',
+      'civic-type-r',
+      'lfa',
+      'valkyrie',
+      'db5',
+      'ferrari-812',
+      'amg-one',
+      'senna',
+      'murcielago',
+      'elise',
+      'purosangue',
     ]);
   });
 

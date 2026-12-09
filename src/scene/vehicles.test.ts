@@ -20,7 +20,7 @@ function fakeData(id: string, first: [number, number, number] = [200, 400, 85], 
 }
 
 describe('ciclo da cena', () => {
-  test('os veículos, na ordem que o Gabriel pediu: os dois primeiros, os doze de 2026-12-09 e o Focus RS, ainda sem imagem', () => {
+  test('os veículos, na ordem que o Gabriel pediu: os dois primeiros, os doze e os vinte e dois de 2026-12-09 e o Focus RS, ainda sem imagem', () => {
     expect(SCENE_CYCLE.map((v) => [v.id, v.name, v.classLabel])).toEqual([
       ['jesko', 'Koenigsegg Jesko', 'Hipercarro'],
       ['bronco', 'Ford Bronco', 'Off-road'],
@@ -36,6 +36,28 @@ describe('ciclo da cena', () => {
       ['laferrari', 'Ferrari LaFerrari', 'Hipercarro'],
       ['p1', 'McLaren P1', 'Hipercarro'],
       ['wraith', 'Rolls-Royce Wraith', 'Grã-turismo'],
+      ['one-1', 'Koenigsegg One:1', 'Hipercarro'],
+      ['veyron', 'Bugatti Veyron', 'Hipercarro'],
+      ['r8', 'Audi R8', 'Supercarro'],
+      ['rs6-avant', 'Audi RS 6 Avant', 'Perua'],
+      ['rx-7', 'Mazda RX-7', 'Esportivo'],
+      ['amg-gt', 'Mercedes-AMG GT Coupé', 'Esportivo'],
+      ['m8', 'BMW M8', 'Grã-turismo'],
+      ['m4', 'BMW M4', 'Esportivo'],
+      ['viper', 'Dodge Viper', 'Esportivo'],
+      ['challenger', 'Dodge Challenger', 'Muscle car'],
+      ['camaro', 'Chevrolet Camaro', 'Muscle car'],
+      ['continental-gt', 'Bentley Continental GT', 'Grã-turismo'],
+      ['civic-type-r', 'Honda Civic Type R', 'Hatch'],
+      ['lfa', 'Lexus LFA', 'Supercarro'],
+      ['valkyrie', 'Aston Martin Valkyrie', 'Hipercarro'],
+      ['db5', 'Aston Martin DB5', 'Clássico'],
+      ['ferrari-812', 'Ferrari 812 Superfast', 'Grã-turismo'],
+      ['amg-one', 'Mercedes-AMG One', 'Hipercarro'],
+      ['senna', 'McLaren Senna', 'Pista'],
+      ['murcielago', 'Lamborghini Murciélago', 'Supercarro'],
+      ['elise', 'Lotus Elise', 'Roadster'],
+      ['purosangue', 'Ferrari Purosangue', 'SUV'],
       ['focus-rs', 'Ford Focus RS', 'Hatch'],
     ]);
   });
