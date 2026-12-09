@@ -2,7 +2,7 @@
 
 **Objetivo:** aplicar as seis etapas da seção 11 do spec, em ordem, sem quebrar o que já funciona.
 
-**Arquitetura:** um tema (`src/theme/theme.tsx`) que todo componente lê por `useTheme()`; superfícies de vidro num componente só (`Glass`); um painel de baixo (`Sheet`) reaproveitado na captura e na foto de perfil; a tinta do portfólio (`src/ink/inkShader.ts`) reaproveitada nos fundos.
+**Arquitetura:** um tema (`src/theme/theme.tsx`) que todo componente lê por `useTheme()`; superfícies de vidro num componente só (`Glass`); um painel de baixo (`Sheet`) reaproveitado na captura e na foto de perfil; a tinta do portfólio nos fundos, simulada no computador e gravada em chapas (`scripts/ink/`, `src/ink/plates/`).
 
 **Stack:** Expo SDK 58, expo-router, Skia 2.14, Reanimated 4.7, `expo-blur` (nova, incluída no Expo Go), AsyncStorage.
 
@@ -15,7 +15,7 @@ O que um próximo trabalho precisa saber:
 - **Nada disso foi visto num iPhone.** Foi conferido com `npx jest`, `npx tsc --noEmit`, o bundle do Metro e um quadro parado da cena desenhado no CanvasKit. Espaçamento, desfoque, contraste e desempenho dependem do olho do Gabriel.
 - **Cor só pelo tema:** `useTheme()` e `themedStyles()`, de `src/theme/theme.tsx`. O `tokens.ts` ficou só com medidas e tipografia.
 - **O vidro** é `src/components/Glass.tsx` (`expo-blur` com um véu por cima). Trocar pelo `expo-glass-effect` (iOS 26) é mexer só nesse arquivo.
-- **A tinta de fundo** é `src/ink/InkField.tsx`: o shader dos cards com a disposição de gotas e o balanço do portfólio (`src/ink/inkChain.ts`), em meia resolução e 20 quadros por segundo.
+- **A tinta de fundo** (Perfil, Coleção e céu do mostruário) é `src/ink/InkField.tsx` desenhando uma chapa de `src/ink/plates/`. As chapas saem de `npm run ink:build`, que roda no Node o motor de partículas do portfólio reescrito em `scripts/ink/` (uns 4 minutos para as três). Para mudar a composição de uma tela, troque a semente em `scripts/ink/plateSpecs.ts` e gere de novo. No app só há o balanço do portfólio, em meia resolução e 20 quadros por segundo: **a gota não abre mais ao vivo**, a tinta já aparece marmorizada (o Gabriel pediu os formatos das imagens do portfólio em 2026-12-09; rodar a simulação no Expo Go não dá). A tinta em volta dos cards (`Suminagashi.tsx`, `inkShader.ts`) não mudou.
 - **A foto de perfil na nuvem não foi testada no Supabase real.** Usa o bucket `sightings`, em `<usuário>/avatar-<momento>.jpg`, sem migration nova.
 - **Badges:** só os espaços, um por coleção que tem carros. Nenhuma regra de conquista existe.
 - **Cena de pontos:** Vantage, Focus RS e GT 63 S esperam as imagens que o Gabriel ficou de mandar (`cena/fontes/`, fora do git; gerar com `npm run scene:build`).
