@@ -6,6 +6,59 @@
   },
   "models": [
     {
+      "id": "infiniti-q45",
+      "brandId": "infiniti",
+      "name": "Q45",
+      "generations": [
+        {
+          "id": "infiniti-q45",
+          "name": "Q45",
+          "years": "1989–2006",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Os primeiros anúncios da marca, em 1989, mostravam pedras, árvores e água, mas não o carro."
+        }
+      ]
+    },
+    {
+      "id": "infiniti-fx",
+      "brandId": "infiniti",
+      "name": "FX",
+      "generations": [
+        {
+          "id": "infiniti-fx",
+          "name": "FX",
+          "years": "2002–2017",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Ganhou uma edição com o nome de Sebastian Vettel quando a Infiniti patrocinava a Red Bull na Fórmula 1."
+        }
+      ]
+    },
+    {
+      "id": "infiniti-m",
+      "brandId": "infiniti",
+      "name": "M",
+      "generations": [
+        {
+          "id": "infiniti-m",
+          "name": "M",
+          "years": "2002–2019",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
       "id": "infiniti-g35",
       "brandId": "infiniti",
       "name": "G35",
@@ -26,6 +79,23 @@
       ]
     },
     {
+      "id": "infiniti-qx80",
+      "brandId": "infiniti",
+      "name": "QX80",
+      "generations": [
+        {
+          "id": "infiniti-qx80",
+          "name": "QX80",
+          "years": "2004–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
       "id": "infiniti-g37",
       "brandId": "infiniti",
       "name": "G37",
@@ -42,6 +112,41 @@
             "hp": 335
           },
           "fact": "Estreou o motor V6 VQ37VHR, que depois foi para o Nissan 370Z."
+        }
+      ]
+    },
+    {
+      "id": "infiniti-qx50",
+      "brandId": "infiniti",
+      "name": "QX50",
+      "generations": [
+        {
+          "id": "infiniti-qx50",
+          "name": "QX50",
+          "years": "2007–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Em 2018 estreou o VC-Turbo, primeiro motor de série com taxa de compressão variável."
+        }
+      ]
+    },
+    {
+      "id": "infiniti-q50",
+      "brandId": "infiniti",
+      "name": "Q50",
+      "generations": [
+        {
+          "id": "infiniti-q50",
+          "name": "Q50",
+          "years": "2013–2024",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
         }
       ]
     },

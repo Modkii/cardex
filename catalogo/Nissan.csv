@@ -1,6 +1,17 @@
 ﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações;IDs antigos
+Patrol;Patrol;1951–hoje;Comum;;;;;;Feito desde 1951, é o nome mais antigo ainda em uso na Nissan.;nissan-patrol;No Japão, de 1980 a 2007, chamava-se Safari. A geração Y62 também é o Infiniti QX80. Junta o Patrol Nismo, de 2015.;
+Skyline;Skyline;1957–hoje;Comum;;;;;;Em 1964, um Skyline 2000GT passou um Porsche 904 e liderou uma volta do GP do Japão.;nissan-skyline;Card de todos os Skyline que não são GT-R (os GT-R estão no modelo Skyline GT-R). As duas primeiras gerações saíram como Prince, marca que se juntou à Nissan em 1966. Os cupês V35 e V36 também estão na Infiniti (G35 e G37), e o sedã V37 é o Infiniti Q50.;
+Bluebird;Bluebird;1959–2001;Comum;;;;;;O 410, de 1963, teve o desenho feito pela Pininfarina.;nissan-bluebird;Saiu como Datsun até os anos 1980. O 510 tem card próprio.;
+Bluebird;510;1967–1973;Raro;;;;;;Com a equipe BRE, venceu o campeonato Trans-Am de carros até 2,5 litros em 1971 e 1972.;nissan-bluebird-510;Saiu como Datsun: 510 nos EUA, 1600 em outros países e Bluebird 1600 no Japão. Um 1600 SSS venceu o Rali Safari de 1970. Raridade é palpite.;
+Fairlady;Fairlady;1960–1970;Raro;;;;;;O nome veio do musical My Fair Lady, que o presidente da Nissan tinha visto na Broadway.;nissan-fairlady;Saiu como Datsun. Fora do Japão, Datsun 1500, 1600 e 2000 Roadster. Raridade é palpite.;
+Cedric;Cedric;1960–2004;Comum;;;;;;O nome veio de Cedric, o menino do livro O Pequeno Lorde, de Frances Hodgson Burnett.;nissan-cedric;"Junta o Gloria, gêmeo do Cedric a partir de 1971; antes disso, o Gloria era um carro da Prince. A versão Y31 seguiu sendo feita para táxis depois de 2004.";
+President;President;1965–2010;Comum;;;;;;;nissan-president;Sedã de luxo, o maior da Nissan no Japão. Raridade é palpite.;
+Sunny;Sunny;1966–2004;Comum;;;;;;O nome do primeiro, de 1966, foi escolhido num concurso aberto ao público.;nissan-sunny;"Saiu como Datsun até os anos 1980; fora do Japão, Datsun 1000, 1200 e B210, entre outros nomes. A partir de 1982, várias gerações foram vendidas fora do Japão como Sentra, que tem card próprio.";
+Laurel;Laurel;1968–2002;Comum;;;;;;As últimas gerações, de tração traseira, viraram carros comuns no drift japonês.;nissan-laurel;;
+R381;R381;1968;Mítico;pista;;;;;Venceu o GP do Japão de 1968.;nissan-r381;;
 Z;240Z a 280Z (S30);1969–1978;Raro;;151;;;;"Mostrou que um esportivo japonês podia ser bonito, rápido e barato; foi sucesso imediato nos Estados Unidos.";nissan-z-240z-s30;"Junta 240Z, 260Z, 280Z e Fairlady Z432. Vendido como Datsun; no Japão, Fairlady Z. Potência do 240Z americano. Até 2026-12-09 era só o 240Z (1969–1973); o 260Z e o 280Z não tinham card.";nissan-z-fairlady-z432-s30
 Z;240Z de rali (Safari);1971–1973;Mítico;pista;;;;;Venceu o Rali Safari, no Quênia, em 1971 e 1973.;nissan-z-240z-safari;;
+Z;280ZX (S130);1978–1983;Raro;;;;;;Teve a primeira versão turbo da linha Z, lançada em 1981.;nissan-z-280zx-s130;"Saiu como Datsun 280ZX; no Japão, Fairlady Z.";
 Z;300ZX (Z31);1983–1989;Raro;;;;;;Estreou o motor V6 na linha Z.;nissan-z-300zx-z31;;
 Z;300ZX Twin Turbo (Z32);1989–2000;Raro;;280;;250;;Um dos primeiros carros de série projetados em computador.;nissan-z-300zx-twin-turbo-z32;"280 cv no Japão e na Europa; 300 hp nos Estados Unidos.";
 Z;350Z (Z33);2002–2009;Comum;;280;5,9;250;;Trouxe o Z de volta depois de alguns anos fora do mercado americano.;nissan-z-350z-z33;A partir de 2007, 313 cv.;
@@ -12,6 +23,32 @@ Skyline GT-R;R32;1989–1994;Raro;;280;;;44497;A imprensa australiana o apelidou
 Skyline GT-R;R32 de corrida (Grupo A);1990–1993;Mítico;pista;;;;;Venceu as 29 corridas do campeonato japonês de turismo entre 1990 e 1993.;nissan-skyline-gt-r-r32-grupo-a;;
 Skyline GT-R;R33;1995–1998;Épico;;280;;;16713;Fez 7min59s em Nürburgring, a primeira volta abaixo de 8 minutos de um carro de série.;nissan-skyline-gt-r-r33;Junta R33, R33 LM (exemplar único de rua) e Nismo 400R. Unidades somadas (16668 + 1 + 44).;nissan-skyline-gt-r-r33-lm, nissan-skyline-gt-r-r33-nismo-400r
 Skyline GT-R;R34;1999–2005;Raro;;280;;;12315;Ficou famoso nos jogos Gran Turismo e no filme + Velozes + Furiosos, de 2003.;nissan-skyline-gt-r-r34;"Junta R34, V-Spec II Nür e Nismo Z-Tune. Unidades somadas (11578 + 718 + 19); os Z-Tune foram refeitos de R34 usados e os Nür podem já estar no total, confira. Houve também 285 M-Spec Nür.";nissan-skyline-gt-r-r34-v-spec-ii-nur, nissan-skyline-gt-r-r34-nismo-z-tune
+R382;R382;1969;Mítico;pista;;;;;Venceu o GP do Japão de 1969 com um V12 de 6 litros feito pela Nissan.;nissan-r382;;
+Leopard;Leopard;1980–1999;Comum;;;;;;;nissan-leopard;A geração F31 foi vendida nos EUA como Infiniti M30. Raridade é palpite.;
+Maxima;Maxima;1981–2023;Comum;;;;;;A geração de 1989 trazia no vidro traseiro a sigla 4DSC, de sedã esportivo de quatro portas em inglês.;nissan-maxima;No Japão, as gerações A32 e A33 eram o Cefiro.;
+March;March;1982–hoje;Comum;;;;;;O de 1992 foi eleito Carro do Ano na Europa em 1993, o primeiro japonês a ganhar o prêmio.;nissan-march;Fora do Brasil e do Japão, Micra. Vendido no Brasil a partir de 2011.;
+Sentra;Sentra;1982–hoje;Comum;;;;;;No México, o Sentra de 1991 foi feito até 2017 com o nome Tsuru e virou um táxi famoso.;nissan-sentra;Nas primeiras gerações, era o Sunny japonês com outro nome (o Sunny tem card próprio). Junta o SE-R, de 1991, querido pelos fãs.;
+240RS;240RS;1983;Exótico;;;;;;Feito para homologar o carro de rali do Grupo B, com motor 2.4 de 16 válvulas e tração traseira.;nissan-240rs;Feito sobre a base do Silvia S110. Cerca de 200 unidades de rua, o mínimo da homologação. Anos: confira. Raridade é palpite.;
+Pathfinder;Pathfinder;1985–hoje;Comum;;;;;;;nissan-pathfinder;Junta o Terrano, nome das primeiras gerações no Japão e na Europa.;
+Be-1;Be-1;1987;Épico;;;;;10000;Primeiro dos Pike Cars, carros de estilo retrô feitos em série curta sobre a base do March.;nissan-be-1;;
+Cefiro;Cefiro;1988–1994;Raro;;;;;;De tração traseira e motor de seis cilindros em linha, virou um carro comum no drift.;nissan-cefiro;"Só a 1ª geração (A31); as seguintes eram o Maxima com outro nome e ficam no card dele. Raridade é palpite.";
+Cima;Cima;1988–2022;Comum;;;;;;O sucesso da primeira geração, em plena bolha econômica, ganhou um nome no Japão: o fenômeno Cima.;nissan-cima;A geração F50, de 2001, também foi vendida nos EUA como Infiniti Q45.;
+Pao;Pao;1989–1991;Raro;;;;;;Pike Car de estilo retrô, também feito sobre a base do March.;nissan-pao;Cerca de 51 mil unidades, confira.;
+S-Cargo;S-Cargo;1989–1992;Épico;;;;;;O nome brinca com escargot, caracol em francês, por causa do formato.;nissan-s-cargo;Cerca de 8 mil unidades, confira. Raridade é palpite.;
+Primera;Primera;1990–2008;Comum;;;;;;Com Laurent Aïello, venceu o campeonato britânico de turismo, o BTCC, em 1999.;nissan-primera;Nos EUA, a 1ª e a 2ª geração foram vendidas como Infiniti G20.;
+R90CK;R90CK;1990;Mítico;pista;;;;;Com Mark Blundell, fez a pole position das 24 Horas de Le Mans de 1990.;nissan-r90ck;;
+Figaro;Figaro;1991;Raro;;;;;20000;"Os 20 mil exemplares foram vendidos por sorteio no Japão; hoje muitos rodam no Reino Unido, para onde foram levados usados.";nissan-figaro;;
+Altima;Altima;1992–hoje;Comum;;;;;;;nissan-altima;;
+Stagea;Stagea;1996–2007;Comum;;;;;;A versão 260RS, da Autech, usava o motor RB26 e a tração integral do Skyline GT-R.;nissan-stagea;Raridade é palpite.;
+Frontier;Frontier;1997–hoje;Comum;;;;;;;nissan-frontier;Fora das Américas, Navara. A Renault Alaskan e a Mercedes-Benz Classe X usam a base dela.;
+Cube;Cube;1998–2019;Comum;;;;;;A partir da 2ª geração, de 2002, a traseira é assimétrica, com o vidro dando a volta só de um lado.;nissan-cube;;
+Xterra;Xterra;1999–2015;Comum;;;;;;;nissan-xterra;;
+X-Trail;X-Trail;2000–hoje;Comum;;;;;;;nissan-x-trail;Desde 2013, nos EUA, a mesma geração é vendida como Rogue.;
+Murano;Murano;2002–hoje;Comum;;;;;;;nissan-murano;Junta o Murano CrossCabriolet, conversível vendido de 2011 a 2014.;
+Titan;Titan;2003–2024;Comum;;;;;;;nissan-titan;Picape grande, feita nos EUA.;
+Tiida;Tiida;2004–2012;Comum;;;;;;;nissan-tiida;Nos EUA, a 1ª geração do Versa. Na China, o nome seguiu em gerações novas.;
+Note;Note;2004–hoje;Comum;;;;;;A versão e-Power, de 2016, tem um motor a gasolina que só gera energia para o motor elétrico que move as rodas.;nissan-note;;
+Qashqai;Qashqai;2006–hoje;Comum;;;;;;É feito em Sunderland, na Inglaterra, e ajudou a popularizar os SUVs compactos na Europa.;nissan-qashqai;"Na Austrália e no Japão, a 1ª geração se chamava Dualis; nos EUA, a 2ª foi o Rogue Sport.";
 GT-R;R35;2007–2025;Comum;;480;3,5;310;;Cada motor é montado à mão por um só artesão, chamado takumi, que assina uma plaquinha no bloco.;nissan-gt-r-r35;"Junta R35 e R35 Nismo. Ficha de 2007; as últimas tinham 570 cv. Cerca de 48 mil unidades.";nissan-gt-r-r35-nismo
 GT-R;GT-R de corrida;2008–hoje;Mítico;pista;;;;;"Como GT500, foi campeão do Super GT em 2008, 2011, 2012, 2014 e 2015; como GT3, venceu as 12 Horas de Bathurst de 2015.";nissan-gt-r-nismo-gt500;Junta Nismo GT500 e Nismo GT3.;nissan-gt-r-nismo-gt3
 GT-R;GT-R50 by Italdesign;2020–2022;Exótico;;720;;;50;"Comemora os 50 anos do GT-R e da Italdesign; cada um custava cerca de 1 milhão de euros.";nissan-gt-r-gt-r50-by-italdesign;"Eram 50 previstas; confira quantas foram feitas.";
@@ -19,9 +56,16 @@ Silvia;S13;1988–1994;Raro;;;;;;Leve, de tração traseira e fácil de preparar
 Silvia;180SX;1989–1998;Raro;;;;;;"Versão hatch do S13, com faróis escamoteáveis; na Europa chamava-se 200SX.";nissan-silvia-180sx;;
 Silvia;S14;1993–1998;Raro;;220;;;;;nissan-silvia-s14;;
 Silvia;S15;1999–2002;Raro;;250;;;;"Última geração do Silvia; a Spec-R tinha 250 cv e câmbio de seis marchas.";nissan-silvia-s15;Raridade é palpite.;
+Pulsar;Pulsar;1978–2005;Comum;;;;;;Na Itália, a geração de 1982 virou o Alfa Romeo Arna, feito em sociedade com a Alfa.;nissan-pulsar;"O GTI-R tem card próprio. Na Europa, várias gerações saíram com outros nomes, como Cherry e Almera; nos EUA, Datsun 310 e Pulsar NX.";
 Pulsar;GTI-R;1990–1994;Épico;;230;;;;Hatch com tração integral e 230 cv, feito para homologar o carro do Mundial de Rali.;nissan-pulsar-gti-r;Raridade é palpite.;
 R91CP;R91CP;1991–1992;Mítico;pista;;;;;Venceu as 24 Horas de Daytona de 1992.;nissan-r91cp;;
 R390 GT1;R390 GT1;1997–1998;Mítico;pista;;;;;Em Le Mans de 1998, os quatro carros terminaram entre os dez primeiros, com um terceiro lugar.;nissan-r390-gt1;;
 R390 GT1;R390 GT1 (rua);1998;Mítico;;550;3,9;354;1;"Versão de rua feita para homologar o carro de Le Mans; ficou no acervo da Nissan.";nissan-r390-gt1-r390-gt1-rua;Unidades: 1 ou 2, conforme a fonte.;
+NV200;NV200;2009–hoje;Comum;;;;;;Em 2011, foi escolhido como o táxi do futuro de Nova York.;nissan-nv200;;
+Juke;Juke;2010–hoje;Comum;;;;;;;nissan-juke;Junta o Juke Nismo. Houve também o Juke-R, com o motor do GT-R, feito em poucas unidades.;
+Leaf;Leaf;2010–hoje;Comum;;;;;;Foi eleito Carro do Ano na Europa e Carro Mundial do Ano em 2011.;nissan-leaf;;
+Versa;Versa;2011–hoje;Comum;;;;;;;nissan-versa;Nos EUA, o nome começou em 2006, num carro que no Brasil era o Tiida. Em outros países, Sunny, Almera ou Latio.;
 DeltaWing;DeltaWing;2012;Mítico;pista;;;;;Correu em Le Mans em 2012 como carro experimental, com metade do peso e da potência dos outros protótipos.;nissan-deltawing;;
 GT-R LM Nismo;GT-R LM Nismo;2015;Mítico;pista;;;;;"Protótipo de Le Mans com motor dianteiro e tração dianteira; correu uma só vez, em 2015.";nissan-gt-r-lm-nismo;;
+Kicks;Kicks;2016–hoje;Comum;;;;;;Foi o carro oficial da Olimpíada do Rio, em 2016, e o Brasil foi o primeiro país a vendê-lo.;nissan-kicks;Feito em Resende (RJ).;
+Ariya;Ariya;2022–hoje;Comum;;;;;;;nissan-ariya;;

@@ -6,6 +6,94 @@
   },
   "models": [
     {
+      "id": "mitsubishi-colt",
+      "brandId": "mitsubishi",
+      "name": "Colt",
+      "generations": [
+        {
+          "id": "mitsubishi-colt",
+          "name": "Colt",
+          "years": "1962–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi-debonair",
+      "brandId": "mitsubishi",
+      "name": "Debonair",
+      "generations": [
+        {
+          "id": "mitsubishi-debonair",
+          "name": "Debonair",
+          "years": "1964–1999",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "A 1ª geração ficou 22 anos em produção, de 1964 a 1986, quase sem mudar."
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi-delica",
+      "brandId": "mitsubishi",
+      "name": "Delica",
+      "generations": [
+        {
+          "id": "mitsubishi-delica",
+          "name": "Delica",
+          "years": "1968–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Uma das poucas vans com tração 4x4, virou carro de culto entre aventureiros."
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi-lancer",
+      "brandId": "mitsubishi",
+      "name": "Lancer",
+      "generations": [
+        {
+          "id": "mitsubishi-lancer",
+          "name": "Lancer",
+          "years": "1973–2017",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "O Lancer 1600 GSR venceu o Rali Safari, no Quênia, em 1974 e 1976."
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi-l200",
+      "brandId": "mitsubishi",
+      "name": "L200",
+      "generations": [
+        {
+          "id": "mitsubishi-l200",
+          "name": "L200",
+          "years": "1978–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
       "id": "mitsubishi-starion",
       "brandId": "mitsubishi",
       "name": "Starion",
@@ -29,6 +117,16 @@
       "name": "Pajero",
       "generations": [
         {
+          "id": "mitsubishi-pajero",
+          "name": "Pajero",
+          "years": "1982–2021",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {}
+        },
+        {
           "id": "mitsubishi-pajero-dakar",
           "name": "Dakar",
           "years": "1983–2007",
@@ -39,6 +137,19 @@
           ],
           "specs": {},
           "fact": "A Mitsubishi venceu o Rali Dakar 12 vezes com o Pajero, recorde entre as marcas."
+        },
+        {
+          "id": "mitsubishi-pajero-evolution",
+          "name": "Evolution",
+          "years": "1997",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 280
+          },
+          "fact": "Versão de rua feita para homologar o Pajero de corrida do Dakar, com motor V6 3.5."
         }
       ]
     },
@@ -47,6 +158,28 @@
       "brandId": "mitsubishi",
       "name": "Galant",
       "generations": [
+        {
+          "id": "mitsubishi-galant",
+          "name": "Galant",
+          "years": "1969–2012",
+          "rarity": "comum",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "A geração de 1987 foi eleita Carro do Ano no Japão."
+        },
+        {
+          "id": "mitsubishi-galant-gto",
+          "name": "GTO",
+          "years": "1970–1977",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "A versão MR, de 1970, tinha motor 1.6 de duplo comando."
+        },
         {
           "id": "mitsubishi-galant-vr-4",
           "name": "VR-4",
@@ -57,6 +190,23 @@
           ],
           "specs": {},
           "fact": "Antes do Lancer Evolution, foi o carro de rali da Mitsubishi e venceu etapas do Mundial."
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi-space-wagon",
+      "brandId": "mitsubishi",
+      "name": "Space Wagon",
+      "generations": [
+        {
+          "id": "mitsubishi-space-wagon",
+          "name": "Space Wagon",
+          "years": "1983–2004",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {}
         }
       ]
     },
@@ -86,6 +236,17 @@
           ],
           "specs": {},
           "fact": "Um Eclipse verde foi o primeiro carro de Brian O'Conner em Velozes e Furiosos, de 2001."
+        },
+        {
+          "id": "mitsubishi-eclipse-3-e-4-geracao",
+          "name": "3ª e 4ª geração",
+          "years": "1999–2012",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Um Eclipse Spyder da 3ª geração era o carro de Roman Pearce em + Velozes + Furiosos, de 2003."
         }
       ]
     },
@@ -106,6 +267,24 @@
             "hp": 280
           },
           "fact": "Tinha tração integral, esterçamento nas quatro rodas e aerofólio ativo, que mudava de ângulo com a velocidade."
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi-diamante",
+      "brandId": "mitsubishi",
+      "name": "Diamante",
+      "generations": [
+        {
+          "id": "mitsubishi-diamante",
+          "name": "Diamante",
+          "years": "1990–2005",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Foi eleito Carro do Ano no Japão em 1990."
         }
       ]
     },
@@ -175,6 +354,146 @@
             "hp": 280
           },
           "fact": "Último Lancer Evolution, com motor de bloco de alumínio e opção de câmbio de dupla embreagem."
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi-fto",
+      "brandId": "mitsubishi",
+      "name": "FTO",
+      "generations": [
+        {
+          "id": "mitsubishi-fto",
+          "name": "FTO",
+          "years": "1994–2000",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Foi eleito Carro do Ano no Japão em 1994."
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi-pajero-mini",
+      "brandId": "mitsubishi",
+      "name": "Pajero Mini",
+      "generations": [
+        {
+          "id": "mitsubishi-pajero-mini",
+          "name": "Pajero Mini",
+          "years": "1994–2012",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Miniatura do Pajero feita nas regras dos kei cars japoneses, com motor de 660 cm³."
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi-pajero-sport",
+      "brandId": "mitsubishi",
+      "name": "Pajero Sport",
+      "generations": [
+        {
+          "id": "mitsubishi-pajero-sport",
+          "name": "Pajero Sport",
+          "years": "1996–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi-outlander",
+      "brandId": "mitsubishi",
+      "name": "Outlander",
+      "generations": [
+        {
+          "id": "mitsubishi-outlander",
+          "name": "Outlander",
+          "years": "2001–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Em 2013 ganhou uma versão híbrida plug-in, uma das primeiras entre os SUVs."
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi-pajero-tr4",
+      "brandId": "mitsubishi",
+      "name": "Pajero TR4",
+      "generations": [
+        {
+          "id": "mitsubishi-pajero-tr4",
+          "name": "Pajero TR4",
+          "years": "2002–2015",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi-i-miev",
+      "brandId": "mitsubishi",
+      "name": "i-MiEV",
+      "generations": [
+        {
+          "id": "mitsubishi-i-miev",
+          "name": "i-MiEV",
+          "years": "2009–2021",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Um dos primeiros elétricos feitos em série; na Europa, também foi vendido como Peugeot iOn e Citroën C-Zero."
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi-asx",
+      "brandId": "mitsubishi",
+      "name": "ASX",
+      "generations": [
+        {
+          "id": "mitsubishi-asx",
+          "name": "ASX",
+          "years": "2010–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi-eclipse-cross",
+      "brandId": "mitsubishi",
+      "name": "Eclipse Cross",
+      "generations": [
+        {
+          "id": "mitsubishi-eclipse-cross",
+          "name": "Eclipse Cross",
+          "years": "2017–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
         }
       ]
     }

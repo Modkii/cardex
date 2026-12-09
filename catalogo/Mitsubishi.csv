@@ -1,12 +1,32 @@
 ﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações
+Colt;Colt;1962–hoje;Comum;;;;;;;mitsubishi-colt;Junta o Mirage, nome do mesmo carro no Japão e nos EUA em várias gerações, inclusive o atual, de 2012, que na Europa é o Space Star. Nos EUA, também foi Dodge e Plymouth Colt. Fica de fora o Colt europeu de 2023, que é um Renault Clio.
+Debonair;Debonair;1964–1999;Raro;;;;;;A 1ª geração ficou 22 anos em produção, de 1964 a 1986, quase sem mudar.;mitsubishi-debonair;Raridade é palpite.
+Delica;Delica;1968–hoje;Comum;;;;;;Uma das poucas vans com tração 4x4, virou carro de culto entre aventureiros.;mitsubishi-delica;Junta a Space Gear e a D:5.
+Lancer;Lancer;1973–2017;Comum;;;;;;O Lancer 1600 GSR venceu o Rali Safari, no Quênia, em 1974 e 1976.;mitsubishi-lancer;Os Lancer Evolution têm card próprio. Junta o Lancer GT e o Ralliart. No Japão, também se chamou Lancer Cedia e Galant Fortis.
+L200;L200;1978–hoje;Comum;;;;;;;mitsubishi-l200;"Em vários mercados, Triton. No Brasil, também L200 Triton, Outdoor e Savana; é feita em Catalão (GO)."
 Starion;Starion;1982–1989;Raro;;;;;;Nos Estados Unidos, também foi vendido como Dodge, Plymouth e Chrysler Conquest.;mitsubishi-starion;
+Pajero;Pajero;1982–2021;Comum;;;;;;;mitsubishi-pajero;"Nos EUA e na Espanha, Montero; no Reino Unido, Shogun. No Brasil, a versão grande também se chamou Pajero Full. O Pajero de corrida é o card Dakar."
 Pajero;Dakar;1983–2007;Mítico;pista;;;;;A Mitsubishi venceu o Rali Dakar 12 vezes com o Pajero, recorde entre as marcas.;mitsubishi-pajero-dakar;Houve também o Pajero Evolution, de rua, feito em 1997 para homologar o carro de corrida.
+Pajero;Evolution;1997;Épico;;280;;;;Versão de rua feita para homologar o Pajero de corrida do Dakar, com motor V6 3.5.;mitsubishi-pajero-evolution;Raridade é palpite.
+Galant;Galant;1969–2012;Comum;;;;;;A geração de 1987 foi eleita Carro do Ano no Japão.;mitsubishi-galant;"Junta o Galant Sigma, nome de várias gerações no Japão (na Austrália, Sigma), e a perua Legnum. O VR-4 de 1987 e o GTO têm card próprio; os VR-4 de 1996 a 2002, com V6 biturbo, ficam neste card."
+Galant;GTO;1970–1977;Raro;;;;;;A versão MR, de 1970, tinha motor 1.6 de duplo comando.;mitsubishi-galant-gto;Cupê derivado do Galant. Não é o GTO de 1990, que está no card do 3000GT. Raridade é palpite.
 Galant;VR-4;1987–1992;Épico;;;;;;Antes do Lancer Evolution, foi o carro de rali da Mitsubishi e venceu etapas do Mundial.;mitsubishi-galant-vr-4;Raridade é palpite.
+Space Wagon;Space Wagon;1983–2004;Comum;;;;;;;mitsubishi-space-wagon;No Japão, Chariot.
 Eclipse;1ª geração;1989–1994;Raro;;;;;;Feito nos Estados Unidos pela Diamond-Star Motors, sociedade da Mitsubishi com a Chrysler.;mitsubishi-eclipse-1-geracao;Também vendido como Eagle Talon e Plymouth Laser. Raridade é palpite.
 Eclipse;2ª geração;1995–1999;Raro;;;;;;Um Eclipse verde foi o primeiro carro de Brian O'Conner em Velozes e Furiosos, de 2001.;mitsubishi-eclipse-2-geracao;
+Eclipse;3ª e 4ª geração;1999–2012;Comum;;;;;;Um Eclipse Spyder da 3ª geração era o carro de Roman Pearce em + Velozes + Furiosos, de 2003.;mitsubishi-eclipse-3-e-4-geracao;Junta a 3ª (1999–2005) e a 4ª geração (2005–2012), também conversíveis.
 3000GT;VR-4;1990–2000;Raro;;280;;;;Tinha tração integral, esterçamento nas quatro rodas e aerofólio ativo, que mudava de ângulo com a velocidade.;mitsubishi-3000gt-vr-4;"No Japão, Mitsubishi GTO; nos EUA, também Dodge Stealth. Potência da versão japonesa."
+Diamante;Diamante;1990–2005;Comum;;;;;;Foi eleito Carro do Ano no Japão em 1990.;mitsubishi-diamante;Na Europa, a 1ª geração foi vendida como Sigma. Raridade é palpite.
 Lancer Evolution;I a III;1992–1996;Épico;;;;;;Feito para homologar o Lancer no rali, com o motor turbo e a tração integral do Galant VR-4.;mitsubishi-lancer-evolution-i-a-iii;Junta o I, o II e o III, com a mesma carroceria. De 250 cv (I) a 270 cv (III). Raridade é palpite.
 Lancer Evolution;Rali;1993–2005;Mítico;pista;;;;;Deu a Tommi Mäkinen quatro títulos seguidos do Mundial de Rali, de 1996 a 1999, e à Mitsubishi o de construtores em 1998.;mitsubishi-lancer-evolution-rali;Junta o carro de Grupo A e o Lancer WRC, de 2001 a 2005.
 Lancer Evolution;IV a VI;1996–2001;Raro;;280;;;;Estreou o AYC, sistema que divide a força entre as rodas traseiras para ajudar nas curvas.;mitsubishi-lancer-evolution-iv-a-vi;Junta o IV, o V e o VI (mais largos a partir do V) e o VI Tommi Mäkinen Edition, de 2000. Raridade é palpite.
 Lancer Evolution;VII a IX;2001–2007;Comum;;280;;;;Estreou o diferencial central eletrônico ACD, e foi a partir do VIII que o Evolution chegou aos Estados Unidos.;mitsubishi-lancer-evolution-vii-a-ix;Junta o VII, o VIII e o IX. Raridade é palpite.
 Lancer Evolution;X;2007–2016;Comum;;280;;;;Último Lancer Evolution, com motor de bloco de alumínio e opção de câmbio de dupla embreagem.;mitsubishi-lancer-evolution-x;"Potência da versão japonesa de 2007; depois, 300 cv. Houve versões britânicas mais fortes, como a FQ-400."
+FTO;FTO;1994–2000;Comum;;;;;;Foi eleito Carro do Ano no Japão em 1994.;mitsubishi-fto;"Vendido só no Japão; muitos foram levados usados para o Reino Unido e a Austrália. Raridade é palpite."
+Pajero Mini;Pajero Mini;1994–2012;Comum;;;;;;Miniatura do Pajero feita nas regras dos kei cars japoneses, com motor de 660 cm³.;mitsubishi-pajero-mini;
+Pajero Sport;Pajero Sport;1996–hoje;Comum;;;;;;;mitsubishi-pajero-sport;"Nos EUA, Montero Sport. No Brasil, junta o Pajero Dakar, versão feita em Catalão (GO) a partir de 2009; confira."
+Outlander;Outlander;2001–hoje;Comum;;;;;;Em 2013 ganhou uma versão híbrida plug-in, uma das primeiras entre os SUVs.;mitsubishi-outlander;No Japão, a 1ª geração se chamava Airtrek.
+Pajero TR4;Pajero TR4;2002–2015;Comum;;;;;;;mitsubishi-pajero-tr4;"Feito em Catalão (GO). No Japão, Pajero iO; na Europa, Pajero Pinin."
+i-MiEV;i-MiEV;2009–2021;Comum;;;;;;"Um dos primeiros elétricos feitos em série; na Europa, também foi vendido como Peugeot iOn e Citroën C-Zero.";mitsubishi-i-miev;Raridade é palpite.
+ASX;ASX;2010–hoje;Comum;;;;;;;mitsubishi-asx;"No Japão, RVR; nos EUA, Outlander Sport. Fica de fora o ASX europeu de 2023, que é um Renault Captur."
+Eclipse Cross;Eclipse Cross;2017–hoje;Comum;;;;;;;mitsubishi-eclipse-cross;

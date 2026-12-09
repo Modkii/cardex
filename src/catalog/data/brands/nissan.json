@@ -6,6 +6,179 @@
   },
   "models": [
     {
+      "id": "nissan-patrol",
+      "brandId": "nissan",
+      "name": "Patrol",
+      "generations": [
+        {
+          "id": "nissan-patrol",
+          "name": "Patrol",
+          "years": "1951–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Feito desde 1951, é o nome mais antigo ainda em uso na Nissan."
+        }
+      ]
+    },
+    {
+      "id": "nissan-skyline",
+      "brandId": "nissan",
+      "name": "Skyline",
+      "generations": [
+        {
+          "id": "nissan-skyline",
+          "name": "Skyline",
+          "years": "1957–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Em 1964, um Skyline 2000GT passou um Porsche 904 e liderou uma volta do GP do Japão."
+        }
+      ]
+    },
+    {
+      "id": "nissan-bluebird",
+      "brandId": "nissan",
+      "name": "Bluebird",
+      "generations": [
+        {
+          "id": "nissan-bluebird",
+          "name": "Bluebird",
+          "years": "1959–2001",
+          "rarity": "comum",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "O 410, de 1963, teve o desenho feito pela Pininfarina."
+        },
+        {
+          "id": "nissan-bluebird-510",
+          "name": "510",
+          "years": "1967–1973",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Com a equipe BRE, venceu o campeonato Trans-Am de carros até 2,5 litros em 1971 e 1972."
+        }
+      ]
+    },
+    {
+      "id": "nissan-fairlady",
+      "brandId": "nissan",
+      "name": "Fairlady",
+      "generations": [
+        {
+          "id": "nissan-fairlady",
+          "name": "Fairlady",
+          "years": "1960–1970",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "O nome veio do musical My Fair Lady, que o presidente da Nissan tinha visto na Broadway."
+        }
+      ]
+    },
+    {
+      "id": "nissan-cedric",
+      "brandId": "nissan",
+      "name": "Cedric",
+      "generations": [
+        {
+          "id": "nissan-cedric",
+          "name": "Cedric",
+          "years": "1960–2004",
+          "rarity": "comum",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "O nome veio de Cedric, o menino do livro O Pequeno Lorde, de Frances Hodgson Burnett."
+        }
+      ]
+    },
+    {
+      "id": "nissan-president",
+      "brandId": "nissan",
+      "name": "President",
+      "generations": [
+        {
+          "id": "nissan-president",
+          "name": "President",
+          "years": "1965–2010",
+          "rarity": "comum",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "nissan-sunny",
+      "brandId": "nissan",
+      "name": "Sunny",
+      "generations": [
+        {
+          "id": "nissan-sunny",
+          "name": "Sunny",
+          "years": "1966–2004",
+          "rarity": "comum",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "O nome do primeiro, de 1966, foi escolhido num concurso aberto ao público."
+        }
+      ]
+    },
+    {
+      "id": "nissan-laurel",
+      "brandId": "nissan",
+      "name": "Laurel",
+      "generations": [
+        {
+          "id": "nissan-laurel",
+          "name": "Laurel",
+          "years": "1968–2002",
+          "rarity": "comum",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "As últimas gerações, de tração traseira, viraram carros comuns no drift japonês."
+        }
+      ]
+    },
+    {
+      "id": "nissan-r381",
+      "brandId": "nissan",
+      "name": "R381",
+      "generations": [
+        {
+          "id": "nissan-r381",
+          "name": "R381",
+          "years": "1968",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Venceu o GP do Japão de 1968."
+        }
+      ]
+    },
+    {
       "id": "nissan-z",
       "brandId": "nissan",
       "name": "Z",
@@ -37,6 +210,17 @@
           ],
           "specs": {},
           "fact": "Venceu o Rali Safari, no Quênia, em 1971 e 1973."
+        },
+        {
+          "id": "nissan-z-280zx-s130",
+          "name": "280ZX (S130)",
+          "years": "1978–1983",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Teve a primeira versão turbo da linha Z, lançada em 1981."
         },
         {
           "id": "nissan-z-300zx-z31",
@@ -217,6 +401,471 @@
       ]
     },
     {
+      "id": "nissan-r382",
+      "brandId": "nissan",
+      "name": "R382",
+      "generations": [
+        {
+          "id": "nissan-r382",
+          "name": "R382",
+          "years": "1969",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Venceu o GP do Japão de 1969 com um V12 de 6 litros feito pela Nissan."
+        }
+      ]
+    },
+    {
+      "id": "nissan-leopard",
+      "brandId": "nissan",
+      "name": "Leopard",
+      "generations": [
+        {
+          "id": "nissan-leopard",
+          "name": "Leopard",
+          "years": "1980–1999",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "nissan-maxima",
+      "brandId": "nissan",
+      "name": "Maxima",
+      "generations": [
+        {
+          "id": "nissan-maxima",
+          "name": "Maxima",
+          "years": "1981–2023",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "A geração de 1989 trazia no vidro traseiro a sigla 4DSC, de sedã esportivo de quatro portas em inglês."
+        }
+      ]
+    },
+    {
+      "id": "nissan-march",
+      "brandId": "nissan",
+      "name": "March",
+      "generations": [
+        {
+          "id": "nissan-march",
+          "name": "March",
+          "years": "1982–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "O de 1992 foi eleito Carro do Ano na Europa em 1993, o primeiro japonês a ganhar o prêmio."
+        }
+      ]
+    },
+    {
+      "id": "nissan-sentra",
+      "brandId": "nissan",
+      "name": "Sentra",
+      "generations": [
+        {
+          "id": "nissan-sentra",
+          "name": "Sentra",
+          "years": "1982–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "No México, o Sentra de 1991 foi feito até 2017 com o nome Tsuru e virou um táxi famoso."
+        }
+      ]
+    },
+    {
+      "id": "nissan-240rs",
+      "brandId": "nissan",
+      "name": "240RS",
+      "generations": [
+        {
+          "id": "nissan-240rs",
+          "name": "240RS",
+          "years": "1983",
+          "rarity": "exotico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Feito para homologar o carro de rali do Grupo B, com motor 2.4 de 16 válvulas e tração traseira."
+        }
+      ]
+    },
+    {
+      "id": "nissan-pathfinder",
+      "brandId": "nissan",
+      "name": "Pathfinder",
+      "generations": [
+        {
+          "id": "nissan-pathfinder",
+          "name": "Pathfinder",
+          "years": "1985–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "nissan-be-1",
+      "brandId": "nissan",
+      "name": "Be-1",
+      "generations": [
+        {
+          "id": "nissan-be-1",
+          "name": "Be-1",
+          "years": "1987",
+          "rarity": "epico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "unitsProduced": 10000
+          },
+          "fact": "Primeiro dos Pike Cars, carros de estilo retrô feitos em série curta sobre a base do March."
+        }
+      ]
+    },
+    {
+      "id": "nissan-cefiro",
+      "brandId": "nissan",
+      "name": "Cefiro",
+      "generations": [
+        {
+          "id": "nissan-cefiro",
+          "name": "Cefiro",
+          "years": "1988–1994",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "De tração traseira e motor de seis cilindros em linha, virou um carro comum no drift."
+        }
+      ]
+    },
+    {
+      "id": "nissan-cima",
+      "brandId": "nissan",
+      "name": "Cima",
+      "generations": [
+        {
+          "id": "nissan-cima",
+          "name": "Cima",
+          "years": "1988–2022",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "O sucesso da primeira geração, em plena bolha econômica, ganhou um nome no Japão: o fenômeno Cima."
+        }
+      ]
+    },
+    {
+      "id": "nissan-pao",
+      "brandId": "nissan",
+      "name": "Pao",
+      "generations": [
+        {
+          "id": "nissan-pao",
+          "name": "Pao",
+          "years": "1989–1991",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Pike Car de estilo retrô, também feito sobre a base do March."
+        }
+      ]
+    },
+    {
+      "id": "nissan-s-cargo",
+      "brandId": "nissan",
+      "name": "S-Cargo",
+      "generations": [
+        {
+          "id": "nissan-s-cargo",
+          "name": "S-Cargo",
+          "years": "1989–1992",
+          "rarity": "epico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "O nome brinca com escargot, caracol em francês, por causa do formato."
+        }
+      ]
+    },
+    {
+      "id": "nissan-primera",
+      "brandId": "nissan",
+      "name": "Primera",
+      "generations": [
+        {
+          "id": "nissan-primera",
+          "name": "Primera",
+          "years": "1990–2008",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Com Laurent Aïello, venceu o campeonato britânico de turismo, o BTCC, em 1999."
+        }
+      ]
+    },
+    {
+      "id": "nissan-r90ck",
+      "brandId": "nissan",
+      "name": "R90CK",
+      "generations": [
+        {
+          "id": "nissan-r90ck",
+          "name": "R90CK",
+          "years": "1990",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Com Mark Blundell, fez a pole position das 24 Horas de Le Mans de 1990."
+        }
+      ]
+    },
+    {
+      "id": "nissan-figaro",
+      "brandId": "nissan",
+      "name": "Figaro",
+      "generations": [
+        {
+          "id": "nissan-figaro",
+          "name": "Figaro",
+          "years": "1991",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "unitsProduced": 20000
+          },
+          "fact": "Os 20 mil exemplares foram vendidos por sorteio no Japão; hoje muitos rodam no Reino Unido, para onde foram levados usados."
+        }
+      ]
+    },
+    {
+      "id": "nissan-altima",
+      "brandId": "nissan",
+      "name": "Altima",
+      "generations": [
+        {
+          "id": "nissan-altima",
+          "name": "Altima",
+          "years": "1992–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "nissan-stagea",
+      "brandId": "nissan",
+      "name": "Stagea",
+      "generations": [
+        {
+          "id": "nissan-stagea",
+          "name": "Stagea",
+          "years": "1996–2007",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "A versão 260RS, da Autech, usava o motor RB26 e a tração integral do Skyline GT-R."
+        }
+      ]
+    },
+    {
+      "id": "nissan-frontier",
+      "brandId": "nissan",
+      "name": "Frontier",
+      "generations": [
+        {
+          "id": "nissan-frontier",
+          "name": "Frontier",
+          "years": "1997–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "nissan-cube",
+      "brandId": "nissan",
+      "name": "Cube",
+      "generations": [
+        {
+          "id": "nissan-cube",
+          "name": "Cube",
+          "years": "1998–2019",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "A partir da 2ª geração, de 2002, a traseira é assimétrica, com o vidro dando a volta só de um lado."
+        }
+      ]
+    },
+    {
+      "id": "nissan-xterra",
+      "brandId": "nissan",
+      "name": "Xterra",
+      "generations": [
+        {
+          "id": "nissan-xterra",
+          "name": "Xterra",
+          "years": "1999–2015",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "nissan-x-trail",
+      "brandId": "nissan",
+      "name": "X-Trail",
+      "generations": [
+        {
+          "id": "nissan-x-trail",
+          "name": "X-Trail",
+          "years": "2000–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "nissan-murano",
+      "brandId": "nissan",
+      "name": "Murano",
+      "generations": [
+        {
+          "id": "nissan-murano",
+          "name": "Murano",
+          "years": "2002–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "nissan-titan",
+      "brandId": "nissan",
+      "name": "Titan",
+      "generations": [
+        {
+          "id": "nissan-titan",
+          "name": "Titan",
+          "years": "2003–2024",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "nissan-tiida",
+      "brandId": "nissan",
+      "name": "Tiida",
+      "generations": [
+        {
+          "id": "nissan-tiida",
+          "name": "Tiida",
+          "years": "2004–2012",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "nissan-note",
+      "brandId": "nissan",
+      "name": "Note",
+      "generations": [
+        {
+          "id": "nissan-note",
+          "name": "Note",
+          "years": "2004–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "A versão e-Power, de 2016, tem um motor a gasolina que só gera energia para o motor elétrico que move as rodas."
+        }
+      ]
+    },
+    {
+      "id": "nissan-qashqai",
+      "brandId": "nissan",
+      "name": "Qashqai",
+      "generations": [
+        {
+          "id": "nissan-qashqai",
+          "name": "Qashqai",
+          "years": "2006–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "É feito em Sunderland, na Inglaterra, e ajudou a popularizar os SUVs compactos na Europa."
+        }
+      ]
+    },
+    {
       "id": "nissan-gt-r",
       "brandId": "nissan",
       "name": "GT-R",
@@ -330,6 +979,17 @@
       "name": "Pulsar",
       "generations": [
         {
+          "id": "nissan-pulsar",
+          "name": "Pulsar",
+          "years": "1978–2005",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Na Itália, a geração de 1982 virou o Alfa Romeo Arna, feito em sociedade com a Alfa."
+        },
+        {
           "id": "nissan-pulsar-gti-r",
           "name": "GTI-R",
           "years": "1990–1994",
@@ -399,6 +1059,76 @@
       ]
     },
     {
+      "id": "nissan-nv200",
+      "brandId": "nissan",
+      "name": "NV200",
+      "generations": [
+        {
+          "id": "nissan-nv200",
+          "name": "NV200",
+          "years": "2009–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Em 2011, foi escolhido como o táxi do futuro de Nova York."
+        }
+      ]
+    },
+    {
+      "id": "nissan-juke",
+      "brandId": "nissan",
+      "name": "Juke",
+      "generations": [
+        {
+          "id": "nissan-juke",
+          "name": "Juke",
+          "years": "2010–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "nissan-leaf",
+      "brandId": "nissan",
+      "name": "Leaf",
+      "generations": [
+        {
+          "id": "nissan-leaf",
+          "name": "Leaf",
+          "years": "2010–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Foi eleito Carro do Ano na Europa e Carro Mundial do Ano em 2011."
+        }
+      ]
+    },
+    {
+      "id": "nissan-versa",
+      "brandId": "nissan",
+      "name": "Versa",
+      "generations": [
+        {
+          "id": "nissan-versa",
+          "name": "Versa",
+          "years": "2011–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
       "id": "nissan-deltawing",
       "brandId": "nissan",
       "name": "DeltaWing",
@@ -433,6 +1163,41 @@
           ],
           "specs": {},
           "fact": "Protótipo de Le Mans com motor dianteiro e tração dianteira; correu uma só vez, em 2015."
+        }
+      ]
+    },
+    {
+      "id": "nissan-kicks",
+      "brandId": "nissan",
+      "name": "Kicks",
+      "generations": [
+        {
+          "id": "nissan-kicks",
+          "name": "Kicks",
+          "years": "2016–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Foi o carro oficial da Olimpíada do Rio, em 2016, e o Brasil foi o primeiro país a vendê-lo."
+        }
+      ]
+    },
+    {
+      "id": "nissan-ariya",
+      "brandId": "nissan",
+      "name": "Ariya",
+      "generations": [
+        {
+          "id": "nissan-ariya",
+          "name": "Ariya",
+          "years": "2022–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {}
         }
       ]
     }
