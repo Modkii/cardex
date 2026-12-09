@@ -17,10 +17,13 @@ import { formatProgress, progressFor } from '@/progress/progress';
 import { DotScene } from '@/scene/DotScene';
 import { sceneLayout } from '@/scene/sceneConfig';
 import { useCardexData } from '@/state/useCardexData';
-import { themedStyles } from '@/theme/theme';
+import { themedStyles, useTheme } from '@/theme/theme';
 import { tokens } from '@/theme/tokens';
 
 type Tab = 'brands' | 'collections';
+
+/** A tinta do mostruário é o destaque da cena: um pouco mais visível que a opacidade padrão do tema. */
+const SHOWCASE_INK_BOOST = 0.15;
 
 const TABS: readonly { key: Tab; label: string }[] = [
   { key: 'brands', label: 'Marcas' },
@@ -30,17 +33,20 @@ const TABS: readonly { key: Tab; label: string }[] = [
 export default function CardexScreen() {
   const router = useRouter();
   const styles = useStyles();
+  const theme = useTheme();
   const { width } = useWindowDimensions();
   const { catalog, captured, loading, error, reload } = useCardexData();
   const [tab, setTab] = useState<Tab>('brands');
   const [capturing, setCapturing] = useState(false);
   const [sceneInView, setSceneInView] = useState(true);
+  // A tinta só começa depois do primeiro quadro do carro (`DotScene` avisa).
+  const [carShown, setCarShown] = useState(false);
   const ink = useRef<LiveInkHandle>(null);
   const lastScroll = useRef<ScrollSample | null>(null);
 
   // A cena só se mexe e troca de veículo sozinha enquanto algum pedaço dela está na tela.
   // (Com um pedaço à vista ela ainda recebe toques, então não pode estar pausada.)
-  // A rolagem também mexe na água, como no portfólio.
+  // A rolagem também mexe na água do mostruário, como no portfólio.
   const sceneHeight = sceneLayout(width).height;
   function handleScroll(event: NativeSyntheticEvent<NativeScrollEvent>) {
     const offset = event.nativeEvent.contentOffset.y;
@@ -69,15 +75,27 @@ export default function CardexScreen() {
       scroll
       tabs
       onScroll={handleScroll}
-      backdrop={<LiveInkBackdrop plate={INK_PLATES.cardex} ref={ink} />}
       top={
         <>
-          {/* Cena de pontos: um toque troca o veículo e solta uma gota na tinta; ela troca sozinha de tempos em tempos (spec, seção 10). */}
-          <DotScene
-            width={width}
-            visible={sceneInView && !capturing}
-            onDrop={(x, y) => ink.current?.drop(x, y, tapDropScale(Math.random()))}
-          />
+          {/* O mostruário: a tinta ao vivo na caixa da cena, atrás do carro. As abas não têm tinta de fundo. */}
+          <View>
+            <LiveInkBackdrop
+              plate={INK_PLATES.mostruario}
+              width={width}
+              height={sceneHeight}
+              start={carShown}
+              visible={sceneInView && !capturing}
+              opacity={theme.inkOpacity + SHOWCASE_INK_BOOST}
+              ref={ink}
+            />
+            {/* Cena de pontos: um toque troca o veículo e solta uma gota na tinta; ela troca sozinha de tempos em tempos (spec, seção 10). */}
+            <DotScene
+              width={width}
+              visible={sceneInView && !capturing}
+              onDrop={(x, y) => ink.current?.drop(x, y, tapDropScale(Math.random()))}
+              onShown={() => setCarShown(true)}
+            />
+          </View>
           <View style={styles.hero}>
             <Button label="Capturar" size="large" onPress={() => setCapturing(true)} />
           </View>

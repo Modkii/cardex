@@ -1,5 +1,6 @@
 import { RARITY_ORDER, rarityMeta } from '../../src/domain/rarity';
 import { CARD_BOX, cardPlateId, cardSway } from '../../src/ink/cardInk';
+import { SCENE_HEIGHT, SCENE_WIDTH } from '../../src/scene/sceneConfig';
 
 import { inkChain } from './chain';
 import { CARD_WATER, PLATE_SPECS } from './plateSpecs';
@@ -7,31 +8,23 @@ import { CARD_WATER, PLATE_SPECS } from './plateSpecs';
 const byId = new Map(PLATE_SPECS.map((spec) => [spec.id, spec]));
 
 describe('PLATE_SPECS', () => {
-  test('os fundos do Perfil e da Coleção, a tinta ao vivo da tela Cardex e duas chapas por raridade (quadro e card)', () => {
+  test('sem fundos de tela: a tinta ao vivo do mostruário e duas chapas por raridade (quadro e card)', () => {
     const cards = RARITY_ORDER.flatMap((rarity) => [cardPlateId('quadro', rarity), cardPlateId('card', rarity)]);
-    expect(PLATE_SPECS.map((s) => s.id).sort()).toEqual(['cardex', 'colecao', 'perfil', ...cards].sort());
+    expect(PLATE_SPECS.map((s) => s.id).sort()).toEqual(['mostruario', ...cards].sort());
   });
 
-  test('os fundos: 390 pontos de largura, com a densidade do portfólio no desktop', () => {
-    for (const id of ['perfil', 'colecao', 'cardex']) {
-      const spec = byId.get(id);
-      expect(spec?.width).toBe(390);
-      expect(spec?.density).toBe(36);
-      expect(spec?.scale).toBeGreaterThan(0);
-      expect(spec?.scale).toBeLessThanOrEqual(1);
-    }
-  });
-
-  test('a tela Cardex é a única ao vivo: mais gotas que os outros fundos, e a margem que a simulação acompanha', () => {
+  test('o mostruário é a única chapa ao vivo: do tamanho da cena, com a gota principal atrás do carro', () => {
     const live = PLATE_SPECS.filter((spec) => spec.live === true).map((spec) => spec.id);
-    expect(live).toEqual(['cardex']);
-    const cardex = byId.get('cardex');
-    const perfil = byId.get('perfil');
-    if (!cardex || !perfil) throw new Error('chapa faltando');
-    expect(cardex.margin).toBe(48);
-    expect(cardex.gestures).toBe(0);
-    const drops = (spec: typeof cardex) => inkChain({ width: spec.width / spec.scale, height: spec.height / spec.scale, seed: spec.seed, heroAt: spec.heroAt })?.settled.length ?? 0;
-    expect(drops(cardex)).toBeGreaterThan(drops(perfil));
+    expect(live).toEqual(['mostruario']);
+    const spec = byId.get('mostruario');
+    if (!spec) throw new Error('chapa faltando');
+    expect([spec.width, spec.height]).toEqual([SCENE_WIDTH, SCENE_HEIGHT]);
+    expect(spec.density).toBe(36);
+    expect(spec.scale).toBe(0.36);
+    // O carro ocupa o meio da cena: a gota principal abre atrás dele e os anéis saem em volta.
+    expect(spec.heroAt).toBe(0.5);
+    expect(spec.margin).toBe(48);
+    expect(spec.gestures).toBe(0);
   });
 
   test.each(RARITY_ORDER)('%s: o quadro e o card mostram a mesma tinta, um em miniatura do outro', (rarity) => {

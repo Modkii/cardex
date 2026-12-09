@@ -1,8 +1,8 @@
 import { RARITY_ORDER, rarityMeta } from '@/domain/rarity';
 import type { Rarity } from '@/domain/types';
+import { SCENE_HEIGHT, SCENE_WIDTH } from '@/scene/sceneConfig';
 
 import { CARD_BOX, cardPlateId, type CardPlateKind } from './cardInk';
-import { MIN_POOL } from './liveInk';
 import type { InkPlate } from './plate';
 import { INK_PLATES } from './plates';
 
@@ -61,9 +61,9 @@ function coverage(plate: InkPlate): number {
 }
 
 describe('INK_PLATES (gerado por `npm run ink:build`)', () => {
-  test('as chapas do app: os fundos do Perfil e da Coleção, a tinta ao vivo da tela Cardex e duas por raridade', () => {
+  test('as chapas do app: a tinta ao vivo do mostruário e duas por raridade', () => {
     const cards = RARITY_ORDER.flatMap((rarity) => [cardPlateId('quadro', rarity), cardPlateId('card', rarity)]);
-    expect(Object.keys(INK_PLATES).sort()).toEqual(['cardex', 'colecao', 'perfil', ...cards].sort());
+    expect(Object.keys(INK_PLATES).sort()).toEqual(['mostruario', ...cards].sort());
     for (const [id, plate] of Object.entries(byId)) expect(plate.id).toBe(id);
   });
 
@@ -83,35 +83,21 @@ describe('INK_PLATES (gerado por `npm run ink:build`)', () => {
     expect(inside).toBe(true);
   });
 
-  test('os fundos cobrem qualquer celular e a tinta atravessa a tela sem tomar conta dela', () => {
-    for (const plate of [INK_PLATES.perfil, INK_PLATES.colecao]) {
-      expect(plate.width).toBe(390);
-      // Do iPhone SE ao Pro Max, a chapa escalada pela largura é mais alta que a tela.
-      expect(plate.height / plate.width).toBeGreaterThan(932 / 430);
-      expect(plate.count).toBeGreaterThan(8000);
-      expect(plate.count).toBeLessThan(40000);
-      expect(coverage(plate)).toBeGreaterThan(0.15);
-      expect(coverage(plate)).toBeLessThan(0.6);
-    }
-  });
-
-  test('as duas telas não têm a mesma tinta', () => {
-    expect(INK_PLATES.perfil.dots.slice(0, 200)).not.toEqual(INK_PLATES.colecao.dots.slice(0, 200));
-  });
-
-  test('a tela Cardex começa com a corrente de gotas aberta e a gota principal por abrir, no alto da tela', () => {
-    const cardex: InkPlate = INK_PLATES.cardex;
-    const live = cardex.live;
-    if (live === undefined) throw new Error('a chapa da tela Cardex é ao vivo');
-    expect(cardex.width).toBe(390);
-    expect(cardex.groups[cardex.groups.length - 1]).toBe(0);
-    expect(cardex.groups.length).toBeGreaterThanOrEqual(8);
-    expect(live.hero.y).toBeLessThan(cardex.height * 0.3);
+  test('o mostruário começa com as gotas da corrente abertas e a gota principal por abrir, atrás do carro', () => {
+    const showcase: InkPlate = INK_PLATES.mostruario;
+    const live = showcase.live;
+    if (live === undefined) throw new Error('a chapa do mostruário é ao vivo');
+    expect([showcase.width, showcase.height]).toEqual([SCENE_WIDTH, SCENE_HEIGHT]);
+    expect(showcase.groups[showcase.groups.length - 1]).toBe(0);
+    expect(showcase.groups.length).toBeGreaterThanOrEqual(3);
+    // A gota principal abre na altura do carro (entre y 64 e 237 da cena).
+    expect(live.hero.y).toBeGreaterThan(SCENE_HEIGHT * 0.35);
+    expect(live.hero.y).toBeLessThan(SCENE_HEIGHT * 0.65);
     expect(live.hero.scale).toBe(1.3);
     expect(live.density).toBe(36);
-    // A tinta já aberta se espalha pela tela inteira, e cabe na água da simulação junto com as gotas novas.
-    expect(coverage(cardex)).toBeGreaterThan(0.15);
-    expect(cardex.count).toBeLessThan(MIN_POOL * 2);
+    // Uma caixa só, do tamanho da cena: bem menos tinta para a simulação ao vivo que a tela inteira de antes (22.777 pontos).
+    expect(showcase.count).toBeLessThan(6000);
+    expect(coverage(showcase)).toBeGreaterThan(0.08);
   });
 
   test.each(RARITY_ORDER)('%s: a tinta dá a volta na foto, no quadro da grade e no card aberto', (rarity) => {

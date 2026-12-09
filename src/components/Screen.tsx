@@ -22,8 +22,6 @@ export interface ScreenProps {
   top?: ReactNode;
   /** Tela de uma aba: reserva no fim o espaço da barra de abas flutuante e segue o dedo ao deslizar entre as abas. */
   tabs?: boolean;
-  /** Fundo decorativo, atrás de tudo (ex.: a tinta). Não deve receber toques. */
-  backdrop?: ReactNode;
   /** Avisa a rolagem (só com `scroll`), para quem pausa animações fora da vista. */
   onScroll?: ScrollViewProps['onScroll'];
   children: ReactNode;
@@ -37,7 +35,6 @@ export function Screen({
   onBack,
   top,
   tabs = false,
-  backdrop,
   onScroll,
   children,
 }: ScreenProps) {
@@ -68,7 +65,6 @@ export function Screen({
 
   const page = (
     <View style={styles.root}>
-      {backdrop}
       <SafeAreaView style={styles.fill} edges={['top', 'left', 'right']}>
         {scroll ? (
           <ScrollView

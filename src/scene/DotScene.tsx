@@ -1,11 +1,13 @@
 /**
  * A cena de pontos do topo da tela Cardex (spec, seção 10).
  *
- * Um veículo feito de 5.000 pontos sobre a tinta ao vivo da tela
- * (`LiveInkBackdrop`), que fica atrás de tudo. Um toque desfaz o veículo, os
- * mesmos pontos formam o próximo do ciclo e uma gota cai na água onde o dedo
- * tocou (`onDrop`); sem toque, a troca acontece sozinha a cada alguns segundos
- * (`useAutoAdvance.ts`), enquanto a cena está à vista.
+ * Um veículo feito de 5.000 pontos sobre a tinta ao vivo do mostruário
+ * (`LiveInkBackdrop`, na mesma caixa, atrás da cena). Um toque desfaz o
+ * veículo, os mesmos pontos formam o próximo do ciclo e uma gota cai na água
+ * onde o dedo tocou (`onDrop`); sem toque, a troca acontece sozinha a cada
+ * alguns segundos (`useAutoAdvance.ts`), enquanto a cena está à vista. Depois
+ * do primeiro quadro do carro, a cena avisa (`onShown`): é quando a tinta
+ * começa, para não disputar o JavaScript com a cena enquanto ela monta.
  *
  * O desenho é do Skia, numa cena de 390 × 330 escalada pela largura: a
  * silhueta do carro na cor do fundo, que esconde a tinta que passa atrás dele,
@@ -28,7 +30,7 @@ import {
   type SkRect,
 } from '@shopify/react-native-skia';
 import { useIsFocused } from 'expo-router';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useEffectEvent, useRef, useState } from 'react';
 import { PixelRatio, Pressable, StyleSheet, View, type GestureResponderEvent } from 'react-native';
 import { useDerivedValue, useFrameCallback, useReducedMotion, useSharedValue } from 'react-native-reanimated';
 
@@ -121,16 +123,18 @@ export interface DotSceneProps {
   width: number;
   /** false quando a cena saiu da vista (página rolada, painel por cima): pausa o movimento e a troca automática. */
   visible?: boolean;
-  /** Um toque de verdade na cena (não a troca automática), em pontos da janela: onde a gota de tinta cai. */
+  /** Um toque de verdade na cena (não a troca automática), em pontos dentro da cena: onde a gota de tinta cai. */
   onDrop?: (x: number, y: number) => void;
+  /** O carro já foi desenhado: dois quadros depois de a cena montar. Sem veículos, a cena não monta e não avisa. */
+  onShown?: () => void;
 }
 
-export function DotScene({ width, visible = true, onDrop }: DotSceneProps) {
+export function DotScene({ width, visible = true, onDrop, onShown }: DotSceneProps) {
   const vehicles = sceneVehicles();
   const theme = useTheme();
   if (vehicles.length === 0 || width <= 0) return null;
   // O sprite dos pontos é pintado uma vez, na cor do tema: trocar de tema monta a cena de novo.
-  return <SceneCanvas key={theme.name} vehicles={vehicles} width={width} visible={visible} onDrop={onDrop} />;
+  return <SceneCanvas key={theme.name} vehicles={vehicles} width={width} visible={visible} onDrop={onDrop} onShown={onShown} />;
 }
 
 interface SceneCanvasProps {
@@ -138,9 +142,10 @@ interface SceneCanvasProps {
   width: number;
   visible: boolean;
   onDrop?: (x: number, y: number) => void;
+  onShown?: () => void;
 }
 
-function SceneCanvas({ vehicles, width, visible, onDrop }: SceneCanvasProps) {
+function SceneCanvas({ vehicles, width, visible, onDrop, onShown }: SceneCanvasProps) {
   const theme = useTheme();
   const layout = sceneLayout(width);
   const focused = useIsFocused();
@@ -218,6 +223,19 @@ function SceneCanvas({ vehicles, width, visible, onDrop }: SceneCanvasProps) {
     frame.setActive(showing);
   }, [showing, frame]);
 
+  // Dois quadros depois de montar, o carro já está na tela: avisa quem espera por ele (a tinta).
+  const shown = useEffectEvent(() => onShown?.());
+  useEffect(() => {
+    let second = 0;
+    const first = requestAnimationFrame(() => {
+      second = requestAnimationFrame(() => shown());
+    });
+    return () => {
+      cancelAnimationFrame(first);
+      cancelAnimationFrame(second);
+    };
+  }, []);
+
   const previousOpacity = useDerivedValue(() => silhouetteOpacity(progress.value).previous);
   const currentOpacity = useDerivedValue(() => silhouetteOpacity(progress.value).current);
 
@@ -240,9 +258,11 @@ function SceneCanvas({ vehicles, width, visible, onDrop }: SceneCanvasProps) {
       y,
       phases: [Math.random() * 6.2832, Math.random() * 6.2832, Math.random() * 6.2832, Math.random() * 6.2832],
     };
-    // Um toque de verdade (com o evento; a troca automática não tem) solta uma gota na tinta da tela.
+    // Um toque de verdade (com o evento; a troca automática não tem) solta uma gota na tinta, que ocupa a mesma caixa da cena.
     const touch = event?.nativeEvent;
-    if (touch !== undefined && Number.isFinite(touch.pageX) && Number.isFinite(touch.pageY)) onDrop?.(touch.pageX, touch.pageY);
+    if (touch !== undefined && Number.isFinite(touch.locationX) && Number.isFinite(touch.locationY)) {
+      onDrop?.(touch.locationX, touch.locationY);
+    }
     setPrevious(index);
     setIndex(next);
   }
@@ -261,7 +281,7 @@ function SceneCanvas({ vehicles, width, visible, onDrop }: SceneCanvasProps) {
       onPress={handlePress}
       accessibilityRole="button"
       accessibilityLabel={`${vehicle.name}, ${vehicle.classLabel}. Trocar de veículo.`}
-      // Sem fundo: atrás da cena aparece a tinta ao vivo da tela.
+      // Sem fundo: atrás da cena aparece a tinta ao vivo do mostruário.
       style={{ width: layout.width, height: layout.height }}
     >
       {/* O carro: a silhueta na cor do fundo, que esconde a tinta atrás dele, e os pontos. */}

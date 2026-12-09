@@ -1,5 +1,8 @@
 import { act, fireEvent, screen, waitFor } from '@testing-library/react-native';
 import CardexScreen from '../../src/app/(tabs)/index';
+import type { LiveInkBackdropProps } from '../../src/ink/LiveInkBackdrop';
+import { INK_PLATES } from '../../src/ink/plates';
+import { sceneLayout } from '../../src/scene/sceneConfig';
 import { AUTO_ADVANCE_MS } from '../../src/scene/useAutoAdvance';
 import { makeSighting, renderWithProviders } from '../../src/test/providers';
 
@@ -17,7 +20,27 @@ jest.mock('expo-image-picker', () => ({
   requestMediaLibraryPermissionsAsync: jest.fn(async () => ({ granted: true })),
 }));
 
-beforeEach(() => jest.clearAllMocks());
+// A tinta ao vivo do mostruário: no teste fica só o que a tela entrega a ela e o que ela recebe pelo `ref`.
+const mockInk: LiveInkBackdropProps[] = [];
+const mockDrop = jest.fn();
+const mockScrollInk = jest.fn();
+jest.mock('../../src/ink/LiveInkBackdrop', () => {
+  const { createElement, useImperativeHandle } = require('react') as typeof import('react');
+  const { View } = require('react-native') as typeof import('react-native');
+  return {
+    LiveInkBackdrop: (props: LiveInkBackdropProps) => {
+      mockInk.push(props);
+      useImperativeHandle(props.ref, () => ({ drop: mockDrop, scroll: mockScrollInk }));
+      return createElement(View, { testID: 'mostruario-ink' });
+    },
+  };
+});
+const lastInk = () => mockInk[mockInk.length - 1];
+
+beforeEach(() => {
+  jest.clearAllMocks();
+  mockInk.length = 0;
+});
 
 describe('CardexScreen', () => {
   test('com 1 captura de Porsche, a aba Marcas mostra "1 / 4"', async () => {
@@ -183,6 +206,46 @@ describe('cena de pontos na tela Cardex', () => {
     expect(await screen.findByText('1 / 8')).toBeTruthy();
     expect(screen.getByText('CARDEX · VERSÕES CAPTURADAS')).toBeTruthy();
     expect(screen.getByText('Porsche')).toBeTruthy();
+  });
+});
+
+describe('tinta do mostruário', () => {
+  test('a tinta fica só na caixa da cena, atrás do carro, e começa depois do primeiro quadro dele', async () => {
+    await renderWithProviders(<CardexScreen />);
+    await screen.findByText('KOENIGSEGG JESKO');
+    const first = mockInk[0];
+    expect(first?.plate).toBe(INK_PLATES.mostruario);
+    // Nos testes a janela tem 750 de largura.
+    expect(first?.width).toBe(750);
+    expect(first?.height).toBeCloseTo(sceneLayout(750).height, 6);
+    // Na primeira passada a água ainda não começa: a cena monta sem disputar o JavaScript com ela.
+    expect(first?.start).toBe(false);
+    await waitFor(() => expect(lastInk()?.start).toBe(true));
+    expect(screen.getAllByTestId('mostruario-ink')).toHaveLength(1);
+  });
+
+  test('tocar na cena solta uma gota onde o dedo tocou, em pontos da caixa da tinta', async () => {
+    await renderWithProviders(<CardexScreen />);
+    await fireEvent.press(await screen.findByLabelText(/Trocar de veículo/), {
+      nativeEvent: { locationX: 120, locationY: 80, pageX: 300, pageY: 520 },
+    });
+    expect(mockDrop).toHaveBeenCalledTimes(1);
+    const [x, y, scale] = mockDrop.mock.calls[0] as [number, number, number];
+    expect([x, y]).toEqual([120, 80]);
+    expect(scale).toBeGreaterThanOrEqual(0.7);
+    expect(scale).toBeLessThanOrEqual(1.3);
+  });
+
+  test('a troca automática não solta gota; rolar a página mexe na água e, com a cena fora da vista, a tinta para', async () => {
+    await renderWithProviders(<CardexScreen />);
+    await screen.findByText('KOENIGSEGG JESKO');
+    expect(lastInk()?.visible).toBe(true);
+    const list = screen.getByTestId('screen-scroll');
+    await fireEvent.scroll(list, { nativeEvent: { contentOffset: { x: 0, y: 300 } }, timeStamp: 1000 });
+    await fireEvent.scroll(list, { nativeEvent: { contentOffset: { x: 0, y: 900 } }, timeStamp: 1100 });
+    expect(mockScrollInk).toHaveBeenCalled();
+    expect(lastInk()?.visible).toBe(false);
+    expect(mockDrop).not.toHaveBeenCalled();
   });
 });
 

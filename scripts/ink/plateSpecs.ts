@@ -2,25 +2,33 @@ import { RARITY_ORDER, rarityMeta } from '../../src/domain/rarity';
 import type { Rarity } from '../../src/domain/types';
 import { CARD_BOX, cardPlateId, cardSway, type CardPlateKind } from '../../src/ink/cardInk';
 import { GRID_PAD } from '../../src/ink/liveInk';
+import { SCENE_HEIGHT, SCENE_WIDTH } from '../../src/scene/sceneConfig';
 
 import type { PlateSpec } from './buildPlate';
 
 /**
- * Os fundos de tela. Todos para 390 pontos de largura (o app ajusta à tela),
- * com a densidade padrão do portfólio. A semente só escolhe a composição (a
- * corrente de gotas e o trecho da água), escolhida olhando o desenho de várias.
+ * A tinta ao vivo do mostruário, a única fora dos cards: as abas não têm mais
+ * fundo de tinta (o Gabriel pediu o app mais limpo em 2026-12-09). A caixa é a
+ * da cena (390 × 330, o app ajusta à largura da tela), com a densidade do
+ * portfólio no desktop. A chapa para quando as gotas da corrente já abriram, e
+ * o app abre a gota principal atrás do carro e continua a simulação
+ * (`LiveInkBackdrop`); a silhueta esconde o meio e os anéis saem em volta. A
+ * semente escolhe a composição, olhando o desenho de várias com o carro por
+ * cima; a margem é até onde a simulação acompanha a tinta (`GRID_PAD`).
  */
-const BASE = { width: 390, density: 36, dot: 1.3, gestures: 2 };
-
-const SCREEN_SPECS: PlateSpec[] = [
-  // Fundos de tela inteira: altos o bastante para qualquer celular.
-  { ...BASE, id: 'perfil', height: 960, seed: 15, scale: 0.45, heroAt: 0.28 },
-  { ...BASE, id: 'colecao', height: 960, seed: 21, scale: 0.45, heroAt: 0.28 },
-  // A tela Cardex, ao vivo: a chapa para quando a página do portfólio aparece, e o app abre a gota
-  // principal e continua a simulação (`LiveInkBackdrop`). A tinta menor que a dos outros fundos cabe
-  // mais gotas na tela, de cima a baixo; a margem é até onde a simulação acompanha a tinta (`GRID_PAD`).
-  { ...BASE, id: 'cardex', height: 960, seed: 12, scale: 0.36, heroAt: 0.24, gestures: 0, margin: GRID_PAD, live: true },
-];
+const SHOWCASE_SPEC: PlateSpec = {
+  id: 'mostruario',
+  width: SCENE_WIDTH,
+  height: SCENE_HEIGHT,
+  density: 36,
+  dot: 1.3,
+  seed: 4,
+  scale: 0.36,
+  heroAt: 0.5,
+  gestures: 0,
+  margin: GRID_PAD,
+  live: true,
+};
 
 /**
  * A tinta dos cards: uma composição por raridade em dois tamanhos (`CARD_BOX`),
@@ -65,6 +73,6 @@ function cardSpec(kind: CardPlateKind, rarity: Rarity): PlateSpec {
 }
 
 export const PLATE_SPECS: PlateSpec[] = [
-  ...SCREEN_SPECS,
+  SHOWCASE_SPEC,
   ...RARITY_ORDER.flatMap((rarity) => [cardSpec('quadro', rarity), cardSpec('card', rarity)]),
 ];
