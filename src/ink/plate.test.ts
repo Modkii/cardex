@@ -1,4 +1,35 @@
-import { plateFactor, plateOnScreen, plateRaster, portfolioSway, type InkPlate } from './plate';
+import { snoise3 } from './noise';
+import { SHOWCASE_SWAY, plateFactor, plateOnScreen, plateRaster, portfolioSway, showcaseSway, type InkPlate } from './plate';
+import { NOISE_SPEED } from './water';
+
+/**
+ * O balanço como o shader faz (`plateShader.ts`), numa grade da caixa do mostruário (390 × 330) ao
+ * longo de 30 s: a velocidade média da tinta, em pontos de tela por segundo, e o maior deslocamento.
+ */
+function swayMotion(sway: { amplitude: number; scale: number; speed?: number }): { speed: number; reach: number } {
+  const speed = sway.speed ?? 1;
+  const offset = (x: number, y: number, seconds: number): [number, number] => {
+    const z = seconds * NOISE_SPEED * speed * 0.6;
+    const qx = x * sway.scale;
+    const qy = y * sway.scale;
+    return [sway.amplitude * snoise3(qx, qy, z), sway.amplitude * snoise3(qx + 41, qy + 41, z + 3)];
+  };
+  let total = 0;
+  let n = 0;
+  let reach = 0;
+  for (let x = 0; x <= 390; x += 30) {
+    for (let y = 0; y <= 330; y += 30) {
+      for (let t = 0; t < 30; t += 0.5) {
+        const [ax, ay] = offset(x, y, t);
+        const [bx, by] = offset(x, y, t + 0.1);
+        total += Math.hypot(bx - ax, by - ay) / 0.1;
+        n++;
+        reach = Math.max(reach, Math.hypot(ax, ay));
+      }
+    }
+  }
+  return { speed: total / n, reach };
+}
 
 /** Quatro pontos, em quartos de ponto de tela: canto, meio, fora por baixo e um pouco fora por cima. Duas gotas. */
 const plate: InkPlate = {
@@ -38,6 +69,24 @@ describe('portfolioSway', () => {
     const half = portfolioSway(0.5);
     expect(half.amplitude).toBe(9);
     expect(half.scale).toBeCloseTo(2 / 700);
+  });
+});
+
+describe('showcaseSway', () => {
+  test('a tinta do mostruário balança mais longe, em ondas menores e bem mais depressa que a do portfólio', () => {
+    const base = portfolioSway(0.36);
+    const sway = showcaseSway(0.36);
+    expect(sway.amplitude).toBeCloseTo(base.amplitude * SHOWCASE_SWAY.amplitude, 9);
+    expect(sway.scale).toBeCloseTo(base.scale * SHOWCASE_SWAY.detail, 9);
+    expect(sway.speed).toBe(SHOWCASE_SWAY.speed);
+  });
+
+  test('não parece parada: anda uns 5 pontos por segundo (a do portfólio, menos de meio), sem ir longe demais', () => {
+    expect(swayMotion(portfolioSway(0.36)).speed).toBeLessThan(0.5);
+    const motion = swayMotion(showcaseSway(0.36));
+    expect(motion.speed).toBeGreaterThan(3.5);
+    expect(motion.speed).toBeLessThan(6.5);
+    expect(motion.reach).toBeLessThan(14);
   });
 });
 

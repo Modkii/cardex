@@ -48,6 +48,26 @@ export function portfolioSway(scale: number): { amplitude: number; scale: number
 }
 
 /**
+ * A tinta do mostruário balança mais que a do portfólio: o Gabriel achou que ela
+ * parecia parada depois de assentar (2026-12-09: "mais rápidos para não dar a
+ * impressão de estarem parados"). Em relação ao portfólio: `amplitude` vezes mais
+ * longe, ondas `detail` vezes menores (cada parte da caixa anda para um lado) e
+ * o tempo do ruído `speed` vezes mais rápido. Dá uns 5 pontos por segundo; a do
+ * portfólio anda menos de meio.
+ */
+export const SHOWCASE_SWAY = { amplitude: 1.6, detail: 1.5, speed: 8 } as const;
+
+/** O balanço da tinta do mostruário, com quanto o tempo do ruído corre mais que no portfólio (`speed`). */
+export function showcaseSway(scale: number): { amplitude: number; scale: number; speed: number } {
+  const base = portfolioSway(scale);
+  return {
+    amplitude: base.amplitude * SHOWCASE_SWAY.amplitude,
+    scale: base.scale * SHOWCASE_SWAY.detail,
+    speed: SHOWCASE_SWAY.speed,
+  };
+}
+
+/**
  * Quanto a chapa cresce ou encolhe para acompanhar a largura da caixa. Num
  * fundo de tela ela para em 0,75× e 1,5×, para o ponto não sumir nem virar
  * borrão; com `cover` (a tinta de um card) ela cobre a caixa sempre.

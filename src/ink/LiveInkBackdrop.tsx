@@ -6,7 +6,9 @@
  * chapa) e, 400 ms depois, a gota principal abrindo ao vivo e marmorizando a
  * água, que assenta em cerca de meio minuto. Um toque solta outra gota e a
  * rolagem mexe na água de leve (`LiveInkHandle`). Assentada, a tinta só
- * balança. Nas bordas de cima e de baixo ela some no fundo (`INK_FADE`).
+ * balança, mais longe e bem mais depressa que no portfólio (`showcaseSway`),
+ * para não parecer parada. Nas bordas de cima e de baixo ela some no fundo
+ * (`INK_FADE`).
  *
  * A água só começa quando `start` liga: a tela Cardex liga depois do primeiro
  * quadro do carro, para a simulação não disputar o JavaScript com a cena
@@ -32,7 +34,7 @@ import { liveEffect } from './inkEffect';
 import { HERO_DELAY, LiveInk } from './liveInk';
 import { LiveLoop } from './liveLoop';
 import { createLiveRaster, rasterize, type LiveRaster } from './liveRaster';
-import { plateOnScreen, portfolioSway, type InkPlate } from './plate';
+import { plateOnScreen, showcaseSway, type InkPlate } from './plate';
 import { plateUniforms } from './plateShader';
 import { useSwayClock } from './useSwayClock';
 import { DROP_SECONDS, NOISE_SPEED } from './water';
@@ -104,7 +106,7 @@ export function LiveInkBackdrop({ plate, width, height, start = true, visible = 
 interface Water {
   ink: LiveInk;
   raster: LiveRaster;
-  sway: { amplitude: number; scale: number };
+  sway: { amplitude: number; scale: number; speed: number };
 }
 
 /** A água da caixa: a tinta da chapa e a gota principal a caminho. */
@@ -128,7 +130,8 @@ function startWater(plate: InkPlate, width: number, height: number, reduced: boo
     // Movimento reduzido: a gota abre de uma vez, sem fluxo.
     for (let t = 0; t < DROP_SECONDS + 0.2; t += STILL_STEP) ink.step(STILL_STEP);
   }
-  const sway = portfolioSway(on.scale);
+  // Mais forte e mais rápido que o do portfólio, para a tinta não parecer parada depois de assentar.
+  const sway = showcaseSway(on.scale);
   const dot = plate.dot * on.factor;
   return { ink, raster: createLiveRaster(width, height, Math.ceil(sway.amplitude + dot), dot), sway };
 }
@@ -198,13 +201,13 @@ function LiveInkField({ plate, width, height, active, opacity, ref }: LiveInkFie
   }), [loop]);
 
   const clock = useSwayClock(running, SWAY_FRAME_MS);
-  const { amplitude, scale: swayScale } = water.sway;
+  const { amplitude, scale: swayScale, speed: swaySpeed } = water.sway;
   const origin = water.raster.margin * water.raster.texels;
   const texels = water.raster.texels * DOWNSCALE;
   const color = theme.colors.ink;
   const uniforms = useDerivedValue(() =>
     plateUniforms({
-      time: clock.value * NOISE_SPEED,
+      time: clock.value * NOISE_SPEED * swaySpeed,
       swaying: !reduced,
       sway: { amplitude, scale: swayScale },
       downscale: DOWNSCALE,
