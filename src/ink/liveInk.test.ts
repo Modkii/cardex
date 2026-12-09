@@ -1,7 +1,7 @@
 import { Marbling } from '../../scripts/ink/marbling';
 
 import { INK_FRACTION } from './inkDots';
-import { GRID_PAD, LiveInk, MIN_POOL } from './liveInk';
+import { FLOW_SPEED_P90, GRID_PAD, LiveInk, MIN_POOL } from './liveInk';
 import { BAND_WIDTH, DROP_SECONDS, SETTLE_TAU, dropRadius } from './water';
 
 const K = 0.45;
@@ -204,6 +204,39 @@ describe('LiveInk: o fluxo do portfólio', () => {
     early = compare();
     expect(early.mean).toBeLessThan(1);
     expect(early.worst).toBeLessThan(3);
+  });
+});
+
+describe('LiveInk: o ritmo dos quadros', () => {
+  test('com a água parada não há próximo quadro', () => {
+    expect(make({ points: [10, 20] }).frameDelay).toBe(Number.POSITIVE_INFINITY);
+  });
+
+  test('com uma gota abrindo, 30 quadros por segundo', () => {
+    const ink = make();
+    ink.drop(200, 400, 1);
+    expect(ink.frameDelay).toBeCloseTo(1 / 30, 6);
+    run(ink, 1);
+    expect(ink.frameDelay).toBeCloseTo(1 / 30, 6);
+  });
+
+  test('uma gota com atraso ainda não acelera os quadros: o fluxo é que manda', () => {
+    const ink = make({ points: [10, 20] });
+    ink.drop(200, 400, 1, 2);
+    // Fluxo inteiro: 0,7 pt na velocidade de 90% da tinta, sem passar de 30 quadros por segundo.
+    expect(ink.frameDelay).toBeCloseTo(Math.max(1 / 30, 0.7 / (FLOW_SPEED_P90 * K)), 6);
+  });
+
+  test('depois, a tinta anda no máximo meio ponto de tinta por quadro, e os quadros se espaçam com a água assentando', () => {
+    const ink = make();
+    ink.drop(200, 400, 1);
+    run(ink, DROP_SECONDS + 0.1);
+    const strong = ink.frameDelay;
+    expect(strong).toBeCloseTo(Math.max(1 / 30, 0.7 / (FLOW_SPEED_P90 * K * ink.flow)), 6);
+    run(ink, 10);
+    expect(ink.frameDelay).toBeGreaterThan(strong * 2);
+    run(ink, 10);
+    expect(ink.frameDelay).toBeCloseTo(1 / 4, 6);
   });
 });
 

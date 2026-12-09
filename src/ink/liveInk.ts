@@ -45,14 +45,21 @@ export const PORTFOLIO_DENSITY = 36;
 export const GRID = 16;
 /** A grade passa isto da tela, em pontos; a tinta além dela foi empurrada para fora e não volta. */
 export const GRID_PAD = 48;
-/** Cada grade vale para um instante; a seguinte, para meio segundo depois. */
-const GRID_SPAN = 0.5;
+/** Cada grade vale para um instante; a seguinte, para um segundo depois. */
+const GRID_SPAN = 1;
 /** Do portfólio: a rolagem acorda a água até 35% do fluxo, a 2.200 px/s, com a velocidade suavizada em 0,12 s. */
 const GUST_MAX = 0.35;
 const GUST_SPEED = 2200;
 const GUST_TAU = 0.12;
 /** Sem notícia da rolagem por este tempo, a página parou. */
 const SCROLL_QUIET = 0.15;
+/** Com o fluxo inteiro, 90% da tinta anda mais devagar que isto, em px do portfólio por segundo (medido em `flowVelocity`). */
+export const FLOW_SPEED_P90 = 47;
+/** Entre um quadro e o seguinte a tinta anda no máximo isto, em pontos de tela: meio ponto de tinta. */
+const MAX_SHIFT = 0.7;
+/** Quadros por segundo: o máximo (gota abrindo, fluxo forte) e o mínimo (água quase parada). */
+const FASTEST = 1 / 30;
+const SLOWEST = 1 / 4;
 
 export interface LiveInkOptions {
   /** A tinta que já está na água (x0, y0, x1, y1…), em pontos de tela. */
@@ -180,6 +187,18 @@ export class LiveInk {
     return this.drops.length === 0 && this.flow <= STILL && !scrolling;
   }
 
+  /**
+   * Quanto esperar até o próximo passo, em segundos: 30 quadros por segundo com uma gota abrindo; depois, o
+   * bastante para a tinta andar meio ponto de tinta, o que fica mais espaçado à medida que a água assenta.
+   * Infinito com a água parada: aí só uma gota, um gesto ou a rolagem trazem um passo novo.
+   */
+  get frameDelay(): number {
+    if (this.settled) return Number.POSITIVE_INFINITY;
+    if (this.drops.some((drop) => this.time >= drop.start - FASTEST)) return FASTEST;
+    const speed = FLOW_SPEED_P90 * this.k * this.flow;
+    return min(SLOWEST, max(FASTEST, MAX_SHIFT / max(speed, 1e-6)));
+  }
+
   /** Uma gota de tinta em (x, y), em pontos de tela: um anel que abre do centro, depois de `delay` segundos. */
   drop(x: number, y: number, scale = 1, delay = 0): void {
     if (!Number.isFinite(x) || !Number.isFinite(y) || !Number.isFinite(scale) || scale <= 0) return;
@@ -217,15 +236,18 @@ export class LiveInk {
   step(dt: number): boolean {
     if (!(dt > 0) || !Number.isFinite(dt)) return false;
     this.time += dt;
-    this.noiseTime += dt * NOISE_SPEED * this.speed;
     const target = this.time - this.scrollAt < SCROLL_QUIET ? this.scrollTarget : 0;
     this.scrollVel += (target - this.scrollVel) * (1 - exp(-dt / GUST_TAU));
 
     this.openDrops();
     const amount = this.flow;
     const flowing = amount > STILL;
-    if (flowing) this.prepareGrid(dt);
-    else this.gridReady = false;
+    // O tempo do ruído só anda com a água andando: parada, ela não tem fluxo para mudar, e as grades
+    // continuam valendo para quando ela acordar.
+    if (flowing) {
+      this.noiseTime += dt * NOISE_SPEED * this.speed;
+      this.prepareGrid(dt);
+    }
     const pushing = this.pushes.length > 0;
     if (flowing || pushing) this.move(flowing ? amount * dt : 0);
     // Quem nasce neste passo não é empurrado nem levado pelo fluxo: só a partir do próximo.
@@ -274,16 +296,21 @@ export class LiveInk {
         const gx = (px + GRID_PAD) * inv;
         const gy = (py + GRID_PAD) * inv;
         if (gx >= 0 && gy >= 0 && gx < lastCol && gy < lastRow) {
-          const ix = floor(gx);
-          const iy = floor(gy);
+          // Com gx e gy positivos, `| 0` é o piso, e bem mais barato que Math.floor no interpretador do iPhone.
+          const ix = gx | 0;
+          const iy = gy | 0;
           const fx = gx - ix;
           const fy = gy - iy;
           const a = iy * cols + ix;
           const b = a + cols;
-          const u0 = u[a]! + (u[a + 1]! - u[a]!) * fx;
-          const u1 = u[b]! + (u[b + 1]! - u[b]!) * fx;
-          const v0 = v[a]! + (v[a + 1]! - v[a]!) * fx;
-          const v1 = v[b]! + (v[b + 1]! - v[b]!) * fx;
+          const ua = u[a]!;
+          const va = v[a]!;
+          const ub = u[b]!;
+          const vb = v[b]!;
+          const u0 = ua + (u[a + 1]! - ua) * fx;
+          const u1 = ub + (u[b + 1]! - ub) * fx;
+          const v0 = va + (v[a + 1]! - va) * fx;
+          const v1 = vb + (v[b + 1]! - vb) * fx;
           px += (u0 + (u1 - u0) * fy) * flowStep;
           py += (v0 + (v1 - v0) * fy) * flowStep;
         }
@@ -393,6 +420,8 @@ export class LiveInk {
   private prepareGrid(dt: number): void {
     const span = GRID_SPAN * NOISE_SPEED * this.speed;
     if (!this.gridReady) {
+      // A primeira vez custa duas grades inteiras; depois, com o ruído parado junto com a água, elas
+      // continuam valendo e a água acorda sem refazer nada.
       this.fillGrid(this.gridA, this.noiseTime);
       this.fillGrid(this.gridB, this.noiseTime + span);
       this.gridC.noise = this.gridB.noise + span;
