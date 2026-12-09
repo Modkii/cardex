@@ -5,6 +5,7 @@ import { AuthError, type AuthService } from '../../src/data/AuthService';
 import { ServicesProvider, type Services } from '../../src/data/services';
 import type { SightingsRepository } from '../../src/data/SightingsRepository';
 import { AuthProvider } from '../../src/state/AuthContext';
+import { noProfilePhoto } from '../../src/data/ProfilePhotoStore';
 
 const user = { id: 'u1', email: 'gabriel@example.com' };
 const sightings: SightingsRepository = { list: jest.fn(async () => []), add: jest.fn() };
@@ -20,7 +21,7 @@ function makeAuth(overrides: Partial<AuthService> = {}): AuthService {
 }
 
 async function renderLogin(auth: AuthService) {
-  const services: Services = { auth, sightings, catalog: testCatalog, storage: 'local' };
+  const services: Services = { auth, sightings, catalog: testCatalog, storage: 'local', profilePhoto: noProfilePhoto };
   await render(
     <ServicesProvider services={services}>
       <AuthProvider>

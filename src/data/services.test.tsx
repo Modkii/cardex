@@ -4,11 +4,14 @@ import { getCatalog } from '../catalog/catalog';
 import { testCatalog } from '../catalog/fixture';
 import type { AuthService } from './AuthService';
 import { LocalAuthService } from './local/LocalAuthService';
+import { LocalProfilePhotoStore } from './local/LocalProfilePhotoStore';
 import { LocalSightingsRepository } from './local/LocalSightingsRepository';
 import { createServices, ServicesProvider, useServices, type Services } from './services';
 import type { SightingsRepository } from './SightingsRepository';
 import { SupabaseAuthService } from './supabase/SupabaseAuthService';
+import { SupabaseProfilePhotoStore } from './supabase/SupabaseProfilePhotoStore';
 import { SupabaseSightingsRepository } from './supabase/SupabaseSightingsRepository';
+import { noProfilePhoto } from './ProfilePhotoStore';
 
 const fakeAuth: AuthService = {
   getCurrentUser: jest.fn(async () => null),
@@ -25,7 +28,7 @@ test('useServices fora do ServicesProvider lança erro', async () => {
 });
 
 test('ServicesProvider entrega os serviços injetados', async () => {
-  const services: Services = { auth: fakeAuth, sightings: fakeSightings, catalog: testCatalog, storage: 'local' };
+  const services: Services = { auth: fakeAuth, sightings: fakeSightings, catalog: testCatalog, storage: 'local', profilePhoto: noProfilePhoto };
   const wrapper = ({ children }: { children: ReactNode }) => (
     <ServicesProvider services={services}>{children}</ServicesProvider>
   );
@@ -44,6 +47,7 @@ test('sem configuração do Supabase, createServices usa as implementações loc
   const services = createServices(null);
   expect(services.auth).toBeInstanceOf(LocalAuthService);
   expect(services.sightings).toBeInstanceOf(LocalSightingsRepository);
+  expect(services.profilePhoto).toBeInstanceOf(LocalProfilePhotoStore);
   expect(services.storage).toBe('local');
 });
 
@@ -51,6 +55,7 @@ test('com a configuração do Supabase, createServices usa a nuvem', () => {
   const services = createServices({ url: 'https://abc.supabase.co', publishableKey: 'sb_publishable_x' });
   expect(services.auth).toBeInstanceOf(SupabaseAuthService);
   expect(services.sightings).toBeInstanceOf(SupabaseSightingsRepository);
+  expect(services.profilePhoto).toBeInstanceOf(SupabaseProfilePhotoStore);
   expect(services.storage).toBe('cloud');
 });
 

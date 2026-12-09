@@ -17,11 +17,14 @@ export function computeResize(
   return { width: Math.round(width * scale), height: Math.round(height * scale) };
 }
 
-/** Reduz a foto para o limite e reencoda em JPEG. O arquivo devolvido fica no cache do app. */
-export async function preparePhoto(uri: string): Promise<{ uri: string; width: number; height: number }> {
+/** Reduz a foto para o limite (`maxEdge` no lado maior) e reencoda em JPEG. O arquivo devolvido fica no cache do app. */
+export async function preparePhoto(
+  uri: string,
+  maxEdge: number = MAX_PHOTO_EDGE,
+): Promise<{ uri: string; width: number; height: number }> {
   const context = ImageManipulator.manipulate(uri);
   const original = await context.renderAsync();
-  const size = computeResize(original.width, original.height);
+  const size = computeResize(original.width, original.height, maxEdge);
   const image = size ? await context.resize(size).renderAsync() : original;
   const saved = await image.saveAsync({ compress: PHOTO_QUALITY, format: SaveFormat.JPEG });
   return { uri: saved.uri, width: saved.width, height: saved.height };

@@ -7,6 +7,7 @@ import type { SightingsRepository } from '../../src/data/SightingsRepository';
 import type { NewSighting, Sighting } from '../../src/domain/types';
 import { AuthProvider } from '../../src/state/AuthContext';
 import { SightingsProvider } from '../../src/state/SightingsContext';
+import { noProfilePhoto } from '../../src/data/ProfilePhotoStore';
 
 const mockReplace = jest.fn();
 let mockParams: Record<string, string> = { photoUri: 'file:///pic.jpg', source: 'gallery' };
@@ -40,7 +41,7 @@ async function renderRegister(add: SightingsRepository['add']) {
     signOut: jest.fn(),
   };
   const sightings: SightingsRepository = { list: jest.fn(async () => []), add };
-  const services: Services = { auth, sightings, catalog: testCatalog, storage: 'local' };
+  const services: Services = { auth, sightings, catalog: testCatalog, storage: 'local', profilePhoto: noProfilePhoto };
   await render(
     <ServicesProvider services={services}>
       <AuthProvider>

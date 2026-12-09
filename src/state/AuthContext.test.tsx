@@ -5,12 +5,13 @@ import { AuthError, type AuthService } from '../data/AuthService';
 import { ServicesProvider, type Services } from '../data/services';
 import type { SightingsRepository } from '../data/SightingsRepository';
 import { AuthProvider, authErrorMessage, useAuth } from './AuthContext';
+import { noProfilePhoto } from '../data/ProfilePhotoStore';
 
 const user = { id: 'u1', email: 'gabriel@example.com' };
 const sightings: SightingsRepository = { list: jest.fn(async () => []), add: jest.fn() };
 
 function makeWrapper(auth: AuthService) {
-  const services: Services = { auth, sightings, catalog: testCatalog, storage: 'local' };
+  const services: Services = { auth, sightings, catalog: testCatalog, storage: 'local', profilePhoto: noProfilePhoto };
   return ({ children }: { children: ReactNode }) => (
     <ServicesProvider services={services}>
       <AuthProvider>{children}</AuthProvider>

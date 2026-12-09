@@ -1,29 +1,41 @@
 import { Image } from 'expo-image';
+import * as ImagePicker from 'expo-image-picker';
 import { useState } from 'react';
-import { StyleSheet, View } from 'react-native';
+import { Linking, Pressable, View } from 'react-native';
 
 import { getGenerationRef } from '@/catalog/catalog';
 import { AppText } from '@/components/AppText';
+import { Avatar } from '@/components/Avatar';
 import { Button } from '@/components/Button';
+import { Divider } from '@/components/Divider';
 import { RarityBadge } from '@/components/RarityBadge';
 import { Screen } from '@/components/Screen';
+import { Sheet, SheetAction } from '@/components/Sheet';
 import { photoSource } from '@/data/photoSource';
 import { useServices } from '@/data/services';
 import { formatDate } from '@/domain/format';
 import { rarestSighting } from '@/progress/progress';
 import { authErrorMessage, useAuth } from '@/state/AuthContext';
 import { useCardexData } from '@/state/useCardexData';
+import { useProfilePhoto } from '@/state/useProfilePhoto';
+import { themedStyles } from '@/theme/theme';
 import { tokens } from '@/theme/tokens';
 
 const REMOVED_LABEL = 'Removido do catálogo';
+export const PROFILE_GALLERY_DENIED = 'Permita o acesso à galeria nos Ajustes para escolher a foto de perfil.';
 
 export default function ProfileScreen() {
+  const styles = useStyles();
   const { user, signOut } = useAuth();
   const { storage } = useServices();
   const { catalog, sightings, loading, error } = useCardexData();
+  const photo = useProfilePhoto();
   // Sem nada carregado (carregando ou falhou), o total ainda não é conhecido.
   const totalUnknown = sightings.length === 0 && (loading || error);
   const [signOutError, setSignOutError] = useState<string | null>(null);
+  const [editingPhoto, setEditingPhoto] = useState(false);
+  const [picking, setPicking] = useState(false);
+  const [galleryDenied, setGalleryDenied] = useState(false);
 
   async function leave() {
     setSignOutError(null);
@@ -34,49 +46,110 @@ export default function ProfileScreen() {
     }
   }
 
+  function closePhotoSheet() {
+    setEditingPhoto(false);
+    setGalleryDenied(false);
+  }
+
+  async function choosePhoto() {
+    if (picking) return;
+    setPicking(true);
+    try {
+      const permission = await ImagePicker.requestMediaLibraryPermissionsAsync();
+      if (!permission.granted) {
+        setGalleryDenied(true);
+        return;
+      }
+      setGalleryDenied(false);
+      // O recorte quadrado é o que cabe no círculo do perfil.
+      const result = await ImagePicker.launchImageLibraryAsync({
+        mediaTypes: ['images'],
+        allowsEditing: true,
+        aspect: [1, 1],
+        quality: 1,
+      });
+      const asset = result.canceled ? undefined : result.assets[0];
+      if (!asset) return;
+      closePhotoSheet();
+      await photo.save(asset.uri);
+    } catch {
+      // Seletor que falha não pode deixar o painel travado; o aviso de foto não salva cobre o resto.
+    } finally {
+      setPicking(false);
+    }
+  }
+
+  async function removePhoto() {
+    closePhotoSheet();
+    await photo.remove();
+  }
+
   const rarest = rarestSighting(catalog, sightings);
   const rarestRef = rarest?.sighting.generationId ? getGenerationRef(catalog, rarest.sighting.generationId) : undefined;
   // Fora do catálogo = digitadas à mão + as de versões que saíram do catálogo (não contam no progresso).
   const outside = sightings.filter((s) => s.generationId === null || getGenerationRef(catalog, s.generationId) === undefined);
+  const hasPhoto = photo.uri !== null;
 
   return (
     <Screen eyebrow="Cardex" title="Perfil" scroll>
       <View style={styles.account}>
-        <AppText>{user?.email ?? ''}</AppText>
-        <AppText variant="caption" muted>
-          {storage === 'cloud' ? 'Capturas salvas na nuvem' : 'Capturas salvas só neste aparelho'}
+        <View style={styles.accountText}>
+          <AppText>{user?.email ?? ''}</AppText>
+          <AppText variant="caption" muted>
+            {storage === 'cloud' ? 'Capturas salvas na nuvem' : 'Capturas salvas só neste aparelho'}
+          </AppText>
+        </View>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={hasPhoto ? 'Alterar foto de perfil' : 'Adicionar foto de perfil'}
+          accessibilityState={{ busy: photo.busy }}
+          onPress={() => setEditingPhoto(true)}
+          hitSlop={8}
+          style={({ pressed }) => [(pressed || photo.busy) && styles.dimmed]}
+        >
+          <Avatar uri={photo.uri} name={user?.email ?? ''} />
+        </Pressable>
+      </View>
+      {photo.error ? (
+        <View style={styles.notice} accessibilityRole="alert">
+          <AppText variant="caption">{photo.error}</AppText>
+        </View>
+      ) : null}
+
+      <Divider />
+
+      <View style={styles.block}>
+        <AppText variant="label" uppercase muted>
+          Total de capturas
+        </AppText>
+        <AppText variant="display" muted={totalUnknown}>
+          {totalUnknown ? '—' : String(sightings.length)}
         </AppText>
       </View>
 
-      <View style={styles.stats}>
-        <View style={styles.stat}>
-          <AppText variant="label" uppercase muted>
-            Total de capturas
-          </AppText>
-          <AppText variant="display" muted={totalUnknown}>
-            {totalUnknown ? '—' : String(sightings.length)}
-          </AppText>
-        </View>
-        <View style={styles.stat}>
-          <AppText variant="label" uppercase muted>
-            Mais rara
-          </AppText>
-          {rarest && rarestRef ? (
-            <View style={styles.rarest}>
-              <AppText weight="medium">
-                {`${rarestRef.brand.name} · ${rarestRef.model.name} · ${rarestRef.generation.name}`}
-              </AppText>
-              <RarityBadge rarity={rarest.rarity} />
-            </View>
-          ) : (
-            <AppText variant="display" muted>
-              —
+      <Divider />
+
+      <View style={styles.block}>
+        <AppText variant="label" uppercase muted>
+          Veículo mais raro
+        </AppText>
+        {rarest && rarestRef ? (
+          <View style={styles.rarest}>
+            <AppText weight="medium">
+              {`${rarestRef.brand.name} · ${rarestRef.model.name} · ${rarestRef.generation.name}`}
             </AppText>
-          )}
-        </View>
+            <RarityBadge rarity={rarest.rarity} />
+          </View>
+        ) : (
+          <AppText variant="display" muted>
+            —
+          </AppText>
+        )}
       </View>
 
-      <View style={styles.section}>
+      <Divider />
+
+      <View style={styles.block}>
         <AppText variant="label" uppercase muted>
           Fora do catálogo
         </AppText>
@@ -104,36 +177,67 @@ export default function ProfileScreen() {
         )}
       </View>
 
-      {signOutError ? (
-        <View style={styles.error} accessibilityRole="alert">
-          <AppText variant="caption">{signOutError}</AppText>
-        </View>
-      ) : null}
-      <Button label="Sair" variant="outline" onPress={() => void leave()} />
+      <Divider />
+
+      {/* Sair fica sozinho no fim da página, longe do resto. */}
+      <View style={styles.leave}>
+        {signOutError ? (
+          <View style={styles.notice} accessibilityRole="alert">
+            <AppText variant="caption">{signOutError}</AppText>
+          </View>
+        ) : null}
+        <Button label="Sair" variant="outline" onPress={() => void leave()} />
+      </View>
+
+      <Sheet visible={editingPhoto} title="Foto de perfil" onClose={closePhotoSheet}>
+        <SheetAction
+          title={hasPhoto ? 'Trocar foto' : 'Escolher foto'}
+          detail="Uma foto da biblioteca do aparelho"
+          onPress={() => void choosePhoto()}
+          disabled={picking || photo.busy}
+        />
+        {hasPhoto ? (
+          <SheetAction
+            title="Remover foto"
+            detail="O perfil volta ao avatar padrão"
+            onPress={() => void removePhoto()}
+            disabled={picking || photo.busy}
+          />
+        ) : null}
+        {galleryDenied ? (
+          <View style={styles.denied} accessibilityRole="alert">
+            <AppText variant="caption">{PROFILE_GALLERY_DENIED}</AppText>
+            <Button label="Abrir Ajustes" variant="outline" onPress={() => void Linking.openSettings()} />
+          </View>
+        ) : null}
+      </Sheet>
     </Screen>
   );
 }
 
-const styles = StyleSheet.create({
-  account: { gap: tokens.space.xs },
-  stats: { borderTopWidth: tokens.border, borderTopColor: tokens.colors.grid },
-  stat: {
-    paddingVertical: tokens.space.md,
-    gap: tokens.space.xs,
-    borderBottomWidth: tokens.border,
-    borderBottomColor: tokens.colors.grid,
-  },
+const useStyles = themedStyles((theme) => ({
+  account: { flexDirection: 'row', alignItems: 'center', gap: tokens.space.lg },
+  accountText: { flex: 1, gap: tokens.space.xs },
+  dimmed: { opacity: 0.6 },
+  block: { gap: tokens.space.sm },
   rarest: { gap: tokens.space.sm, alignItems: 'flex-start' },
-  section: { gap: tokens.space.sm },
-  row: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: tokens.space.md,
-    paddingVertical: tokens.space.sm,
-    borderBottomWidth: tokens.border,
-    borderBottomColor: tokens.colors.grid,
-  },
+  row: { flexDirection: 'row', alignItems: 'center', gap: tokens.space.md, paddingVertical: tokens.space.xs },
   rowText: { flex: 1, gap: 2 },
-  error: { borderWidth: tokens.border, borderColor: tokens.colors.line, padding: tokens.space.sm },
-  thumb: { width: 56, height: 56, borderWidth: tokens.border, borderColor: tokens.colors.grid, backgroundColor: tokens.colors.block },
-});
+  thumb: {
+    width: 56,
+    height: 56,
+    borderRadius: tokens.radii.sm,
+    borderWidth: tokens.border,
+    borderColor: theme.colors.hairline,
+    backgroundColor: theme.colors.block,
+  },
+  notice: {
+    padding: tokens.space.md,
+    borderRadius: tokens.radii.sm,
+    borderWidth: tokens.border,
+    borderColor: theme.colors.hairline,
+    backgroundColor: theme.colors.surface,
+  },
+  denied: { gap: tokens.space.md, paddingTop: tokens.space.sm },
+  leave: { gap: tokens.space.md, paddingTop: tokens.space.xl },
+}));

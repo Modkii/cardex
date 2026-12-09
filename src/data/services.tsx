@@ -3,17 +3,22 @@ import { getCatalog } from '../catalog/catalog';
 import type { Catalog } from '../domain/types';
 import type { AuthService } from './AuthService';
 import { LocalAuthService } from './local/LocalAuthService';
+import { LocalProfilePhotoStore } from './local/LocalProfilePhotoStore';
 import { LocalSightingsRepository } from './local/LocalSightingsRepository';
+import type { ProfilePhotoStore } from './ProfilePhotoStore';
 import type { SightingsRepository } from './SightingsRepository';
 import { createSupabaseClient } from './supabase/client';
 import { getSupabaseConfig, type SupabaseConfig } from './supabase/config';
+import { createProfilePhotoGateway } from './supabase/profilePhotoGateway';
 import { createSightingsGateway } from './supabase/sightingsGateway';
 import { SupabaseAuthService } from './supabase/SupabaseAuthService';
+import { SupabaseProfilePhotoStore } from './supabase/SupabaseProfilePhotoStore';
 import { SupabaseSightingsRepository } from './supabase/SupabaseSightingsRepository';
 
 export interface Services {
   auth: AuthService;
   sightings: SightingsRepository;
+  profilePhoto: ProfilePhotoStore;
   catalog: Catalog;
   /** Onde o login e as capturas ficam: no Supabase ou só neste aparelho. */
   storage: 'cloud' | 'local';
@@ -26,12 +31,19 @@ export interface Services {
 export function createServices(config: SupabaseConfig | null = getSupabaseConfig()): Services {
   const catalog = getCatalog();
   if (config === null) {
-    return { auth: new LocalAuthService(), sightings: new LocalSightingsRepository(), catalog, storage: 'local' };
+    return {
+      auth: new LocalAuthService(),
+      sightings: new LocalSightingsRepository(),
+      profilePhoto: new LocalProfilePhotoStore(),
+      catalog,
+      storage: 'local',
+    };
   }
   const client = createSupabaseClient(config);
   return {
     auth: new SupabaseAuthService(client.auth),
     sightings: new SupabaseSightingsRepository(createSightingsGateway(client)),
+    profilePhoto: new SupabaseProfilePhotoStore(createProfilePhotoGateway(client)),
     catalog,
     storage: 'cloud',
   };

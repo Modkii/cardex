@@ -2,6 +2,7 @@ import { render, screen } from '@testing-library/react-native';
 import type { ReactElement } from 'react';
 import { testCatalog } from '../catalog/fixture';
 import type { AuthService } from '../data/AuthService';
+import { noProfilePhoto, type ProfilePhotoStore } from '../data/ProfilePhotoStore';
 import { ServicesProvider, type Services } from '../data/services';
 import type { SightingsRepository } from '../data/SightingsRepository';
 import type { Sighting, User } from '../domain/types';
@@ -38,12 +39,21 @@ export interface ProvidersOptions {
   /** Troca métodos do repositório (ex.: `list` que falha ou que nunca responde). */
   repository?: Partial<SightingsRepository>;
   storage?: Services['storage'];
+  /** Troca métodos da foto de perfil. Sem isso, o usuário não tem foto. */
+  profilePhoto?: Partial<ProfilePhotoStore>;
 }
 
 /** Renderiza uma tela com ServicesProvider (catálogo de teste) → AuthProvider → SightingsProvider. */
 export async function renderWithProviders(
   ui: ReactElement,
-  { sightings = [], user = testUser, auth = {}, repository: repositoryOverrides = {}, storage = 'local' }: ProvidersOptions = {},
+  {
+    sightings = [],
+    user = testUser,
+    auth = {},
+    repository: repositoryOverrides = {},
+    storage = 'local',
+    profilePhoto = {},
+  }: ProvidersOptions = {},
 ) {
   const authService: AuthService = {
     getCurrentUser: jest.fn(async () => user),
@@ -53,7 +63,13 @@ export async function renderWithProviders(
     ...auth,
   };
   const repository: SightingsRepository = { list: jest.fn(async () => sightings), add: jest.fn(), ...repositoryOverrides };
-  const services: Services = { auth: authService, sightings: repository, catalog: testCatalog, storage };
+  const services: Services = {
+    auth: authService,
+    sightings: repository,
+    profilePhoto: { ...noProfilePhoto, ...profilePhoto },
+    catalog: testCatalog,
+    storage,
+  };
   const result = await render(
     <ServicesProvider services={services}>
       <AuthProvider>
