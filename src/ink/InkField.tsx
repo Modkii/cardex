@@ -13,11 +13,12 @@ import { useMemo } from 'react';
 import { PixelRatio, View } from 'react-native';
 import { useDerivedValue, useReducedMotion } from 'react-native-reanimated';
 
+import { AppText } from '@/components/AppText';
 import { useTheme } from '@/theme/theme';
 
 import { plateEffect } from './inkEffect';
 import { plateFactor, portfolioSway, type InkPlate } from './plate';
-import { plateImage } from './plateImage';
+import { plateImage, whyNoPlate } from './plateImage';
 import { plateUniforms } from './plateShader';
 import { useSwayClock } from './useSwayClock';
 
@@ -100,7 +101,21 @@ export function InkField({
   );
 
   const effect = plateEffect();
-  if (effect === null || drawn === null) return null;
+  if (effect === null || drawn === null) {
+    // No Expo Go (desenvolvimento), a falha aparece na própria caixa: o terminal do Metro nem sempre está à vista.
+    const why =
+      effect === null
+        ? 'o shader não compilou'
+        : width > 0 && height > 0
+          ? whyNoPlate(plate, width, height, texels, { cover, sway: amplitude, colors })
+          : null;
+    if (!__DEV__ || why === null) return null;
+    return (
+      <View pointerEvents="none" style={{ position: 'absolute', left: 6, top: 6, right: 6 }}>
+        <AppText variant="caption" muted>{`Tinta: ${why}`}</AppText>
+      </View>
+    );
+  }
 
   const w = width / downscale;
   const h = height / downscale;

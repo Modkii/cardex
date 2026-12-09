@@ -92,9 +92,10 @@ describe('InkField', () => {
     expect(drawPoints).not.toHaveBeenCalled();
   });
 
-  test('se o aparelho recusar a superfície, a tela fica sem tinta em vez de quebrar', async () => {
+  test('se o aparelho recusar a superfície, fica sem tinta em vez de quebrar e, no Expo Go, diz o motivo', async () => {
     (Skia.Surface as { Make: unknown }).Make = () => null;
     const view = await render(<InkField plate={plate('d')} width={390} height={844} active />);
-    expect(view.toJSON()).toBeNull();
+    expect(view.getByText(/^Tinta: superfície .*recusada/)).toBeTruthy();
+    expect(drawPoints).not.toHaveBeenCalled();
   });
 });

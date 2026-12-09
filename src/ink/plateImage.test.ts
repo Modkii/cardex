@@ -1,7 +1,7 @@
 import { PaintStyle, PointMode, Skia, StrokeCap } from '@shopify/react-native-skia';
 
 import type { InkPlate } from './plate';
-import { PLATE_CACHE_TEXELS, plateImage } from './plateImage';
+import { PLATE_CACHE_TEXELS, plateImage, whyNoPlate } from './plateImage';
 
 /** Três pontos de duas gotas; o terceiro fica abaixo de uma caixa de 844 de altura. */
 function plate(id: string): InkPlate {
@@ -117,6 +117,34 @@ describe('plateImage', () => {
     expect(plateImage(plate('quebrada'), 390, 844, 1.5)).toBeNull();
     expect(warn).toHaveBeenCalled();
     warn.mockRestore();
+  });
+
+  test('superfície recusada não fica guardada: a próxima vez tenta de novo, e o motivo fica anotado até dar certo', () => {
+    skia.make.mockReturnValueOnce(null as never);
+    const recusada = plate('recusada-uma-vez');
+    expect(plateImage(recusada, 390, 844, 1.5)).toBeNull();
+    expect(whyNoPlate(recusada, 390, 844, 1.5)).toMatch(/superfície .*recusada/);
+    expect(plateImage(recusada, 390, 844, 1.5)).not.toBeNull();
+    expect(skia.make).toHaveBeenCalledTimes(2);
+    expect(whyNoPlate(recusada, 390, 844, 1.5)).toBeNull();
+  });
+
+  test('desenho que falha não fica guardado: a próxima vez tenta de novo, com o erro anotado', () => {
+    skia.drawPoints.mockImplementationOnce(() => {
+      throw new Error('sem memória');
+    });
+    const warn = jest.spyOn(console, 'warn').mockImplementation(() => undefined);
+    const quebrada = plate('quebrada-uma-vez');
+    expect(plateImage(quebrada, 390, 844, 1.5)).toBeNull();
+    expect(whyNoPlate(quebrada, 390, 844, 1.5)).toMatch(/sem memória/);
+    expect(plateImage(quebrada, 390, 844, 1.5)).not.toBeNull();
+    warn.mockRestore();
+  });
+
+  test('chapa sem ponto na caixa não é falha: não há motivo a mostrar', () => {
+    const empty: InkPlate = { ...plate('vazia-sem-motivo'), count: 0, groups: [], dots: [] };
+    expect(plateImage(empty, 390, 844, 1.5)).toBeNull();
+    expect(whyNoPlate(empty, 390, 844, 1.5)).toBeNull();
   });
 
   test('as imagens guardadas têm teto: passando dele, as usadas há mais tempo saem', () => {
