@@ -58,13 +58,26 @@ float snoise(float3 v) {
 }
 `;
 
-export const PLATE_SKSL = `
+/**
+ * O shader de uma chapa. Com `alphaOnly`, a imagem é só a cobertura de tinta
+ * em cada texel (a tinta ao vivo, `liveRaster.ts`) e a cor vem toda de
+ * `u_color`; sem, a imagem já traz as cores (as dos cards) e `u_color` só as
+ * multiplica.
+ */
+function plateSksl(alphaOnly: boolean): string {
+  const color = alphaOnly
+    ? `half a = plate.eval(rest * u_texels + float2(u_origin)).a * half(u_color.a);
+  return half4(half3(u_color.rgb) * a, a);`
+    : `half4 ink = plate.eval(rest * u_texels + float2(u_origin));
+  half alpha = half(u_color.a);
+  return half4(ink.rgb * half3(u_color.rgb) * alpha, ink.a * alpha);`;
+  return `
 uniform shader plate;
 uniform float  u_origin;   // onde o canto da caixa fica dentro da imagem (texels)
 uniform float  u_texels;   // texels por unidade do canvas
 uniform float  u_time;     // tempo do ruído
 uniform float2 u_sway;     // amplitude (unidades do canvas) e escala (1/unidade) do balanço; amplitude 0 desliga
-uniform float4 u_color;    // multiplica a cor da imagem: a do tema nas chapas brancas, branco nas coloridas
+uniform float4 u_color;    // a cor da tinta (alfa = opacidade), ou o que multiplica as cores da imagem
 ${NOISE_SKSL}
 half4 main(float2 p) {
   float2 rest = p;
@@ -73,11 +86,14 @@ half4 main(float2 p) {
     rest -= u_sway.x * float2(snoise(float3(q, u_time * 0.6)), snoise(float3(q + 41.0, u_time * 0.6 + 3.0)));
   }
   // A imagem vem com a cor já multiplicada pela opacidade; a saída também.
-  half4 ink = plate.eval(rest * u_texels + float2(u_origin));
-  half alpha = half(u_color.a);
-  return half4(ink.rgb * half3(u_color.rgb) * alpha, ink.a * alpha);
+  ${color}
 }
 `;
+}
+
+export const PLATE_SKSL = plateSksl(false);
+/** A tinta ao vivo: a imagem é a cobertura de tinta, num canal só. */
+export const LIVE_SKSL = plateSksl(true);
 
 export interface PlateUniformsInput {
   /** Tempo do ruído; não finito → 0. */

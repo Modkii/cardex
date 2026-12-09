@@ -238,6 +238,12 @@ describe('LiveInk: o ritmo dos quadros', () => {
     run(ink, 10);
     expect(ink.frameDelay).toBeCloseTo(1 / 4, 6);
   });
+  test('com a água parada, a rolagem acelera os quadros já no primeiro, sem esperar a velocidade subir', () => {
+    const ink = make({ points: [10, 20] });
+    ink.scroll(2200);
+    expect(ink.frameDelay).toBeCloseTo(Math.max(1 / 30, 0.7 / (FLOW_SPEED_P90 * K * 0.35)), 6);
+    expect(ink.frameDelay).toBeLessThan(0.1);
+  });
 });
 
 describe('LiveInk: o limite de tinta', () => {

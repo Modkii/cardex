@@ -1,17 +1,24 @@
 import { Skia, type SkRuntimeEffect } from '@shopify/react-native-skia';
 
-import { PLATE_SKSL } from './plateShader';
+import { LIVE_SKSL, PLATE_SKSL } from './plateShader';
 
-let cache: SkRuntimeEffect | null | undefined;
+const cache = new Map<string, SkRuntimeEffect | null>();
 
-/**
- * O shader das chapas de tinta (os fundos, o céu da vitrine e a tinta dos
- * cards), compilado uma vez por sessão; null se o aparelho recusar.
- */
-export function plateEffect(): SkRuntimeEffect | null {
-  if (cache === undefined) {
-    cache = Skia.RuntimeEffect.Make(PLATE_SKSL);
-    if (cache === null) console.warn('Suminagashi: o shader da chapa de tinta não compilou neste aparelho.');
+function compiled(source: string, what: string): SkRuntimeEffect | null {
+  if (!cache.has(source)) {
+    const effect = Skia.RuntimeEffect.Make(source);
+    if (effect === null) console.warn(`Suminagashi: o shader ${what} não compilou neste aparelho.`);
+    cache.set(source, effect);
   }
-  return cache;
+  return cache.get(source) ?? null;
+}
+
+/** O shader das chapas de tinta (os fundos e a tinta dos cards), compilado uma vez por sessão; null se o aparelho recusar. */
+export function plateEffect(): SkRuntimeEffect | null {
+  return compiled(PLATE_SKSL, 'da chapa de tinta');
+}
+
+/** O shader da tinta ao vivo da aba Cardex, compilado uma vez por sessão; null se o aparelho recusar. */
+export function liveEffect(): SkRuntimeEffect | null {
+  return compiled(LIVE_SKSL, 'da tinta ao vivo');
 }

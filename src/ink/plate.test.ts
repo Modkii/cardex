@@ -1,4 +1,4 @@
-import { plateFactor, plateRaster, portfolioSway, type InkPlate } from './plate';
+import { plateFactor, plateOnScreen, plateRaster, portfolioSway, type InkPlate } from './plate';
 
 /** Quatro pontos, em quartos de ponto de tela: canto, meio, fora por baixo e um pouco fora por cima. Duas gotas. */
 const plate: InkPlate = {
@@ -96,3 +96,29 @@ describe('plateRaster', () => {
     expect(raster.groups[0]).toHaveLength(3);
   });
 });
+
+describe('plateOnScreen', () => {
+  const plate = { id: 'p', width: 390, height: 960, scale: 0.45, dot: 1.3, unit: 4, margin: 48, count: 2, groups: [2], dots: [0, 0, 400, 800] };
+
+  test('numa tela da largura da chapa, os pontos saem em pontos de tela, sem mudar de lugar', () => {
+    const on = plateOnScreen(plate, 390);
+    expect(Array.from(on.points)).toEqual([0, 0, 100, 200]);
+    expect(on).toMatchObject({ factor: 1, side: 0, scale: 0.45 });
+  });
+
+  test('numa tela mais estreita a tinta encolhe junto, e o px do portfólio também', () => {
+    const on = plateOnScreen(plate, 351);
+    expect(on.factor).toBeCloseTo(0.9, 10);
+    expect(on.scale).toBeCloseTo(0.405, 10);
+    expect(on.points[2]).toBeCloseTo(90, 4);
+    expect(on.points[3]).toBeCloseTo(180, 4);
+  });
+
+  test('numa tela larga demais a chapa para de crescer e fica no meio', () => {
+    const on = plateOnScreen(plate, 1000);
+    expect(on.factor).toBe(1.5);
+    expect(on.side).toBeCloseTo((1000 - 585) / 2, 10);
+    expect(on.points[0]).toBeCloseTo(207.5, 4);
+  });
+});
+

@@ -37,6 +37,8 @@ import {
 
 const { sqrt, max, min, floor, round, ceil, exp, abs, cos, sin, PI } = Math;
 
+/** Do portfólio: a gota principal cai isto depois de a página aparecer. */
+export const HERO_DELAY = 0.4;
 /** A água guarda pelo menos isto: cabe a maior gota numa tela larga sem ela apagar a si mesma. */
 export const MIN_POOL = 12_000;
 /** Do portfólio: 36 pontos de tinta por 10 × 10 px no miolo da faixa. */
@@ -195,7 +197,10 @@ export class LiveInk {
   get frameDelay(): number {
     if (this.settled) return Number.POSITIVE_INFINITY;
     if (this.drops.some((drop) => this.time >= drop.start - FASTEST)) return FASTEST;
-    const speed = FLOW_SPEED_P90 * this.k * this.flow;
+    // A rolagem que acabou de chegar conta já: a velocidade suavizada só sobe depois do primeiro passo.
+    const scrolling = this.time - this.scrollAt < SCROLL_QUIET;
+    const gust = scrolling ? min(1, abs(this.scrollTarget) / GUST_SPEED) * GUST_MAX * this.speed : 0;
+    const speed = FLOW_SPEED_P90 * this.k * max(this.flow, gust);
     return min(SLOWEST, max(FASTEST, MAX_SHIFT / max(speed, 1e-6)));
   }
 

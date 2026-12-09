@@ -37,14 +37,16 @@ jest.mock('@shopify/react-native-skia', () => {
     PaintStyle: { Fill: 0, Stroke: 1 },
     StrokeCap: { Butt: 0, Round: 1, Square: 2 },
     PointMode: { Points: 0, Lines: 1, Polygon: 2 },
+    ColorType: { Alpha_8: 1 },
+    AlphaType: { Premul: 2 },
     notifyChange: () => undefined,
     Skia: {
       RuntimeEffect: { Make: () => ({}) },
       Surface: { Make: () => null },
       Paint: () => ({}),
       Color: (color: string) => color,
-      Data: { fromBase64: () => ({}) },
-      Image: { MakeImageFromEncoded: () => null },
+      Data: { fromBase64: () => ({}), fromBytes: () => ({ dispose: () => undefined }) },
+      Image: { MakeImageFromEncoded: () => null, MakeImage: () => null },
     },
   };
 });

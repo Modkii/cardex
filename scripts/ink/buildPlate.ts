@@ -14,15 +14,15 @@
  * trecho dessa água a caixa fica, e com isso a composição da chapa.
  */
 import { mulberry32 } from '../../src/ink/inkDots';
-import { SWAY_AMP, type InkPlate } from '../../src/ink/plate';
+import { HERO_DELAY } from '../../src/ink/liveInk';
+import { SWAY_AMP, type InkPlate, type LivePlate } from '../../src/ink/plate';
 
 import { inkChain } from './chain';
 import { Marbling, SETTLE_TAU } from './marbling';
 
 /** O portfólio adianta isto de simulação antes da primeira pintura. */
 export const WARMUP_SECONDS = 4.5;
-/** A gota principal cai isto depois de a página aparecer. */
-export const HERO_DELAY = 0.4;
+export { HERO_DELAY };
 /** Depois de um gesto a água leva isto para parar (o portfólio usa o mesmo 5 × a constante do fluxo). */
 export const SETTLE_SECONDS = SETTLE_TAU * 5;
 /** A caixa cai em algum ponto deste quadrado do documento, em px do portfólio. */
@@ -48,6 +48,11 @@ export interface PlateSpec {
   gestures: number;
   /** Até onde gravar tinta em volta da caixa, em pontos de tela. Padrão: o balanço do portfólio mais um ponto. */
   margin?: number;
+  /**
+   * Chapa da tinta ao vivo: para no instante em que a página do portfólio aparece, com a corrente de
+   * gotas aberta e antes da gota principal, que o app abre ao vivo (`gestures` não vale aqui).
+   */
+  live?: boolean;
 }
 
 /** Folga em volta da caixa, em pontos de tela: a tinta que o balanço pode trazer de fora. */
@@ -67,9 +72,15 @@ export function buildPlate(spec: PlateSpec): InkPlate {
   // A densidade pedida é em pontos de tela; na simulação, cada px vale k pontos de tela.
   const sim = new Marbling({ density: spec.density * k * k, seed: spec.seed });
   const { x: ox, y: oy } = waterOrigin(spec.seed);
+  let live: LivePlate | undefined;
   if (chain !== null) {
     for (const drop of chain.settled) sim.sequence(ox + drop.x, oy + drop.y, drop.scale, drop.delay);
     sim.run(WARMUP_SECONDS);
+  }
+  if (chain !== null && spec.live === true) {
+    const { hero } = chain;
+    live = { hero: { x: hero.x * k, y: hero.y * k, scale: hero.scale }, water: { x: ox, y: oy }, density: spec.density, seed: spec.seed };
+  } else if (chain !== null) {
     sim.run(HERO_DELAY);
     sim.sequence(ox + chain.hero.x, oy + chain.hero.y, chain.hero.scale);
     sim.run(SETTLE_SECONDS);
@@ -100,5 +111,6 @@ export function buildPlate(spec: PlateSpec): InkPlate {
     count: dots.length / 2,
     groups: byDrop.map((drop) => drop.length / 2),
     dots,
+    ...(live === undefined ? {} : { live }),
   };
 }

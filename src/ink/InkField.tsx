@@ -9,9 +9,9 @@
  * Não recebe toques.
  */
 import { Canvas, ImageShader, Rect, Shader } from '@shopify/react-native-skia';
-import { useEffect, useMemo } from 'react';
+import { useMemo } from 'react';
 import { PixelRatio, View } from 'react-native';
-import { useDerivedValue, useFrameCallback, useReducedMotion, useSharedValue } from 'react-native-reanimated';
+import { useDerivedValue, useReducedMotion } from 'react-native-reanimated';
 
 import { useTheme } from '@/theme/theme';
 
@@ -19,6 +19,7 @@ import { plateEffect } from './inkEffect';
 import { plateFactor, portfolioSway, type InkPlate } from './plate';
 import { plateImage } from './plateImage';
 import { plateUniforms } from './plateShader';
+import { useSwayClock } from './useSwayClock';
 
 /**
  * Num fundo de tela, o canvas tem metade dos pontos da tela e é ampliado 2×.
@@ -82,18 +83,7 @@ export function InkField({
   );
   const origin = drawn?.origin ?? 0;
 
-  const clock = useSharedValue(0);
-  const pending = useSharedValue(0);
-  const frame = useFrameCallback((info) => {
-    pending.value += Math.min(info.timeSincePreviousFrame ?? 0, 100);
-    if (pending.value >= frameMs) {
-      clock.value += pending.value / 1000;
-      pending.value = 0;
-    }
-  }, moving);
-  useEffect(() => {
-    frame.setActive(moving);
-  }, [frame, moving]);
+  const clock = useSwayClock(moving, frameMs);
 
   // O balanço só é desligado por "reduzir movimento": numa pausa o relógio para e a tinta fica
   // onde estava, em vez de pular de volta para a posição sem balanço.

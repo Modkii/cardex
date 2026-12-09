@@ -80,4 +80,22 @@ describe('waterOrigin', () => {
       }
     }
   });
+
+  test('a chapa ao vivo para quando a página aparece: a corrente aberta, sem a gota principal, que fica anotada', () => {
+    const live = buildPlate({ ...spec, live: true, margin: 48 });
+    const chain = inkChain({ width: 400, height: 400, seed: 3, heroAt: 0.4 });
+    if (chain === null) throw new Error('esperava uma corrente');
+    expect(live.live).toEqual({
+      hero: { x: chain.hero.x * 0.5, y: chain.hero.y * 0.5, scale: chain.hero.scale },
+      water: waterOrigin(3),
+      density: 3,
+      seed: 3,
+    });
+    // A gota principal ainda não caiu: o último grupo, o dela, está vazio.
+    expect(live.groups).toHaveLength(chain.settled.length + 1);
+    expect(live.groups[live.groups.length - 1]).toBe(0);
+    expect(live.count).toBeGreaterThan(0);
+    expect(live.margin).toBe(48);
+    expect(buildPlate(spec).live).toBeUndefined();
+  });
 });
