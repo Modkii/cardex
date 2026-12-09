@@ -56,6 +56,12 @@ A busca do app também olha os IDs (o da linha e os antigos): quem digita "gt3 r
 
 **Regra de poucas variações (pedido de 2026-12-09):** um card por carro, ou por geração que se reconhece de longe. Variação própria só quando é muito necessária: o carro de corrida ao lado do de rua (como no 917), uma carroceria própria (speedster, por exemplo) ou outro carro com o mesmo nome décadas depois. O card juntado fica com a raridade da versão mais comum, e as unidades são somadas.
 
+## Que carros entram
+
+Desde 2026-12-09, não só esportivos: entram os carros que quem curte carro reconhece e gostaria de registrar, em qualquer carroceria. São os esportivos de qualquer preço (MX-3, Celica, Gol GTI), os carros comuns com versão esportiva ou fama entre fãs (Galant, Civic, Opala) e os clássicos populares que todo mundo reconhece (Fusca, Kombi, Chevette, Uno, Corolla), com o nome que tinham no Brasil. Também entram SUVs e picapes de alto desempenho em todas as marcas (Urus, Cayenne, G 63). Ficam de fora a Fórmula 1 e outros monopostos, caminhões, ônibus, carros-conceito que não foram vendidos e carros sem nada de marcante.
+
+Quase sempre, um carro tem um card só, mesmo com muitas gerações (Corolla, Fusca, Civic). Um segundo card é para a versão esportiva famosa com nome próprio (GTI, Type R, SS, VR-4) ou para a de corrida. A BMW M e a Mercedes-AMG representam a BMW e a Mercedes-Benz inteiras.
+
 ## Guia de raridade
 
 | Raridade | Unidades fabricadas |
@@ -67,7 +73,7 @@ A busca do app também olha os IDs (o da linha e os antigos): quem digita "gt3 r
 | Exótico | de 10 a 99 |
 | Mítico | menos de 10, carro de corrida ou protótipo |
 
-Carro com mais de 30 anos sobe um nível. O guia é um ponto de partida: a palavra final é sua.
+Carro com mais de 30 anos sobe um nível. Num card que cobre muitos anos, conta o carro mais novo: um card que vai até hoje (Corolla, 1966–hoje) não sobe. O guia é um ponto de partida: a palavra final é sua.
 
 ## Coleções
 
@@ -76,7 +82,7 @@ Cada linha de `Colecoes.csv` é uma coleção. Ela junta carros de um destes jei
 - **Etiqueta:** todas as versões que têm aquela etiqueta (`anos-90`, `hipercarro`, `pista`).
 - **Versões (IDs):** uma lista escolhida à mão, com os IDs separados por vírgula.
 
-Cada década tem a sua coleção, pela etiqueta automática. Se entrar um carro de uma década que ainda não tem coleção (por exemplo, dos anos 10), acrescente a linha dela: `anos-10;Esportivos dos anos 10;anos-10;`. Os testes avisam quando falta.
+Cada década tem a sua coleção, pela etiqueta automática (desde 2026-12-09, de "Carros dos anos 1900" a "Carros dos anos 2020"). Se entrar um carro de uma década que ainda não tem coleção, acrescente a linha dela, como `anos-10;Carros dos anos 10;anos-10;`. Os testes avisam quando falta.
 
 ## Marca nova
 
