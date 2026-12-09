@@ -1,5 +1,5 @@
 import { portfolioSway } from './plate';
-import { PLATE_SKSL, plateUniforms } from './plateShader';
+import { PLATE_SKSL, hexToRgba, plateUniforms } from './plateShader';
 
 const base = { time: 2, swaying: true, sway: portfolioSway(0.5), downscale: 2, color: '#8E8E93', origin: 16.5, texels: 3 };
 
@@ -13,6 +13,18 @@ describe('PLATE_SKSL', () => {
 
   test('a cor multiplica a da imagem: tinge a chapa branca dos fundos e deixa passar as cores dos cards', () => {
     expect(PLATE_SKSL).toContain('ink.rgb * half3(u_color.rgb)');
+  });
+});
+
+describe('hexToRgba', () => {
+  test('converte #RRGGBB para 0–1 com alfa 1', () => {
+    expect(hexToRgba('#FFFFFF')).toEqual([1, 1, 1, 1]);
+    expect(hexToRgba('#000000')).toEqual([0, 0, 0, 1]);
+    const [r, g, b, a] = hexToRgba('#3D7BFF');
+    expect(r).toBeCloseTo(0x3d / 255);
+    expect(g).toBeCloseTo(0x7b / 255);
+    expect(b).toBe(1);
+    expect(a).toBe(1);
   });
 });
 

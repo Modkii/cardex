@@ -3,8 +3,9 @@
  * feitos de pontos. O fundo é transparente e a tinta sai na cor do tema; o céu
  * acima do carro é a tinta do portfólio (`InkField`), não este shader.
  *
- * A regra é a da tinta do app (`src/ink/inkShader.ts`): cada gota nova que cai
- * no centro empurra a tinta que já estava ali para fora, conservando a área.
+ * A regra é a da tinta do portfólio (a mesma de `scripts/ink/marbling.ts`): cada
+ * gota nova que cai no centro empurra a tinta que já estava ali para fora,
+ * conservando a área.
  * Aqui as gotas não param de cair, uma a cada `GROUND.period` segundos, então
  * os anéis andam para fora o tempo todo; um toque na cena adianta uma gota.
  *

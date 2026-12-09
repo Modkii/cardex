@@ -31,6 +31,11 @@ export function cardSway(intensity: number, width: number, height: number): { am
   return { amplitude: (0.015 + 0.02 * intensity) * (Math.hypot(width, height) / 2), scale: 1 / 120 };
 }
 
+/** Quanto o tempo do balanço avança por segundo: 0,2 (Comum) a 1 (Mítico). */
+export function inkSpeed(intensity: number): number {
+  return 0.2 + intensity * 0.8;
+}
+
 export interface InkOrientation {
   /** Giros de 90° no sentido horário: 0 a 3. */
   quarters: number;

@@ -12,8 +12,7 @@ import { View } from 'react-native';
 import { rarityMeta } from '@/domain/rarity';
 import type { Rarity } from '@/domain/types';
 
-import { cardPlateId, cardPlateKind, cardSway, inkOrientation, inkPhase } from './cardInk';
-import { inkSpeed } from './inkDots';
+import { cardPlateId, cardPlateKind, cardSway, inkOrientation, inkPhase, inkSpeed } from './cardInk';
 import { InkField } from './InkField';
 import type { InkPlate } from './plate';
 import { INK_PLATES } from './plates';

@@ -1,6 +1,6 @@
 import { RARITY_ORDER } from '../domain/rarity';
 
-import { CARD_BOX, cardPlateId, cardPlateKind, cardSway, inkOrientation, inkPhase } from './cardInk';
+import { CARD_BOX, cardPlateId, cardPlateKind, cardSway, inkOrientation, inkPhase, inkSpeed } from './cardInk';
 
 describe('cardPlateId', () => {
   test('o nome da chapa junta o tamanho e a raridade, e serve de nome de variável no index gerado', () => {
@@ -50,6 +50,14 @@ describe('cardSway', () => {
   test('o ruído do balanço varia a cada 120 pontos de tela, como sempre foi nos cards', () => {
     expect(cardSway(0.5, 173, 173).scale).toBeCloseTo(1 / 120);
     expect(cardSway(0.5, 358, 358).scale).toBeCloseTo(1 / 120);
+  });
+});
+
+describe('inkSpeed', () => {
+  test('quanto mais rara, mais viva a tinta: de 0,2 a 1', () => {
+    expect(inkSpeed(0)).toBeCloseTo(0.2);
+    expect(inkSpeed(0.5)).toBeCloseTo(0.6);
+    expect(inkSpeed(1)).toBeCloseTo(1);
   });
 });
 
