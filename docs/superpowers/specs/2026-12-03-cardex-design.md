@@ -336,6 +336,8 @@ Esta seção **substitui** a regra antiga de "bordas retas, sem cantos arredonda
 4. O mostruário não tem tinta suminagashi: embaixo do carro ficam as ondas de pontos do chão e, em cima, os pontos soltos do céu, e os dois reagem a cada troca de carro; a troca solta alguns pontos que somem logo; as abas não têm tinta de fundo; deslizar para os lados troca de aba, com a página seguindo o dedo e a pílula da barra deslizando junto.
 5. O Gabriel conferiu no iPhone.
 
+**Aprovado em 2026-12-09.** Depois do item 27, ao listar o que ainda faltava antes de instalar o app, o Gabriel escreveu: "sobre ui/ux nao tenho nenhuma reclamação para ser feita". Na mesma conversa ele decidiu deixar amigos e o online fora por agora e revisar o catálogo com o tempo, conforme usar o app.
+
 ## 12. Nível e XP **[decidido em 2026-12-09]**
 
 ### 12.1 Intenção

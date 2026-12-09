@@ -8,7 +8,7 @@
 
 **Spec:** `docs/superpowers/specs/2026-12-03-cardex-design.md`, seção 11.
 
-## Estado (2026-12-09): as seis etapas e os vinte e um pedidos seguintes estão no app; falta o Gabriel conferir no iPhone
+## Estado (2026-12-09): as seis etapas e os vinte e um pedidos seguintes estão no app; aprovada ("sobre ui/ux nao tenho nenhuma reclamação para ser feita", spec 11.6)
 Commits, um ou dois por etapa: `f77be7f` (tema), `a89b435` (tela inicial), `9437c4d` (aba Coleção), `f4edfe1` (perfil), `829ff09` e `d15c627` (Liquid Glass e tinta de fundo), `28a8dd8` (mostruário), `cfc339d` (modo claro). Depois, a pedido do Gabriel (spec, 11.2, itens 7 e 8): `d483018` (deslizar entre as abas) e `ee7f2ee`, `63abe93`, `ac20f1e`, `d830a2c` (tinta ao vivo na tela Cardex, no lugar do céu e dos anéis do chão); (item 9) `55b9a35` e `8613a2d` (animação da troca de aba, com a página seguindo o dedo); (item 10) `2b7305e` e `ef4cc60` (app mais limpo: tinta só no mostruário, começando depois do carro); (item 11) `8369d19`, `4d0422b`, `3d41cfa` e `c9c1e4c` (doze carros novos no mostruário); e (item 12) `0a350ab` (pontos soltos na troca) e `5cf936e` (tinta do mostruário balançando mais). Por último (item 26): `aa3ccb4` (o chão de ondas e os pontos do céu de volta no mostruário, reagindo à troca, no lugar da tinta ao vivo) e `30c54bb` (o motor da tinta ao vivo e a chapa `mostruario` saem do código).
 
 O que um próximo trabalho precisa saber:
