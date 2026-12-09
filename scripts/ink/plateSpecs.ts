@@ -1,14 +1,14 @@
 import { RARITY_ORDER, rarityMeta } from '../../src/domain/rarity';
 import type { Rarity } from '../../src/domain/types';
 import { CARD_BOX, cardPlateId, cardSway, type CardPlateKind } from '../../src/ink/cardInk';
+import { GRID_PAD } from '../../src/ink/liveInk';
 
 import type { PlateSpec } from './buildPlate';
 
 /**
- * Os fundos de tela e o céu. Todos para 390 pontos de largura (o app ajusta à
- * tela), com a densidade padrão do portfólio e dois gestos depois de a página
- * abrir. A semente só escolhe a composição (a corrente de gotas e o trecho da
- * água): as três foram escolhidas olhando o desenho de 24 sementes.
+ * Os fundos de tela. Todos para 390 pontos de largura (o app ajusta à tela),
+ * com a densidade padrão do portfólio. A semente só escolhe a composição (a
+ * corrente de gotas e o trecho da água), escolhida olhando o desenho de várias.
  */
 const BASE = { width: 390, density: 36, dot: 1.3, gestures: 2 };
 
@@ -16,8 +16,10 @@ const SCREEN_SPECS: PlateSpec[] = [
   // Fundos de tela inteira: altos o bastante para qualquer celular.
   { ...BASE, id: 'perfil', height: 960, seed: 15, scale: 0.45, heroAt: 0.28 },
   { ...BASE, id: 'colecao', height: 960, seed: 21, scale: 0.45, heroAt: 0.28 },
-  // O céu da vitrine da tela Cardex: uma faixa baixa, com a tinta menor.
-  { ...BASE, id: 'ceu', height: 176, seed: 1, scale: 0.36, heroAt: 0.48 },
+  // A tela Cardex, ao vivo: a chapa para quando a página do portfólio aparece, e o app abre a gota
+  // principal e continua a simulação (`LiveInkBackdrop`). A tinta menor que a dos outros fundos cabe
+  // mais gotas na tela, de cima a baixo; a margem é até onde a simulação acompanha a tinta (`GRID_PAD`).
+  { ...BASE, id: 'cardex', height: 960, seed: 12, scale: 0.36, heroAt: 0.24, gestures: 0, margin: GRID_PAD, live: true },
 ];
 
 /**

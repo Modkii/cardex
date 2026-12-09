@@ -21,15 +21,6 @@ export const DOT_RADIUS = 0.7;
 /** Onde o carro fica: cabe nesta caixa, centrado, com o ponto mais baixo em `baseY`. */
 export const PLACEMENT = { maxWidth: 350, maxHeight: 172, baseY: 236 } as const;
 
-/**
- * O céu: a faixa acima do chão, atrás do carro, onde fica a tinta do portfólio
- * (`InkField`, com a chapa `ceu`, feita para esta caixa). De `fadeFrom` (fração
- * da altura) para baixo a tinta some no fundo, antes de encontrar os anéis do
- * chão, e nos primeiros `topFade` ela nasce do fundo, para o balanço não ser
- * cortado pela borda de cima.
- */
-export const SKY = { height: 176, fadeFrom: 0.58, topFade: 0.08 } as const;
-
 /** O que o gerador grava para cada veículo em `src/scene/data/<id>.json`. */
 export interface SceneVehicleData {
   id: string;
@@ -38,12 +29,6 @@ export interface SceneVehicleData {
   dots: number[];
   /** O recorte do carro em preto (PNG em base64) e onde ele fica na cena. */
   silhouette: { png: string; x: number; y: number; width: number; height: number };
-}
-
-/** Tamanho do céu numa tela com esta largura. */
-export function skyLayout(screenWidth: number): { width: number; height: number } {
-  const scale = screenWidth / SCENE_WIDTH;
-  return { width: screenWidth, height: SKY.height * scale };
 }
 
 /** Tamanho da cena numa tela com esta largura. */

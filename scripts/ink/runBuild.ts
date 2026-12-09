@@ -3,7 +3,7 @@
  * de `plateSpecs.ts` e grava os pontos em `src/ink/plates/<id>.json`, mais o
  * `index.ts` que o app importa. Leva vários minutos; só precisa rodar de novo
  * quando um pedido de chapa muda. Com nomes de chapas depois do comando
- * (`npm run ink:build -- perfil ceu`), refaz só essas.
+ * (`npm run ink:build -- perfil cardex`), refaz só essas.
  */
 import fs from 'node:fs';
 import path from 'node:path';

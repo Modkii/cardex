@@ -2,6 +2,7 @@ import { RARITY_ORDER, rarityMeta } from '@/domain/rarity';
 import type { Rarity } from '@/domain/types';
 
 import { CARD_BOX, cardPlateId, type CardPlateKind } from './cardInk';
+import { MIN_POOL } from './liveInk';
 import type { InkPlate } from './plate';
 import { INK_PLATES } from './plates';
 
@@ -60,9 +61,9 @@ function coverage(plate: InkPlate): number {
 }
 
 describe('INK_PLATES (gerado por `npm run ink:build`)', () => {
-  test('as chapas do app: os fundos do Perfil e da Coleção, o céu da vitrine e duas por raridade', () => {
+  test('as chapas do app: os fundos do Perfil e da Coleção, a tinta ao vivo da tela Cardex e duas por raridade', () => {
     const cards = RARITY_ORDER.flatMap((rarity) => [cardPlateId('quadro', rarity), cardPlateId('card', rarity)]);
-    expect(Object.keys(INK_PLATES).sort()).toEqual(['ceu', 'colecao', 'perfil', ...cards].sort());
+    expect(Object.keys(INK_PLATES).sort()).toEqual(['cardex', 'colecao', 'perfil', ...cards].sort());
     for (const [id, plate] of Object.entries(byId)) expect(plate.id).toBe(id);
   });
 
@@ -98,14 +99,19 @@ describe('INK_PLATES (gerado por `npm run ink:build`)', () => {
     expect(INK_PLATES.perfil.dots.slice(0, 200)).not.toEqual(INK_PLATES.colecao.dots.slice(0, 200));
   });
 
-  test('o céu tem tinta na parte de cima, que é a que aparece (embaixo ela some antes do chão)', () => {
-    const sky = INK_PLATES.ceu;
-    let upper = 0;
-    for (let i = 0; i < sky.count; i++) {
-      const y = (sky.dots[i * 2 + 1] ?? 0) / sky.unit;
-      if (y >= 0 && y < sky.height * 0.58) upper++;
-    }
-    expect(upper).toBeGreaterThan(1500);
+  test('a tela Cardex começa com a corrente de gotas aberta e a gota principal por abrir, no alto da tela', () => {
+    const cardex: InkPlate = INK_PLATES.cardex;
+    const live = cardex.live;
+    if (live === undefined) throw new Error('a chapa da tela Cardex é ao vivo');
+    expect(cardex.width).toBe(390);
+    expect(cardex.groups[cardex.groups.length - 1]).toBe(0);
+    expect(cardex.groups.length).toBeGreaterThanOrEqual(8);
+    expect(live.hero.y).toBeLessThan(cardex.height * 0.3);
+    expect(live.hero.scale).toBe(1.3);
+    expect(live.density).toBe(36);
+    // A tinta já aberta se espalha pela tela inteira, e cabe na água da simulação junto com as gotas novas.
+    expect(coverage(cardex)).toBeGreaterThan(0.15);
+    expect(cardex.count).toBeLessThan(MIN_POOL * 2);
   });
 
   test.each(RARITY_ORDER)('%s: a tinta dá a volta na foto, no quadro da grade e no card aberto', (rarity) => {

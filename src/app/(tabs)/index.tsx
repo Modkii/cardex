@@ -1,5 +1,5 @@
 import { useRouter } from 'expo-router';
-import { useMemo, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { View, useWindowDimensions, type NativeScrollEvent, type NativeSyntheticEvent } from 'react-native';
 
 import { CaptureSheet } from '@/capture/CaptureSheet';
@@ -10,6 +10,9 @@ import { Button } from '@/components/Button';
 import { ProgressRow } from '@/components/ProgressRow';
 import { Screen } from '@/components/Screen';
 import { Segmented } from '@/components/Segmented';
+import { LiveInkBackdrop, type LiveInkHandle } from '@/ink/LiveInkBackdrop';
+import { scrollVelocity, tapDropScale, type ScrollSample } from '@/ink/liveGestures';
+import { INK_PLATES } from '@/ink/plates';
 import { formatProgress, progressFor } from '@/progress/progress';
 import { DotScene } from '@/scene/DotScene';
 import { sceneLayout } from '@/scene/sceneConfig';
@@ -32,12 +35,20 @@ export default function CardexScreen() {
   const [tab, setTab] = useState<Tab>('brands');
   const [capturing, setCapturing] = useState(false);
   const [sceneInView, setSceneInView] = useState(true);
+  const ink = useRef<LiveInkHandle>(null);
+  const lastScroll = useRef<ScrollSample | null>(null);
 
   // A cena só se mexe e troca de veículo sozinha enquanto algum pedaço dela está na tela.
   // (Com um pedaço à vista ela ainda recebe toques, então não pode estar pausada.)
+  // A rolagem também mexe na água, como no portfólio.
   const sceneHeight = sceneLayout(width).height;
   function handleScroll(event: NativeSyntheticEvent<NativeScrollEvent>) {
-    setSceneInView(event.nativeEvent.contentOffset.y < sceneHeight);
+    const offset = event.nativeEvent.contentOffset.y;
+    setSceneInView(offset < sceneHeight);
+    const sample: ScrollSample = { offset, at: event.timeStamp };
+    const velocity = scrollVelocity(lastScroll.current, sample);
+    lastScroll.current = sample;
+    if (velocity !== null) ink.current?.scroll(velocity);
   }
 
   const allIds = useMemo(() => catalog.models.flatMap((m) => m.generations.map((g) => g.id)), [catalog]);
@@ -58,10 +69,15 @@ export default function CardexScreen() {
       scroll
       tabs
       onScroll={handleScroll}
+      backdrop={<LiveInkBackdrop plate={INK_PLATES.cardex} ref={ink} />}
       top={
         <>
-          {/* Cena de pontos: um toque troca o veículo, e ela troca sozinha de tempos em tempos (spec, seção 10). */}
-          <DotScene width={width} visible={sceneInView && !capturing} />
+          {/* Cena de pontos: um toque troca o veículo e solta uma gota na tinta; ela troca sozinha de tempos em tempos (spec, seção 10). */}
+          <DotScene
+            width={width}
+            visible={sceneInView && !capturing}
+            onDrop={(x, y) => ink.current?.drop(x, y, tapDropScale(Math.random()))}
+          />
           <View style={styles.hero}>
             <Button label="Capturar" size="large" onPress={() => setCapturing(true)} />
           </View>
