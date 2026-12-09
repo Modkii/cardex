@@ -1,113 +1,59 @@
-﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações
-125 S;125 S;1947;Mítico;pista;118;;;2;"Primeiro carro a levar o nome Ferrari; venceu o GP de Roma de 1947.";ferrari-125-s;
-166 MM;166 MM;1948–1953;Mítico;pista;140;;;;Venceu a Mille Miglia e as 24 Horas de Le Mans em 1949, a primeira vitória da Ferrari em Le Mans.;ferrari-166-mm;
-250;GT Berlinetta Tour de France;1956–1959;Mítico;;;;;;O apelido veio das vitórias seguidas no Tour de France automobilístico, de 1956 a 1959.;ferrari-250-gt-berlinetta-tour-de-france;Cerca de 77 unidades.
-250;Testa Rossa;1957–1961;Mítico;pista;300;;;;"O nome vem das tampas de válvulas pintadas de vermelho; venceu Le Mans em 1958, 1960 e 1961.";ferrari-250-testa-rossa;Cerca de 33 unidades, somando as variantes.
-250;GT California Spyder;1957–1963;Exótico;;;;;106;"É o carro do filme Curtindo a Vida Adoidado; nas filmagens foram usadas réplicas.";ferrari-250-gt-california-spyder;
-250;GT Berlinetta SWB;1959–1962;Exótico;;;;;;SWB vem de short wheelbase: o entre-eixos encurtou de 2,60 m para 2,40 m.;ferrari-250-gt-berlinetta-swb;Cerca de 165 unidades.
-250;GTO;1962–1964;Mítico;pista;300;;280;36;Um 250 GTO foi arrematado por 48,4 milhões de dólares em 2018, recorde em leilão na época.;ferrari-250-gto;Feito para correr, mas pode ser emplacado. Deixei com a etiqueta pista.
-250;GT Lusso;1962–1964;Exótico;;240;;240;351;Steve McQueen teve uma, presente da esposa.;ferrari-250-gt-lusso;
-250;LM;1963–1965;Mítico;pista;320;;;32;"Venceu as 24 Horas de Le Mans de 1965; a Ferrari só voltaria a ganhar no geral em 2023.";ferrari-250-lm;
-275;GTB;1964–1966;Exótico;;280;;;;;ferrari-275-gtb;Cerca de 450 unidades.
-275;GTB/4;1966–1968;Exótico;;300;;268;330;Primeira Ferrari de rua com quatro comandos de válvulas no cabeçote.;ferrari-275-gtb-4;
-275;GTB/4 NART Spyder;1967–1968;Mítico;;300;;;10;Só 10 foram feitas, a pedido do importador americano Luigi Chinetti.;ferrari-275-gtb-4-nart-spyder;
-330 P4;330 P4;1967;Mítico;pista;450;;;3;Com a 330 P3/4 e a 412 P, cruzou a linha em formação no 1-2-3 da Ferrari nas 24 Horas de Daytona de 1967.;ferrari-330-p4;Além das 3, uma P3 foi convertida (P3/4).
-Dino;206 GT;1968–1969;Exótico;;180;;235;152;Leva o nome de Dino, filho de Enzo Ferrari, e saiu de fábrica sem o emblema da Ferrari.;ferrari-dino-206-gt;
-Dino;246 GT;1969–1974;Lendário;;195;;235;;;ferrari-dino-246-gt;Unidades: 2.295 ou 2.487, conforme a fonte.
-Dino;246 GTS;1972–1974;Lendário;;195;;235;1274;;ferrari-dino-246-gts;
-365 GTB/4 Daytona;Berlinetta;1968–1973;Lendário;;352;5,4;280;1284;"O apelido Daytona lembra o 1-2-3 da Ferrari nas 24 Horas de Daytona de 1967; nunca foi nome oficial.";ferrari-365-gtb-4-daytona-berlinetta;
-365 GTB/4 Daytona;GTS/4 Spider;1971–1973;Exótico;;352;;;122;;ferrari-365-gtb-4-daytona-gts-4-spider;Há fontes com 121 unidades.
-365 GTB/4 Daytona;Competizione;1971–1973;Mítico;pista;;;;15;Venceu a classe GT em Le Mans em 1972, 1973 e 1974.;ferrari-365-gtb-4-daytona-competizione;
-512 S;512 S;1970;Mítico;pista;550;;;25;"Rival do Porsche 917 em 1970; aparece no filme Le Mans, de Steve McQueen.";ferrari-512-s;
-512 S;512 M;1970–1971;Mítico;pista;610;;;;"Evolução do 512 S, mais leve e mais potente; vários 512 S foram convertidos.";ferrari-512-s-512-m;
-312 PB;312 PB;1971–1973;Mítico;pista;;;;;Venceu todas as corridas que disputou no Mundial de Marcas de 1972.;ferrari-312-pb;
-Berlinetta Boxer;365 GT4 BB;1973–1976;Exótico;;;;;387;Primeira Ferrari de rua de 12 cilindros com motor central.;ferrari-berlinetta-boxer-365-gt4-bb;
-Berlinetta Boxer;512 BB;1976–1981;Exótico;;;;;929;;ferrari-berlinetta-boxer-512-bb;
-Berlinetta Boxer;512 BB LM;1978–1982;Mítico;pista;;;;;;ferrari-berlinetta-boxer-512-bb-lm;
-Berlinetta Boxer;512 BBi;1981–1984;Lendário;;340;;;1007;;ferrari-berlinetta-boxer-512-bbi;
-308;GTB;1975–1985;Épico;;255;;;;As primeiras tinham carroceria de fibra de vidro (Vetroresina), hoje as mais procuradas.;ferrari-308-gtb;Ficha da versão europeia com carburadores. Total da linha 308: cerca de 12 mil.
-308;GTS;1977–1985;Épico;;255;;;;É a Ferrari do detetive Thomas Magnum na série Magnum.;ferrari-308-gts;
-288 GTO;288 GTO;1984–1987;Exótico;hipercarro;400;4,9;305;272;Nasceu para o Grupo B, categoria que acabou antes de ele competir.;ferrari-288-gto;Etiqueta hipercarro por ser a primeira das cinco grandes (288 GTO, F40, F50, Enzo, LaFerrari).
-288 GTO;Evoluzione;1986;Mítico;pista;650;;;;Protótipo de corrida que serviu de base para o desenvolvimento da F40.;ferrari-288-gto-evoluzione;5 ou 6 unidades, conforme a fonte.
-Testarossa;Testarossa;1984–1991;Épico;;390;5,8;290;7177;Uma Testarossa branca ficou famosa na série Miami Vice.;ferrari-testarossa;
-Testarossa;512 TR;1991–1994;Lendário;;428;4,8;314;2261;;ferrari-testarossa-512-tr;
-Testarossa;F512 M;1994–1996;Exótico;;440;4,7;315;501;Última Ferrari com motor de 12 cilindros contrapostos.;ferrari-testarossa-f512-m;
-328;GTB;1985–1989;Lendário;;270;6,4;263;1344;;ferrari-328-gtb;
-328;GTS;1985–1989;Épico;;270;6,4;263;6068;;ferrari-328-gts;
-F40;F40;1987–1992;Lendário;hipercarro;478;4,1;324;1311;"Última Ferrari aprovada pessoalmente por Enzo Ferrari; comemorou os 40 anos da marca.";ferrari-f40-f40;Há fontes com 1.315 unidades.
-F40;LM;1989–1994;Mítico;pista;720;;;19;;ferrari-f40-lm;
-348;tb;1989–1993;Lendário;;300;5,6;275;2895;;ferrari-348-tb;
-348;ts;1989–1993;Lendário;;300;5,6;275;4230;;ferrari-348-ts;
-348;Spider;1993–1995;Lendário;;320;;;1090;;ferrari-348-spider;
-348;GT Competizione;1994;Mítico;;320;;;50;;ferrari-348-gt-competizione;
-333 SP;333 SP;1994–2001;Mítico;pista;;;;;"Marcou a volta da Ferrari aos protótipos depois de 20 anos; venceu as 24 Horas de Daytona de 1998.";ferrari-333-sp;Cerca de 40 unidades.
-F355;Berlinetta;1994–1999;Lendário;;380;4,7;295;4871;O último 5 do nome vem das cinco válvulas por cilindro.;ferrari-f355-berlinetta;
-F355;GTS;1995–1999;Lendário;;380;4,7;295;2577;;ferrari-f355-gts;
-F355;Spider;1995–1999;Lendário;;380;4,7;295;3717;;ferrari-f355-spider;
-F355;Challenge;1995–1999;Mítico;pista;380;;;108;Versão da copa monomarca Ferrari Challenge.;ferrari-f355-challenge;
-F50;F50;1995–1997;Exótico;hipercarro;520;3,87;325;349;O V12 deriva do motor da Ferrari de Fórmula 1 de 1990.;ferrari-f50;
-F50;GT;1996;Mítico;pista;750;;;3;Feito para o campeonato de GT, nunca correu: a Ferrari cancelou o programa e só 3 ficaram prontos.;ferrari-f50-gt;
-550;Maranello;1996–2001;Épico;;485;4,4;320;3083;Trouxe de volta o V12 dianteiro num cupê de dois lugares, 23 anos depois da Daytona.;ferrari-550-maranello;
-550;Barchetta Pininfarina;2000–2001;Lendário;;485;4,4;300;448;;ferrari-550-barchetta-pininfarina;
-550;GTS Prodrive;2001–2005;Mítico;pista;;;;;"Feito pela inglesa Prodrive, sem apoio da fábrica; venceu a classe GTS em Le Mans em 2003.";ferrari-550-gts-prodrive;
-360;Modena;1999–2005;Raro;;400;4,5;295;8800;Primeira Ferrari de rua com chassi e carroceria todos de alumínio.;ferrari-360-modena;
-360;Spider;2000–2005;Raro;;400;4,6;290;7565;;ferrari-360-spider;
-360;Challenge Stradale;2003–2004;Épico;;425;4,1;300;1288;;ferrari-360-challenge-stradale;
-Enzo;Enzo;2002–2004;Lendário;hipercarro;660;3,65;350;400;Foram 399 para clientes e mais uma, doada ao Vaticano e leiloada para caridade.;ferrari-enzo;
-Enzo;FXX;2005–2007;Exótico;pista;800;;;30;"Só anda em pista, em eventos da própria Ferrari; não é homologada para a rua nem para corridas.";ferrari-enzo-fxx;
-575M;Maranello;2002–2006;Épico;;515;4,2;325;2056;;ferrari-575m-maranello;
-575M;Superamerica;2005–2006;Lendário;;540;4,25;320;559;O teto de vidro gira 180 graus e pousa sobre a tampa do porta-malas.;ferrari-575m-superamerica;
-F430;F430;2004–2009;Raro;;490;4;315;;Estreou o manettino, o seletor de modos de condução no volante.;ferrari-f430;
-F430;Spider;2005–2009;Raro;;490;4,1;310;;;ferrari-f430-spider;
-F430;GTC;2006–2010;Mítico;pista;;;;;Venceu a classe GT2 em Le Mans em 2008 e 2009.;ferrari-f430-gtc;
-F430;430 Scuderia;2007–2009;Épico;;510;3,6;320;;Michael Schumacher participou do desenvolvimento.;ferrari-f430-430-scuderia;
-F430;Scuderia Spider 16M;2008–2009;Lendário;;510;3,7;315;499;16M lembra os 16 títulos de construtores da Ferrari na Fórmula 1 até 2008.;ferrari-f430-scuderia-spider-16m;
-599;GTB Fiorano;2006–2012;Épico;;620;3,7;330;;;ferrari-599-gtb-fiorano;
-599;599XX;2009–2011;Exótico;pista;730;;;;"Só de pista; fez 6min58s16 em Nürburgring em 2010.";ferrari-599-599xx;Unidades: cerca de 30, sem certeza.
-599;GTO;2010–2011;Lendário;;670;3,35;335;599;;ferrari-599-gto;
-599;SA Aperta;2010–2011;Exótico;;670;3,6;325;80;"Foram 80 unidades, pelos 80 anos da Pininfarina; SA são Sergio e Andrea Pininfarina.";ferrari-599-sa-aperta;
-California;California;2008–2014;Raro;;460;4;310;;Primeira Ferrari de rua com V8 na dianteira e com teto rígido retrátil.;ferrari-california;
-California;California T;2014–2017;Raro;;560;3,6;316;;Trouxe o turbo de volta às Ferrari de rua, o que não acontecia desde a F40.;ferrari-california-california-t;
-458;Italia;2009–2015;Raro;;570;3,4;325;;"Última Ferrari V8 de motor central sem turbo; gira a 9.000 rpm.";ferrari-458-italia;
-458;Spider;2011–2015;Raro;;570;3,4;320;;;ferrari-458-spider;
-458;Italia GT2;2011–2015;Mítico;pista;;;;;Venceu a classe GTE Pro em Le Mans em 2012 e 2014.;ferrari-458-italia-gt2;
-458;Speciale;2013–2015;Épico;;605;3;325;;;ferrari-458-speciale;
-458;Speciale A;2014–2015;Lendário;;605;3;320;499;;ferrari-458-speciale-a;
-F12;F12berlinetta;2012–2017;Épico;;740;3,1;340;;;ferrari-f12-f12berlinetta;
-F12;F12tdf;2015–2017;Lendário;;780;2,9;340;799;tdf homenageia o Tour de France automobilístico, dominado pelas 250 GT nos anos 50.;ferrari-f12-f12tdf;
-LaFerrari;LaFerrari;2013–2016;Lendário;hipercarro;963;;350;499;Primeira Ferrari híbrida de série. Uma 500ª unidade foi leiloada para ajudar vítimas de um terremoto na Itália.;ferrari-laferrari-laferrari;A Ferrari informa 0–100 abaixo de 3 s.
-LaFerrari;FXX K;2015–2017;Exótico;pista;1050;;;40;;ferrari-laferrari-fxx-k;Só de pista.
-LaFerrari;Aperta;2016–2018;Lendário;hipercarro;963;;350;210;;ferrari-laferrari-aperta;
-488;GTB;2015–2019;Raro;;670;3;330;;;ferrari-488-gtb;
-488;Spider;2015–2019;Raro;;670;3;325;;;ferrari-488-spider;
-488;GTE;2016–2022;Mítico;pista;;;;;Venceu a classe GTE Pro em Le Mans em 2019 e 2021.;ferrari-488-gte;
-488;Pista;2018–2020;Épico;;720;2,85;340;;;ferrari-488-pista;
-488;Pista Spider;2018–2020;Épico;;720;2,85;340;;;ferrari-488-pista-spider;
-812;Superfast;2017–2022;Épico;;800;2,9;340;;;ferrari-812-superfast;
-812;GTS;2019–2024;Épico;;800;;340;;Primeiro conversível V12 de motor dianteiro de série da Ferrari em 50 anos, desde a Daytona Spider.;ferrari-812-gts;
-812;Competizione;2021–2023;Lendário;;830;2,85;340;999;;ferrari-812-competizione;
-812;Competizione A;2021–2023;Lendário;;830;2,85;340;599;;ferrari-812-competizione-a;
-Portofino;Portofino;2017–2020;Raro;;600;3,5;320;;;ferrari-portofino;
-Portofino;Portofino M;2020–2023;Raro;;620;3,45;320;;;ferrari-portofino-portofino-m;
-Monza;SP1;2019–2022;Lendário;;810;2,9;300;;"Sem teto nem para-brisa e com um só lugar; abriu a série Icona, de homenagens aos clássicos da marca.";ferrari-monza-sp1;SP1 e SP2 somam 499 unidades.
-Monza;SP2;2019–2022;Lendário;;810;2,9;300;;;ferrari-monza-sp2;SP1 e SP2 somam 499 unidades.
-F8;Tributo;2019–2023;Raro;;720;2,9;340;;;ferrari-f8-tributo;
-F8;Spider;2019–2023;Raro;;720;2,9;340;;;ferrari-f8-spider;
-SF90;Stradale;2019–2024;Épico;;1000;2,5;340;;Primeira Ferrari híbrida plug-in de série.;ferrari-sf90-stradale;
-SF90;Spider;2020–2024;Épico;;1000;2,5;340;;;ferrari-sf90-spider;
-SF90;XX Stradale;2023–2024;Lendário;;1030;2,3;320;799;Primeiro carro do programa XX que pode ser emplacado.;ferrari-sf90-xx-stradale;
-SF90;XX Spider;2023–2024;Lendário;;1030;2,3;320;599;;ferrari-sf90-xx-spider;
-Roma;Roma;2020–2024;Raro;;620;3,4;320;;;ferrari-roma;
-Roma;Spider;2023–2025;Raro;;620;3,4;320;;;ferrari-roma-spider;
-296;GTB;2021–hoje;Raro;;830;2,9;330;;Primeiro carro de rua com emblema Ferrari e motor V6.;ferrari-296-gtb;
-296;GTS;2022–hoje;Raro;;830;2,9;330;;;ferrari-296-gts;
-296;GT3;2023–hoje;Mítico;pista;;;;;Venceu as 24 Horas de Nürburgring de 2023 na estreia na prova.;ferrari-296-gt3;
-296;Speciale;2025–hoje;Épico;;880;2,8;330;;;ferrari-296-speciale;
-Daytona SP3;Daytona SP3;2022–2024;Lendário;;840;2,85;340;599;Homenagem aos protótipos 330 P3/4, 330 P4 e 412 P do 1-2-3 em Daytona, em 1967.;ferrari-daytona-sp3;
-499P;499P;2023–hoje;Mítico;pista;680;;;;Venceu as 24 Horas de Le Mans em 2023, 2024 e 2025.;ferrari-499p;
-499P;Modificata;2023–hoje;Exótico;pista;870;;;;Versão do 499P para clientes: só de pista e fora dos regulamentos de corrida.;ferrari-499p-modificata;"Unidades não divulgadas; deixei Exótico."
-12Cilindri;12Cilindri;2024–hoje;Épico;;830;2,9;340;;O desenho da frente lembra a 365 GTB/4 Daytona.;ferrari-12cilindri;
-12Cilindri;Spider;2024–hoje;Épico;;830;2,95;340;;;ferrari-12cilindri-spider;
-F80;F80;2025–hoje;Lendário;hipercarro;1200;2,15;350;799;Usa um V6 biturbo híbrido aparentado com o do 499P de Le Mans.;ferrari-f80;
-Amalfi;Amalfi;2025–hoje;Raro;;640;3,3;320;;Substituiu a Roma.;ferrari-amalfi;"Lançada em 2025; confira a ficha."
-849 Testarossa;849 Testarossa;2025–hoje;Épico;;1050;;;;Substituiu a SF90 e trouxe de volta o nome Testarossa.;ferrari-849-testarossa;"Lançada em 2025; confira a ficha."
+﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações;IDs antigos
+125 S;125 S;1947;Mítico;pista;118;;;2;"Primeiro carro a levar o nome Ferrari; venceu o GP de Roma de 1947.";ferrari-125-s;;
+166 MM;166 MM;1948–1953;Mítico;pista;140;;;;Venceu a Mille Miglia e as 24 Horas de Le Mans em 1949, a primeira vitória da Ferrari em Le Mans.;ferrari-166-mm;;
+250;250 GT;1956–1964;Exótico;;240;;240;;"A California Spyder é o carro do filme Curtindo a Vida Adoidado (nas filmagens, réplicas); Steve McQueen teve uma Lusso, presente da esposa.";ferrari-250-gt-lusso;Junta as 250 GT de rua: Berlinetta Tour de France (cerca de 77), California Spyder, Berlinetta SWB (cerca de 165) e Lusso. Ficha da Lusso.;ferrari-250-gt-berlinetta-tour-de-france, ferrari-250-gt-california-spyder, ferrari-250-gt-berlinetta-swb
+250;250 GTO e de corrida;1957–1965;Mítico;pista;300;;280;;Um 250 GTO foi arrematado por 48,4 milhões de dólares em 2018, recorde em leilão na época.;ferrari-250-gto;Junta Testa Rossa (cerca de 33, somando as variantes), GTO e LM. O GTO foi feito para correr, mas pode ser emplacado. Ficha do GTO.;ferrari-250-testa-rossa, ferrari-250-lm
+275;275;1964–1968;Exótico;;280;;;;"A GTB/4 foi a primeira Ferrari de rua com quatro comandos de válvulas no cabeçote; da NART Spyder, pedida pelo importador americano Luigi Chinetti, só 10 foram feitas.";ferrari-275-gtb;Junta GTB (cerca de 450), GTB/4 e GTB/4 NART Spyder. Ficha da GTB.;ferrari-275-gtb-4, ferrari-275-gtb-4-nart-spyder
+330 P4;330 P4;1967;Mítico;pista;450;;;3;Com a 330 P3/4 e a 412 P, cruzou a linha em formação no 1-2-3 da Ferrari nas 24 Horas de Daytona de 1967.;ferrari-330-p4;Além das 3, uma P3 foi convertida (P3/4).;
+Dino;Dino;1968–1974;Lendário;;195;;235;;Leva o nome de Dino, filho de Enzo Ferrari, e saiu de fábrica sem o emblema da Ferrari.;ferrari-dino-246-gt;"Junta 206 GT, 246 GT e 246 GTS (targa). Ficha do 246 GT. Unidades do 246 GT: 2.295 ou 2.487, conforme a fonte; 246 GTS: 1.274.";ferrari-dino-206-gt, ferrari-dino-246-gts
+365 GTB/4 Daytona;Daytona;1968–1973;Lendário;;352;5,4;280;1406;"O apelido Daytona lembra o 1-2-3 da Ferrari nas 24 Horas de Daytona de 1967; nunca foi nome oficial.";ferrari-365-gtb-4-daytona-berlinetta;"Junta Berlinetta (1.284) e GTS/4 Spider (122; há fontes com 121).";ferrari-365-gtb-4-daytona-gts-4-spider
+365 GTB/4 Daytona;Competizione;1971–1973;Mítico;pista;;;;15;Venceu a classe GT em Le Mans em 1972, 1973 e 1974.;ferrari-365-gtb-4-daytona-competizione;;
+512 S;512 S;1970–1971;Mítico;pista;550;;;;"Rival do Porsche 917 em 1970; aparece no filme Le Mans, de Steve McQueen.";ferrari-512-s;"Junta o 512 S (25 unidades) e a evolução 512 M, mais leve e mais potente; vários 512 S foram convertidos.";ferrari-512-s-512-m
+312 PB;312 PB;1971–1973;Mítico;pista;;;;;Venceu todas as corridas que disputou no Mundial de Marcas de 1972.;ferrari-312-pb;;
+Berlinetta Boxer;Berlinetta Boxer;1973–1984;Lendário;;340;;;2323;Primeira Ferrari de rua de 12 cilindros com motor central.;ferrari-berlinetta-boxer-512-bbi;Junta 365 GT4 BB, 512 BB e 512 BBi. Ficha do 512 BBi.;ferrari-berlinetta-boxer-365-gt4-bb, ferrari-berlinetta-boxer-512-bb
+Berlinetta Boxer;512 BB LM;1978–1982;Mítico;pista;;;;;;ferrari-berlinetta-boxer-512-bb-lm;;
+308;308;1975–1985;Épico;;255;;;;"A GTS é a Ferrari do detetive da série Magnum; as primeiras GTB, de fibra de vidro (Vetroresina), são hoje as mais procuradas.";ferrari-308-gtb;Junta GTB e GTS (targa). Ficha da versão europeia com carburadores. Total da linha 308: cerca de 12 mil.;ferrari-308-gts
+288 GTO;288 GTO;1984–1987;Exótico;hipercarro;400;4,9;305;272;Nasceu para o Grupo B, categoria que acabou antes de ele competir.;ferrari-288-gto;Etiqueta hipercarro por ser a primeira das cinco grandes (288 GTO, F40, F50, Enzo, LaFerrari).;
+288 GTO;Evoluzione;1986;Mítico;pista;650;;;;Protótipo de corrida que serviu de base para o desenvolvimento da F40.;ferrari-288-gto-evoluzione;5 ou 6 unidades, conforme a fonte.;
+Testarossa;Testarossa;1984–1996;Épico;;390;5,8;290;9939;"Uma Testarossa branca ficou famosa na série Miami Vice; a F512 M foi a última Ferrari com motor de 12 cilindros contrapostos.";ferrari-testarossa;Junta Testarossa, 512 TR e F512 M. Ficha da Testarossa.;ferrari-testarossa-512-tr, ferrari-testarossa-f512-m
+328;328;1985–1989;Épico;;270;6,4;263;7412;;ferrari-328-gts;Junta GTB e GTS (targa).;ferrari-328-gtb
+F40;F40;1987–1992;Lendário;hipercarro;478;4,1;324;1311;"Última Ferrari aprovada pessoalmente por Enzo Ferrari; comemorou os 40 anos da marca.";ferrari-f40-f40;Há fontes com 1.315 unidades.;
+F40;LM;1989–1994;Mítico;pista;720;;;19;;ferrari-f40-lm;;
+348;348;1989–1995;Lendário;;300;5,6;275;8265;;ferrari-348-ts;Junta tb, ts (targa), Spider e GT Competizione (50 unidades). Ficha da ts.;ferrari-348-tb, ferrari-348-spider, ferrari-348-gt-competizione
+333 SP;333 SP;1994–2001;Mítico;pista;;;;;"Marcou a volta da Ferrari aos protótipos depois de 20 anos; venceu as 24 Horas de Daytona de 1998.";ferrari-333-sp;Cerca de 40 unidades.;
+F355;F355;1994–1999;Lendário;;380;4,7;295;11165;O último 5 do nome vem das cinco válvulas por cilindro.;ferrari-f355-berlinetta;Junta Berlinetta, GTS (targa) e Spider.;ferrari-f355-gts, ferrari-f355-spider
+F355;Challenge;1995–1999;Mítico;pista;380;;;108;Versão da copa monomarca Ferrari Challenge.;ferrari-f355-challenge;;
+F50;F50;1995–1997;Exótico;hipercarro;520;3,87;325;349;O V12 deriva do motor da Ferrari de Fórmula 1 de 1990.;ferrari-f50;;
+F50;GT;1996;Mítico;pista;750;;;3;Feito para o campeonato de GT, nunca correu: a Ferrari cancelou o programa e só 3 ficaram prontos.;ferrari-f50-gt;;
+550;550;1996–2001;Épico;;485;4,4;320;3531;Trouxe de volta o V12 dianteiro num cupê de dois lugares, 23 anos depois da Daytona.;ferrari-550-maranello;Junta Maranello e Barchetta Pininfarina (sem teto, 448 unidades). Ficha da Maranello.;ferrari-550-barchetta-pininfarina
+550;GTS Prodrive;2001–2005;Mítico;pista;;;;;"Feito pela inglesa Prodrive, sem apoio da fábrica; venceu a classe GTS em Le Mans em 2003.";ferrari-550-gts-prodrive;;
+360;360;1999–2005;Raro;;400;4,5;295;17653;Primeira Ferrari de rua com chassi e carroceria todos de alumínio.;ferrari-360-modena;Junta Modena, Spider e Challenge Stradale. Ficha da Modena.;ferrari-360-spider, ferrari-360-challenge-stradale
+Enzo;Enzo;2002–2004;Lendário;hipercarro;660;3,65;350;400;Foram 399 para clientes e mais uma, doada ao Vaticano e leiloada para caridade.;ferrari-enzo;;
+Enzo;FXX;2005–2007;Exótico;pista;800;;;30;"Só anda em pista, em eventos da própria Ferrari; não é homologada para a rua nem para corridas.";ferrari-enzo-fxx;;
+575M;575M;2002–2006;Épico;;515;4,2;325;2615;Na Superamerica, o teto de vidro gira 180 graus e pousa sobre a tampa do porta-malas.;ferrari-575m-maranello;Junta Maranello e Superamerica. Ficha da Maranello.;ferrari-575m-superamerica
+F430;F430;2004–2009;Raro;;490;4;315;;"Estreou o manettino, o seletor de modos de condução no volante; Michael Schumacher participou do desenvolvimento da 430 Scuderia.";ferrari-f430;Junta F430, Spider, 430 Scuderia e Scuderia Spider 16M. Ficha da F430.;ferrari-f430-spider, ferrari-f430-430-scuderia, ferrari-f430-scuderia-spider-16m
+F430;GTC;2006–2010;Mítico;pista;;;;;Venceu a classe GT2 em Le Mans em 2008 e 2009.;ferrari-f430-gtc;;
+599;599;2006–2012;Épico;;620;3,7;330;;"A SA Aperta, conversível, teve 80 unidades, pelos 80 anos da Pininfarina; SA são Sergio e Andrea Pininfarina.";ferrari-599-gtb-fiorano;Junta GTB Fiorano, GTO (599 unidades) e SA Aperta. Ficha da GTB Fiorano.;ferrari-599-gto, ferrari-599-sa-aperta
+599;599XX;2009–2011;Exótico;pista;730;;;;"Só de pista; fez 6min58s16 em Nürburgring em 2010.";ferrari-599-599xx;Unidades: cerca de 30, sem certeza.;
+California;California;2008–2017;Raro;;460;4;310;;"Primeira Ferrari de rua com V8 dianteiro e teto rígido retrátil; a California T trouxe de volta o turbo, ausente das Ferrari de rua desde a F40.";ferrari-california;Junta California e California T. Ficha da California.;ferrari-california-california-t
+458;458;2009–2015;Raro;;570;3,4;325;;"Última Ferrari V8 de motor central sem turbo; gira a 9.000 rpm.";ferrari-458-italia;Junta Italia, Spider, Speciale e Speciale A (499 unidades). Ficha da Italia.;ferrari-458-spider, ferrari-458-speciale, ferrari-458-speciale-a
+458;Italia GT2;2011–2015;Mítico;pista;;;;;Venceu a classe GTE Pro em Le Mans em 2012 e 2014.;ferrari-458-italia-gt2;;
+F12;F12;2012–2017;Épico;;740;3,1;340;;Na F12tdf, tdf homenageia o Tour de France automobilístico, dominado pelas 250 GT nos anos 50.;ferrari-f12-f12berlinetta;Junta F12berlinetta e F12tdf (799 unidades). Ficha da F12berlinetta.;ferrari-f12-f12tdf
+LaFerrari;LaFerrari;2013–2018;Lendário;hipercarro;963;;350;709;Primeira Ferrari híbrida de série. Uma 500ª unidade foi leiloada para ajudar vítimas de um terremoto na Itália.;ferrari-laferrari-laferrari;Junta LaFerrari (499) e Aperta, a conversível (210). A Ferrari informa 0–100 abaixo de 3 s.;ferrari-laferrari-aperta
+LaFerrari;FXX K;2015–2017;Exótico;pista;1050;;;40;;ferrari-laferrari-fxx-k;Só de pista.;
+488;488;2015–2020;Raro;;670;3;330;;;ferrari-488-gtb;Junta GTB, Spider, Pista e Pista Spider. Ficha da GTB.;ferrari-488-spider, ferrari-488-pista, ferrari-488-pista-spider
+488;GTE;2016–2022;Mítico;pista;;;;;Venceu a classe GTE Pro em Le Mans em 2019 e 2021.;ferrari-488-gte;;
+812;812;2017–2024;Épico;;800;2,9;340;;O 812 GTS foi o primeiro conversível V12 de motor dianteiro de série da Ferrari em 50 anos, desde a Daytona Spider.;ferrari-812-superfast;Junta Superfast, GTS, Competizione (999 unidades) e Competizione A (599). Ficha da Superfast.;ferrari-812-gts, ferrari-812-competizione, ferrari-812-competizione-a
+Portofino;Portofino;2017–2023;Raro;;600;3,5;320;;;ferrari-portofino;Junta Portofino e Portofino M. Ficha da Portofino.;ferrari-portofino-portofino-m
+Monza;Monza;2019–2022;Lendário;;810;2,9;300;499;"Sem teto nem para-brisa, com um lugar (SP1) ou dois (SP2); abriu a série Icona, de homenagens aos clássicos da marca.";ferrari-monza-sp1;Junta SP1 e SP2, que somam 499 unidades.;ferrari-monza-sp2
+F8;F8;2019–2023;Raro;;720;2,9;340;;;ferrari-f8-tributo;Junta Tributo e Spider.;ferrari-f8-spider
+SF90;SF90;2019–2024;Épico;;1000;2,5;340;;"Primeira Ferrari híbrida plug-in de série; a XX Stradale foi o primeiro carro do programa XX que pode ser emplacado.";ferrari-sf90-stradale;Junta Stradale, Spider, XX Stradale (799 unidades) e XX Spider (599). Ficha da Stradale.;ferrari-sf90-spider, ferrari-sf90-xx-stradale, ferrari-sf90-xx-spider
+Roma;Roma;2020–2025;Raro;;620;3,4;320;;;ferrari-roma;Junta Roma (cupê) e Roma Spider.;ferrari-roma-spider
+296;296;2021–hoje;Raro;;830;2,9;330;;Primeiro carro de rua com emblema Ferrari e motor V6.;ferrari-296-gtb;Junta GTB, GTS e Speciale. Ficha da GTB.;ferrari-296-gts, ferrari-296-speciale
+296;GT3;2023–hoje;Mítico;pista;;;;;Venceu as 24 Horas de Nürburgring de 2023 na estreia na prova.;ferrari-296-gt3;;
+Daytona SP3;Daytona SP3;2022–2024;Lendário;;840;2,85;340;599;Homenagem aos protótipos 330 P3/4, 330 P4 e 412 P do 1-2-3 em Daytona, em 1967.;ferrari-daytona-sp3;;
+499P;499P;2023–hoje;Mítico;pista;680;;;;Venceu as 24 Horas de Le Mans em 2023, 2024 e 2025.;ferrari-499p;Junta o 499P de Le Mans e o 499P Modificata, versão para clientes só de pista e fora dos regulamentos de corrida. Ficha do 499P.;ferrari-499p-modificata
+12Cilindri;12Cilindri;2024–hoje;Épico;;830;2,9;340;;O desenho da frente lembra a 365 GTB/4 Daytona.;ferrari-12cilindri;Junta cupê e Spider.;ferrari-12cilindri-spider
+F80;F80;2025–hoje;Lendário;hipercarro;1200;2,15;350;799;Usa um V6 biturbo híbrido aparentado com o do 499P de Le Mans.;ferrari-f80;;
+Amalfi;Amalfi;2025–hoje;Raro;;640;3,3;320;;Substituiu a Roma.;ferrari-amalfi;"Lançada em 2025; confira a ficha.";
+849 Testarossa;849 Testarossa;2025–hoje;Épico;;1050;;;;Substituiu a SF90 e trouxe de volta o nome Testarossa.;ferrari-849-testarossa;"Lançada em 2025; confira a ficha.";

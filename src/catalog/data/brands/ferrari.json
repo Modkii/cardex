@@ -54,99 +54,42 @@
       "name": "250",
       "generations": [
         {
-          "id": "ferrari-250-gt-berlinetta-tour-de-france",
-          "name": "GT Berlinetta Tour de France",
-          "years": "1956–1959",
-          "rarity": "mitico",
-          "tags": [
-            "anos-50"
-          ],
-          "specs": {},
-          "fact": "O apelido veio das vitórias seguidas no Tour de France automobilístico, de 1956 a 1959."
-        },
-        {
-          "id": "ferrari-250-testa-rossa",
-          "name": "Testa Rossa",
-          "years": "1957–1961",
-          "rarity": "mitico",
-          "tags": [
-            "pista",
-            "anos-50"
-          ],
-          "specs": {
-            "hp": 300
-          },
-          "fact": "O nome vem das tampas de válvulas pintadas de vermelho; venceu Le Mans em 1958, 1960 e 1961."
-        },
-        {
-          "id": "ferrari-250-gt-california-spyder",
-          "name": "GT California Spyder",
-          "years": "1957–1963",
-          "rarity": "exotico",
-          "tags": [
-            "anos-50"
-          ],
-          "specs": {
-            "unitsProduced": 106
-          },
-          "fact": "É o carro do filme Curtindo a Vida Adoidado; nas filmagens foram usadas réplicas."
-        },
-        {
-          "id": "ferrari-250-gt-berlinetta-swb",
-          "name": "GT Berlinetta SWB",
-          "years": "1959–1962",
-          "rarity": "exotico",
-          "tags": [
-            "anos-50"
-          ],
-          "specs": {},
-          "fact": "SWB vem de short wheelbase: o entre-eixos encurtou de 2,60 m para 2,40 m."
-        },
-        {
-          "id": "ferrari-250-gto",
-          "name": "GTO",
-          "years": "1962–1964",
-          "rarity": "mitico",
-          "tags": [
-            "pista",
-            "anos-60"
-          ],
-          "specs": {
-            "hp": 300,
-            "topSpeedKmh": 280,
-            "unitsProduced": 36
-          },
-          "fact": "Um 250 GTO foi arrematado por 48,4 milhões de dólares em 2018, recorde em leilão na época."
-        },
-        {
           "id": "ferrari-250-gt-lusso",
-          "name": "GT Lusso",
-          "years": "1962–1964",
+          "name": "250 GT",
+          "years": "1956–1964",
           "rarity": "exotico",
           "tags": [
-            "anos-60"
+            "anos-50"
           ],
           "specs": {
             "hp": 240,
-            "topSpeedKmh": 240,
-            "unitsProduced": 351
+            "topSpeedKmh": 240
           },
-          "fact": "Steve McQueen teve uma, presente da esposa."
+          "fact": "A California Spyder é o carro do filme Curtindo a Vida Adoidado (nas filmagens, réplicas); Steve McQueen teve uma Lusso, presente da esposa.",
+          "formerIds": [
+            "ferrari-250-gt-berlinetta-tour-de-france",
+            "ferrari-250-gt-california-spyder",
+            "ferrari-250-gt-berlinetta-swb"
+          ]
         },
         {
-          "id": "ferrari-250-lm",
-          "name": "LM",
-          "years": "1963–1965",
+          "id": "ferrari-250-gto",
+          "name": "250 GTO e de corrida",
+          "years": "1957–1965",
           "rarity": "mitico",
           "tags": [
             "pista",
-            "anos-60"
+            "anos-50"
           ],
           "specs": {
-            "hp": 320,
-            "unitsProduced": 32
+            "hp": 300,
+            "topSpeedKmh": 280
           },
-          "fact": "Venceu as 24 Horas de Le Mans de 1965; a Ferrari só voltaria a ganhar no geral em 2023."
+          "fact": "Um 250 GTO foi arrematado por 48,4 milhões de dólares em 2018, recorde em leilão na época.",
+          "formerIds": [
+            "ferrari-250-testa-rossa",
+            "ferrari-250-lm"
+          ]
         }
       ]
     },
@@ -157,44 +100,20 @@
       "generations": [
         {
           "id": "ferrari-275-gtb",
-          "name": "GTB",
-          "years": "1964–1966",
+          "name": "275",
+          "years": "1964–1968",
           "rarity": "exotico",
           "tags": [
             "anos-60"
           ],
           "specs": {
             "hp": 280
-          }
-        },
-        {
-          "id": "ferrari-275-gtb-4",
-          "name": "GTB/4",
-          "years": "1966–1968",
-          "rarity": "exotico",
-          "tags": [
-            "anos-60"
-          ],
-          "specs": {
-            "hp": 300,
-            "topSpeedKmh": 268,
-            "unitsProduced": 330
           },
-          "fact": "Primeira Ferrari de rua com quatro comandos de válvulas no cabeçote."
-        },
-        {
-          "id": "ferrari-275-gtb-4-nart-spyder",
-          "name": "GTB/4 NART Spyder",
-          "years": "1967–1968",
-          "rarity": "mitico",
-          "tags": [
-            "anos-60"
-          ],
-          "specs": {
-            "hp": 300,
-            "unitsProduced": 10
-          },
-          "fact": "Só 10 foram feitas, a pedido do importador americano Luigi Chinetti."
+          "fact": "A GTB/4 foi a primeira Ferrari de rua com quatro comandos de válvulas no cabeçote; da NART Spyder, pedida pelo importador americano Luigi Chinetti, só 10 foram feitas.",
+          "formerIds": [
+            "ferrari-275-gtb-4",
+            "ferrari-275-gtb-4-nart-spyder"
+          ]
         }
       ]
     },
@@ -226,24 +145,9 @@
       "name": "Dino",
       "generations": [
         {
-          "id": "ferrari-dino-206-gt",
-          "name": "206 GT",
-          "years": "1968–1969",
-          "rarity": "exotico",
-          "tags": [
-            "anos-60"
-          ],
-          "specs": {
-            "hp": 180,
-            "topSpeedKmh": 235,
-            "unitsProduced": 152
-          },
-          "fact": "Leva o nome de Dino, filho de Enzo Ferrari, e saiu de fábrica sem o emblema da Ferrari."
-        },
-        {
           "id": "ferrari-dino-246-gt",
-          "name": "246 GT",
-          "years": "1969–1974",
+          "name": "Dino",
+          "years": "1968–1974",
           "rarity": "lendario",
           "tags": [
             "anos-60"
@@ -251,21 +155,12 @@
           "specs": {
             "hp": 195,
             "topSpeedKmh": 235
-          }
-        },
-        {
-          "id": "ferrari-dino-246-gts",
-          "name": "246 GTS",
-          "years": "1972–1974",
-          "rarity": "lendario",
-          "tags": [
-            "anos-70"
-          ],
-          "specs": {
-            "hp": 195,
-            "topSpeedKmh": 235,
-            "unitsProduced": 1274
-          }
+          },
+          "fact": "Leva o nome de Dino, filho de Enzo Ferrari, e saiu de fábrica sem o emblema da Ferrari.",
+          "formerIds": [
+            "ferrari-dino-206-gt",
+            "ferrari-dino-246-gts"
+          ]
         }
       ]
     },
@@ -276,7 +171,7 @@
       "generations": [
         {
           "id": "ferrari-365-gtb-4-daytona-berlinetta",
-          "name": "Berlinetta",
+          "name": "Daytona",
           "years": "1968–1973",
           "rarity": "lendario",
           "tags": [
@@ -286,22 +181,12 @@
             "hp": 352,
             "zeroTo100": 5.4,
             "topSpeedKmh": 280,
-            "unitsProduced": 1284
+            "unitsProduced": 1406
           },
-          "fact": "O apelido Daytona lembra o 1-2-3 da Ferrari nas 24 Horas de Daytona de 1967; nunca foi nome oficial."
-        },
-        {
-          "id": "ferrari-365-gtb-4-daytona-gts-4-spider",
-          "name": "GTS/4 Spider",
-          "years": "1971–1973",
-          "rarity": "exotico",
-          "tags": [
-            "anos-70"
-          ],
-          "specs": {
-            "hp": 352,
-            "unitsProduced": 122
-          }
+          "fact": "O apelido Daytona lembra o 1-2-3 da Ferrari nas 24 Horas de Daytona de 1967; nunca foi nome oficial.",
+          "formerIds": [
+            "ferrari-365-gtb-4-daytona-gts-4-spider"
+          ]
         },
         {
           "id": "ferrari-365-gtb-4-daytona-competizione",
@@ -327,21 +212,6 @@
         {
           "id": "ferrari-512-s",
           "name": "512 S",
-          "years": "1970",
-          "rarity": "mitico",
-          "tags": [
-            "pista",
-            "anos-70"
-          ],
-          "specs": {
-            "hp": 550,
-            "unitsProduced": 25
-          },
-          "fact": "Rival do Porsche 917 em 1970; aparece no filme Le Mans, de Steve McQueen."
-        },
-        {
-          "id": "ferrari-512-s-512-m",
-          "name": "512 M",
           "years": "1970–1971",
           "rarity": "mitico",
           "tags": [
@@ -349,9 +219,12 @@
             "anos-70"
           ],
           "specs": {
-            "hp": 610
+            "hp": 550
           },
-          "fact": "Evolução do 512 S, mais leve e mais potente; vários 512 S foram convertidos."
+          "fact": "Rival do Porsche 917 em 1970; aparece no filme Le Mans, de Steve McQueen.",
+          "formerIds": [
+            "ferrari-512-s-512-m"
+          ]
         }
       ]
     },
@@ -380,29 +253,22 @@
       "name": "Berlinetta Boxer",
       "generations": [
         {
-          "id": "ferrari-berlinetta-boxer-365-gt4-bb",
-          "name": "365 GT4 BB",
-          "years": "1973–1976",
-          "rarity": "exotico",
+          "id": "ferrari-berlinetta-boxer-512-bbi",
+          "name": "Berlinetta Boxer",
+          "years": "1973–1984",
+          "rarity": "lendario",
           "tags": [
             "anos-70"
           ],
           "specs": {
-            "unitsProduced": 387
+            "hp": 340,
+            "unitsProduced": 2323
           },
-          "fact": "Primeira Ferrari de rua de 12 cilindros com motor central."
-        },
-        {
-          "id": "ferrari-berlinetta-boxer-512-bb",
-          "name": "512 BB",
-          "years": "1976–1981",
-          "rarity": "exotico",
-          "tags": [
-            "anos-70"
-          ],
-          "specs": {
-            "unitsProduced": 929
-          }
+          "fact": "Primeira Ferrari de rua de 12 cilindros com motor central.",
+          "formerIds": [
+            "ferrari-berlinetta-boxer-365-gt4-bb",
+            "ferrari-berlinetta-boxer-512-bb"
+          ]
         },
         {
           "id": "ferrari-berlinetta-boxer-512-bb-lm",
@@ -414,19 +280,6 @@
             "anos-70"
           ],
           "specs": {}
-        },
-        {
-          "id": "ferrari-berlinetta-boxer-512-bbi",
-          "name": "512 BBi",
-          "years": "1981–1984",
-          "rarity": "lendario",
-          "tags": [
-            "anos-80"
-          ],
-          "specs": {
-            "hp": 340,
-            "unitsProduced": 1007
-          }
         }
       ]
     },
@@ -437,7 +290,7 @@
       "generations": [
         {
           "id": "ferrari-308-gtb",
-          "name": "GTB",
+          "name": "308",
           "years": "1975–1985",
           "rarity": "epico",
           "tags": [
@@ -446,20 +299,10 @@
           "specs": {
             "hp": 255
           },
-          "fact": "As primeiras tinham carroceria de fibra de vidro (Vetroresina), hoje as mais procuradas."
-        },
-        {
-          "id": "ferrari-308-gts",
-          "name": "GTS",
-          "years": "1977–1985",
-          "rarity": "epico",
-          "tags": [
-            "anos-70"
-          ],
-          "specs": {
-            "hp": 255
-          },
-          "fact": "É a Ferrari do detetive Thomas Magnum na série Magnum."
+          "fact": "A GTS é a Ferrari do detetive da série Magnum; as primeiras GTB, de fibra de vidro (Vetroresina), são hoje as mais procuradas.",
+          "formerIds": [
+            "ferrari-308-gts"
+          ]
         }
       ]
     },
@@ -509,7 +352,7 @@
         {
           "id": "ferrari-testarossa",
           "name": "Testarossa",
-          "years": "1984–1991",
+          "years": "1984–1996",
           "rarity": "epico",
           "tags": [
             "anos-80"
@@ -518,40 +361,13 @@
             "hp": 390,
             "zeroTo100": 5.8,
             "topSpeedKmh": 290,
-            "unitsProduced": 7177
+            "unitsProduced": 9939
           },
-          "fact": "Uma Testarossa branca ficou famosa na série Miami Vice."
-        },
-        {
-          "id": "ferrari-testarossa-512-tr",
-          "name": "512 TR",
-          "years": "1991–1994",
-          "rarity": "lendario",
-          "tags": [
-            "anos-90"
-          ],
-          "specs": {
-            "hp": 428,
-            "zeroTo100": 4.8,
-            "topSpeedKmh": 314,
-            "unitsProduced": 2261
-          }
-        },
-        {
-          "id": "ferrari-testarossa-f512-m",
-          "name": "F512 M",
-          "years": "1994–1996",
-          "rarity": "exotico",
-          "tags": [
-            "anos-90"
-          ],
-          "specs": {
-            "hp": 440,
-            "zeroTo100": 4.7,
-            "topSpeedKmh": 315,
-            "unitsProduced": 501
-          },
-          "fact": "Última Ferrari com motor de 12 cilindros contrapostos."
+          "fact": "Uma Testarossa branca ficou famosa na série Miami Vice; a F512 M foi a última Ferrari com motor de 12 cilindros contrapostos.",
+          "formerIds": [
+            "ferrari-testarossa-512-tr",
+            "ferrari-testarossa-f512-m"
+          ]
         }
       ]
     },
@@ -561,23 +377,8 @@
       "name": "328",
       "generations": [
         {
-          "id": "ferrari-328-gtb",
-          "name": "GTB",
-          "years": "1985–1989",
-          "rarity": "lendario",
-          "tags": [
-            "anos-80"
-          ],
-          "specs": {
-            "hp": 270,
-            "zeroTo100": 6.4,
-            "topSpeedKmh": 263,
-            "unitsProduced": 1344
-          }
-        },
-        {
           "id": "ferrari-328-gts",
-          "name": "GTS",
+          "name": "328",
           "years": "1985–1989",
           "rarity": "epico",
           "tags": [
@@ -587,8 +388,11 @@
             "hp": 270,
             "zeroTo100": 6.4,
             "topSpeedKmh": 263,
-            "unitsProduced": 6068
-          }
+            "unitsProduced": 7412
+          },
+          "formerIds": [
+            "ferrari-328-gtb"
+          ]
         }
       ]
     },
@@ -636,24 +440,9 @@
       "name": "348",
       "generations": [
         {
-          "id": "ferrari-348-tb",
-          "name": "tb",
-          "years": "1989–1993",
-          "rarity": "lendario",
-          "tags": [
-            "anos-80"
-          ],
-          "specs": {
-            "hp": 300,
-            "zeroTo100": 5.6,
-            "topSpeedKmh": 275,
-            "unitsProduced": 2895
-          }
-        },
-        {
           "id": "ferrari-348-ts",
-          "name": "ts",
-          "years": "1989–1993",
+          "name": "348",
+          "years": "1989–1995",
           "rarity": "lendario",
           "tags": [
             "anos-80"
@@ -662,34 +451,13 @@
             "hp": 300,
             "zeroTo100": 5.6,
             "topSpeedKmh": 275,
-            "unitsProduced": 4230
-          }
-        },
-        {
-          "id": "ferrari-348-spider",
-          "name": "Spider",
-          "years": "1993–1995",
-          "rarity": "lendario",
-          "tags": [
-            "anos-90"
-          ],
-          "specs": {
-            "hp": 320,
-            "unitsProduced": 1090
-          }
-        },
-        {
-          "id": "ferrari-348-gt-competizione",
-          "name": "GT Competizione",
-          "years": "1994",
-          "rarity": "mitico",
-          "tags": [
-            "anos-90"
-          ],
-          "specs": {
-            "hp": 320,
-            "unitsProduced": 50
-          }
+            "unitsProduced": 8265
+          },
+          "formerIds": [
+            "ferrari-348-tb",
+            "ferrari-348-spider",
+            "ferrari-348-gt-competizione"
+          ]
         }
       ]
     },
@@ -719,7 +487,7 @@
       "generations": [
         {
           "id": "ferrari-f355-berlinetta",
-          "name": "Berlinetta",
+          "name": "F355",
           "years": "1994–1999",
           "rarity": "lendario",
           "tags": [
@@ -729,39 +497,13 @@
             "hp": 380,
             "zeroTo100": 4.7,
             "topSpeedKmh": 295,
-            "unitsProduced": 4871
+            "unitsProduced": 11165
           },
-          "fact": "O último 5 do nome vem das cinco válvulas por cilindro."
-        },
-        {
-          "id": "ferrari-f355-gts",
-          "name": "GTS",
-          "years": "1995–1999",
-          "rarity": "lendario",
-          "tags": [
-            "anos-90"
-          ],
-          "specs": {
-            "hp": 380,
-            "zeroTo100": 4.7,
-            "topSpeedKmh": 295,
-            "unitsProduced": 2577
-          }
-        },
-        {
-          "id": "ferrari-f355-spider",
-          "name": "Spider",
-          "years": "1995–1999",
-          "rarity": "lendario",
-          "tags": [
-            "anos-90"
-          ],
-          "specs": {
-            "hp": 380,
-            "zeroTo100": 4.7,
-            "topSpeedKmh": 295,
-            "unitsProduced": 3717
-          }
+          "fact": "O último 5 do nome vem das cinco válvulas por cilindro.",
+          "formerIds": [
+            "ferrari-f355-gts",
+            "ferrari-f355-spider"
+          ]
         },
         {
           "id": "ferrari-f355-challenge",
@@ -826,7 +568,7 @@
       "generations": [
         {
           "id": "ferrari-550-maranello",
-          "name": "Maranello",
+          "name": "550",
           "years": "1996–2001",
           "rarity": "epico",
           "tags": [
@@ -836,24 +578,12 @@
             "hp": 485,
             "zeroTo100": 4.4,
             "topSpeedKmh": 320,
-            "unitsProduced": 3083
+            "unitsProduced": 3531
           },
-          "fact": "Trouxe de volta o V12 dianteiro num cupê de dois lugares, 23 anos depois da Daytona."
-        },
-        {
-          "id": "ferrari-550-barchetta-pininfarina",
-          "name": "Barchetta Pininfarina",
-          "years": "2000–2001",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 485,
-            "zeroTo100": 4.4,
-            "topSpeedKmh": 300,
-            "unitsProduced": 448
-          }
+          "fact": "Trouxe de volta o V12 dianteiro num cupê de dois lugares, 23 anos depois da Daytona.",
+          "formerIds": [
+            "ferrari-550-barchetta-pininfarina"
+          ]
         },
         {
           "id": "ferrari-550-gts-prodrive",
@@ -876,7 +606,7 @@
       "generations": [
         {
           "id": "ferrari-360-modena",
-          "name": "Modena",
+          "name": "360",
           "years": "1999–2005",
           "rarity": "raro",
           "tags": [
@@ -886,39 +616,13 @@
             "hp": 400,
             "zeroTo100": 4.5,
             "topSpeedKmh": 295,
-            "unitsProduced": 8800
+            "unitsProduced": 17653
           },
-          "fact": "Primeira Ferrari de rua com chassi e carroceria todos de alumínio."
-        },
-        {
-          "id": "ferrari-360-spider",
-          "name": "Spider",
-          "years": "2000–2005",
-          "rarity": "raro",
-          "tags": [
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 400,
-            "zeroTo100": 4.6,
-            "topSpeedKmh": 290,
-            "unitsProduced": 7565
-          }
-        },
-        {
-          "id": "ferrari-360-challenge-stradale",
-          "name": "Challenge Stradale",
-          "years": "2003–2004",
-          "rarity": "epico",
-          "tags": [
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 425,
-            "zeroTo100": 4.1,
-            "topSpeedKmh": 300,
-            "unitsProduced": 1288
-          }
+          "fact": "Primeira Ferrari de rua com chassi e carroceria todos de alumínio.",
+          "formerIds": [
+            "ferrari-360-spider",
+            "ferrari-360-challenge-stradale"
+          ]
         }
       ]
     },
@@ -968,7 +672,7 @@
       "generations": [
         {
           "id": "ferrari-575m-maranello",
-          "name": "Maranello",
+          "name": "575M",
           "years": "2002–2006",
           "rarity": "epico",
           "tags": [
@@ -978,24 +682,12 @@
             "hp": 515,
             "zeroTo100": 4.2,
             "topSpeedKmh": 325,
-            "unitsProduced": 2056
-          }
-        },
-        {
-          "id": "ferrari-575m-superamerica",
-          "name": "Superamerica",
-          "years": "2005–2006",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 540,
-            "zeroTo100": 4.25,
-            "topSpeedKmh": 320,
-            "unitsProduced": 559
+            "unitsProduced": 2615
           },
-          "fact": "O teto de vidro gira 180 graus e pousa sobre a tampa do porta-malas."
+          "fact": "Na Superamerica, o teto de vidro gira 180 graus e pousa sobre a tampa do porta-malas.",
+          "formerIds": [
+            "ferrari-575m-superamerica"
+          ]
         }
       ]
     },
@@ -1017,21 +709,12 @@
             "zeroTo100": 4,
             "topSpeedKmh": 315
           },
-          "fact": "Estreou o manettino, o seletor de modos de condução no volante."
-        },
-        {
-          "id": "ferrari-f430-spider",
-          "name": "Spider",
-          "years": "2005–2009",
-          "rarity": "raro",
-          "tags": [
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 490,
-            "zeroTo100": 4.1,
-            "topSpeedKmh": 310
-          }
+          "fact": "Estreou o manettino, o seletor de modos de condução no volante; Michael Schumacher participou do desenvolvimento da 430 Scuderia.",
+          "formerIds": [
+            "ferrari-f430-spider",
+            "ferrari-f430-430-scuderia",
+            "ferrari-f430-scuderia-spider-16m"
+          ]
         },
         {
           "id": "ferrari-f430-gtc",
@@ -1044,37 +727,6 @@
           ],
           "specs": {},
           "fact": "Venceu a classe GT2 em Le Mans em 2008 e 2009."
-        },
-        {
-          "id": "ferrari-f430-430-scuderia",
-          "name": "430 Scuderia",
-          "years": "2007–2009",
-          "rarity": "epico",
-          "tags": [
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 510,
-            "zeroTo100": 3.6,
-            "topSpeedKmh": 320
-          },
-          "fact": "Michael Schumacher participou do desenvolvimento."
-        },
-        {
-          "id": "ferrari-f430-scuderia-spider-16m",
-          "name": "Scuderia Spider 16M",
-          "years": "2008–2009",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 510,
-            "zeroTo100": 3.7,
-            "topSpeedKmh": 315,
-            "unitsProduced": 499
-          },
-          "fact": "16M lembra os 16 títulos de construtores da Ferrari na Fórmula 1 até 2008."
         }
       ]
     },
@@ -1085,7 +737,7 @@
       "generations": [
         {
           "id": "ferrari-599-gtb-fiorano",
-          "name": "GTB Fiorano",
+          "name": "599",
           "years": "2006–2012",
           "rarity": "epico",
           "tags": [
@@ -1095,7 +747,12 @@
             "hp": 620,
             "zeroTo100": 3.7,
             "topSpeedKmh": 330
-          }
+          },
+          "fact": "A SA Aperta, conversível, teve 80 unidades, pelos 80 anos da Pininfarina; SA são Sergio e Andrea Pininfarina.",
+          "formerIds": [
+            "ferrari-599-gto",
+            "ferrari-599-sa-aperta"
+          ]
         },
         {
           "id": "ferrari-599-599xx",
@@ -1110,37 +767,6 @@
             "hp": 730
           },
           "fact": "Só de pista; fez 6min58s16 em Nürburgring em 2010."
-        },
-        {
-          "id": "ferrari-599-gto",
-          "name": "GTO",
-          "years": "2010–2011",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 670,
-            "zeroTo100": 3.35,
-            "topSpeedKmh": 335,
-            "unitsProduced": 599
-          }
-        },
-        {
-          "id": "ferrari-599-sa-aperta",
-          "name": "SA Aperta",
-          "years": "2010–2011",
-          "rarity": "exotico",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 670,
-            "zeroTo100": 3.6,
-            "topSpeedKmh": 325,
-            "unitsProduced": 80
-          },
-          "fact": "Foram 80 unidades, pelos 80 anos da Pininfarina; SA são Sergio e Andrea Pininfarina."
         }
       ]
     },
@@ -1152,7 +778,7 @@
         {
           "id": "ferrari-california",
           "name": "California",
-          "years": "2008–2014",
+          "years": "2008–2017",
           "rarity": "raro",
           "tags": [
             "anos-2000"
@@ -1162,22 +788,10 @@
             "zeroTo100": 4,
             "topSpeedKmh": 310
           },
-          "fact": "Primeira Ferrari de rua com V8 na dianteira e com teto rígido retrátil."
-        },
-        {
-          "id": "ferrari-california-california-t",
-          "name": "California T",
-          "years": "2014–2017",
-          "rarity": "raro",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 560,
-            "zeroTo100": 3.6,
-            "topSpeedKmh": 316
-          },
-          "fact": "Trouxe o turbo de volta às Ferrari de rua, o que não acontecia desde a F40."
+          "fact": "Primeira Ferrari de rua com V8 dianteiro e teto rígido retrátil; a California T trouxe de volta o turbo, ausente das Ferrari de rua desde a F40.",
+          "formerIds": [
+            "ferrari-california-california-t"
+          ]
         }
       ]
     },
@@ -1188,7 +802,7 @@
       "generations": [
         {
           "id": "ferrari-458-italia",
-          "name": "Italia",
+          "name": "458",
           "years": "2009–2015",
           "rarity": "raro",
           "tags": [
@@ -1199,21 +813,12 @@
             "zeroTo100": 3.4,
             "topSpeedKmh": 325
           },
-          "fact": "Última Ferrari V8 de motor central sem turbo; gira a 9.000 rpm."
-        },
-        {
-          "id": "ferrari-458-spider",
-          "name": "Spider",
-          "years": "2011–2015",
-          "rarity": "raro",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 570,
-            "zeroTo100": 3.4,
-            "topSpeedKmh": 320
-          }
+          "fact": "Última Ferrari V8 de motor central sem turbo; gira a 9.000 rpm.",
+          "formerIds": [
+            "ferrari-458-spider",
+            "ferrari-458-speciale",
+            "ferrari-458-speciale-a"
+          ]
         },
         {
           "id": "ferrari-458-italia-gt2",
@@ -1226,35 +831,6 @@
           ],
           "specs": {},
           "fact": "Venceu a classe GTE Pro em Le Mans em 2012 e 2014."
-        },
-        {
-          "id": "ferrari-458-speciale",
-          "name": "Speciale",
-          "years": "2013–2015",
-          "rarity": "epico",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 605,
-            "zeroTo100": 3,
-            "topSpeedKmh": 325
-          }
-        },
-        {
-          "id": "ferrari-458-speciale-a",
-          "name": "Speciale A",
-          "years": "2014–2015",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 605,
-            "zeroTo100": 3,
-            "topSpeedKmh": 320,
-            "unitsProduced": 499
-          }
         }
       ]
     },
@@ -1265,7 +841,7 @@
       "generations": [
         {
           "id": "ferrari-f12-f12berlinetta",
-          "name": "F12berlinetta",
+          "name": "F12",
           "years": "2012–2017",
           "rarity": "epico",
           "tags": [
@@ -1275,23 +851,11 @@
             "hp": 740,
             "zeroTo100": 3.1,
             "topSpeedKmh": 340
-          }
-        },
-        {
-          "id": "ferrari-f12-f12tdf",
-          "name": "F12tdf",
-          "years": "2015–2017",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 780,
-            "zeroTo100": 2.9,
-            "topSpeedKmh": 340,
-            "unitsProduced": 799
           },
-          "fact": "tdf homenageia o Tour de France automobilístico, dominado pelas 250 GT nos anos 50."
+          "fact": "Na F12tdf, tdf homenageia o Tour de France automobilístico, dominado pelas 250 GT nos anos 50.",
+          "formerIds": [
+            "ferrari-f12-f12tdf"
+          ]
         }
       ]
     },
@@ -1303,7 +867,7 @@
         {
           "id": "ferrari-laferrari-laferrari",
           "name": "LaFerrari",
-          "years": "2013–2016",
+          "years": "2013–2018",
           "rarity": "lendario",
           "tags": [
             "hipercarro",
@@ -1312,9 +876,12 @@
           "specs": {
             "hp": 963,
             "topSpeedKmh": 350,
-            "unitsProduced": 499
+            "unitsProduced": 709
           },
-          "fact": "Primeira Ferrari híbrida de série. Uma 500ª unidade foi leiloada para ajudar vítimas de um terremoto na Itália."
+          "fact": "Primeira Ferrari híbrida de série. Uma 500ª unidade foi leiloada para ajudar vítimas de um terremoto na Itália.",
+          "formerIds": [
+            "ferrari-laferrari-aperta"
+          ]
         },
         {
           "id": "ferrari-laferrari-fxx-k",
@@ -1329,21 +896,6 @@
             "hp": 1050,
             "unitsProduced": 40
           }
-        },
-        {
-          "id": "ferrari-laferrari-aperta",
-          "name": "Aperta",
-          "years": "2016–2018",
-          "rarity": "lendario",
-          "tags": [
-            "hipercarro",
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 963,
-            "topSpeedKmh": 350,
-            "unitsProduced": 210
-          }
         }
       ]
     },
@@ -1354,8 +906,8 @@
       "generations": [
         {
           "id": "ferrari-488-gtb",
-          "name": "GTB",
-          "years": "2015–2019",
+          "name": "488",
+          "years": "2015–2020",
           "rarity": "raro",
           "tags": [
             "anos-2010"
@@ -1364,21 +916,12 @@
             "hp": 670,
             "zeroTo100": 3,
             "topSpeedKmh": 330
-          }
-        },
-        {
-          "id": "ferrari-488-spider",
-          "name": "Spider",
-          "years": "2015–2019",
-          "rarity": "raro",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 670,
-            "zeroTo100": 3,
-            "topSpeedKmh": 325
-          }
+          },
+          "formerIds": [
+            "ferrari-488-spider",
+            "ferrari-488-pista",
+            "ferrari-488-pista-spider"
+          ]
         },
         {
           "id": "ferrari-488-gte",
@@ -1391,34 +934,6 @@
           ],
           "specs": {},
           "fact": "Venceu a classe GTE Pro em Le Mans em 2019 e 2021."
-        },
-        {
-          "id": "ferrari-488-pista",
-          "name": "Pista",
-          "years": "2018–2020",
-          "rarity": "epico",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 720,
-            "zeroTo100": 2.85,
-            "topSpeedKmh": 340
-          }
-        },
-        {
-          "id": "ferrari-488-pista-spider",
-          "name": "Pista Spider",
-          "years": "2018–2020",
-          "rarity": "epico",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 720,
-            "zeroTo100": 2.85,
-            "topSpeedKmh": 340
-          }
         }
       ]
     },
@@ -1429,8 +944,8 @@
       "generations": [
         {
           "id": "ferrari-812-superfast",
-          "name": "Superfast",
-          "years": "2017–2022",
+          "name": "812",
+          "years": "2017–2024",
           "rarity": "epico",
           "tags": [
             "anos-2010"
@@ -1439,51 +954,13 @@
             "hp": 800,
             "zeroTo100": 2.9,
             "topSpeedKmh": 340
-          }
-        },
-        {
-          "id": "ferrari-812-gts",
-          "name": "GTS",
-          "years": "2019–2024",
-          "rarity": "epico",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 800,
-            "topSpeedKmh": 340
           },
-          "fact": "Primeiro conversível V12 de motor dianteiro de série da Ferrari em 50 anos, desde a Daytona Spider."
-        },
-        {
-          "id": "ferrari-812-competizione",
-          "name": "Competizione",
-          "years": "2021–2023",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 830,
-            "zeroTo100": 2.85,
-            "topSpeedKmh": 340,
-            "unitsProduced": 999
-          }
-        },
-        {
-          "id": "ferrari-812-competizione-a",
-          "name": "Competizione A",
-          "years": "2021–2023",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 830,
-            "zeroTo100": 2.85,
-            "topSpeedKmh": 340,
-            "unitsProduced": 599
-          }
+          "fact": "O 812 GTS foi o primeiro conversível V12 de motor dianteiro de série da Ferrari em 50 anos, desde a Daytona Spider.",
+          "formerIds": [
+            "ferrari-812-gts",
+            "ferrari-812-competizione",
+            "ferrari-812-competizione-a"
+          ]
         }
       ]
     },
@@ -1495,7 +972,7 @@
         {
           "id": "ferrari-portofino",
           "name": "Portofino",
-          "years": "2017–2020",
+          "years": "2017–2023",
           "rarity": "raro",
           "tags": [
             "anos-2010"
@@ -1504,21 +981,10 @@
             "hp": 600,
             "zeroTo100": 3.5,
             "topSpeedKmh": 320
-          }
-        },
-        {
-          "id": "ferrari-portofino-portofino-m",
-          "name": "Portofino M",
-          "years": "2020–2023",
-          "rarity": "raro",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 620,
-            "zeroTo100": 3.45,
-            "topSpeedKmh": 320
-          }
+          },
+          "formerIds": [
+            "ferrari-portofino-portofino-m"
+          ]
         }
       ]
     },
@@ -1529,7 +995,7 @@
       "generations": [
         {
           "id": "ferrari-monza-sp1",
-          "name": "SP1",
+          "name": "Monza",
           "years": "2019–2022",
           "rarity": "lendario",
           "tags": [
@@ -1538,23 +1004,13 @@
           "specs": {
             "hp": 810,
             "zeroTo100": 2.9,
-            "topSpeedKmh": 300
+            "topSpeedKmh": 300,
+            "unitsProduced": 499
           },
-          "fact": "Sem teto nem para-brisa e com um só lugar; abriu a série Icona, de homenagens aos clássicos da marca."
-        },
-        {
-          "id": "ferrari-monza-sp2",
-          "name": "SP2",
-          "years": "2019–2022",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 810,
-            "zeroTo100": 2.9,
-            "topSpeedKmh": 300
-          }
+          "fact": "Sem teto nem para-brisa, com um lugar (SP1) ou dois (SP2); abriu a série Icona, de homenagens aos clássicos da marca.",
+          "formerIds": [
+            "ferrari-monza-sp2"
+          ]
         }
       ]
     },
@@ -1565,7 +1021,7 @@
       "generations": [
         {
           "id": "ferrari-f8-tributo",
-          "name": "Tributo",
+          "name": "F8",
           "years": "2019–2023",
           "rarity": "raro",
           "tags": [
@@ -1575,21 +1031,10 @@
             "hp": 720,
             "zeroTo100": 2.9,
             "topSpeedKmh": 340
-          }
-        },
-        {
-          "id": "ferrari-f8-spider",
-          "name": "Spider",
-          "years": "2019–2023",
-          "rarity": "raro",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 720,
-            "zeroTo100": 2.9,
-            "topSpeedKmh": 340
-          }
+          },
+          "formerIds": [
+            "ferrari-f8-spider"
+          ]
         }
       ]
     },
@@ -1600,7 +1045,7 @@
       "generations": [
         {
           "id": "ferrari-sf90-stradale",
-          "name": "Stradale",
+          "name": "SF90",
           "years": "2019–2024",
           "rarity": "epico",
           "tags": [
@@ -1611,52 +1056,12 @@
             "zeroTo100": 2.5,
             "topSpeedKmh": 340
           },
-          "fact": "Primeira Ferrari híbrida plug-in de série."
-        },
-        {
-          "id": "ferrari-sf90-spider",
-          "name": "Spider",
-          "years": "2020–2024",
-          "rarity": "epico",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 1000,
-            "zeroTo100": 2.5,
-            "topSpeedKmh": 340
-          }
-        },
-        {
-          "id": "ferrari-sf90-xx-stradale",
-          "name": "XX Stradale",
-          "years": "2023–2024",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 1030,
-            "zeroTo100": 2.3,
-            "topSpeedKmh": 320,
-            "unitsProduced": 799
-          },
-          "fact": "Primeiro carro do programa XX que pode ser emplacado."
-        },
-        {
-          "id": "ferrari-sf90-xx-spider",
-          "name": "XX Spider",
-          "years": "2023–2024",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 1030,
-            "zeroTo100": 2.3,
-            "topSpeedKmh": 320,
-            "unitsProduced": 599
-          }
+          "fact": "Primeira Ferrari híbrida plug-in de série; a XX Stradale foi o primeiro carro do programa XX que pode ser emplacado.",
+          "formerIds": [
+            "ferrari-sf90-spider",
+            "ferrari-sf90-xx-stradale",
+            "ferrari-sf90-xx-spider"
+          ]
         }
       ]
     },
@@ -1668,7 +1073,7 @@
         {
           "id": "ferrari-roma",
           "name": "Roma",
-          "years": "2020–2024",
+          "years": "2020–2025",
           "rarity": "raro",
           "tags": [
             "anos-2020"
@@ -1677,21 +1082,10 @@
             "hp": 620,
             "zeroTo100": 3.4,
             "topSpeedKmh": 320
-          }
-        },
-        {
-          "id": "ferrari-roma-spider",
-          "name": "Spider",
-          "years": "2023–2025",
-          "rarity": "raro",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 620,
-            "zeroTo100": 3.4,
-            "topSpeedKmh": 320
-          }
+          },
+          "formerIds": [
+            "ferrari-roma-spider"
+          ]
         }
       ]
     },
@@ -1702,7 +1096,7 @@
       "generations": [
         {
           "id": "ferrari-296-gtb",
-          "name": "GTB",
+          "name": "296",
           "years": "2021–hoje",
           "rarity": "raro",
           "tags": [
@@ -1713,21 +1107,11 @@
             "zeroTo100": 2.9,
             "topSpeedKmh": 330
           },
-          "fact": "Primeiro carro de rua com emblema Ferrari e motor V6."
-        },
-        {
-          "id": "ferrari-296-gts",
-          "name": "GTS",
-          "years": "2022–hoje",
-          "rarity": "raro",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 830,
-            "zeroTo100": 2.9,
-            "topSpeedKmh": 330
-          }
+          "fact": "Primeiro carro de rua com emblema Ferrari e motor V6.",
+          "formerIds": [
+            "ferrari-296-gts",
+            "ferrari-296-speciale"
+          ]
         },
         {
           "id": "ferrari-296-gt3",
@@ -1740,20 +1124,6 @@
           ],
           "specs": {},
           "fact": "Venceu as 24 Horas de Nürburgring de 2023 na estreia na prova."
-        },
-        {
-          "id": "ferrari-296-speciale",
-          "name": "Speciale",
-          "years": "2025–hoje",
-          "rarity": "epico",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 880,
-            "zeroTo100": 2.8,
-            "topSpeedKmh": 330
-          }
         }
       ]
     },
@@ -1797,21 +1167,10 @@
           "specs": {
             "hp": 680
           },
-          "fact": "Venceu as 24 Horas de Le Mans em 2023, 2024 e 2025."
-        },
-        {
-          "id": "ferrari-499p-modificata",
-          "name": "Modificata",
-          "years": "2023–hoje",
-          "rarity": "exotico",
-          "tags": [
-            "pista",
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 870
-          },
-          "fact": "Versão do 499P para clientes: só de pista e fora dos regulamentos de corrida."
+          "fact": "Venceu as 24 Horas de Le Mans em 2023, 2024 e 2025.",
+          "formerIds": [
+            "ferrari-499p-modificata"
+          ]
         }
       ]
     },
@@ -1833,21 +1192,10 @@
             "zeroTo100": 2.9,
             "topSpeedKmh": 340
           },
-          "fact": "O desenho da frente lembra a 365 GTB/4 Daytona."
-        },
-        {
-          "id": "ferrari-12cilindri-spider",
-          "name": "Spider",
-          "years": "2024–hoje",
-          "rarity": "epico",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 830,
-            "zeroTo100": 2.95,
-            "topSpeedKmh": 340
-          }
+          "fact": "O desenho da frente lembra a 365 GTB/4 Daytona.",
+          "formerIds": [
+            "ferrari-12cilindri-spider"
+          ]
         }
       ]
     },
