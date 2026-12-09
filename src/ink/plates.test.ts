@@ -1,7 +1,48 @@
+import { RARITY_ORDER, rarityMeta } from '@/domain/rarity';
+import type { Rarity } from '@/domain/types';
+
+import { CARD_BOX, cardPlateId, type CardPlateKind } from './cardInk';
 import type { InkPlate } from './plate';
 import { INK_PLATES } from './plates';
 
 const plates: InkPlate[] = Object.values(INK_PLATES);
+const byId: Record<string, InkPlate> = INK_PLATES;
+
+function cardPlate(kind: CardPlateKind, rarity: Rarity): InkPlate {
+  const plate = byId[cardPlateId(kind, rarity)];
+  if (plate === undefined) throw new Error(`falta a chapa ${cardPlateId(kind, rarity)}`);
+  return plate;
+}
+
+/**
+ * Os pontos de um card que aparecem em volta da foto (o quadrado do meio, com
+ * `photo` do lado do card): quantos de cada gota e quantos de cada lado.
+ */
+function aroundPhoto(plate: InkPlate, photo: number): { perDrop: number[]; sides: number[]; total: number } {
+  const lo = (plate.width * (1 - photo)) / 2;
+  const hi = plate.width - lo;
+  const perDrop: number[] = [];
+  const sides = [0, 0, 0, 0];
+  let total = 0;
+  let i = 0;
+  for (const size of plate.groups) {
+    let seen = 0;
+    for (const end = i + size; i < end; i++) {
+      const x = (plate.dots[i * 2] ?? 0) / plate.unit;
+      const y = (plate.dots[i * 2 + 1] ?? 0) / plate.unit;
+      if (x < 0 || y < 0 || x > plate.width || y > plate.height) continue;
+      if (x > lo && x < hi && y > lo && y < hi) continue;
+      seen++;
+      if (x <= lo) sides[0] = (sides[0] ?? 0) + 1;
+      else if (x >= hi) sides[1] = (sides[1] ?? 0) + 1;
+      if (y <= lo) sides[2] = (sides[2] ?? 0) + 1;
+      else if (y >= hi) sides[3] = (sides[3] ?? 0) + 1;
+    }
+    perDrop.push(seen);
+    total += seen;
+  }
+  return { perDrop, sides, total };
+}
 
 /** Fração das células de 20 × 20 pontos de tela da caixa que têm tinta. */
 function coverage(plate: InkPlate): number {
@@ -19,16 +60,16 @@ function coverage(plate: InkPlate): number {
 }
 
 describe('INK_PLATES (gerado por `npm run ink:build`)', () => {
-  test('as três chapas do app: os fundos do Perfil e da Coleção e o céu da vitrine', () => {
-    expect(Object.keys(INK_PLATES).sort()).toEqual(['ceu', 'colecao', 'perfil']);
-    expect(INK_PLATES.perfil.id).toBe('perfil');
-    expect(INK_PLATES.colecao.id).toBe('colecao');
-    expect(INK_PLATES.ceu.id).toBe('ceu');
+  test('as chapas do app: os fundos do Perfil e da Coleção, o céu da vitrine e duas por raridade', () => {
+    const cards = RARITY_ORDER.flatMap((rarity) => [cardPlateId('quadro', rarity), cardPlateId('card', rarity)]);
+    expect(Object.keys(INK_PLATES).sort()).toEqual(['ceu', 'colecao', 'perfil', ...cards].sort());
+    for (const [id, plate] of Object.entries(byId)) expect(plate.id).toBe(id);
   });
 
-  test.each(plates.map((plate) => [plate.id, plate] as const))('%s: pontos inteiros, dentro da caixa mais a margem do balanço', (_id, plate) => {
+  test.each(plates.map((plate) => [plate.id, plate] as const))('%s: pontos inteiros, agrupados por gota, dentro da caixa mais a margem do balanço', (_id, plate) => {
     expect(plate.dots).toHaveLength(plate.count * 2);
-    const margin = (Math.ceil(18 * plate.scale + plate.dot) + 1) * plate.unit;
+    expect(plate.groups.reduce((sum, size) => sum + size, 0)).toBe(plate.count);
+    const margin = plate.margin * plate.unit;
     let inside = true;
     let integers = true;
     for (let i = 0; i < plate.count; i++) {
@@ -65,5 +106,37 @@ describe('INK_PLATES (gerado por `npm run ink:build`)', () => {
       if (y >= 0 && y < sky.height * 0.58) upper++;
     }
     expect(upper).toBeGreaterThan(1500);
+  });
+
+  test.each(RARITY_ORDER)('%s: a tinta dá a volta na foto, no quadro da grade e no card aberto', (rarity) => {
+    const quadro = cardPlate('quadro', rarity);
+    const card = cardPlate('card', rarity);
+    expect([quadro.width, quadro.height]).toEqual([CARD_BOX.quadro, CARD_BOX.quadro]);
+    expect([card.width, card.height]).toEqual([CARD_BOX.card, CARD_BOX.card]);
+    // A foto cobre 56% do quadro e 60% do card aberto; a tinta que conta é a que sobra em volta.
+    const small = aroundPhoto(quadro, 0.56);
+    const large = aroundPhoto(card, 0.6);
+    expect(small.total).toBeGreaterThan(500);
+    for (const side of [...small.sides, ...large.sides]) expect(side).toBeGreaterThan(100);
+    // O card aberto é a mesma tinta com mais pontos, não a do quadro esticada.
+    expect(large.total).toBeGreaterThan(small.total * 3);
+    expect(card.dot).toBe(quadro.dot);
+  });
+
+  test('a raridade mais alta tem bem mais tinta que a mais baixa', () => {
+    expect(cardPlate('quadro', 'mitico').count).toBeGreaterThan(cardPlate('quadro', 'comum').count * 1.5);
+    expect(cardPlate('card', 'mitico').count).toBeGreaterThan(cardPlate('card', 'comum').count * 1.5);
+  });
+
+  test('no Mítico as quatro cores aparecem em volta da foto, uma por gota', () => {
+    const colors = rarityMeta('mitico').colors.length;
+    for (const [plate, photo] of [[cardPlate('quadro', 'mitico'), 0.56], [cardPlate('card', 'mitico'), 0.6]] as const) {
+      const { perDrop, total } = aroundPhoto(plate, photo);
+      const perColor = Array.from({ length: colors }, () => 0);
+      perDrop.forEach((seen, drop) => {
+        perColor[drop % colors] = (perColor[drop % colors] ?? 0) + seen;
+      });
+      for (const seen of perColor) expect(seen / total).toBeGreaterThan(0.05);
+    }
   });
 });

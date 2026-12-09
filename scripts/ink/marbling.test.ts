@@ -152,6 +152,28 @@ describe('Marbling, sem fluxo', () => {
     }
   });
 
+  test('cada ponto guarda de qual gota veio, na ordem em que as gotas foram pedidas', () => {
+    const sim = new Marbling({ density: 8, seed: 3, speed: 0 });
+    sim.sequence(0, 0, 0.6);
+    sim.sequence(400, 0, 0.4, 0.5);
+    sim.run(DROP_SECONDS + 1);
+    const counts = [0, 0];
+    let near = 0;
+    for (let i = 0; i < sim.count; i++) {
+      const group = sim.group[i] ?? -1;
+      expect(group === 0 || group === 1).toBe(true);
+      counts[group] = (counts[group] ?? 0) + 1;
+      // A tinta de cada gota (anel, halo e respingos) fica em volta do centro dela.
+      const cx = group === 0 ? 0 : 400;
+      if (Math.hypot((sim.x[i] ?? 0) - cx, sim.y[i] ?? 0) < dropRadius(group === 0 ? 0.6 : 0.4) * 2.6) near++;
+    }
+    const ring = (scale: number) => Math.round(Math.PI * (BAND_WIDTH * scale) ** 2 * 0.08 * (6 / 7));
+    expect(counts[0]).toBeGreaterThanOrEqual(ring(0.6));
+    expect(counts[1]).toBeGreaterThanOrEqual(ring(0.4));
+    expect(counts[1]).toBeLessThan(counts[0] ?? 0);
+    expect(near).toBe(sim.count);
+  });
+
   test('a gota só começa a abrir depois do atraso dela', () => {
     const sim = new Marbling({ density: 8, seed: 1, speed: 0 });
     sim.sequence(0, 0, 0.5, 1);

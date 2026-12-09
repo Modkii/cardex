@@ -20,14 +20,35 @@ export interface InkPlate {
   dot: number;
   /** Partes por ponto de tela nas coordenadas de `dots`. */
   unit: number;
+  /** Até onde há tinta gravada em volta da caixa, em pontos de tela: é o que o balanço pode trazer para dentro. */
+  margin: number;
   count: number;
+  /** Quantos pontos vieram de cada gota, na ordem de `dots`. No Mítico, cada gota tem uma cor. */
+  groups: number[];
   /** x0, y0, x1, y1…: inteiros, em 1/`unit` de ponto de tela. */
   dots: number[];
 }
 
-/** Quanto a chapa cresce ou encolhe para acompanhar a largura da caixa. */
-export function plateFactor(plate: InkPlate, width: number): number {
-  return Math.min(1.5, Math.max(0.75, width / plate.width));
+/** O balanço da água do portfólio, em pontos de tela, para uma tinta encolhida por `scale`. */
+export function portfolioSway(scale: number): { amplitude: number; scale: number } {
+  return { amplitude: SWAY_AMP * scale, scale: SWAY_SCALE / scale };
+}
+
+/**
+ * Quanto a chapa cresce ou encolhe para acompanhar a largura da caixa. Num
+ * fundo de tela ela para em 0,75× e 1,5×, para o ponto não sumir nem virar
+ * borrão; com `cover` (a tinta de um card) ela cobre a caixa sempre.
+ */
+export function plateFactor(plate: InkPlate, width: number, cover = false): number {
+  const factor = width / plate.width;
+  return cover ? factor : Math.min(1.5, Math.max(0.75, factor));
+}
+
+export interface PlateRasterOptions {
+  /** A chapa cobre a caixa inteira, seja qual for o tamanho (a tinta de um card). */
+  cover?: boolean;
+  /** Amplitude do balanço, em pontos de tela. Padrão: a do portfólio, encolhida com a tinta. */
+  sway?: number;
 }
 
 export interface PlateRaster {
@@ -38,29 +59,40 @@ export interface PlateRaster {
   margin: number;
   /** Lado do ponto, em texels. */
   dot: number;
-  /** Centro de cada ponto, em texels. */
-  points: { x: number; y: number }[];
+  /** Centro de cada ponto, em texels, uma lista por gota. */
+  groups: { x: number; y: number }[][];
 }
 
 /** O que desenhar na imagem da chapa para uma caixa, com `texels` texels por ponto de tela. */
-export function plateRaster(plate: InkPlate, box: { width: number; height: number }, texels: number): PlateRaster {
-  const factor = plateFactor(plate, box.width);
-  const margin = Math.ceil((SWAY_AMP * plate.scale + plate.dot) * factor);
+export function plateRaster(
+  plate: InkPlate,
+  box: { width: number; height: number },
+  texels: number,
+  options: PlateRasterOptions = {},
+): PlateRaster {
+  const factor = plateFactor(plate, box.width, options.cover);
+  const sway = options.sway ?? portfolioSway(plate.scale * factor).amplitude;
+  const margin = Math.ceil(sway + plate.dot * factor);
   const toPoints = factor / plate.unit;
   // Numa tela larga demais para a chapa esticar (tablet, desktop), ela fica no meio.
   const side = Math.max(0, (box.width - plate.width * factor) / 2);
-  const points: { x: number; y: number }[] = [];
-  for (let i = 0; i < plate.count; i++) {
-    const x = side + (plate.dots[i * 2] ?? 0) * toPoints;
-    const y = (plate.dots[i * 2 + 1] ?? 0) * toPoints;
-    if (x < -margin || y < -margin || x > box.width + margin || y > box.height + margin) continue;
-    points.push({ x: (x + margin) * texels, y: (y + margin) * texels });
+  const groups: { x: number; y: number }[][] = [];
+  let i = 0;
+  for (const size of plate.groups) {
+    const points: { x: number; y: number }[] = [];
+    for (const end = i + size; i < end; i++) {
+      const x = side + (plate.dots[i * 2] ?? 0) * toPoints;
+      const y = (plate.dots[i * 2 + 1] ?? 0) * toPoints;
+      if (x < -margin || y < -margin || x > box.width + margin || y > box.height + margin) continue;
+      points.push({ x: (x + margin) * texels, y: (y + margin) * texels });
+    }
+    groups.push(points);
   }
   return {
     width: Math.ceil((box.width + margin * 2) * texels),
     height: Math.ceil((box.height + margin * 2) * texels),
     margin,
     dot: plate.dot * factor * texels,
-    points,
+    groups,
   };
 }

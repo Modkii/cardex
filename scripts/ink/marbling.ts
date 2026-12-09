@@ -120,6 +120,8 @@ interface Drop {
   radius: number;
   /** Partículas do anel. */
   ink: number;
+  /** Qual gota é, na ordem em que foram pedidas. */
+  group: number;
   start: number;
   r2Prev: number;
   remainder: number;
@@ -138,12 +140,15 @@ export class Marbling {
   /** Posições das partículas, em px. Só as primeiras `count` valem. */
   x = new Float64Array(4096);
   y = new Float64Array(4096);
+  /** De qual gota cada partícula veio (0 é a primeira pedida). No Mítico, cada gota tem uma cor. */
+  group = new Uint8Array(4096);
   count = 0;
   time = 0;
 
   private noiseTime = 0;
   private lastDisturb = 0;
   private drops: Drop[] = [];
+  private sequences = 0;
   private readonly perPx: number;
   private readonly speed: number;
   private readonly rand: () => number;
@@ -166,7 +171,8 @@ export class Marbling {
     // A média do perfil 1 − (2t − 1)^6 sobre a faixa é 6/7: assim o miolo fica com a densidade pedida.
     const ink = round(PI * band * band * this.perPx * (6 / 7));
     this.lastDisturb = max(this.lastDisturb, this.time + delay);
-    this.drops.push({ cx: x, cy: y, radius: dropRadius(scale), ink, start: this.time + delay, r2Prev: 0, remainder: 0, done: false });
+    const group = this.sequences++;
+    this.drops.push({ cx: x, cy: y, radius: dropRadius(scale), ink, group, start: this.time + delay, r2Prev: 0, remainder: 0, done: false });
   }
 
   /** Um gesto na água (no portfólio: um sopro forte, uma rolagem): acorda o fluxo, que assenta de novo. */
@@ -236,10 +242,10 @@ export class Marbling {
           const want = drop.ink * (lookup(RING_CDF, x1) - lookup(RING_CDF, x0)) + drop.remainder;
           const count = floor(want);
           drop.remainder = want - count;
-          this.spawn(count, drop.cx, drop.cy, toRho(x0), toRho(x1), 1);
+          this.spawn(count, drop.cx, drop.cy, toRho(x0), toRho(x1), 1, drop.group);
         }
         if (drop.r2Prev === 0) {
-          this.spawn(round(drop.ink * HALO_FRACTION), drop.cx, drop.cy, sqrt(dr2), sqrt(dr2 + 0.32 * R2), 3);
+          this.spawn(round(drop.ink * HALO_FRACTION), drop.cx, drop.cy, sqrt(dr2), sqrt(dr2 + 0.32 * R2), 3, drop.group);
         }
         drop.r2Prev = r2;
       }
@@ -261,12 +267,12 @@ export class Marbling {
       const r = this.rand();
       const size = 1 + 7 * r * r;
       const count = max(2, round(PI * size * size * this.perPx * 1.4));
-      this.spawn(count, drop.cx + cos(angle) * dist, drop.cy + sin(angle) * dist, 0, size, 1);
+      this.spawn(count, drop.cx + cos(angle) * dist, drop.cy + sin(angle) * dist, 0, size, 1, drop.group);
     }
   }
 
   /** `n` partículas entre os raios `rIn` e `rOut`; `shape` 1 espalha por igual na área, 3 concentra perto de `rIn`. */
-  private spawn(n: number, cx: number, cy: number, rIn: number, rOut: number, shape: number): void {
+  private spawn(n: number, cx: number, cy: number, rIn: number, rOut: number, shape: number, group: number): void {
     if (n <= 0) return;
     this.reserve(this.count + n);
     for (let i = 0; i < n; i++) {
@@ -275,6 +281,7 @@ export class Marbling {
       const angle = this.rand() * PI * 2;
       this.x[this.count] = cx + cos(angle) * r;
       this.y[this.count] = cy + sin(angle) * r;
+      this.group[this.count] = group;
       this.count++;
     }
   }
@@ -285,9 +292,12 @@ export class Marbling {
     while (capacity < size) capacity *= 2;
     const x = new Float64Array(capacity);
     const y = new Float64Array(capacity);
+    const group = new Uint8Array(capacity);
     x.set(this.x);
     y.set(this.y);
+    group.set(this.group);
     this.x = x;
     this.y = y;
+    this.group = group;
   }
 }

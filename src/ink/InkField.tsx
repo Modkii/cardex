@@ -1,11 +1,12 @@
 /**
- * A tinta do portfólio como fundo: uma chapa de `plates/`, com os pontos já
- * marmorizados pela simulação de lá (`npm run ink:build`), desenhada numa cor
- * só e bem discreta.
+ * A tinta do portfólio: uma chapa de `plates/`, com os pontos já marmorizados
+ * pela simulação de lá (`npm run ink:build`). Como fundo de tela ela sai numa
+ * cor só, a do tema, e bem discreta; em volta de um card, nas cores da
+ * raridade (`Suminagashi.tsx`).
  *
- * O movimento é o do portfólio com a água parada: só o balanço (18 px,
- * devagar), que não deforma a tinta. Com "reduzir movimento" vira um quadro
- * parado, como lá. Não recebe toques.
+ * O movimento é o do portfólio com a água parada: só o balanço, que não
+ * deforma a tinta. Com "reduzir movimento" vira um quadro parado, como lá.
+ * Não recebe toques.
  */
 import { Canvas, ImageShader, Rect, Shader } from '@shopify/react-native-skia';
 import { useEffect, useMemo } from 'react';
@@ -15,17 +16,18 @@ import { useDerivedValue, useFrameCallback, useReducedMotion, useSharedValue } f
 import { useTheme } from '@/theme/theme';
 
 import { plateEffect } from './inkEffect';
-import { plateFactor, type InkPlate } from './plate';
+import { plateFactor, portfolioSway, type InkPlate } from './plate';
 import { plateImage } from './plateImage';
 import { plateUniforms } from './plateShader';
 
 /**
- * O canvas tem metade dos pontos da tela e é ampliado 2×. Num iPhone 3x dá
- * 1,5 px do aparelho por ponto, o teto que o portfólio usa no celular.
+ * Num fundo de tela, o canvas tem metade dos pontos da tela e é ampliado 2×.
+ * Num iPhone 3x dá 1,5 px do aparelho por ponto, o teto que o portfólio usa no
+ * celular. O balanço é lento: 20 quadros por segundo bastam e poupam bateria.
  */
-const DOWNSCALE = 2;
-/** O balanço é lento: 20 quadros por segundo bastam e poupam bateria. */
-const FRAME_MS = 50;
+const SOFT = { downscale: 2, frameMs: 50 };
+/** Num card a tinta é pequena e fica ao lado da foto: todos os pixels do aparelho, a 30 quadros por segundo. */
+const CRISP = { downscale: 1, frameMs: 33 };
 /** Do portfólio: o tempo do ruído avança 0,05 por segundo. */
 const NOISE_SPEED = 0.05;
 
@@ -38,27 +40,53 @@ export interface InkFieldProps {
   active: boolean;
   /** Opacidade da tinta. Padrão: a do tema. */
   opacity?: number;
+  /** A cor de cada gota, em rodízio (a lista não pode mudar a cada render). Sem isso, a tinta tem a cor do tema. */
+  colors?: string[];
+  /** O balanço, em pontos de tela. Padrão: o do portfólio (18 px, ruído de 1/700 px), encolhido com a tinta. */
+  sway?: { amplitude: number; scale: number };
+  /** Quanto o tempo do ruído avança por segundo. Padrão: o do portfólio. */
+  noiseSpeed?: number;
+  /** De onde o tempo do ruído começa. */
+  phase?: number;
+  /** A chapa cobre a caixa inteira, seja qual for o tamanho (a tinta de um card). */
+  cover?: boolean;
+  /** Tinta nítida, com todos os pixels do aparelho (a de um card). */
+  crisp?: boolean;
 }
 
-export function InkField({ plate, width, height, active, opacity }: InkFieldProps) {
+export function InkField({
+  plate,
+  width,
+  height,
+  active,
+  opacity,
+  colors,
+  sway,
+  noiseSpeed = NOISE_SPEED,
+  phase = 0,
+  cover = false,
+  crisp = false,
+}: InkFieldProps) {
   const theme = useTheme();
   const reduced = useReducedMotion();
   const moving = active && !reduced;
-  const color = theme.colors.ink;
+  const { downscale, frameMs } = crisp ? CRISP : SOFT;
+  // Com as cores já na imagem, o shader não tinge nada.
+  const color = colors ? '#FFFFFF' : theme.colors.ink;
+  const { amplitude, scale: swayScale } = sway ?? portfolioSway(plate.scale * plateFactor(plate, width, cover));
   // A imagem da chapa tem os pixels do aparelho que o canvas tem, e nunca menos de um por ponto de tela.
-  const texels = Math.max(1, PixelRatio.get() / DOWNSCALE);
+  const texels = Math.max(1, PixelRatio.get() / downscale);
   const drawn = useMemo(
-    () => (width > 0 && height > 0 ? plateImage(plate, width, height, texels) : null),
-    [plate, width, height, texels],
+    () => (width > 0 && height > 0 ? plateImage(plate, width, height, texels, { cover, sway: amplitude, colors }) : null),
+    [plate, width, height, texels, cover, amplitude, colors],
   );
   const origin = drawn?.origin ?? 0;
-  const scale = plate.scale * plateFactor(plate, width);
 
   const clock = useSharedValue(0);
   const pending = useSharedValue(0);
   const frame = useFrameCallback((info) => {
     pending.value += Math.min(info.timeSincePreviousFrame ?? 0, 100);
-    if (pending.value >= FRAME_MS) {
+    if (pending.value >= frameMs) {
       clock.value += pending.value / 1000;
       pending.value = 0;
     }
@@ -71,21 +99,21 @@ export function InkField({ plate, width, height, active, opacity }: InkFieldProp
   // onde estava, em vez de pular de volta para a posição sem balanço.
   const uniforms = useDerivedValue(() =>
     plateUniforms({
-      time: clock.value * NOISE_SPEED,
+      time: phase + clock.value * noiseSpeed,
       swaying: !reduced,
-      scale,
-      downscale: DOWNSCALE,
+      sway: { amplitude, scale: swayScale },
+      downscale,
       color,
       origin,
-      texels: texels * DOWNSCALE,
+      texels: texels * downscale,
     }),
   );
 
   const effect = plateEffect();
   if (effect === null || drawn === null) return null;
 
-  const w = width / DOWNSCALE;
-  const h = height / DOWNSCALE;
+  const w = width / downscale;
+  const h = height / downscale;
 
   return (
     <View
@@ -94,13 +122,13 @@ export function InkField({ plate, width, height, active, opacity }: InkFieldProp
       importantForAccessibility="no-hide-descendants"
       style={{
         position: 'absolute',
-        // Ampliado a partir do centro, o canvas de metade do tamanho cobre a caixa inteira.
+        // Ampliado a partir do centro, o canvas menor cobre a caixa inteira.
         left: (width - w) / 2,
         top: (height - h) / 2,
         width: w,
         height: h,
         opacity: opacity ?? theme.inkOpacity,
-        transform: [{ scale: DOWNSCALE }],
+        transform: [{ scale: downscale }],
       }}
     >
       <Canvas style={{ width: w, height: h }}>

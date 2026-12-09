@@ -44,4 +44,29 @@ describe('runInkBuild', () => {
     expect(runInkBuild(out, (line) => log.push(line), specs)).toBe(0);
     expect(fs.readdirSync(out).sort()).toEqual(['ceu.json', 'index.ts', 'perfil.json']);
   });
+
+  test('com nomes de chapas, refaz só essas e mantém as outras como estavam', () => {
+    expect(runInkBuild(out, (line) => log.push(line), specs)).toBe(0);
+    const before = fs.readFileSync(path.join(out, 'ceu.json'), 'utf8');
+    fs.writeFileSync(path.join(out, 'perfil.json'), '{}');
+    log = [];
+    expect(runInkBuild(out, (line) => log.push(line), specs, ['perfil'])).toBe(0);
+    expect(JSON.parse(fs.readFileSync(path.join(out, 'perfil.json'), 'utf8')).id).toBe('perfil');
+    expect(fs.readFileSync(path.join(out, 'ceu.json'), 'utf8')).toBe(before);
+    expect(log.join(' | ')).not.toMatch(/ceu: [0-9]+ pontos/);
+    expect(fs.readFileSync(path.join(out, 'index.ts'), 'utf8')).toContain('{ ceu, perfil }');
+  });
+
+  test('nome de chapa que não existe: avisa quais existem e não grava nada', () => {
+    expect(runInkBuild(out, (line) => log.push(line), specs, ['perfi'])).toBe(1);
+    expect(log.join(' | ')).toContain('perfi');
+    expect(log.join(' | ')).toContain('ceu, perfil');
+    expect(fs.existsSync(out)).toBe(false);
+  });
+
+  test('refazer só uma chapa quando falta o arquivo de outra: avisa e não grava nada', () => {
+    expect(runInkBuild(out, (line) => log.push(line), specs, ['perfil'])).toBe(1);
+    expect(log.join(' | ')).toContain('ceu');
+    expect(fs.existsSync(out)).toBe(false);
+  });
 });

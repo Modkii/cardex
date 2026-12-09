@@ -46,11 +46,13 @@ export interface PlateSpec {
   dot: number;
   /** Gestos na água depois que a página abre. */
   gestures: number;
+  /** Até onde gravar tinta em volta da caixa, em pontos de tela. Padrão: o balanço do portfólio mais um ponto. */
+  margin?: number;
 }
 
 /** Folga em volta da caixa, em pontos de tela: a tinta que o balanço pode trazer de fora. */
 export function plateMargin(spec: PlateSpec): number {
-  return Math.ceil(SWAY_AMP * spec.scale + spec.dot) + 1;
+  return spec.margin ?? Math.ceil(SWAY_AMP * spec.scale + spec.dot) + 1;
 }
 
 /** O canto da caixa na água do portfólio, em px de lá, sorteado pela semente. */
@@ -77,14 +79,16 @@ export function buildPlate(spec: PlateSpec): InkPlate {
     }
   }
 
+  // Os pontos saem agrupados por gota, na ordem em que as gotas foram pedidas.
   const margin = plateMargin(spec);
-  const dots: number[] = [];
+  const byDrop: number[][] = Array.from({ length: chain === null ? 0 : chain.settled.length + 1 }, () => []);
   for (let i = 0; i < sim.count; i++) {
     const x = ((sim.x[i] ?? 0) - ox) * k;
     const y = ((sim.y[i] ?? 0) - oy) * k;
     if (x < -margin || y < -margin || x > spec.width + margin || y > spec.height + margin) continue;
-    dots.push(Math.round(x * PLATE_UNIT), Math.round(y * PLATE_UNIT));
+    byDrop[sim.group[i] ?? 0]?.push(Math.round(x * PLATE_UNIT), Math.round(y * PLATE_UNIT));
   }
+  const dots = byDrop.flat();
   return {
     id: spec.id,
     width: spec.width,
@@ -92,7 +96,9 @@ export function buildPlate(spec: PlateSpec): InkPlate {
     scale: spec.scale,
     dot: spec.dot,
     unit: PLATE_UNIT,
+    margin,
     count: dots.length / 2,
+    groups: byDrop.map((drop) => drop.length / 2),
     dots,
   };
 }

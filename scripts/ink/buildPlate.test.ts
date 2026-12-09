@@ -1,5 +1,5 @@
 import { PLATE_UNIT, WATER_SPAN, buildPlate, plateMargin, waterOrigin, type PlateSpec } from './buildPlate';
-import { PLATE_SPECS } from './plateSpecs';
+import { inkChain } from './chain';
 
 /** Uma chapa pequena e rala, para o teste ser rápido. */
 const spec: PlateSpec = { id: 'teste', width: 200, height: 200, seed: 3, scale: 0.5, heroAt: 0.4, density: 3, dot: 1.3, gestures: 0 };
@@ -9,6 +9,22 @@ describe('buildPlate', () => {
 
   test('a chapa leva a caixa, a escala e o ponto do pedido', () => {
     expect(plate).toMatchObject({ id: 'teste', width: 200, height: 200, scale: 0.5, dot: 1.3, unit: PLATE_UNIT });
+  });
+
+  test('os pontos vêm agrupados por gota, na ordem em que as gotas caem (a principal por último)', () => {
+    const chain = inkChain({ width: 400, height: 400, seed: 3, heroAt: 0.4 });
+    expect(plate.groups).toHaveLength((chain?.settled.length ?? 0) + 1);
+    expect(plate.groups.reduce((sum, n) => sum + n, 0)).toBe(plate.count);
+    // A principal é a maior gota e cai dentro da caixa: é dela a maior parte da tinta.
+    expect(plate.groups[plate.groups.length - 1]).toBeGreaterThan(plate.count / plate.groups.length);
+  });
+
+  test('a margem gravada é a do balanço do portfólio, ou a que o pedido trouxer (a dos cards é outra)', () => {
+    expect(plate.margin).toBe(plateMargin(spec));
+    const wide = buildPlate({ ...spec, margin: 20 });
+    expect(wide.margin).toBe(20);
+    expect(plateMargin({ ...spec, margin: 20 })).toBe(20);
+    expect(wide.count).toBeGreaterThanOrEqual(plate.count);
   });
 
   test('os pontos são inteiros, em quartos de ponto de tela, dentro da caixa mais a margem do balanço', () => {
@@ -62,19 +78,6 @@ describe('waterOrigin', () => {
         const dy = (spots[a]?.y ?? 0) - (spots[b]?.y ?? 0);
         expect(Math.hypot(dx, dy)).toBeGreaterThan(300);
       }
-    }
-  });
-});
-
-describe('PLATE_SPECS', () => {
-  test('as três chapas do app: os fundos do Perfil e da Coleção e o céu da vitrine', () => {
-    expect(PLATE_SPECS.map((s) => s.id).sort()).toEqual(['ceu', 'colecao', 'perfil']);
-    for (const s of PLATE_SPECS) {
-      expect(s.width).toBe(390);
-      // Tinta mais densa que a do portfólio no celular, do tamanho da do desktop.
-      expect(s.density).toBe(36);
-      expect(s.scale).toBeGreaterThan(0);
-      expect(s.scale).toBeLessThanOrEqual(1);
     }
   });
 });
