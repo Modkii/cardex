@@ -8,7 +8,7 @@
 
 **Spec:** `docs/superpowers/specs/2026-12-03-cardex-design.md`, seção 11.
 
-## Estado (2026-12-09): as seis etapas e os quatro pedidos seguintes estão no app; falta o Gabriel conferir no iPhone
+## Estado (2026-12-09): as seis etapas e os cinco pedidos seguintes estão no app; falta o Gabriel conferir no iPhone
 Commits, um ou dois por etapa: `f77be7f` (tema), `a89b435` (tela inicial), `9437c4d` (aba Coleção), `f4edfe1` (perfil), `829ff09` e `d15c627` (Liquid Glass e tinta de fundo), `28a8dd8` (mostruário), `cfc339d` (modo claro). Depois, a pedido do Gabriel (spec, 11.2, itens 7 e 8): `d483018` (deslizar entre as abas) e `ee7f2ee`, `63abe93`, `ac20f1e`, `d830a2c` (tinta ao vivo na tela Cardex, no lugar do céu e dos anéis do chão); (item 9) `55b9a35` e `8613a2d` (animação da troca de aba, com a página seguindo o dedo); e (item 10) `2b7305e` e `ef4cc60` (app mais limpo: tinta só no mostruário, começando depois do carro).
 
 O que um próximo trabalho precisa saber:
@@ -22,7 +22,7 @@ O que um próximo trabalho precisa saber:
 - **A onda embaixo do carro não volta:** o Gabriel pediu e desistiu em seguida ("nao traga a onda de volta"). O shader antigo está em `git show d830a2c^:src/scene/groundShader.ts`, se um dia ele mudar de ideia.
 - **A foto de perfil na nuvem não foi testada no Supabase real.** Usa o bucket `sightings`, em `<usuário>/avatar-<momento>.jpg`, sem migration nova.
 - **Badges:** só os espaços, um por coleção que tem carros. Nenhuma regra de conquista existe.
-- **Cena de pontos:** Vantage, Focus RS e GT 63 S esperam as imagens que o Gabriel ficou de mandar (`cena/fontes/`, fora do git; gerar com `npm run scene:build`).
+- **Cena de pontos:** 14 veículos (item 11: os doze que o Gabriel mandou em 2026-12-09, depois do Jesko e do Bronco). As imagens ficam em `cena/fontes/`, fora do git; gerar com `npm run scene:build`. O Focus RS continua no ciclo esperando imagem. As classes embaixo dos nomes são escolha do Claude (spec, 10.2). Os pontos vão para a thread de UI como Float32Array (um bloco por veículo); o custo de abrir com 14 carros não foi medido no iPhone.
 - **Tela de registro:** a busca ainda é a antiga (`searchGenerations`), com o corte em 30 sem aviso e rótulos como "Ferrari · F40 · F40". A busca da aba Coleção é a nova (`src/catalog/search.ts`).
 - **Web/desktop:** as grades usam mais colunas em tela larga, mas o app nunca foi rodado na web.
 - **O `CLAUDE.md` ainda diz que a revisão de UI/UX é o próximo passo:** a edição do trecho "Onde paramos" foi barrada pelas permissões da sessão. Só a regra de design de lá foi atualizada.
