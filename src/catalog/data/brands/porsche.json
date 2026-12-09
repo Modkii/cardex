@@ -221,8 +221,8 @@
         },
         {
           "id": "porsche-911-carrera-3-2",
-          "name": "SC e Carrera 3.2",
-          "years": "1978–1989",
+          "name": "Série G",
+          "years": "1974–1989",
           "rarity": "raro",
           "tags": [
             "anos-70"
@@ -230,8 +230,7 @@
           "specs": {
             "hp": 231,
             "zeroTo100": 6.1,
-            "topSpeedKmh": 245,
-            "unitsProduced": 137491
+            "topSpeedKmh": 245
           },
           "formerIds": [
             "porsche-911-sc",
