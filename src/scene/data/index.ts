@@ -6,7 +6,7 @@ import cayenne from './cayenne.json';
 import divo from './divo.json';
 import gt63S from './gt-63-s.json';
 import gtR from './gt-r.json';
-import gt3Rs from './gt3-rs.json';
+import gt3 from './gt3.json';
 import huayra from './huayra.json';
 import jesko from './jesko.json';
 import laferrari from './laferrari.json';
@@ -17,4 +17,4 @@ import wraith from './wraith.json';
 import wrxSti from './wrx-sti.json';
 
 /** Veículos com pontos gerados, na ordem do ciclo. */
-export const SCENE_DATA: SceneVehicleData[] = [jesko, bronco, vantage, wrxSti, gtR, gt63S, cayenne, gt3Rs, divo, huayra, revuelto, laferrari, p1, wraith];
+export const SCENE_DATA: SceneVehicleData[] = [jesko, bronco, vantage, wrxSti, gtR, gt63S, cayenne, gt3, divo, huayra, revuelto, laferrari, p1, wraith];

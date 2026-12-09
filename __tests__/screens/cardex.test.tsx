@@ -135,7 +135,7 @@ describe('cena de pontos na tela Cardex', () => {
       'gt-r',
       'gt-63-s',
       'cayenne',
-      'gt3-rs',
+      'gt3',
       'divo',
       'huayra',
       'revuelto',

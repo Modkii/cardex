@@ -25,7 +25,7 @@ export const SCENE_CYCLE: readonly SceneVehicle[] = [
   { id: 'gt-r', name: 'Nissan GT-R', classLabel: 'Esportivo' },
   { id: 'gt-63-s', name: 'Mercedes-AMG GT 63 S', classLabel: 'Sedã' },
   { id: 'cayenne', name: 'Porsche Cayenne', classLabel: 'SUV' },
-  { id: 'gt3-rs', name: 'Porsche 911 GT3 RS', classLabel: 'Pista' },
+  { id: 'gt3', name: 'Porsche 911 GT3', classLabel: 'Pista' },
   { id: 'divo', name: 'Bugatti Divo', classLabel: 'Hipercarro' },
   { id: 'huayra', name: 'Pagani Huayra', classLabel: 'Hipercarro' },
   { id: 'revuelto', name: 'Lamborghini Revuelto', classLabel: 'Supercarro' },

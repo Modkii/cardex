@@ -17,7 +17,7 @@ describe('ciclo da cena', () => {
       ['gt-r', 'Nissan GT-R', 'Esportivo'],
       ['gt-63-s', 'Mercedes-AMG GT 63 S', 'Sedã'],
       ['cayenne', 'Porsche Cayenne', 'SUV'],
-      ['gt3-rs', 'Porsche 911 GT3 RS', 'Pista'],
+      ['gt3', 'Porsche 911 GT3', 'Pista'],
       ['divo', 'Bugatti Divo', 'Hipercarro'],
       ['huayra', 'Pagani Huayra', 'Hipercarro'],
       ['revuelto', 'Lamborghini Revuelto', 'Supercarro'],
