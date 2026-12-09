@@ -1,8 +1,13 @@
 import { fireEvent, render, screen } from '@testing-library/react-native';
+import type { ReactNode } from 'react';
+import { makeMutable } from 'react-native-reanimated';
+
+import { TabDragContext, type TabDrag } from '../navigation/tabDrag';
+import { tokens } from '../theme/tokens';
 
 import { Screen } from './Screen';
 import { AppText } from './AppText';
-import { TAB_BAR_HEIGHT, TabBar, tabBarSpace, type TabBarProps } from './TabBar';
+import { TAB_BAR_HEIGHT, TabBar, pillFrame, tabBarSpace, type TabBarProps } from './TabBar';
 
 function makeProps(index: number) {
   const emit = jest.fn(() => ({ defaultPrevented: false }));
@@ -53,6 +58,33 @@ describe('TabBar', () => {
     await render(<TabBar {...props} />);
     await fireEvent.press(screen.getByRole('tab', { name: 'Coleção' }));
     expect(navigateToTab).not.toHaveBeenCalled();
+  });
+});
+
+describe('a pílula da aba aberta', () => {
+  test('cabe uma por aba, com o respiro da barra entre elas, e anda uma aba por vez', () => {
+    const frame = pillFrame(358, 3);
+    const inner = 358 - 2 * tokens.border - 2 * tokens.space.xs;
+    expect(frame.width * 3 + tokens.space.xs * 2).toBeCloseTo(inner, 10);
+    expect(frame.step).toBeCloseTo(frame.width + tokens.space.xs, 10);
+    expect(pillFrame(0, 3)).toEqual({ width: 0, step: 0 });
+    expect(pillFrame(300, 0)).toEqual({ width: 0, step: 0 });
+  });
+
+  function withDrag(children: ReactNode) {
+    const drag: TabDrag = { offset: makeMutable(0), route: makeMutable(''), position: makeMutable(1) };
+    return <TabDragContext.Provider value={drag}>{children}</TabDragContext.Provider>;
+  }
+
+  test('dentro das abas, uma pílula só desliza entre elas, no lugar do fundo de cada aba', async () => {
+    const { props } = makeProps(1);
+    await render(withDrag(<TabBar {...props} />));
+    // Antes de saber a largura da barra, a aba aberta ainda pinta o próprio fundo.
+    expect(screen.queryByTestId('tab-pill')).toBeNull();
+    await fireEvent(screen.getByTestId('tab-bar'), 'layout', { nativeEvent: { layout: { width: 358, height: TAB_BAR_HEIGHT, x: 0, y: 0 } } });
+    const pill = screen.getByTestId('tab-pill');
+    expect(pill.props.style).toEqual(expect.arrayContaining([expect.objectContaining({ width: pillFrame(358, 3).width })]));
+    expect(pill.props.pointerEvents).toBe('none');
   });
 });
 

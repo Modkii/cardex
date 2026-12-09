@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import { Pressable, ScrollView, View, type ScrollViewProps } from 'react-native';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { TabPage } from '../navigation/TabPage';
 import { themedStyles } from '../theme/theme';
 import { tokens } from '../theme/tokens';
 import { AppText } from './AppText';
@@ -19,7 +20,7 @@ export interface ScreenProps {
   onBack?: () => void;
   /** Conteúdo acima do cabeçalho, de borda a borda (ex.: a cena de pontos da tela Cardex). Rola junto quando `scroll`. */
   top?: ReactNode;
-  /** Tela de uma aba: reserva no fim o espaço da barra de abas flutuante. */
+  /** Tela de uma aba: reserva no fim o espaço da barra de abas flutuante e segue o dedo ao deslizar entre as abas. */
   tabs?: boolean;
   /** Fundo decorativo, atrás de tudo (ex.: a tinta). Não deve receber toques. */
   backdrop?: ReactNode;
@@ -65,7 +66,7 @@ export function Screen({
 
   const body = <View style={[styles.body, bleed && styles.bleed]}>{children}</View>;
 
-  return (
+  const page = (
     <View style={styles.root}>
       {backdrop}
       <SafeAreaView style={styles.fill} edges={['top', 'left', 'right']}>
@@ -94,6 +95,7 @@ export function Screen({
       </SafeAreaView>
     </View>
   );
+  return tabs ? <TabPage>{page}</TabPage> : page;
 }
 
 const useStyles = themedStyles((theme) => ({
