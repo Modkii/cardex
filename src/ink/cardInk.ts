@@ -24,11 +24,14 @@ export function cardPlateKind(size: number): CardPlateKind {
 
 /**
  * O balanço da tinta de um card, em pontos de tela: a amplitude é uma fração
- * da meia diagonal dele, maior nas raridades altas, num ruído de 1/120 ponto.
- * É mais vivo que o da página do portfólio, porque o card é pequeno.
+ * da meia diagonal dele, maior nas raridades altas. O ruído varia a cada 120
+ * pontos no quadro da grade e cresce junto com o card, para o card aberto
+ * balançar como o quadro ampliado, sem esticar os pontos. É mais vivo que o
+ * da página do portfólio, porque o card é pequeno.
  */
 export function cardSway(intensity: number, width: number, height: number): { amplitude: number; scale: number } {
-  return { amplitude: (0.015 + 0.02 * intensity) * (Math.hypot(width, height) / 2), scale: 1 / 120 };
+  const radius = Math.hypot(width, height) / 2;
+  return { amplitude: (0.015 + 0.02 * intensity) * radius, scale: 1 / Math.max(120, radius) };
 }
 
 /** Quanto o tempo do balanço avança por segundo: 0,2 (Comum) a 1 (Mítico). */

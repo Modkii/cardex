@@ -47,9 +47,17 @@ describe('cardSway', () => {
     expect(cardSway(1, 358, 358).amplitude).toBeCloseTo(0.035 * (Math.hypot(358, 358) / 2));
   });
 
-  test('o ruído do balanço varia a cada 120 pontos de tela, como sempre foi nos cards', () => {
-    expect(cardSway(0.5, 173, 173).scale).toBeCloseTo(1 / 120);
-    expect(cardSway(0.5, 358, 358).scale).toBeCloseTo(1 / 120);
+  test('no quadro da grade o ruído do balanço varia a cada 120 pontos de tela, como sempre foi', () => {
+    expect(cardSway(0.5, 173, 173).scale).toBeCloseTo(1 / 120, 3);
+    expect(cardSway(0.5, 150, 150).scale).toBe(1 / 120);
+  });
+
+  test('no card aberto o balanço é o do quadro ampliado: o ruído cresce junto, e os pontos não esticam mais', () => {
+    const quadro = cardSway(1, 173, 173);
+    const card = cardSway(1, 358, 358);
+    expect(card.scale).toBeCloseTo(1 / (Math.hypot(358, 358) / 2));
+    // O quanto o balanço deforma a tinta (amplitude × frequência do ruído) é o mesmo nos dois tamanhos.
+    expect(card.amplitude * card.scale).toBeCloseTo(quadro.amplitude * quadro.scale);
   });
 });
 
