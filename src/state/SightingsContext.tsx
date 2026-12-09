@@ -1,4 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactElement, type ReactNode } from 'react';
+import { withCurrentGenerationIds } from '../catalog/catalog';
 import { useServices } from '../data/services';
 import type { NewSighting, Sighting } from '../domain/types';
 import { useAuth } from './AuthContext';
@@ -19,7 +20,7 @@ export interface SightingsContextValue {
 const SightingsContext = createContext<SightingsContextValue | null>(null);
 
 export function SightingsProvider({ children }: { children: ReactNode }): ReactElement {
-  const { sightings: repository } = useServices();
+  const { sightings: repository, catalog } = useServices();
   const { user, loading: authLoading } = useAuth();
   const userId = user?.id ?? null;
   const [sightings, setSightings] = useState<Sighting[]>([]);
@@ -34,13 +35,13 @@ export function SightingsProvider({ children }: { children: ReactNode }): ReactE
     }
     setLoading(true);
     try {
-      setSightings(await repository.list(userId));
+      setSightings(withCurrentGenerationIds(catalog, await repository.list(userId)));
     } catch {
       setError(true);
     } finally {
       setLoading(false);
     }
-  }, [repository, userId]);
+  }, [repository, catalog, userId]);
 
   useEffect(() => {
     if (authLoading) return;
@@ -49,7 +50,7 @@ export function SightingsProvider({ children }: { children: ReactNode }): ReactE
     setError(false);
     (userId === null ? Promise.resolve([] as Sighting[]) : repository.list(userId))
       .then((list) => {
-        if (active) setSightings(list);
+        if (active) setSightings(withCurrentGenerationIds(catalog, list));
       })
       .catch(() => {
         // Usuário novo na tela: as capturas de quem estava antes não podem ficar.
@@ -64,7 +65,7 @@ export function SightingsProvider({ children }: { children: ReactNode }): ReactE
     return () => {
       active = false;
     };
-  }, [repository, userId, authLoading]);
+  }, [repository, catalog, userId, authLoading]);
 
   const add = useCallback(
     async (input: NewSighting) => {

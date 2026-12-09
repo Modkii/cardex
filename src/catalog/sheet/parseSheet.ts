@@ -114,6 +114,7 @@ export function parseBrandTab(brand: Brand, rows: string[][]): SheetResult<CarMo
   const tagsColumn = findColumn(header, 'etiqueta', 'tag');
   const factColumn = findColumn(header, 'curiosidade');
   const idColumn = findColumn(header, 'id');
+  const formerIdsColumn = findColumn(header, 'ids antigos');
   const specColumns = SPEC_COLUMNS.map(({ key, prefixes }) => ({ key, index: findColumn(header, ...prefixes) }));
 
   const errors: string[] = [];
@@ -172,6 +173,8 @@ export function parseBrandTab(brand: Brand, rows: string[][]): SheetResult<CarMo
     const generation: Generation = { id, name: versionName, years, rarity, tags, specs };
     const fact = cellAt(row, factColumn);
     if (fact) generation.fact = fact;
+    const formerIds = cellAt(row, formerIdsColumn).split(/[\s,;]+/).filter(Boolean);
+    if (formerIds.length > 0) generation.formerIds = formerIds;
 
     let model = modelsById.get(modelId);
     if (!model) {

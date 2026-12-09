@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 
+import { currentGenerationId } from '../catalog/catalog';
 import { useServices } from '../data/services';
 import { emptyShowroom, type ShowroomSlots } from '../showroom/showroom';
 import { useAuth } from './AuthContext';
@@ -26,7 +27,7 @@ export interface Showroom {
 
 /** A showroom do usuário logado. */
 export function useShowroom(): Showroom {
-  const { showroom } = useServices();
+  const { showroom, catalog } = useServices();
   const { user } = useAuth();
   const userId = user?.id ?? null;
   const [slots, setSlots] = useState<(string | null)[]>(emptyShowroom);
@@ -48,7 +49,8 @@ export function useShowroom(): Showroom {
     showroom.get(userId).then(
       (found) => {
         if (!active) return;
-        setSlots(found);
+        // Card de versão juntada em outra continua no espaço, com o ID da versão que ficou.
+        setSlots(found.map((id) => (id === null ? null : (currentGenerationId(catalog, id) ?? id))));
         setReady(true);
       },
       () => {
@@ -58,7 +60,7 @@ export function useShowroom(): Showroom {
     return () => {
       active = false;
     };
-  }, [showroom, userId, attempt]);
+  }, [showroom, catalog, userId, attempt]);
 
   const save = useCallback(
     async (next: ShowroomSlots) => {

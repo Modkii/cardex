@@ -23,6 +23,7 @@ Esta pasta é a fonte do catálogo. Cada arquivo `.csv` abre no Excel com dois c
 | Unidades | não | Quantas foram fabricadas. |
 | Curiosidade | não | Uma frase curta, de até 200 caracteres. |
 | ID | não | Veja abaixo. |
+| IDs antigos | não | Os IDs das versões que você juntou nesta, separados por vírgula. Veja abaixo. |
 | Observações | não | Anotações suas ou dúvidas do rascunho. O app ignora. |
 
 Deixe em branco o que você não souber. Colunas a mais e a ordem das colunas não atrapalham.
@@ -36,7 +37,20 @@ Numa linha nova, pode deixar o ID em branco. Ele é montado a partir dos nomes (
 Se uma versão sumir (a linha foi apagada, ou o nome mudou e o ID estava em branco), o comando para, não muda nada e diz qual é: `Porsche: a versão "porsche-911-993" (911 993) sairia do catálogo`.
 
 - Se você só mudou o nome, escreva esse ID na coluna ID da linha e rode de novo.
+- Se juntou essa versão com outra, escreva o ID dela na coluna **IDs antigos** da versão que ficou (veja abaixo) e rode de novo.
 - Se quer mesmo tirar o carro do catálogo, rode `npm run catalog:import:remove`.
+
+## Juntar versões (coluna IDs antigos)
+
+Para ter menos opções no registro, várias versões podem virar um card só. Apague as linhas que sobraram e escreva os IDs delas na coluna `IDs antigos` da linha que ficou, separados por vírgula:
+
+| Modelo | Versão | ... | ID | IDs antigos |
+|---|---|---|---|---|
+| 917 | 917 de corrida | ... | porsche-917-917k | porsche-917-917-30, porsche-917-917lh |
+
+As capturas e a showroom que apontavam para os IDs antigos passam a contar no card que ficou. A coluna também serve para levar uma versão para outra marca: a versão nova, na outra marca, guarda o ID que ela tinha.
+
+Um ID antigo não pode ser o ID de uma versão que ainda existe, nem estar em duas linhas.
 
 ## Guia de raridade
 

@@ -1,6 +1,7 @@
 import type { Catalog, Generation, Rarity } from '../domain/types';
 import { RARITY_ORDER } from '../domain/rarity';
 import {
+  currentGenerationId,
   getBrands,
   getCatalog,
   getCollectionsForGeneration,
@@ -12,7 +13,7 @@ import {
 } from './catalog';
 import { assembleCatalog } from './assemble';
 import { brandFiles, collectionsFile } from './data';
-import { testCatalog } from './fixture';
+import { catalogWithFormerIds, testCatalog } from './fixture';
 import { validateCatalog } from './validate';
 
 const ids = (gens: { id: string }[]) => gens.map((g) => g.id);
@@ -47,6 +48,28 @@ describe('getGenerationRef', () => {
 
   test('de id inexistente é undefined', () => {
     expect(getGenerationRef(testCatalog, 'nao-existe')).toBeUndefined();
+  });
+
+  test('ID de uma versão que foi juntada em outra devolve a versão que ficou', () => {
+    const merged = catalogWithFormerIds('lamborghini-huracan-lp610', ['lamborghini-huracan-lp580']);
+    expect(getGenerationRef(merged, 'lamborghini-huracan-lp580')?.generation.id).toBe('lamborghini-huracan-lp610');
+  });
+});
+
+describe('currentGenerationId', () => {
+  const merged = catalogWithFormerIds('lamborghini-huracan-lp610', ['lamborghini-huracan-lp580', 'toyota-huracan']);
+
+  test('ID atual continua o mesmo', () => {
+    expect(currentGenerationId(merged, 'porsche-911-993')).toBe('porsche-911-993');
+  });
+
+  test('ID antigo vira o da versão em que foi juntado', () => {
+    expect(currentGenerationId(merged, 'lamborghini-huracan-lp580')).toBe('lamborghini-huracan-lp610');
+    expect(currentGenerationId(merged, 'toyota-huracan')).toBe('lamborghini-huracan-lp610');
+  });
+
+  test('ID que não existe nem existiu é undefined', () => {
+    expect(currentGenerationId(merged, 'nao-existe')).toBeUndefined();
   });
 });
 

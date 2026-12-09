@@ -137,6 +137,15 @@ describe('Review Focus 1: versão que some', () => {
     expect(plan.errors[1]).toContain('npm run catalog:import:remove');
   });
 
+  test('versão juntada em outra, com o ID dela em "IDs antigos", não conta como removida', () => {
+    const header = [...HEADER, 'IDs antigos'];
+    const merged = [header, ['911', '992 Carrera', '2019–hoje', 'Comum', '', '', 'porsche-911-992-carrera', 'porsche-911-993']];
+    const plan = planImport({ tabs: tabs({ Marcas: ONLY_PORSCHE, Porsche: merged }), existing });
+    expect(plan.errors).toEqual([]);
+    expect(plan.removedIds).toEqual([]);
+    expect(plan.brandFiles[0]!.models[0]!.generations[0]!.formerIds).toEqual(['porsche-911-993']);
+  });
+
   test('com a remoção confirmada, a versão sai e aparece em removedIds', () => {
     const plan = planImport({ tabs: withoutThe993, existing, allowRemovals: true });
     expect(plan.errors).toEqual([]);

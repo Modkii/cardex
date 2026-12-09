@@ -51,8 +51,13 @@ const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b)
 const versionIds = (files: BrandFile[]) =>
   files.flatMap((file) => file.models.flatMap((model) => model.generations.map((generation) => generation.id)));
 
+/** IDs antigos das versões: cada um é de uma versão que foi juntada em outra (a captura continua contando). */
+const formerVersionIds = (files: BrandFile[]) =>
+  files.flatMap((file) => file.models.flatMap((model) => model.generations.flatMap((generation) => generation.formerIds ?? [])));
+
 const REMOVAL_HINT =
   'Versão que sai deixa de contar nas capturas. Se você só mudou um nome, escreva o ID antigo na coluna ID da linha. ' +
+  'Se juntou versões, escreva os IDs das que saíram na coluna "IDs antigos" da versão que ficou. ' +
   'Para tirar de propósito, rode: npm run catalog:import:remove';
 
 /** Um erro por versão que sairia (ou um só por marca que sairia inteira), mais a dica de como resolver. */
@@ -143,7 +148,7 @@ export function planImport({ tabs, fileNames, existing, allowRemovals = false }:
   }
 
   const brandIds = new Set(brandFiles.map((file) => file.brand.id));
-  const keptVersions = new Set(versionIds(brandFiles));
+  const keptVersions = new Set([...versionIds(brandFiles), ...formerVersionIds(brandFiles)]);
   const removedBrandIds = [...existingById.keys()].filter((id) => !brandIds.has(id)).sort();
   const removedIds = versionIds(existing.brandFiles)
     .filter((id) => !keptVersions.has(id))

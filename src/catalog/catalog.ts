@@ -5,6 +5,7 @@ import type {
   Collection,
   Generation,
   GenerationRef,
+  Sighting,
 } from '../domain/types';
 import { assembleCatalog } from './assemble';
 import { brandFiles, collectionsFile } from './data';
@@ -47,8 +48,52 @@ export function allGenerationRefs(catalog: Catalog): GenerationRef[] {
   return refs;
 }
 
+interface CatalogIndex {
+  refsById: Map<string, GenerationRef>;
+  /** ID antigo (de versão juntada em outra) → ID da versão que ficou. */
+  currentByFormerId: Map<string, string>;
+}
+
+/** Um índice por catálogo, montado na primeira consulta (o catálogo não muda depois de montado). */
+const indexes = new WeakMap<Catalog, CatalogIndex>();
+
+function catalogIndex(catalog: Catalog): CatalogIndex {
+  let index = indexes.get(catalog);
+  if (!index) {
+    const refsById = new Map<string, GenerationRef>();
+    const currentByFormerId = new Map<string, string>();
+    for (const ref of allGenerationRefs(catalog)) {
+      refsById.set(ref.generation.id, ref);
+      for (const formerId of ref.generation.formerIds ?? []) currentByFormerId.set(formerId, ref.generation.id);
+    }
+    index = { refsById, currentByFormerId };
+    indexes.set(catalog, index);
+  }
+  return index;
+}
+
+/**
+ * ID da versão de hoje: o próprio ID, ou o da versão em que ele foi juntado
+ * (coluna "IDs antigos" do CSV). `undefined` se não existe nem existiu.
+ */
+export function currentGenerationId(catalog: Catalog, generationId: string): string | undefined {
+  const { refsById, currentByFormerId } = catalogIndex(catalog);
+  return refsById.has(generationId) ? generationId : currentByFormerId.get(generationId);
+}
+
+/** A versão, o modelo e a marca. Um ID antigo devolve a versão em que ele foi juntado. */
 export function getGenerationRef(catalog: Catalog, generationId: string): GenerationRef | undefined {
-  return allGenerationRefs(catalog).find((ref) => ref.generation.id === generationId);
+  const id = currentGenerationId(catalog, generationId);
+  return id === undefined ? undefined : catalogIndex(catalog).refsById.get(id);
+}
+
+/** As capturas com o ID de hoje de cada versão (captura de versão juntada em outra passa a ser dela). */
+export function withCurrentGenerationIds(catalog: Catalog, sightings: Sighting[]): Sighting[] {
+  return sightings.map((sighting) => {
+    if (sighting.generationId === null) return sighting;
+    const id = currentGenerationId(catalog, sighting.generationId);
+    return id === undefined || id === sighting.generationId ? sighting : { ...sighting, generationId: id };
+  });
 }
 
 /** Gerações da coleção: as da etiqueta `rule.tag` (na ordem do catálogo) mais as de `generationIds`, sem repetir. */

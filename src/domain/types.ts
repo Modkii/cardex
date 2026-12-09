@@ -22,6 +22,11 @@ export interface Generation {
   tags: string[];
   specs: Specs;
   fact?: string;
+  /**
+   * IDs de versões que foram juntadas nesta (ou que mudaram de marca para esta).
+   * As capturas e a showroom com esses IDs passam a ser desta versão.
+   */
+  formerIds?: string[];
 }
 
 export interface CarModel {

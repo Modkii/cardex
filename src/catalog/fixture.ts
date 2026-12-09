@@ -136,3 +136,15 @@ export const testCatalog: Catalog = {
     { id: 'vazia', name: 'Sem carros', rule: { tag: 'tag-sem-uso' } },
   ],
 };
+
+/**
+ * O catálogo de teste depois de juntar versões: a versão `id` guarda os IDs das
+ * que foram juntadas nela (`formerIds`). Cópia; o `testCatalog` não muda.
+ */
+export function catalogWithFormerIds(id: string, formerIds: string[]): Catalog {
+  const copy = JSON.parse(JSON.stringify(testCatalog)) as Catalog;
+  for (const model of copy.models) {
+    for (const generation of model.generations) if (generation.id === id) generation.formerIds = formerIds;
+  }
+  return copy;
+}

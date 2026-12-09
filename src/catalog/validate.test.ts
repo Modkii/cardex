@@ -77,6 +77,21 @@ describe('IDs', () => {
     expectError((c) => (g993(c).id = 'ferrari-993'), 'precisa começar com "porsche-"');
   });
 
+  test('IDs antigos de versões juntadas são aceitos, mesmo de outra marca (versão que mudou de marca)', () => {
+    const catalog = validCatalog();
+    g993(catalog).formerIds = ['porsche-911-993-carrera-s', 'ruf-ctr'];
+    expect(validateCatalog(catalog)).toEqual([]);
+  });
+
+  test('ID antigo fora do formato, ainda em uso ou em duas versões', () => {
+    expectError((c) => (g993(c).formerIds = ['Porsche 993']), 'ID antigo inválido: "Porsche 993"');
+    expectError((c) => (g993(c).formerIds = ['porsche-918-spyder']), 'ID antigo "porsche-918-spyder" ainda é de uma versão do catálogo');
+    expectError((c) => {
+      g993(c).formerIds = ['porsche-959'];
+      c.models[1]!.generations[0]!.formerIds = ['porsche-959'];
+    }, 'ID antigo "porsche-959" está em duas versões');
+  });
+
   test('a versão pode ter um ID que não começa com o do modelo (o modelo mudou de nome depois)', () => {
     const catalog = validCatalog();
     catalog.models[0]!.id = 'porsche-nove-onze';

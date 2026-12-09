@@ -209,6 +209,16 @@ describe('parseBrandTab', () => {
     expect(result.value[0]!.generations[0]!.id).toBe('lamborghini-huracan-lp610');
   });
 
+  test('IDs antigos: os IDs das versões juntadas nesta ficam em formerIds', () => {
+    const header = [...HEADER, 'IDs antigos'];
+    const merged = [...withCell(EVO, 'ID', 'lamborghini-huracan-evo'), ' lamborghini-huracan-evo-rwd, lamborghini-huracan-evo-spyder '];
+    const result = parseBrandTab(lamborghini, [header, merged, [...STO, '']]);
+    expect(result.errors).toEqual([]);
+    expect(result.value[0]!.generations[0]!.id).toBe('lamborghini-huracan-evo');
+    expect(result.value[0]!.generations[0]!.formerIds).toEqual(['lamborghini-huracan-evo-rwd', 'lamborghini-huracan-evo-spyder']);
+    expect(result.value[0]!.generations[1]).not.toHaveProperty('formerIds');
+  });
+
   test('coluna a mais com nome parecido não toma o lugar da coluna Anos', () => {
     const header = ['Modelo', 'Versão', 'Anos no Brasil', 'Anos', 'Raridade'];
     const result = parseBrandTab(lamborghini, [header, ['Huracán', 'EVO', '', '2019–2023', 'Raro']]);

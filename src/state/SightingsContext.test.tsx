@@ -1,6 +1,6 @@
 import { act, renderHook, waitFor } from '@testing-library/react-native';
 import type { ReactNode } from 'react';
-import { testCatalog } from '../catalog/fixture';
+import { catalogWithFormerIds, testCatalog } from '../catalog/fixture';
 import type { AuthService } from '../data/AuthService';
 import { ServicesProvider, type Services } from '../data/services';
 import type { SightingsRepository } from '../data/SightingsRepository';
@@ -33,7 +33,7 @@ const input: NewSighting = {
   lng: null,
 };
 
-function makeWrapper(currentUser: typeof user | null, sightings: SightingsRepository) {
+function makeWrapper(currentUser: typeof user | null, sightings: SightingsRepository, catalog = testCatalog) {
   const auth: AuthService = {
     getCurrentUser: jest.fn(async () => currentUser),
     signUp: jest.fn(),
@@ -41,7 +41,7 @@ function makeWrapper(currentUser: typeof user | null, sightings: SightingsReposi
     signOut: jest.fn(),
     updateName: jest.fn(),
   };
-  const services: Services = { auth, sightings, catalog: testCatalog, storage: 'local', profilePhoto: noProfilePhoto, showroom: noShowroom };
+  const services: Services = { auth, sightings, catalog, storage: 'local', profilePhoto: noProfilePhoto, showroom: noShowroom };
   return ({ children }: { children: ReactNode }) => (
     <ServicesProvider services={services}>
       <AuthProvider>
@@ -52,6 +52,16 @@ function makeWrapper(currentUser: typeof user | null, sightings: SightingsReposi
 }
 
 describe('SightingsProvider', () => {
+  test('captura de uma versão que foi juntada em outra passa a ser da versão que ficou', async () => {
+    const merged = catalogWithFormerIds('porsche-911-993', ['porsche-911-993-carrera-s']);
+    const old = { ...saved, generationId: 'porsche-911-993-carrera-s' };
+    const outside = { ...saved, id: 's9', generationId: null, customName: 'Fusca' };
+    const repo: SightingsRepository = { list: jest.fn(async () => [old, outside]), add: jest.fn(), remove: jest.fn(async () => undefined) };
+    const { result } = await renderHook(() => useSightings(), { wrapper: makeWrapper(user, repo, merged) });
+    await waitFor(() => expect(result.current.loading).toBe(false));
+    expect(result.current.sightings).toEqual([{ ...old, generationId: 'porsche-911-993' }, outside]);
+  });
+
   test('carrega as capturas do usuário logado', async () => {
     const repo: SightingsRepository = { list: jest.fn(async () => [saved]), add: jest.fn(), remove: jest.fn(async () => undefined) };
     const { result } = await renderHook(() => useSightings(), { wrapper: makeWrapper(user, repo) });

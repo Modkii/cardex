@@ -64,6 +64,26 @@ function checkGeneration(generation: Generation, brandId: string, report: Report
   if ((generation.fact ?? '').length > MAX_FACT_LENGTH) add(`curiosidade com mais de ${MAX_FACT_LENGTH} caracteres`);
 }
 
+/**
+ * IDs antigos (de versões juntadas noutra): no formato de ID, de nenhuma versão
+ * atual e em uma versão só, para cada captura antiga ter um único card.
+ * Podem ser de outra marca, porque uma versão pode mudar de marca.
+ */
+function checkFormerIds(generations: Generation[], report: Report) {
+  const current = new Set(generations.map((g) => g.id));
+  const owner = new Map<string, string>();
+  for (const generation of generations) {
+    const add = (text: string) => report('generation', generation.id, `Versão "${generation.id}": ${text}`);
+    for (const id of generation.formerIds ?? []) {
+      if (!ID_PATTERN.test(id)) add(`ID antigo inválido: "${id}"`);
+      else if (current.has(id)) add(`ID antigo "${id}" ainda é de uma versão do catálogo`);
+      const first = owner.get(id);
+      if (first !== undefined && first !== generation.id) add(`ID antigo "${id}" está em duas versões: "${first}" e "${generation.id}"`);
+      else owner.set(id, generation.id);
+    }
+  }
+}
+
 /** Confere o catálogo inteiro e diz de quem é cada problema. Lista vazia = válido. */
 export function findCatalogProblems(catalog: Catalog): CatalogProblem[] {
   const problems: CatalogProblem[] = [];
@@ -74,6 +94,8 @@ export function findCatalogProblems(catalog: Catalog): CatalogProblem[] {
   checkIds('model', 'modelo', 'modelos', catalog.models.map((m) => m.id), report);
   checkIds('generation', 'versão', 'versões', generations.map((g) => g.id), report);
   checkIds('collection', 'coleção', 'coleções', catalog.collections.map((c) => c.id), report);
+
+  checkFormerIds(generations, report);
 
   const brandIds = new Set(catalog.brands.map((b) => b.id));
   for (const brand of catalog.brands) {

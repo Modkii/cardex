@@ -1,7 +1,7 @@
 import { act, renderHook, waitFor } from '@testing-library/react-native';
 import type { ReactNode } from 'react';
 
-import { testCatalog } from '../catalog/fixture';
+import { catalogWithFormerIds, testCatalog } from '../catalog/fixture';
 import type { AuthService } from '../data/AuthService';
 import { noProfilePhoto } from '../data/ProfilePhotoStore';
 import { ServicesProvider, type Services } from '../data/services';
@@ -15,7 +15,7 @@ import { SHOWROOM_LOAD_FAILED, SHOWROOM_SAVE_FAILED, useShowroom } from './useSh
 const user: User = { id: 'u1', email: 'gabriel@example.com' };
 const sightings: SightingsRepository = { list: jest.fn(async () => []), add: jest.fn(), remove: jest.fn(async () => undefined) };
 
-function makeWrapper(showroom: ShowroomStore, who: User | null = user) {
+function makeWrapper(showroom: ShowroomStore, who: User | null = user, catalog = testCatalog) {
   const auth: AuthService = {
     getCurrentUser: jest.fn(async () => who),
     signUp: jest.fn(),
@@ -23,7 +23,7 @@ function makeWrapper(showroom: ShowroomStore, who: User | null = user) {
     signOut: jest.fn(),
     updateName: jest.fn(),
   };
-  const services: Services = { auth, sightings, catalog: testCatalog, storage: 'local', profilePhoto: noProfilePhoto, showroom };
+  const services: Services = { auth, sightings, catalog, storage: 'local', profilePhoto: noProfilePhoto, showroom };
   return ({ children }: { children: ReactNode }) => (
     <ServicesProvider services={services}>
       <AuthProvider>{children}</AuthProvider>
@@ -34,6 +34,14 @@ function makeWrapper(showroom: ShowroomStore, who: User | null = user) {
 const saved = placeCard(emptyShowroom(), 2, 'porsche-911-993');
 
 describe('useShowroom', () => {
+  test('card de uma versão que foi juntada em outra continua no espaço, com o ID da versão que ficou', async () => {
+    const merged = catalogWithFormerIds('porsche-911-993', ['porsche-911-993-carrera-s']);
+    const store: ShowroomStore = { get: jest.fn(async () => placeCard(emptyShowroom(), 2, 'porsche-911-993-carrera-s')), set: jest.fn() };
+    const { result } = await renderHook(() => useShowroom(), { wrapper: makeWrapper(store, user, merged) });
+    await waitFor(() => expect(result.current.ready).toBe(true));
+    expect(result.current.slots).toEqual(saved);
+  });
+
   test('lê a showroom guardada do usuário logado', async () => {
     const store: ShowroomStore = { get: jest.fn(async () => saved), set: jest.fn() };
     const { result } = await renderHook(() => useShowroom(), { wrapper: makeWrapper(store) });
