@@ -26,6 +26,7 @@ describe('AuthProvider', () => {
       signUp: jest.fn(),
       signIn: jest.fn(),
       signOut: jest.fn(),
+      updateName: jest.fn(),
     };
     const { result } = await renderHook(() => useAuth(), { wrapper: makeWrapper(auth) });
     await waitFor(() => expect(result.current.loading).toBe(false));
@@ -38,6 +39,7 @@ describe('AuthProvider', () => {
       signUp: jest.fn(),
       signIn: jest.fn(async () => user),
       signOut: jest.fn(async () => undefined),
+      updateName: jest.fn(),
     };
     const { result } = await renderHook(() => useAuth(), { wrapper: makeWrapper(auth) });
     await waitFor(() => expect(result.current.loading).toBe(false));
@@ -54,6 +56,29 @@ describe('AuthProvider', () => {
     const silence = jest.spyOn(console, 'error').mockImplementation(() => undefined);
     await expect(renderHook(() => useAuth())).rejects.toThrow('AuthProvider');
     silence.mockRestore();
+  });
+});
+
+describe('AuthProvider: nome', () => {
+  test('updateName troca o usuário pelo que o serviço devolveu', async () => {
+    const auth: AuthService = {
+      getCurrentUser: jest.fn(async () => user),
+      signUp: jest.fn(),
+      signIn: jest.fn(),
+      signOut: jest.fn(),
+      updateName: jest.fn(async () => ({ ...user, name: 'Gabriel' })),
+    };
+    const { result } = await renderHook(() => useAuth(), { wrapper: makeWrapper(auth) });
+    await waitFor(() => expect(result.current.loading).toBe(false));
+    await act(async () => {
+      await result.current.updateName('Gabriel');
+    });
+    expect(auth.updateName).toHaveBeenCalledWith('Gabriel');
+    expect(result.current.user).toEqual({ ...user, name: 'Gabriel' });
+  });
+
+  test('nome inválido tem mensagem própria', () => {
+    expect(authErrorMessage(new AuthError('invalid_name'))).toBe('Escreva um nome de 1 a 40 caracteres.');
   });
 });
 

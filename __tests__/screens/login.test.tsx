@@ -16,6 +16,7 @@ function makeAuth(overrides: Partial<AuthService> = {}): AuthService {
     signUp: jest.fn(async () => user),
     signIn: jest.fn(async () => user),
     signOut: jest.fn(async () => undefined),
+    updateName: jest.fn(),
     ...overrides,
   };
 }

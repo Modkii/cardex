@@ -38,6 +38,7 @@ function makeWrapper(currentUser: typeof user | null, sightings: SightingsReposi
     signUp: jest.fn(),
     signIn: jest.fn(),
     signOut: jest.fn(),
+    updateName: jest.fn(),
   };
   const services: Services = { auth, sightings, catalog: testCatalog, storage: 'local', profilePhoto: noProfilePhoto };
   return ({ children }: { children: ReactNode }) => (

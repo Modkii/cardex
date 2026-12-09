@@ -3,8 +3,10 @@ import type { User } from '../../domain/types';
 import {
   AuthError,
   isValidEmail,
+  isValidName,
   MIN_PASSWORD_LENGTH,
   normalizeEmail,
+  normalizeName,
   type AuthErrorCode,
   type AuthService,
 } from '../AuthService';
@@ -21,6 +23,8 @@ export interface AuthGatewayUser {
   id: string;
   email?: string | null;
   identities?: unknown[] | null;
+  /** Dados livres do usuário no Supabase Auth; o app guarda ali o nome (`name`). */
+  user_metadata?: Record<string, unknown> | null;
 }
 
 /** A parte de `client.auth` (supabase-js) que o serviço usa; nos testes entra um fake. */
@@ -35,6 +39,11 @@ export interface AuthGateway {
     error: AuthGatewayError | null;
   }>;
   signOut(options: { scope: 'local' }): Promise<{ error: AuthGatewayError | null }>;
+  /** Junta `data` aos dados do usuário logado (as chaves que não vierem ficam como estão). */
+  updateUser(attributes: { data: Record<string, unknown> }): Promise<{
+    data: { user: AuthGatewayUser | null };
+    error: AuthGatewayError | null;
+  }>;
 }
 
 /** Último usuário que entrou neste aparelho; mantém o app logado quando abre sem internet. */
@@ -69,7 +78,10 @@ function thrownToAuthError(error: unknown): AuthError {
 }
 
 function toUser(remote: AuthGatewayUser): User {
-  return { id: remote.id, email: remote.email ?? '' };
+  const name = remote.user_metadata?.name;
+  const user: User = { id: remote.id, email: remote.email ?? '' };
+  if (typeof name === 'string' && normalizeName(name) !== '') user.name = normalizeName(name);
+  return user;
 }
 
 /** Login com Supabase Auth (e-mail e senha). A sessão em si fica com o supabase-js. */
@@ -132,6 +144,14 @@ export class SupabaseAuthService implements AuthService {
     return this.remember(toUser(data.user));
   }
 
+  async updateName(name: string): Promise<User> {
+    if (!isValidName(name)) throw new AuthError('invalid_name');
+    const { data, error } = await this.call(() => this.auth.updateUser({ data: { name: normalizeName(name) } }));
+    if (error) throw new AuthError(mapAuthError(error));
+    if (!data.user) throw new AuthError('unknown');
+    return this.remember(toUser(data.user));
+  }
+
   async signOut(): Promise<void> {
     // Com `scope: 'local'` o supabase-js apaga a sessão do aparelho antes de falar com o servidor.
     // Se ele respondeu, mesmo com erro de rede, a pessoa já saiu; só uma chamada que lança deixa tudo como estava.
@@ -157,7 +177,10 @@ export class SupabaseAuthService implements AuthService {
     if (raw === null) return null;
     try {
       const saved = JSON.parse(raw) as Partial<User> | null;
-      return typeof saved?.id === 'string' && typeof saved.email === 'string' ? { id: saved.id, email: saved.email } : null;
+      if (typeof saved?.id !== 'string' || typeof saved.email !== 'string') return null;
+      const user: User = { id: saved.id, email: saved.email };
+      if (typeof saved.name === 'string' && saved.name !== '') user.name = saved.name;
+      return user;
     } catch {
       return null;
     }

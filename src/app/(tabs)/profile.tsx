@@ -12,8 +12,9 @@ import { RarityBadge } from '@/components/RarityBadge';
 import { Screen } from '@/components/Screen';
 import { Segmented } from '@/components/Segmented';
 import { Sheet, SheetAction } from '@/components/Sheet';
+import { TextField } from '@/components/TextField';
+import { MAX_NAME_LENGTH, displayName } from '@/data/AuthService';
 import { photoSource } from '@/data/photoSource';
-import { useServices } from '@/data/services';
 import { formatDate } from '@/domain/format';
 import { rarestSighting } from '@/progress/progress';
 import { authErrorMessage, useAuth } from '@/state/AuthContext';
@@ -32,8 +33,7 @@ const APPEARANCE: readonly { key: ThemeName; label: string }[] = [
 
 export default function ProfileScreen() {
   const styles = useStyles();
-  const { user, signOut } = useAuth();
-  const { storage } = useServices();
+  const { user, signOut, updateName } = useAuth();
   const { catalog, sightings, loading, error } = useCardexData();
   const photo = useProfilePhoto();
   const appearance = useThemeControl();
@@ -43,6 +43,10 @@ export default function ProfileScreen() {
   const [editingPhoto, setEditingPhoto] = useState(false);
   const [picking, setPicking] = useState(false);
   const [galleryDenied, setGalleryDenied] = useState(false);
+  const [editingName, setEditingName] = useState(false);
+  const [nameDraft, setNameDraft] = useState('');
+  const [nameError, setNameError] = useState<string | null>(null);
+  const [savingName, setSavingName] = useState(false);
 
   async function leave() {
     setSignOutError(null);
@@ -50,6 +54,31 @@ export default function ProfileScreen() {
       await signOut();
     } catch (e) {
       setSignOutError(authErrorMessage(e));
+    }
+  }
+
+  function openNameSheet() {
+    setNameDraft(user?.name ?? '');
+    setNameError(null);
+    setEditingName(true);
+  }
+
+  function closeNameSheet() {
+    setEditingName(false);
+    setNameError(null);
+  }
+
+  async function saveName() {
+    if (savingName) return;
+    setSavingName(true);
+    setNameError(null);
+    try {
+      await updateName(nameDraft);
+      setEditingName(false);
+    } catch (e) {
+      setNameError(authErrorMessage(e));
+    } finally {
+      setSavingName(false);
     }
   }
 
@@ -96,14 +125,26 @@ export default function ProfileScreen() {
   // Fora do catálogo = digitadas à mão + as de versões que saíram do catálogo (não contam no progresso).
   const outside = sightings.filter((s) => s.generationId === null || getGenerationRef(catalog, s.generationId) === undefined);
   const hasPhoto = photo.uri !== null;
+  const hasName = user?.name !== undefined && user.name !== '';
 
   return (
     <Screen eyebrow="Cardex" title="Perfil" scroll tabs>
       <View style={styles.account}>
         <View style={styles.accountText}>
-          <AppText>{user?.email ?? ''}</AppText>
-          <AppText variant="caption" muted>
-            {storage === 'cloud' ? 'Capturas salvas na nuvem' : 'Capturas salvas só neste aparelho'}
+          {/* O app chama a pessoa pelo nome; o e-mail fica embaixo, só para ela saber com qual conta entrou. */}
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel={hasName ? 'Alterar nome' : 'Adicionar nome'}
+            onPress={openNameSheet}
+            hitSlop={8}
+            style={({ pressed }) => [pressed && styles.dimmed]}
+          >
+            <AppText variant="lead" numberOfLines={1}>
+              {hasName ? user.name : 'Adicionar nome'}
+            </AppText>
+          </Pressable>
+          <AppText variant="caption" muted numberOfLines={1}>
+            {user?.email ?? ''}
           </AppText>
         </View>
         <Pressable
@@ -114,7 +155,7 @@ export default function ProfileScreen() {
           hitSlop={8}
           style={({ pressed }) => [(pressed || photo.busy) && styles.dimmed]}
         >
-          <Avatar uri={photo.uri} name={user?.email ?? ''} />
+          <Avatar uri={photo.uri} name={displayName(user)} />
         </Pressable>
       </View>
       {photo.error ? (
@@ -205,6 +246,23 @@ export default function ProfileScreen() {
         ) : null}
         <Button label="Sair" variant="outline" onPress={() => void leave()} />
       </View>
+
+      <Sheet visible={editingName} title="Seu nome" onClose={closeNameSheet}>
+        <TextField
+          label="Nome"
+          value={nameDraft}
+          onChangeText={setNameDraft}
+          autoCapitalize="words"
+          autoComplete="name"
+          textContentType="name"
+          maxLength={MAX_NAME_LENGTH}
+          autoFocus
+          returnKeyType="done"
+          onSubmitEditing={() => void saveName()}
+          error={nameError ?? undefined}
+        />
+        <Button label="Salvar" onPress={() => void saveName()} loading={savingName} disabled={savingName} />
+      </Sheet>
 
       <Sheet visible={editingPhoto} title="Foto de perfil" onClose={closePhotoSheet}>
         <SheetAction

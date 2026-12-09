@@ -17,6 +17,10 @@ function makeGateway(overrides: Partial<AuthGateway> = {}) {
       async () => ({ data: { user: remoteUser }, error: null }),
     ),
     signOut: jest.fn<ReturnType<AuthGateway['signOut']>, Parameters<AuthGateway['signOut']>>(async () => ({ error: null })),
+    updateUser: jest.fn<ReturnType<AuthGateway['updateUser']>, Parameters<AuthGateway['updateUser']>>(async () => ({
+      data: { user: remoteUser },
+      error: null,
+    })),
     ...overrides,
   };
   return gateway;
@@ -240,5 +244,57 @@ describe('SupabaseAuthService.signOut', () => {
     const gateway = makeGateway({ signOut: jest.fn(async () => { throw new Error('boom'); }) });
     expect(await codeOf(new SupabaseAuthService(gateway).signOut())).toBe('unknown');
     expect(await savedUser()).toEqual(user);
+  });
+});
+
+describe('SupabaseAuthService: nome', () => {
+  const named = { ...remoteUser, user_metadata: { name: 'Gabriel Coelho' } };
+
+  function withUpdateUser(result: Awaited<ReturnType<AuthGateway['updateUser']>>) {
+    return jest.fn<ReturnType<AuthGateway['updateUser']>, Parameters<AuthGateway['updateUser']>>(async () => result);
+  }
+
+  test('o nome vem dos dados do usuário no Supabase e é guardado com o último usuário', async () => {
+    const gateway = makeGateway({ signInWithPassword: jest.fn(async () => ({ data: { user: named }, error: null })) });
+    const service = new SupabaseAuthService(gateway);
+    await expect(service.signIn('gabriel@example.com', 'segredo')).resolves.toEqual({ ...user, name: 'Gabriel Coelho' });
+    expect(await savedUser()).toEqual({ ...user, name: 'Gabriel Coelho' });
+  });
+
+  test('sem nome nos dados, o usuário fica sem nome; um nome que não é texto é ignorado', async () => {
+    const odd = { ...remoteUser, user_metadata: { name: 42 } };
+    const gateway = makeGateway({ signInWithPassword: jest.fn(async () => ({ data: { user: odd }, error: null })) });
+    await expect(new SupabaseAuthService(gateway).signIn('gabriel@example.com', 'segredo')).resolves.toEqual(user);
+  });
+
+  test('sem rede, o app abre com o nome do último usuário', async () => {
+    await AsyncStorage.setItem(LAST_USER_KEY, JSON.stringify({ ...user, name: 'Gabriel' }));
+    const gateway = makeGateway({ getSession: jest.fn(async () => ({ data: { session: null }, error: networkError })) });
+    await expect(new SupabaseAuthService(gateway).getCurrentUser()).resolves.toEqual({ ...user, name: 'Gabriel' });
+  });
+
+  test('updateName grava o nome normalizado no Supabase e devolve o usuário atualizado', async () => {
+    const updateUser = withUpdateUser({ data: { user: named }, error: null });
+    const service = new SupabaseAuthService(makeGateway({ updateUser }));
+    await expect(service.updateName('  Gabriel   Coelho ')).resolves.toEqual({ ...user, name: 'Gabriel Coelho' });
+    expect(updateUser).toHaveBeenCalledWith({ data: { name: 'Gabriel Coelho' } });
+    expect(await savedUser()).toEqual({ ...user, name: 'Gabriel Coelho' });
+  });
+
+  test('nome vazio ou longo demais nem chega ao Supabase', async () => {
+    const updateUser = withUpdateUser({ data: { user: named }, error: null });
+    const service = new SupabaseAuthService(makeGateway({ updateUser }));
+    expect(await codeOf(service.updateName('   '))).toBe('invalid_name');
+    expect(await codeOf(service.updateName('a'.repeat(41)))).toBe('invalid_name');
+    expect(updateUser).not.toHaveBeenCalled();
+  });
+
+  test('sem rede, updateName falha com network', async () => {
+    const updateUser = withUpdateUser({ data: { user: null }, error: networkError });
+    expect(await codeOf(new SupabaseAuthService(makeGateway({ updateUser })).updateName('Gabriel'))).toBe('network');
+    const throwing = jest.fn(async () => {
+      throw new TypeError('Network request failed');
+    });
+    expect(await codeOf(new SupabaseAuthService(makeGateway({ updateUser: throwing })).updateName('Gabriel'))).toBe('network');
   });
 });

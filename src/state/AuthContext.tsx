@@ -10,6 +10,8 @@ export interface AuthContextValue {
   signIn(email: string, password: string): Promise<void>;
   signUp(email: string, password: string): Promise<void>;
   signOut(): Promise<void>;
+  /** Troca o nome do usuário logado; lança AuthError (ver `authErrorMessage`). */
+  updateName(name: string): Promise<void>;
 }
 
 const AuthContext = createContext<AuthContextValue | null>(null);
@@ -54,9 +56,16 @@ export function AuthProvider({ children }: { children: ReactNode }): ReactElemen
     setUser(null);
   }, [auth]);
 
+  const updateName = useCallback(
+    async (name: string) => {
+      setUser(await auth.updateName(name));
+    },
+    [auth],
+  );
+
   const value = useMemo(
-    () => ({ user, loading, signIn, signUp, signOut }),
-    [user, loading, signIn, signUp, signOut],
+    () => ({ user, loading, signIn, signUp, signOut, updateName }),
+    [user, loading, signIn, signUp, signOut, updateName],
   );
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 }
@@ -76,6 +85,7 @@ const MESSAGES: Record<AuthErrorCode, string> = {
   confirmation_required: 'Conta criada. Confirme pelo link que enviamos ao seu e-mail e depois entre.',
   network: 'Sem conexão. Verifique a internet e tente de novo.',
   rate_limited: 'Muitas tentativas. Espere um pouco e tente de novo.',
+  invalid_name: 'Escreva um nome de 1 a 40 caracteres.',
   unknown: 'Não foi possível concluir. Tente de novo.',
 };
 

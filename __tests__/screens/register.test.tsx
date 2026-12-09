@@ -39,6 +39,7 @@ async function renderRegister(add: SightingsRepository['add']) {
     signUp: jest.fn(),
     signIn: jest.fn(),
     signOut: jest.fn(),
+    updateName: jest.fn(),
   };
   const sightings: SightingsRepository = { list: jest.fn(async () => []), add };
   const services: Services = { auth, sightings, catalog: testCatalog, storage: 'local', profilePhoto: noProfilePhoto };

@@ -2,7 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { fireEvent, screen, waitFor } from '@testing-library/react-native';
 import ProfileScreen from '../../src/app/(tabs)/profile';
 import { AuthError } from '../../src/data/AuthService';
-import { makeSighting, renderWithProviders } from '../../src/test/providers';
+import { makeSighting, renderWithProviders, testUser } from '../../src/test/providers';
 import { THEME_KEY, ThemeProvider, themes } from '../../src/theme/theme';
 
 jest.mock('expo-router', () => ({
@@ -100,12 +100,13 @@ describe('ProfileScreen · foto de perfil', () => {
     expect(screen.getByLabelText('Foto de perfil')).toBeTruthy();
   });
 
-  test('se a foto não carrega, o perfil abre com o avatar padrão', async () => {
+  test('se a foto não carrega, avisa e o perfil abre com o avatar padrão', async () => {
     const get = jest.fn(async () => {
       throw new Error('sem rede');
     });
     await renderWithProviders(<ProfileScreen />, { profilePhoto: { get } });
-    expect(await screen.findByLabelText('Adicionar foto de perfil')).toBeTruthy();
+    expect(await screen.findByText('Não foi possível carregar a foto de perfil.')).toBeTruthy();
+    expect(screen.getByLabelText('Adicionar foto de perfil')).toBeTruthy();
     expect(screen.getByText('gabriel@example.com')).toBeTruthy();
   });
 
@@ -117,6 +118,45 @@ describe('ProfileScreen · foto de perfil', () => {
     expect(await screen.findByText('Permita o acesso à galeria nos Ajustes para escolher a foto de perfil.')).toBeTruthy();
     expect(screen.getByText('ABRIR AJUSTES')).toBeTruthy();
     expect(mockLaunchLibrary).not.toHaveBeenCalled();
+  });
+});
+
+describe('ProfileScreen · nome', () => {
+  test('com nome, o perfil chama a pessoa pelo nome e mostra o e-mail embaixo, menor', async () => {
+    await renderWithProviders(<ProfileScreen />, { user: { ...testUser, name: 'Gabriel Coelho' } });
+    expect(await screen.findByText('Gabriel Coelho')).toBeTruthy();
+    expect(screen.getByLabelText('Alterar nome')).toBeTruthy();
+    expect(screen.queryByText('Adicionar nome')).toBeNull();
+    const tree = JSON.stringify(screen.toJSON());
+    expect(tree.indexOf('"Gabriel Coelho"')).toBeLessThan(tree.indexOf('"gabriel@example.com"'));
+  });
+
+  test('sem nome, oferece adicionar; o nome salvo aparece e o painel fecha', async () => {
+    const updateName = jest.fn(async (name: string) => ({ ...testUser, name }));
+    await renderWithProviders(<ProfileScreen />, { auth: { updateName } });
+    await fireEvent.press(await screen.findByText('Adicionar nome'));
+    await fireEvent.changeText(screen.getByLabelText('Nome'), 'Gabriel Coelho');
+    await fireEvent.press(screen.getByText('SALVAR'));
+    expect(updateName).toHaveBeenCalledWith('Gabriel Coelho');
+    expect(await screen.findByText('Gabriel Coelho')).toBeTruthy();
+    await waitFor(() => expect(screen.queryByLabelText('Nome')).toBeNull());
+  });
+
+  test('o campo começa com o nome atual', async () => {
+    await renderWithProviders(<ProfileScreen />, { user: { ...testUser, name: 'Gabriel' } });
+    await fireEvent.press(await screen.findByLabelText('Alterar nome'));
+    expect(screen.getByLabelText('Nome').props.value).toBe('Gabriel');
+  });
+
+  test('nome inválido ou sem rede: mostra o aviso e o painel continua aberto', async () => {
+    const updateName = jest.fn(async () => {
+      throw new AuthError('invalid_name');
+    });
+    await renderWithProviders(<ProfileScreen />, { auth: { updateName } });
+    await fireEvent.press(await screen.findByText('Adicionar nome'));
+    await fireEvent.press(screen.getByText('SALVAR'));
+    expect(await screen.findByText('Escreva um nome de 1 a 40 caracteres.')).toBeTruthy();
+    expect(screen.getByLabelText('Nome')).toBeTruthy();
   });
 });
 
@@ -153,21 +193,21 @@ describe('ProfileScreen · aparência', () => {
 
   test('escolher Claro troca as cores da tela na hora e guarda a preferência', async () => {
     await renderWithProviders(themed);
-    const email = await screen.findByText('gabriel@example.com');
-    expect(email).toHaveStyle({ color: themes.dark.colors.text });
+    const name = await screen.findByText('Adicionar nome');
+    expect(name).toHaveStyle({ color: themes.dark.colors.text });
     await fireEvent.press(screen.getByRole('tab', { name: 'Claro' }));
     expect(screen.getByRole('tab', { name: 'Claro' }).props.accessibilityState).toEqual({ selected: true });
-    expect(screen.getByText('gabriel@example.com')).toHaveStyle({ color: themes.light.colors.text });
+    expect(screen.getByText('Adicionar nome')).toHaveStyle({ color: themes.light.colors.text });
     await waitFor(async () => expect(await AsyncStorage.getItem(THEME_KEY)).toBe('light'));
   });
 
   test('a preferência guardada vale ao abrir de novo, e dá para voltar ao escuro', async () => {
     await AsyncStorage.setItem(THEME_KEY, 'light');
     await renderWithProviders(themed);
-    expect(await screen.findByText('gabriel@example.com')).toHaveStyle({ color: themes.light.colors.text });
+    expect(await screen.findByText('Adicionar nome')).toHaveStyle({ color: themes.light.colors.text });
     expect(screen.getByRole('tab', { name: 'Claro' }).props.accessibilityState).toEqual({ selected: true });
     await fireEvent.press(screen.getByRole('tab', { name: 'Escuro' }));
-    expect(screen.getByText('gabriel@example.com')).toHaveStyle({ color: themes.dark.colors.text });
+    expect(screen.getByText('Adicionar nome')).toHaveStyle({ color: themes.dark.colors.text });
     await waitFor(async () => expect(await AsyncStorage.getItem(THEME_KEY)).toBe('dark'));
   });
 });
@@ -220,12 +260,14 @@ describe('ProfileScreen', () => {
     expect(screen.queryByText('0')).toBeNull();
   });
 
-  test('mostra onde as capturas ficam guardadas', async () => {
+  test('não diz onde as capturas ficam guardadas (o Gabriel pediu para tirar)', async () => {
     const local = await renderWithProviders(<ProfileScreen />);
-    expect(await screen.findByText('Capturas salvas só neste aparelho')).toBeTruthy();
+    await screen.findByText('gabriel@example.com');
+    expect(screen.queryByText('Capturas salvas só neste aparelho')).toBeNull();
     await local.unmount();
     await renderWithProviders(<ProfileScreen />, { storage: 'cloud' });
-    expect(await screen.findByText('Capturas salvas na nuvem')).toBeTruthy();
+    await screen.findByText('gabriel@example.com');
+    expect(screen.queryByText('Capturas salvas na nuvem')).toBeNull();
   });
 
   test('Sair chama signOut', async () => {

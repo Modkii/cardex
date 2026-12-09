@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { Modal, Pressable, StyleSheet, View } from 'react-native';
+import { KeyboardAvoidingView, Modal, Platform, Pressable, StyleSheet, View } from 'react-native';
 import Animated, { SlideInDown } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
@@ -22,7 +22,8 @@ export function Sheet({ visible, title, onClose, children }: SheetProps) {
 
   return (
     <Modal visible={visible} transparent animationType="fade" statusBarTranslucent onRequestClose={onClose}>
-      <View style={styles.root}>
+      {/* Com um campo de texto no painel (o nome no perfil), o painel sobe junto com o teclado. */}
+      <KeyboardAvoidingView style={styles.root} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
         <Pressable style={[StyleSheet.absoluteFill, styles.scrim]} onPress={onClose} accessibilityRole="button" accessibilityLabel="Fechar" />
         {/* O sistema desliga o deslize sozinho quando "reduzir movimento" está ligado. */}
         <Animated.View entering={SlideInDown.duration(260)} style={[styles.dock, { paddingBottom: Math.max(insets.bottom, tokens.space.md) }]}>
@@ -34,7 +35,7 @@ export function Sheet({ visible, title, onClose, children }: SheetProps) {
             {children}
           </Glass>
         </Animated.View>
-      </View>
+      </KeyboardAvoidingView>
     </Modal>
   );
 }

@@ -70,3 +70,21 @@ test('a senha é guardada como SHA-256, nunca em texto puro', async () => {
   expect(stored).not.toContain('segredo1');
   expect(stored).toContain(createHash('sha256').update('segredo1').digest('hex'));
 });
+
+test('updateName guarda o nome normalizado e ele volta ao reabrir o app e ao entrar de novo', async () => {
+  const auth = new LocalAuthService();
+  const user = await auth.signUp('gabriel@exemplo.com', 'segredo1');
+  expect(await auth.updateName('  Gabriel   Coelho ')).toEqual({ ...user, name: 'Gabriel Coelho' });
+  expect(await new LocalAuthService().getCurrentUser()).toEqual({ ...user, name: 'Gabriel Coelho' });
+  await auth.signOut();
+  expect(await auth.signIn('gabriel@exemplo.com', 'segredo1')).toEqual({ ...user, name: 'Gabriel Coelho' });
+});
+
+test('updateName recusa nome vazio ou longo e não funciona sem ninguém logado', async () => {
+  const auth = new LocalAuthService();
+  await expectAuthError(auth.updateName('Gabriel'), 'unknown');
+  await auth.signUp('gabriel@exemplo.com', 'segredo1');
+  await expectAuthError(auth.updateName('  '), 'invalid_name');
+  await expectAuthError(auth.updateName('a'.repeat(41)), 'invalid_name');
+  expect((await auth.getCurrentUser())?.name).toBeUndefined();
+});

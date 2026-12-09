@@ -4,8 +4,10 @@ import type { User } from '../../domain/types';
 import {
   AuthError,
   isValidEmail,
+  isValidName,
   MIN_PASSWORD_LENGTH,
   normalizeEmail,
+  normalizeName,
   type AuthService,
 } from '../AuthService';
 
@@ -16,6 +18,7 @@ interface StoredUser {
   id: string;
   email: string;
   passwordHash: string;
+  name?: string;
 }
 
 interface Session {
@@ -37,7 +40,9 @@ function hashPassword(password: string): Promise<string> {
 }
 
 function toUser(stored: StoredUser): User {
-  return { id: stored.id, email: stored.email };
+  const user: User = { id: stored.id, email: stored.email };
+  if (stored.name) user.name = stored.name;
+  return user;
 }
 
 /**
@@ -88,6 +93,17 @@ export class LocalAuthService implements AuthService {
 
   async signOut(): Promise<void> {
     await AsyncStorage.removeItem(SESSION_KEY);
+  }
+
+  async updateName(name: string): Promise<User> {
+    const session = await readJson<Session | null>(SESSION_KEY, null);
+    const users = await this.users();
+    const index = session ? users.findIndex((u) => u.id === session.userId) : -1;
+    if (index === -1) throw new AuthError('unknown');
+    if (!isValidName(name)) throw new AuthError('invalid_name');
+    const updated: StoredUser = { ...users[index], name: normalizeName(name) };
+    await AsyncStorage.setItem(USERS_KEY, JSON.stringify(users.map((u, i) => (i === index ? updated : u))));
+    return toUser(updated);
   }
 
   private users(): Promise<StoredUser[]> {

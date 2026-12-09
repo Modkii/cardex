@@ -64,6 +64,8 @@ export interface GenerationRef {
 export interface User {
   id: string;
   email: string;
+  /** Como a pessoa quer ser chamada no app; sem nome, o app mostra o e-mail. */
+  name?: string;
 }
 
 export interface Sighting {

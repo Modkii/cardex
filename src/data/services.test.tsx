@@ -18,6 +18,7 @@ const fakeAuth: AuthService = {
   signUp: jest.fn(),
   signIn: jest.fn(),
   signOut: jest.fn(),
+  updateName: jest.fn(),
 };
 const fakeSightings: SightingsRepository = { list: jest.fn(async () => []), add: jest.fn() };
 
