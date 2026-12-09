@@ -36,16 +36,21 @@ export const BORDERS: readonly BorderRule[] = [
   { rarity: 'mitico', minLevel: 51, cars: 1 },
 ];
 
-/** XP acumulado para chegar ao nível: 2 × nível². */
+/**
+ * XP acumulado para chegar ao nível: 2 × nível² + 20 × nível. O termo de 20
+ * deixa o começo mais lento (o Gabriel pediu a subida mais difícil, spec 12.2,
+ * item 7) e pesa pouco no fim: uns 373 carros de rua até o 51.
+ */
 export function xpForLevel(level: number): number {
-  return 2 * level * level;
+  return 2 * level * level + 20 * level;
 }
 
 /** O maior nível cujo XP acumulado cabe em `xp`. Começa em 0 e não tem máximo. */
 export function levelForXp(xp: number): number {
   if (xp <= 0) return 0;
   // A raiz em ponto flutuante pode errar por um nos limites: confere com a conta exata.
-  let level = Math.floor(Math.sqrt(xp / 2));
+  // 2n² + 20n = xp ⇒ n = (√(400 + 8·xp) − 20) / 4.
+  let level = Math.max(0, Math.floor((Math.sqrt(400 + 8 * xp) - 20) / 4));
   while (xpForLevel(level + 1) <= xp) level += 1;
   while (level > 0 && xpForLevel(level) > xp) level -= 1;
   return level;

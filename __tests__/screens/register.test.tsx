@@ -142,7 +142,7 @@ describe('RegisterScreen', () => {
     await waitFor(() =>
       expect(mockReplace).toHaveBeenCalledWith({
         pathname: '/card/[generationId]',
-        params: { generationId: 'porsche-911-993', notice: '+80 XP · Subiu para o nível 6' },
+        params: { generationId: 'porsche-911-993', notice: '+80 XP · Subiu para o nível 3' },
       }),
     );
   });

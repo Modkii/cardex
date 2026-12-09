@@ -167,8 +167,8 @@ describe('ProfileScreen · nível', () => {
     await renderWithProviders(<ProfileScreen />);
     expect(await screen.findByText('Nível 0')).toBeTruthy();
     expect(screen.getByText('Borda Comum')).toBeTruthy();
-    expect(screen.getByText('0 de 2 XP')).toBeTruthy();
-    expect(screen.getByText('faltam 2 para o nível 1')).toBeTruthy();
+    expect(screen.getByText('0 de 22 XP')).toBeTruthy();
+    expect(screen.getByText('faltam 22 para o nível 1')).toBeTruthy();
     expect(screen.getByText('Borda Rara: nível 11 e 0 de 5 Raras')).toBeTruthy();
   });
 
@@ -181,8 +181,8 @@ describe('ProfileScreen · nível', () => {
     ];
     await renderWithProviders(<ProfileScreen />, { sightings });
     // Só o 993 (Lendário): 80 XP.
-    expect(await screen.findByText('Nível 6')).toBeTruthy();
-    expect(screen.getByText('8 de 26 XP')).toBeTruthy();
+    expect(await screen.findByText('Nível 3')).toBeTruthy();
+    expect(screen.getByText('2 de 34 XP')).toBeTruthy();
   });
 
   test('a borda fica em volta da foto, sem foto a inicial continua, e o VoiceOver lê o nome da borda', async () => {
@@ -222,9 +222,9 @@ describe('ProfileScreen · nível', () => {
     }
     await renderWithProviders(<WithDelete />, { sightings: [b, a] });
     // Dois Lendários: 160 XP.
-    expect(await screen.findByText('Nível 8')).toBeTruthy();
+    expect(await screen.findByText('Nível 5')).toBeTruthy();
     await fireEvent.press(screen.getByLabelText('apagar b'));
-    expect(await screen.findByText('Nível 6')).toBeTruthy();
+    expect(await screen.findByText('Nível 3')).toBeTruthy();
   });
 });
 

@@ -34,12 +34,12 @@ test('XP por raridade: cada uma vale o dobro da anterior', () => {
   expect(XP_BY_RARITY).toEqual({ comum: 10, raro: 20, epico: 40, lendario: 80, exotico: 160, mitico: 320 });
 });
 
-test('o nível n pede 2 × n² XP', () => {
-  expect([0, 1, 11, 21, 31, 41, 51].map(xpForLevel)).toEqual([0, 2, 242, 882, 1922, 3362, 5202]);
+test('o nível n pede 2 × n² + 20 × n XP: o começo mais lento que o Gabriel escolheu (12.2, item 7)', () => {
+  expect([0, 1, 11, 21, 31, 41, 51].map(xpForLevel)).toEqual([0, 22, 462, 1302, 2542, 4182, 6222]);
 });
 
 test('nível pelo XP, nos limites exatos', () => {
-  expect([0, 1, 2, 241, 242, 5201, 5202, 119060].map(levelForXp)).toEqual([0, 0, 1, 10, 11, 50, 51, 243]);
+  expect([0, 21, 22, 461, 462, 6221, 6222, 119060].map(levelForXp)).toEqual([0, 0, 1, 10, 11, 50, 51, 239]);
   for (let n = 1; n <= 400; n++) {
     expect(levelForXp(xpForLevel(n))).toBe(n);
     expect(levelForXp(xpForLevel(n) - 1)).toBe(n - 1);
@@ -82,7 +82,7 @@ test('conta versões por raridade; ID fora do catálogo não entra', () => {
 
 test('resumo: XP, nível, começo e fim do nível, borda e o que falta', () => {
   const s = levelSummary(testCatalog, new Set(['porsche-911-993', 'lamborghini-diablo-vt', 'porsche-911-992', 'ferrari-laferrari-laferrari']));
-  expect(s).toMatchObject({ xp: 490, level: 15, levelStartXp: 450, nextLevelXp: 512, border: 'comum' });
+  expect(s).toMatchObject({ xp: 490, level: 11, levelStartXp: 462, nextLevelXp: 528, border: 'comum' });
   expect(s.goals[0]).toEqual({ rarity: 'raro', minLevel: 11, levelReached: true, have: 0, need: 5 });
 });
 
@@ -91,7 +91,7 @@ test('ganho de uma versão nova', () => {
     alreadyCaptured: false,
     xp: 80,
     levelBefore: 0,
-    levelAfter: 6,
+    levelAfter: 3,
     borderBefore: 'comum',
     borderAfter: 'comum',
   });
@@ -101,8 +101,8 @@ test('versão que já estava capturada não dá XP', () => {
   expect(captureGain(testCatalog, new Set(['porsche-911-993']), 'porsche-911-993')).toEqual({
     alreadyCaptured: true,
     xp: 0,
-    levelBefore: 6,
-    levelAfter: 6,
+    levelBefore: 3,
+    levelAfter: 3,
     borderBefore: 'comum',
     borderAfter: 'comum',
   });
@@ -113,13 +113,13 @@ test('ID fora do catálogo: sem ganho', () => {
 });
 
 test('a quinta Rara no nível certo libera a borda Rara', () => {
-  // 30 Comuns e 4 Raras: 380 XP, nível 13.
-  const captured = new Set([...range(30).map((i) => `comum-${i}`), ...range(4).map((i) => `raro-${i}`)]);
+  // 38 Comuns e 4 Raras: 460 XP, nível 10; a quinta Rara leva a 480 XP, o nível 11.
+  const captured = new Set([...range(38).map((i) => `comum-${i}`), ...range(4).map((i) => `raro-${i}`)]);
   expect(captureGain(bigCatalog(), captured, 'raro-4')).toEqual({
     alreadyCaptured: false,
     xp: 20,
-    levelBefore: 13,
-    levelAfter: 14,
+    levelBefore: 10,
+    levelAfter: 11,
     borderBefore: 'comum',
     borderAfter: 'raro',
   });

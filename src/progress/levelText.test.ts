@@ -15,8 +15,8 @@ test('o que falta para uma borda', () => {
 });
 
 test('barra de XP dentro do nível', () => {
-  expect(xpBarText(318)).toEqual({ progress: '30 de 50 XP', remaining: 'faltam 20 para o nível 13' });
-  expect(xpBarText(0)).toEqual({ progress: '0 de 2 XP', remaining: 'faltam 2 para o nível 1' });
+  expect(xpBarText(558)).toEqual({ progress: '30 de 70 XP', remaining: 'faltam 40 para o nível 13' });
+  expect(xpBarText(0)).toEqual({ progress: '0 de 22 XP', remaining: 'faltam 22 para o nível 1' });
 });
 
 test('aviso do card', () => {
