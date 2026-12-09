@@ -1,22 +1,22 @@
 /**
- * Tinta suminagashi ao redor do card, por raridade.
+ * Tinta suminagashi em volta do card, por raridade.
  *
- * O desenho é um shader do Skia (`inkShader.ts`), como no motor do portfólio
- * a tinta vive na GPU. O JS só cuida da linha do tempo: um relógio do
- * Reanimated escalado por `inkSpeed` abre a gota de tinta, deixa cair as
- * gotas d'água e depois mantém o balanço. Com `animated=false` desenha o
- * estado final, parado.
+ * É a tinta do portfólio, já marmorizada: uma chapa por raridade
+ * (`npm run ink:build`), desenhada nas cores dela por `InkField`. A raridade
+ * decide a quantidade de tinta (está na chapa), a cor e a vida do balanço;
+ * cada card vira a chapa de um jeito, para a grade não repetir o desenho.
+ * Com `animated=false` a tinta fica parada onde estava.
  */
-import { Canvas, Fill, Shader } from '@shopify/react-native-skia';
-import { useEffect, useMemo } from 'react';
-import { useDerivedValue, useFrameCallback, useSharedValue } from 'react-native-reanimated';
+import { View } from 'react-native';
 
 import { rarityMeta } from '@/domain/rarity';
 import type { Rarity } from '@/domain/types';
 
-import { inkParams, inkState, waterDrops } from './inkDots';
-import { inkEffect } from './inkEffect';
-import { buildInkUniforms } from './inkShader';
+import { cardPlateId, cardPlateKind, cardSway, inkOrientation, inkPhase } from './cardInk';
+import { inkSpeed } from './inkDots';
+import { InkField } from './InkField';
+import type { InkPlate } from './plate';
+import { INK_PLATES } from './plates';
 
 export interface SuminagashiProps {
   rarity: Rarity;
@@ -26,48 +26,29 @@ export interface SuminagashiProps {
   seed?: number;
 }
 
+const PLATES: Record<string, InkPlate> = INK_PLATES;
+
 export function Suminagashi({ rarity, width, height, animated, seed = 1 }: SuminagashiProps) {
-  const meta = rarityMeta(rarity);
-  const { intensity } = meta;
-  const colors = useMemo(() => [...meta.colors], [meta.colors]);
-  const params = useMemo(() => inkParams(intensity), [intensity]);
-  const drops = useMemo(() => waterDrops({ intensity, seed }), [intensity, seed]);
-  const cx = width / 2;
-  const cy = height / 2;
-  const radius = Math.hypot(width, height) / 2;
-
-  // Relógio em segundos já escalados pela velocidade da raridade; Infinity = estado final.
-  const clock = useSharedValue(animated ? 0 : Number.POSITIVE_INFINITY);
-  const frame = useFrameCallback((info) => {
-    clock.value = (info.timeSinceFirstFrame / 1000) * params.speed;
-  }, animated);
-  useEffect(() => {
-    frame.setActive(animated);
-    if (!animated) clock.value = Number.POSITIVE_INFINITY;
-  }, [animated, clock, frame]);
-
-  const uniforms = useDerivedValue(() =>
-    buildInkUniforms({
-      params,
-      drops,
-      state: inkState(clock.value, drops),
-      time: clock.value,
-      center: { x: cx, y: cy },
-      radius,
-      colors,
-      seed,
-      animated,
-    }),
-  );
-
-  const effect = inkEffect();
-  if (effect === null) return null;
+  const { intensity, colors } = rarityMeta(rarity);
+  const plate = PLATES[cardPlateId(cardPlateKind(width), rarity)];
+  if (plate === undefined) return null;
+  const { quarters, mirrored } = inkOrientation(seed, width === height);
 
   return (
-    <Canvas style={{ width, height }}>
-      <Fill>
-        <Shader source={effect} uniforms={uniforms} />
-      </Fill>
-    </Canvas>
+    <View style={{ width, height, transform: [{ rotate: `${quarters * 90}deg` }, { scaleX: mirrored ? -1 : 1 }] }}>
+      <InkField
+        plate={plate}
+        width={width}
+        height={height}
+        active={animated}
+        opacity={1}
+        colors={colors}
+        sway={cardSway(intensity, width, height)}
+        noiseSpeed={inkSpeed(intensity)}
+        phase={inkPhase(seed)}
+        cover
+        crisp
+      />
+    </View>
   );
 }
