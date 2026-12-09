@@ -16,6 +16,8 @@ export const tokens = {
   },
   border: 1,
   radius: 0,
+  /** Cantos da revisão de UI/UX (spec, seção 11): levemente arredondados, nunca "bolha". */
+  radii: { sm: 8, md: 14, lg: 20, pill: 999 },
   space: { xs: 4, sm: 8, md: 12, lg: 16, xl: 24, xxl: 32 },
   font: {
     regular: 'JetBrainsMono_400Regular',
