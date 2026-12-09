@@ -52,6 +52,10 @@ As capturas e a showroom que apontavam para os IDs antigos passam a contar no ca
 
 Um ID antigo não pode ser o ID de uma versão que ainda existe, nem estar em duas linhas.
 
+A busca do app também olha os IDs (o da linha e os antigos): quem digita "gt3 rs" acha o card do 992, que juntou o GT3 RS. Por isso vale deixar nos IDs antigos o nome que o fã usa.
+
+**Regra de poucas variações (pedido de 2026-12-09):** um card por carro, ou por geração que se reconhece de longe. Variação própria só quando é muito necessária: o carro de corrida ao lado do de rua (como no 917), uma carroceria própria (speedster, por exemplo) ou outro carro com o mesmo nome décadas depois. O card juntado fica com a raridade da versão mais comum, e as unidades são somadas.
+
 ## Guia de raridade
 
 | Raridade | Unidades fabricadas |
