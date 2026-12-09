@@ -8,7 +8,9 @@ import { AppText } from '@/components/AppText';
 import { Button } from '@/components/Button';
 import { RarityBadge } from '@/components/RarityBadge';
 import { Screen } from '@/components/Screen';
-import { Sheet, SheetAction } from '@/components/Sheet';
+import { DeleteCaptureConfirm } from '@/components/DeleteCaptureConfirm';
+import { PhotoViewer } from '@/components/PhotoViewer';
+import { Sheet } from '@/components/Sheet';
 import { photoSource } from '@/data/photoSource';
 import { DeleteRefusedError } from '@/data/SightingsRepository';
 import type { Sighting } from '@/domain/types';
@@ -28,9 +30,9 @@ export default function CardScreen() {
   const { catalog, sightings } = useCardexData();
   const { remove } = useSightings();
   const { width } = useWindowDimensions();
-  // A captura cujas opções estão abertas, e se o painel já está pedindo a confirmação.
-  const [chosen, setChosen] = useState<Sighting | null>(null);
-  const [confirming, setConfirming] = useState(false);
+  // A captura aberta em tamanho maior, e a que o botão "Deletar foto" do fim do card vai apagar.
+  const [viewing, setViewing] = useState<Sighting | null>(null);
+  const [toDelete, setToDelete] = useState<Sighting | null>(null);
   const [deleting, setDeleting] = useState(false);
   const [deleteMessage, setDeleteMessage] = useState<string | null>(null);
   const ref = generationId ? getGenerationRef(catalog, generationId) : undefined;
@@ -51,24 +53,27 @@ export default function CardScreen() {
   const photo = Math.round(hero * 0.6);
   const specs = formatSpecs(generation.specs);
 
-  function openOptions(sighting: Sighting) {
-    setChosen(sighting);
-    setConfirming(false);
+  function openPhoto(sighting: Sighting) {
     setDeleteMessage(null);
+    setViewing(sighting);
   }
 
-  function closeOptions() {
-    if (deleting) return;
-    setChosen(null);
+  function askDelete(sighting: Sighting) {
+    setDeleteMessage(null);
+    setToDelete(sighting);
   }
 
-  async function confirmDelete() {
-    if (!chosen) return;
+  function closeDelete() {
+    if (!deleting) setToDelete(null);
+  }
+
+  async function deleteCapture(sighting: Sighting) {
     setDeleting(true);
     setDeleteMessage(null);
     try {
-      await remove(chosen.id);
-      setChosen(null);
+      await remove(sighting.id);
+      setToDelete(null);
+      setViewing(null);
     } catch (error) {
       setDeleteMessage(
         error instanceof DeleteRefusedError
@@ -85,9 +90,9 @@ export default function CardScreen() {
       <Pressable
         style={[styles.hero, { width: hero, height: hero }]}
         disabled={!latest}
-        onPress={latest ? () => openOptions(latest) : undefined}
+        onPress={latest ? () => openPhoto(latest) : undefined}
         accessibilityRole={latest ? 'button' : undefined}
-        accessibilityLabel={latest ? 'Opções da foto' : undefined}
+        accessibilityLabel={latest ? 'Abrir a foto' : undefined}
       >
         {latest ? (
           <>
@@ -152,9 +157,9 @@ export default function CardScreen() {
             <Pressable
               key={s.id}
               style={({ pressed }) => [styles.capture, pressed && styles.pressed]}
-              onPress={() => openOptions(s)}
+              onPress={() => openPhoto(s)}
               accessibilityRole="button"
-              accessibilityLabel={`Opções da captura de ${formatDate(s.takenAt)}`}
+              accessibilityLabel={`Abrir a captura de ${formatDate(s.takenAt)}`}
             >
               <Image
                 source={photoSource(s.photoUri)}
@@ -173,32 +178,29 @@ export default function CardScreen() {
         )}
       </View>
 
-      <Sheet visible={chosen !== null} title={chosen ? `Captura de ${formatDate(chosen.takenAt)}` : ''} onClose={closeOptions}>
-        {confirming ? (
-          <>
-            <AppText>
-              {captures.length === 1
-                ? 'A foto e a captura serão apagadas. Era a única: o carro volta a "???" e sai do progresso. Não dá para desfazer.'
-                : 'A foto e a captura serão apagadas. Não dá para desfazer.'}
-            </AppText>
-            <View style={styles.confirmActions}>
-              <View style={styles.confirmAction}>
-                <Button label="Cancelar" variant="outline" onPress={closeOptions} disabled={deleting} />
-              </View>
-              <View style={styles.confirmAction}>
-                <Button label="Deletar" onPress={() => void confirmDelete()} loading={deleting} disabled={deleting} />
-              </View>
-            </View>
-          </>
-        ) : (
-          <SheetAction title="Deletar foto" detail="Apaga a foto e esta captura do carro." onPress={() => setConfirming(true)} />
-        )}
-        {deleteMessage ? (
-          <View style={styles.notice} accessibilityRole="alert">
-            <AppText variant="caption">{deleteMessage}</AppText>
-          </View>
-        ) : null}
+      {latest ? <Button label="Deletar foto" variant="outline" onPress={() => askDelete(latest)} /> : null}
+
+      <Sheet visible={toDelete !== null} title={toDelete ? `Captura de ${formatDate(toDelete.takenAt)}` : ''} onClose={closeDelete}>
+        <DeleteCaptureConfirm
+          only={captures.length === 1}
+          deleting={deleting}
+          message={deleteMessage}
+          onCancel={closeDelete}
+          onConfirm={() => {
+            if (toDelete) void deleteCapture(toDelete);
+          }}
+        />
       </Sheet>
+
+      <PhotoViewer
+        sighting={viewing}
+        name={generation.name}
+        only={captures.length === 1}
+        deleting={deleting}
+        deleteMessage={deleteMessage}
+        onClose={() => setViewing(null)}
+        onDelete={(sighting) => void deleteCapture(sighting)}
+      />
     </Screen>
   );
 }
@@ -249,13 +251,4 @@ const useStyles = themedStyles((theme) => ({
   },
   captureText: { flex: 1, gap: 2 },
   pressed: { opacity: 0.6 },
-  confirmActions: { flexDirection: 'row', gap: tokens.space.sm },
-  confirmAction: { flex: 1 },
-  notice: {
-    padding: tokens.space.md,
-    borderRadius: tokens.radii.sm,
-    borderWidth: tokens.border,
-    borderColor: theme.colors.hairline,
-    backgroundColor: theme.colors.surface,
-  },
 }));

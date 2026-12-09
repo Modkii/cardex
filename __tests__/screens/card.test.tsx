@@ -1,4 +1,4 @@
-import { fireEvent, screen, waitFor } from '@testing-library/react-native';
+import { fireEvent, screen, waitFor, within } from '@testing-library/react-native';
 import CardScreen from '../../src/app/card/[generationId]';
 import { DeleteRefusedError } from '../../src/data/SightingsRepository';
 import { formatDate } from '../../src/domain/format';
@@ -82,27 +82,74 @@ describe('CardScreen', () => {
   });
 });
 
+/** Os textos da tela, na ordem em que aparecem. */
+function textsInOrder(node: unknown): string[] {
+  if (typeof node === 'string') return [node];
+  if (Array.isArray(node)) return node.flatMap(textsInOrder);
+  if (node && typeof node === 'object' && 'children' in node) return textsInOrder((node as { children: unknown }).children);
+  return [];
+}
+
+describe('CardScreen · foto maior', () => {
+  beforeEach(() => {
+    mockParams = { generationId: 'porsche-911-993' };
+  });
+
+  test('tocar na foto do card abre a foto maior, com a data; "Fechar" volta ao card', async () => {
+    const only = makeSighting({ generationId: 'porsche-911-993', source: 'gallery' });
+    await renderWithProviders(<CardScreen />, { sightings: [only] });
+    await fireEvent.press(await screen.findByLabelText('Abrir a foto'));
+    const viewer = screen.getByTestId('photo-viewer');
+    expect(within(viewer).getByLabelText('Foto ampliada de 993').props.source).toMatchObject({ uri: only.photoUri });
+    expect(within(viewer).getByText(`${formatDate(only.takenAt)} · Galeria`)).toBeTruthy();
+    await fireEvent.press(within(viewer).getByText('FECHAR'));
+    await waitFor(() => expect(screen.queryByTestId('photo-viewer')).toBeNull());
+  });
+
+  test('tocar numa captura da lista abre a foto dela', async () => {
+    const newer = makeSighting({ generationId: 'porsche-911-993' });
+    const older = makeSighting({ generationId: 'porsche-911-993' });
+    await renderWithProviders(<CardScreen />, { sightings: [newer, older] });
+    await fireEvent.press(await screen.findByLabelText(`Abrir a captura de ${formatDate(older.takenAt)}`));
+    const viewer = screen.getByTestId('photo-viewer');
+    expect(within(viewer).getByLabelText('Foto ampliada de 993').props.source).toMatchObject({ uri: older.photoUri });
+  });
+
+  test('captura sem foto (indisponível) abre mesmo assim, avisando', async () => {
+    await renderWithProviders(<CardScreen />, { sightings: [makeSighting({ generationId: 'porsche-911-993', photoUri: '' })] });
+    await fireEvent.press(await screen.findByLabelText('Abrir a foto'));
+    expect(within(screen.getByTestId('photo-viewer')).getByText('Foto indisponível')).toBeTruthy();
+  });
+
+  test('carro nunca capturado não abre foto nem mostra "Deletar foto"', async () => {
+    await renderWithProviders(<CardScreen />);
+    await screen.findByText('Visto 0x');
+    expect(screen.queryByLabelText('Abrir a foto')).toBeNull();
+    expect(screen.queryByText('DELETAR FOTO')).toBeNull();
+  });
+});
+
 describe('CardScreen · deletar foto', () => {
   beforeEach(() => {
     mockParams = { generationId: 'porsche-911-993' };
   });
 
-  test('tocar na foto grande abre as opções, com "Deletar foto"', async () => {
-    const only = makeSighting({ generationId: 'porsche-911-993' });
-    await renderWithProviders(<CardScreen />, { sightings: [only] });
-    await fireEvent.press(await screen.findByLabelText('Opções da foto'));
-    expect(screen.getByText(`CAPTURA DE ${formatDate(only.takenAt)}`)).toBeTruthy();
-    expect(screen.getByText('Deletar foto')).toBeTruthy();
+  test('o botão "Deletar foto" fica no fim do card, depois das capturas', async () => {
+    await renderWithProviders(<CardScreen />, { sightings: [makeSighting({ generationId: 'porsche-911-993' })] });
+    await screen.findByText('DELETAR FOTO');
+    const texts = textsInOrder(screen.toJSON());
+    expect(texts.indexOf('CAPTURAS')).toBeGreaterThan(-1);
+    expect(texts.indexOf('DELETAR FOTO')).toBeGreaterThan(texts.indexOf('CAPTURAS'));
+    expect(texts.indexOf('DELETAR FOTO')).toBeGreaterThan(texts.indexOf('Visto 1x'));
   });
 
-  test('deletar pede confirmação; confirmado, a captura sai e, sem outra, o card volta a "???"', async () => {
+  test('pede confirmação; confirmado, apaga a foto do card e, sem outra, o carro volta a "???"', async () => {
     const only = makeSighting({ generationId: 'porsche-911-993' });
     const remove = jest.fn(async () => undefined);
     await renderWithProviders(<CardScreen />, { sightings: [only], repository: { remove } });
-    await fireEvent.press(await screen.findByLabelText('Opções da foto'));
-    await fireEvent.press(screen.getByText('Deletar foto'));
+    await fireEvent.press(await screen.findByText('DELETAR FOTO'));
     expect(remove).not.toHaveBeenCalled();
-    expect(screen.getByText(/Não dá para desfazer/)).toBeTruthy();
+    expect(screen.getByText(/Era a única: o carro volta a "\?\?\?"/)).toBeTruthy();
     await fireEvent.press(screen.getByText('DELETAR'));
     expect(remove).toHaveBeenCalledWith('u1', only.id);
     expect(await screen.findByText('Visto 0x')).toBeTruthy();
@@ -110,57 +157,59 @@ describe('CardScreen · deletar foto', () => {
     await waitFor(() => expect(screen.queryByText('DELETAR')).toBeNull());
   });
 
-  test('cancelar não apaga nada', async () => {
-    const only = makeSighting({ generationId: 'porsche-911-993' });
+  test('com várias capturas, o botão apaga a foto que está no card (a mais recente)', async () => {
+    const newer = makeSighting({ generationId: 'porsche-911-993' });
+    const older = makeSighting({ generationId: 'porsche-911-993' });
     const remove = jest.fn(async () => undefined);
-    await renderWithProviders(<CardScreen />, { sightings: [only], repository: { remove } });
-    await fireEvent.press(await screen.findByLabelText('Opções da foto'));
-    await fireEvent.press(screen.getByText('Deletar foto'));
+    await renderWithProviders(<CardScreen />, { sightings: [newer, older], repository: { remove } });
+    await fireEvent.press(await screen.findByText('DELETAR FOTO'));
+    expect(screen.getByText(`CAPTURA DE ${formatDate(newer.takenAt)}`)).toBeTruthy();
+    await fireEvent.press(screen.getByText('DELETAR'));
+    expect(remove).toHaveBeenCalledWith('u1', newer.id);
+    expect(await screen.findByText('Visto 1x')).toBeTruthy();
+  });
+
+  test('cancelar não apaga nada', async () => {
+    const remove = jest.fn(async () => undefined);
+    await renderWithProviders(<CardScreen />, { sightings: [makeSighting({ generationId: 'porsche-911-993' })], repository: { remove } });
+    await fireEvent.press(await screen.findByText('DELETAR FOTO'));
     await fireEvent.press(screen.getByText('CANCELAR'));
     expect(remove).not.toHaveBeenCalled();
     expect(screen.getByText('Visto 1x')).toBeTruthy();
   });
 
-  test('cada captura da lista abre as opções dela e apaga só ela', async () => {
+  test('na foto maior de uma captura antiga, "Deletar foto" apaga só ela', async () => {
     const newer = makeSighting({ generationId: 'porsche-911-993' });
     const older = makeSighting({ generationId: 'porsche-911-993' });
     const remove = jest.fn(async () => undefined);
     await renderWithProviders(<CardScreen />, { sightings: [newer, older], repository: { remove } });
-    await fireEvent.press(await screen.findByLabelText(`Opções da captura de ${formatDate(older.takenAt)}`));
-    await fireEvent.press(screen.getByText('Deletar foto'));
-    await fireEvent.press(screen.getByText('DELETAR'));
+    await fireEvent.press(await screen.findByLabelText(`Abrir a captura de ${formatDate(older.takenAt)}`));
+    const viewer = screen.getByTestId('photo-viewer');
+    await fireEvent.press(within(viewer).getByText('DELETAR FOTO'));
+    await fireEvent.press(within(viewer).getByText('DELETAR'));
     expect(remove).toHaveBeenCalledWith('u1', older.id);
-    expect(await screen.findByText('Visto 1x')).toBeTruthy();
+    await waitFor(() => expect(screen.queryByTestId('photo-viewer')).toBeNull());
+    expect(screen.getByText('Visto 1x')).toBeTruthy();
   });
 
   test('se apagar falha, avisa e a captura continua', async () => {
-    const only = makeSighting({ generationId: 'porsche-911-993' });
     const remove = jest.fn(async () => {
       throw new Error('sem rede');
     });
-    await renderWithProviders(<CardScreen />, { sightings: [only], repository: { remove } });
-    await fireEvent.press(await screen.findByLabelText('Opções da foto'));
-    await fireEvent.press(screen.getByText('Deletar foto'));
+    await renderWithProviders(<CardScreen />, { sightings: [makeSighting({ generationId: 'porsche-911-993' })], repository: { remove } });
+    await fireEvent.press(await screen.findByText('DELETAR FOTO'));
     await fireEvent.press(screen.getByText('DELETAR'));
     expect(await screen.findByText('Não foi possível deletar a foto. Verifique a conexão e tente de novo.')).toBeTruthy();
     expect(screen.getByText('Visto 1x')).toBeTruthy();
   });
 
   test('Supabase sem a permissão de apagar: avisa que falta rodar o SQL no painel', async () => {
-    const only = makeSighting({ generationId: 'porsche-911-993' });
     const remove = jest.fn(async () => {
       throw new DeleteRefusedError();
     });
-    await renderWithProviders(<CardScreen />, { sightings: [only], repository: { remove } });
-    await fireEvent.press(await screen.findByLabelText('Opções da foto'));
-    await fireEvent.press(screen.getByText('Deletar foto'));
+    await renderWithProviders(<CardScreen />, { sightings: [makeSighting({ generationId: 'porsche-911-993' })], repository: { remove } });
+    await fireEvent.press(await screen.findByText('DELETAR FOTO'));
     await fireEvent.press(screen.getByText('DELETAR'));
     expect(await screen.findByText('O Supabase ainda não deixa apagar capturas: falta rodar o SQL de permissão no painel.')).toBeTruthy();
-  });
-
-  test('carro nunca capturado não tem opções de foto', async () => {
-    await renderWithProviders(<CardScreen />);
-    await screen.findByText('Visto 0x');
-    expect(screen.queryByLabelText('Opções da foto')).toBeNull();
   });
 });
