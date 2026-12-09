@@ -1,6 +1,5 @@
 import { RARITY_ORDER, rarityMeta } from '@/domain/rarity';
 import type { Rarity } from '@/domain/types';
-import { SCENE_HEIGHT, SCENE_WIDTH } from '@/scene/sceneConfig';
 
 import { AVATAR_SIZE } from '@/components/Avatar';
 
@@ -48,25 +47,10 @@ function aroundPhoto(plate: InkPlate, photo: number): { perDrop: number[]; sides
   return { perDrop, sides, total };
 }
 
-/** Fração das células de 20 × 20 pontos de tela da caixa que têm tinta. */
-function coverage(plate: InkPlate): number {
-  const cell = 20;
-  const cols = Math.ceil(plate.width / cell);
-  const rows = Math.ceil(plate.height / cell);
-  const inked = new Set<number>();
-  for (let i = 0; i < plate.count; i++) {
-    const x = (plate.dots[i * 2] ?? 0) / plate.unit;
-    const y = (plate.dots[i * 2 + 1] ?? 0) / plate.unit;
-    if (x < 0 || y < 0 || x >= plate.width || y >= plate.height) continue;
-    inked.add(Math.floor(y / cell) * cols + Math.floor(x / cell));
-  }
-  return inked.size / (cols * rows);
-}
-
 describe('INK_PLATES (gerado por `npm run ink:build`)', () => {
-  test('as chapas do app: a tinta ao vivo do mostruário, duas por raridade para os cards e a da borda do nível', () => {
+  test('as chapas do app: duas por raridade para os cards e a da borda do nível; o mostruário não tem tinta', () => {
     const cards = RARITY_ORDER.flatMap((rarity) => [cardPlateId('quadro', rarity), cardPlateId('card', rarity), ringPlateId(rarity)]);
-    expect(Object.keys(INK_PLATES).sort()).toEqual(['mostruario', ...cards].sort());
+    expect(Object.keys(INK_PLATES).sort()).toEqual([...cards].sort());
     for (const [id, plate] of Object.entries(byId)) expect(plate.id).toBe(id);
   });
 
@@ -84,23 +68,6 @@ describe('INK_PLATES (gerado por `npm run ink:build`)', () => {
     }
     expect(integers).toBe(true);
     expect(inside).toBe(true);
-  });
-
-  test('o mostruário começa com as gotas da corrente abertas e a gota principal por abrir, atrás do carro', () => {
-    const showcase: InkPlate = INK_PLATES.mostruario;
-    const live = showcase.live;
-    if (live === undefined) throw new Error('a chapa do mostruário é ao vivo');
-    expect([showcase.width, showcase.height]).toEqual([SCENE_WIDTH, SCENE_HEIGHT]);
-    expect(showcase.groups[showcase.groups.length - 1]).toBe(0);
-    expect(showcase.groups.length).toBeGreaterThanOrEqual(3);
-    // A gota principal abre na altura do carro (entre y 64 e 237 da cena).
-    expect(live.hero.y).toBeGreaterThan(SCENE_HEIGHT * 0.35);
-    expect(live.hero.y).toBeLessThan(SCENE_HEIGHT * 0.65);
-    expect(live.hero.scale).toBe(1.3);
-    expect(live.density).toBe(36);
-    // Uma caixa só, do tamanho da cena: bem menos tinta para a simulação ao vivo que a tela inteira de antes (22.777 pontos).
-    expect(showcase.count).toBeLessThan(6000);
-    expect(coverage(showcase)).toBeGreaterThan(0.08);
   });
 
   test.each(RARITY_ORDER)('%s: a tinta dá a volta na foto, no quadro da grade e no card aberto', (rarity) => {

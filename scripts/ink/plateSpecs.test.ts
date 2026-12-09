@@ -1,7 +1,6 @@
 import { RARITY_ORDER, rarityMeta } from '../../src/domain/rarity';
 import { CARD_BOX, cardPlateId, cardSway } from '../../src/ink/cardInk';
 import { RING_BOX, ringPlateId } from '../../src/ink/ringInk';
-import { SCENE_HEIGHT, SCENE_WIDTH } from '../../src/scene/sceneConfig';
 
 import { inkChain } from './chain';
 import { CARD_WATER, PLATE_SPECS, RING_WATER } from './plateSpecs';
@@ -9,23 +8,9 @@ import { CARD_WATER, PLATE_SPECS, RING_WATER } from './plateSpecs';
 const byId = new Map(PLATE_SPECS.map((spec) => [spec.id, spec]));
 
 describe('PLATE_SPECS', () => {
-  test('sem fundos de tela: a tinta ao vivo do mostruário, duas chapas por raridade (quadro e card) e a da borda do nível', () => {
+  test('sem fundos de tela nem tinta no mostruário: duas chapas por raridade (quadro e card) e a da borda do nível', () => {
     const cards = RARITY_ORDER.flatMap((rarity) => [cardPlateId('quadro', rarity), cardPlateId('card', rarity), ringPlateId(rarity)]);
-    expect(PLATE_SPECS.map((s) => s.id).sort()).toEqual(['mostruario', ...cards].sort());
-  });
-
-  test('o mostruário é a única chapa ao vivo: do tamanho da cena, com a gota principal atrás do carro', () => {
-    const live = PLATE_SPECS.filter((spec) => spec.live === true).map((spec) => spec.id);
-    expect(live).toEqual(['mostruario']);
-    const spec = byId.get('mostruario');
-    if (!spec) throw new Error('chapa faltando');
-    expect([spec.width, spec.height]).toEqual([SCENE_WIDTH, SCENE_HEIGHT]);
-    expect(spec.density).toBe(36);
-    expect(spec.scale).toBe(0.36);
-    // O carro ocupa o meio da cena: a gota principal abre atrás dele e os anéis saem em volta.
-    expect(spec.heroAt).toBe(0.5);
-    expect(spec.margin).toBe(48);
-    expect(spec.gestures).toBe(0);
+    expect(PLATE_SPECS.map((s) => s.id).sort()).toEqual([...cards].sort());
   });
 
   test.each(RARITY_ORDER)('%s: o quadro e o card mostram a mesma tinta, um em miniatura do outro', (rarity) => {

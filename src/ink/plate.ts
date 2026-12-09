@@ -27,44 +27,11 @@ export interface InkPlate {
   groups: number[];
   /** x0, y0, x1, y1…: inteiros, em 1/`unit` de ponto de tela. */
   dots: number[];
-  /** Só nas chapas da tinta ao vivo: a tinta é a da página do portfólio quando ela aparece, antes da gota principal. */
-  live?: LivePlate;
-}
-
-/** O que a tinta ao vivo precisa para continuar a simulação de onde a chapa parou (`liveInk.ts`). */
-export interface LivePlate {
-  /** A gota principal, que abre ao vivo: centro em pontos de tela da caixa, e tamanho (1 é a faixa de 140 px). */
-  hero: { x: number; y: number; scale: number };
-  /** O canto da caixa na água do portfólio, em px de lá: de onde vem a corrente. */
-  water: { x: number; y: number };
-  /** Pontos de tinta por 10 × 10 pontos de tela, para as gotas novas saírem como as da chapa. */
-  density: number;
-  seed: number;
 }
 
 /** O balanço da água do portfólio, em pontos de tela, para uma tinta encolhida por `scale`. */
 export function portfolioSway(scale: number): { amplitude: number; scale: number } {
   return { amplitude: SWAY_AMP * scale, scale: SWAY_SCALE / scale };
-}
-
-/**
- * A tinta do mostruário balança mais que a do portfólio: o Gabriel achou que ela
- * parecia parada depois de assentar (2026-12-09: "mais rápidos para não dar a
- * impressão de estarem parados"). Em relação ao portfólio: `amplitude` vezes mais
- * longe, ondas `detail` vezes menores (cada parte da caixa anda para um lado) e
- * o tempo do ruído `speed` vezes mais rápido. Dá uns 5 pontos por segundo; a do
- * portfólio anda menos de meio.
- */
-export const SHOWCASE_SWAY = { amplitude: 1.6, detail: 1.5, speed: 8 } as const;
-
-/** O balanço da tinta do mostruário, com quanto o tempo do ruído corre mais que no portfólio (`speed`). */
-export function showcaseSway(scale: number): { amplitude: number; scale: number; speed: number } {
-  const base = portfolioSway(scale);
-  return {
-    amplitude: base.amplitude * SHOWCASE_SWAY.amplitude,
-    scale: base.scale * SHOWCASE_SWAY.detail,
-    speed: SHOWCASE_SWAY.speed,
-  };
 }
 
 /**
@@ -128,28 +95,4 @@ export function plateRaster(
     dot: plate.dot * factor * texels,
     groups,
   };
-}
-
-/** A tinta de uma chapa numa tela de `width` pontos de largura, já em pontos de tela. */
-export interface PlateOnScreen {
-  /** x0, y0, x1, y1…, em pontos de tela. */
-  points: Float32Array;
-  /** Quanto a chapa cresceu ou encolheu para a tela (`plateFactor`). */
-  factor: number;
-  /** Quanto a chapa foi empurrada para o meio, numa tela larga demais para ela. */
-  side: number;
-  /** Pontos de tela por px do portfólio, nesta tela. */
-  scale: number;
-}
-
-export function plateOnScreen(plate: InkPlate, width: number): PlateOnScreen {
-  const factor = plateFactor(plate, width);
-  const side = Math.max(0, (width - plate.width * factor) / 2);
-  const toPoints = factor / plate.unit;
-  const points = new Float32Array(plate.count * 2);
-  for (let i = 0; i < plate.count; i++) {
-    points[i * 2] = side + (plate.dots[i * 2] ?? 0) * toPoints;
-    points[i * 2 + 1] = (plate.dots[i * 2 + 1] ?? 0) * toPoints;
-  }
-  return { points, factor, side, scale: plate.scale * factor };
 }

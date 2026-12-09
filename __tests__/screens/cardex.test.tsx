@@ -1,6 +1,5 @@
 import { act, fireEvent, screen, waitFor, within } from '@testing-library/react-native';
 import CardexScreen from '../../src/app/(tabs)/index';
-import type { LiveInkBackdropProps } from '../../src/ink/LiveInkBackdrop';
 import { SCENE_DATA } from '../../src/scene/data';
 import { GROUND, type GroundUniforms } from '../../src/scene/groundShader';
 import { sceneLayout, sceneWindow } from '../../src/scene/sceneConfig';
@@ -23,22 +22,6 @@ jest.mock('expo-image-picker', () => ({
   launchImageLibraryAsync: jest.fn(async () => ({ canceled: true, assets: null })),
   requestMediaLibraryPermissionsAsync: jest.fn(async () => ({ granted: true })),
 }));
-
-// A tinta ao vivo do mostruário: no teste fica só o que a tela entrega a ela e o que ela recebe pelo `ref`.
-const mockInk: LiveInkBackdropProps[] = [];
-const mockDrop = jest.fn();
-const mockScrollInk = jest.fn();
-jest.mock('../../src/ink/LiveInkBackdrop', () => {
-  const { createElement, useImperativeHandle } = require('react') as typeof import('react');
-  const { View } = require('react-native') as typeof import('react-native');
-  return {
-    LiveInkBackdrop: (props: LiveInkBackdropProps) => {
-      mockInk.push(props);
-      useImperativeHandle(props.ref, () => ({ drop: mockDrop, scroll: mockScrollInk }));
-      return createElement(View, { testID: 'mostruario-ink' });
-    },
-  };
-});
 
 // O Skia é um mock (jest.setup.ts) em que Group, Fill e Shader não desenham nada. Neste arquivo os dois
 // primeiros deixam os filhos passarem e o Shader guarda o que recebe: assim os testes leem os uniforms
@@ -93,7 +76,6 @@ const shownName = (index: number) => CYCLE[index].name.toUpperCase();
 
 beforeEach(() => {
   jest.clearAllMocks();
-  mockInk.length = 0;
   mockShaders.length = 0;
   mockReducedMotion = false;
   mockOrder = null;
@@ -288,10 +270,9 @@ describe('o chão e o céu do mostruário', () => {
   /** A gota que a troca adianta no chão leva 1,8 s para abrir. */
   const SETTLED_MS = 2500;
 
-  test('a tinta suminagashi saiu: a cena desenha as ondas do chão e os pontos do céu, atrás do carro', async () => {
+  test('sem tinta suminagashi: a cena desenha as ondas do chão e os pontos do céu, atrás do carro', async () => {
     await renderWithProviders(<CardexScreen />);
     const scene = await screen.findByLabelText(/Trocar de veículo/);
-    expect(screen.queryByTestId('mostruario-ink')).toBeNull();
     // O chão vem antes do carro: a silhueta do carro esconde as ondas e os pontos que passam atrás dele.
     const layers = within(scene).getAllByTestId(/^scene-(ground|car)$/);
     expect(layers.map((layer) => layer.props.testID)).toEqual(['scene-ground', 'scene-car']);

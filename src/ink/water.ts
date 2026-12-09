@@ -4,8 +4,8 @@
  * noise) que marmoriza os anéis em faixas e filamentos. Os números são os de
  * lá, em px do portfólio.
  *
- * Duas simulações usam estas contas: a que gera as chapas no Node
- * (`scripts/ink/marbling.ts`) e a que roda no app, ao vivo (`liveInk.ts`).
+ * Quem usa estas contas é a simulação que gera as chapas no Node
+ * (`scripts/ink/marbling.ts`).
  */
 import { INK_FRACTION } from './inkDots';
 import { snoise3 } from './noise';

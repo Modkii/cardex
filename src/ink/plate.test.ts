@@ -1,35 +1,4 @@
-import { snoise3 } from './noise';
-import { SHOWCASE_SWAY, plateFactor, plateOnScreen, plateRaster, portfolioSway, showcaseSway, type InkPlate } from './plate';
-import { NOISE_SPEED } from './water';
-
-/**
- * O balanço como o shader faz (`plateShader.ts`), numa grade da caixa do mostruário (390 × 330) ao
- * longo de 30 s: a velocidade média da tinta, em pontos de tela por segundo, e o maior deslocamento.
- */
-function swayMotion(sway: { amplitude: number; scale: number; speed?: number }): { speed: number; reach: number } {
-  const speed = sway.speed ?? 1;
-  const offset = (x: number, y: number, seconds: number): [number, number] => {
-    const z = seconds * NOISE_SPEED * speed * 0.6;
-    const qx = x * sway.scale;
-    const qy = y * sway.scale;
-    return [sway.amplitude * snoise3(qx, qy, z), sway.amplitude * snoise3(qx + 41, qy + 41, z + 3)];
-  };
-  let total = 0;
-  let n = 0;
-  let reach = 0;
-  for (let x = 0; x <= 390; x += 30) {
-    for (let y = 0; y <= 330; y += 30) {
-      for (let t = 0; t < 30; t += 0.5) {
-        const [ax, ay] = offset(x, y, t);
-        const [bx, by] = offset(x, y, t + 0.1);
-        total += Math.hypot(bx - ax, by - ay) / 0.1;
-        n++;
-        reach = Math.max(reach, Math.hypot(ax, ay));
-      }
-    }
-  }
-  return { speed: total / n, reach };
-}
+import { plateFactor, plateRaster, portfolioSway, type InkPlate } from './plate';
 
 /** Quatro pontos, em quartos de ponto de tela: canto, meio, fora por baixo e um pouco fora por cima. Duas gotas. */
 const plate: InkPlate = {
@@ -69,24 +38,6 @@ describe('portfolioSway', () => {
     const half = portfolioSway(0.5);
     expect(half.amplitude).toBe(9);
     expect(half.scale).toBeCloseTo(2 / 700);
-  });
-});
-
-describe('showcaseSway', () => {
-  test('a tinta do mostruário balança mais longe, em ondas menores e bem mais depressa que a do portfólio', () => {
-    const base = portfolioSway(0.36);
-    const sway = showcaseSway(0.36);
-    expect(sway.amplitude).toBeCloseTo(base.amplitude * SHOWCASE_SWAY.amplitude, 9);
-    expect(sway.scale).toBeCloseTo(base.scale * SHOWCASE_SWAY.detail, 9);
-    expect(sway.speed).toBe(SHOWCASE_SWAY.speed);
-  });
-
-  test('não parece parada: anda uns 5 pontos por segundo (a do portfólio, menos de meio), sem ir longe demais', () => {
-    expect(swayMotion(portfolioSway(0.36)).speed).toBeLessThan(0.5);
-    const motion = swayMotion(showcaseSway(0.36));
-    expect(motion.speed).toBeGreaterThan(3.5);
-    expect(motion.speed).toBeLessThan(6.5);
-    expect(motion.reach).toBeLessThan(14);
   });
 });
 
@@ -145,29 +96,3 @@ describe('plateRaster', () => {
     expect(raster.groups[0]).toHaveLength(3);
   });
 });
-
-describe('plateOnScreen', () => {
-  const plate = { id: 'p', width: 390, height: 960, scale: 0.45, dot: 1.3, unit: 4, margin: 48, count: 2, groups: [2], dots: [0, 0, 400, 800] };
-
-  test('numa tela da largura da chapa, os pontos saem em pontos de tela, sem mudar de lugar', () => {
-    const on = plateOnScreen(plate, 390);
-    expect(Array.from(on.points)).toEqual([0, 0, 100, 200]);
-    expect(on).toMatchObject({ factor: 1, side: 0, scale: 0.45 });
-  });
-
-  test('numa tela mais estreita a tinta encolhe junto, e o px do portfólio também', () => {
-    const on = plateOnScreen(plate, 351);
-    expect(on.factor).toBeCloseTo(0.9, 10);
-    expect(on.scale).toBeCloseTo(0.405, 10);
-    expect(on.points[2]).toBeCloseTo(90, 4);
-    expect(on.points[3]).toBeCloseTo(180, 4);
-  });
-
-  test('numa tela larga demais a chapa para de crescer e fica no meio', () => {
-    const on = plateOnScreen(plate, 1000);
-    expect(on.factor).toBe(1.5);
-    expect(on.side).toBeCloseTo((1000 - 585) / 2, 10);
-    expect(on.points[0]).toBeCloseTo(207.5, 4);
-  });
-});
-

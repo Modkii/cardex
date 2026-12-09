@@ -1,37 +1,14 @@
 import { RARITY_ORDER, rarityMeta } from '../../src/domain/rarity';
 import type { Rarity } from '../../src/domain/types';
 import { CARD_BOX, cardPlateId, cardSway, type CardPlateKind } from '../../src/ink/cardInk';
-import { GRID_PAD } from '../../src/ink/liveInk';
 import { RING_BOX, ringPlateId } from '../../src/ink/ringInk';
-import { SCENE_HEIGHT, SCENE_WIDTH } from '../../src/scene/sceneConfig';
 
 import type { PlateSpec } from './buildPlate';
 
 /**
- * A tinta ao vivo do mostruário, a única fora dos cards: as abas não têm mais
- * fundo de tinta (o Gabriel pediu o app mais limpo em 2026-12-09). A caixa é a
- * da cena (390 × 330, o app ajusta à largura da tela), com a densidade do
- * portfólio no desktop. A chapa para quando as gotas da corrente já abriram, e
- * o app abre a gota principal atrás do carro e continua a simulação
- * (`LiveInkBackdrop`); a silhueta esconde o meio e os anéis saem em volta. A
- * semente escolhe a composição, olhando o desenho de várias com o carro por
- * cima; a margem é até onde a simulação acompanha a tinta (`GRID_PAD`).
- */
-const SHOWCASE_SPEC: PlateSpec = {
-  id: 'mostruario',
-  width: SCENE_WIDTH,
-  height: SCENE_HEIGHT,
-  density: 36,
-  dot: 1.3,
-  seed: 4,
-  scale: 0.36,
-  heroAt: 0.5,
-  gestures: 0,
-  margin: GRID_PAD,
-  live: true,
-};
-
-/**
+ * As abas e o mostruário não têm tinta: as chapas são só as dos cards e as da
+ * borda do nível (o mostruário teve uma tinta ao vivo até 2026-12-09; spec, 11.2, item 26).
+ *
  * A tinta dos cards: uma composição por raridade em dois tamanhos (`CARD_BOX`),
  * o quadro da grade e o card aberto. Os dois mostram a mesma largura do
  * portfólio, em px: três ou quatro gotas marmorizadas em volta da foto.
@@ -109,7 +86,8 @@ function ringSpec(rarity: Rarity): PlateSpec {
   };
 }
 
-export const PLATE_SPECS: PlateSpec[] = [
-  SHOWCASE_SPEC,
-  ...RARITY_ORDER.flatMap((rarity) => [cardSpec('quadro', rarity), cardSpec('card', rarity), ringSpec(rarity)]),
-];
+export const PLATE_SPECS: PlateSpec[] = RARITY_ORDER.flatMap((rarity) => [
+  cardSpec('quadro', rarity),
+  cardSpec('card', rarity),
+  ringSpec(rarity),
+]);
