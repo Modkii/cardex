@@ -64,6 +64,7 @@ Cada década tem a sua coleção, pela etiqueta automática. Se entrar um carro 
 
 1. Acrescente uma linha em `Marcas.csv`.
 2. Crie o arquivo `<Nome da marca>.csv` copiando o cabeçalho de outra marca.
+3. (Opcional) Para o logotipo aparecer no cartão da marca, ponha um PNG com fundo transparente em `logos/fontes/<ID da marca>.png` (o ID de `Marcas.csv`, como `ferrari.png`) e rode `npm run logos:build`. Sem logotipo, o cartão mostra só o nome.
 
 ## Salvar e importar
 
