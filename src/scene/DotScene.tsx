@@ -44,7 +44,7 @@ import { MORPH_SECONDS, morphStep, planMorph, silhouetteOpacity } from './morph'
 import { DOT_COUNT, DOT_RADIUS, sceneLayout } from './sceneConfig';
 import { SPARK_COUNT, SPARK_STRIDE, planSparks, sparkStep } from './sparks';
 import { autoAdvanceEnabled, useAppActive, useAutoAdvance } from './useAutoAdvance';
-import { loadVehicles, nextIndex, type LoadedVehicle } from './vehicles';
+import { loadVehicles, nextInOrder, shuffledOrder, type LoadedVehicle } from './vehicles';
 
 /** O maior ponto tem tamanho 1,12; o sprite é desenhado com folga para ele. */
 const MAX_DOT_SIZE = 1.2;
@@ -161,12 +161,15 @@ function SceneCanvas({ vehicles, width, visible, onDrop, onShown }: SceneCanvasP
   const reducedMotion = useReducedMotion();
   /** A cena está na tela, na frente do usuário. */
   const showing = focused && visible && appActive;
-  const [index, setIndex] = useState(0);
-  const [previous, setPrevious] = useState(0);
+  // A ordem dos carros é sorteada a cada vez que a cena abre e a cada rodada (pedido do Gabriel, 2026-12-09).
+  const [round, setRound] = useState(() => ({ order: shuffledOrder(vehicles.length) as readonly number[], position: 0 }));
+  const index = round.order[round.position] ?? 0;
+  const [first] = useState(index);
+  const [previous, setPrevious] = useState(first);
 
   // Criados uma vez: o sprite, as transformações e as silhuetas.
   const [pixelsPerUnit] = useState(() => layout.scale * PixelRatio.get());
-  const [resources] = useState(() => createDotResources(vehicles[0].dots, pixelsPerUnit, theme.colors.text));
+  const [resources] = useState(() => createDotResources(vehicles[first].dots, pixelsPerUnit, theme.colors.text));
   const [silhouettes] = useState(() => vehicles.map((vehicle) => decodeSilhouette(vehicle.silhouette.png)));
 
   // Tudo o que o worklet lê e escreve a cada quadro mora em shared values, para os
@@ -175,8 +178,8 @@ function SceneCanvas({ vehicles, width, visible, onDrop, onShown }: SceneCanvasP
   // mais de 250 mil números atrasando o primeiro quadro do carro).
   const [buffers] = useState(() => ({
     layouts: vehicles.map((vehicle) => vehicle.dots),
-    from: vehicles[0].dots.slice(),
-    current: vehicles[0].dots.slice(),
+    from: vehicles[first].dots.slice(),
+    current: vehicles[first].dots.slice(),
     ctrl: new Float32Array(DOT_COUNT * 2),
     delay: new Float32Array(DOT_COUNT),
     transforms: resources?.transforms ?? [],
@@ -195,7 +198,7 @@ function SceneCanvas({ vehicles, width, visible, onDrop, onShown }: SceneCanvasP
   const sparkTransforms = useSharedValue<SkRSXform[]>(buffers.sparkTransforms);
   const request = useSharedValue<MorphRequest>({ id: 0, index: 0, x: 0, y: 0, phases: [0, 0, 0, 0] });
   const handled = useSharedValue(0);
-  const target = useSharedValue(0);
+  const target = useSharedValue(first);
   /** Segundos desde o começo da troca; negativo quando não há troca. */
   const morphElapsed = useSharedValue(-1);
   const progress = useSharedValue(1);
@@ -272,8 +275,11 @@ function SceneCanvas({ vehicles, width, visible, onDrop, onShown }: SceneCanvasP
   function handlePress(event?: GestureResponderEvent) {
     // Com a cena pausada o worklet não atenderia o pedido: o rótulo mudaria e os pontos, não.
     if (!showing) return;
-    const next = nextIndex(index, vehicles.length);
-    if (next === index) return;
+    const upcoming = nextInOrder(round.order, round.position, (avoidFirst) =>
+      shuffledOrder(vehicles.length, Math.random, avoidFirst),
+    );
+    const next = upcoming.order[upcoming.position];
+    if (next === undefined || next === index) return;
     // O toque chega em pontos da tela; a cena pensa em 390 × 330.
     const x = (event?.nativeEvent?.locationX ?? layout.width / 2) / layout.scale;
     const y = (event?.nativeEvent?.locationY ?? layout.height / 2) / layout.scale;
@@ -292,7 +298,7 @@ function SceneCanvas({ vehicles, width, visible, onDrop, onShown }: SceneCanvasP
       onDrop?.(touch.locationX, touch.locationY);
     }
     setPrevious(index);
-    setIndex(next);
+    setRound(upcoming);
   }
 
   // Sem toque, o próximo veículo entra sozinho; cada troca (do toque ou do intervalo) recomeça a contagem.

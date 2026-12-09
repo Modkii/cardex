@@ -12,10 +12,10 @@ export interface SceneVehicle {
 }
 
 /**
- * O ciclo que o Gabriel escolheu: cada toque leva ao próximo, e o último volta
- * ao primeiro. Depois do Jesko e do Bronco vêm os doze que ele mandou em
- * 2026-12-09, na ordem da lista dele. O Focus RS, de um pedido anterior, ainda
- * não tem imagem e fica de fora até ganhar uma.
+ * Os veículos da cena: o Jesko e o Bronco e depois os doze que o Gabriel mandou
+ * em 2026-12-09, na ordem da lista dele. Desde 2026-12-09 a cena não segue mais
+ * esta ordem: ela é sorteada (`shuffledOrder`). O Focus RS, de um pedido
+ * anterior, ainda não tem imagem e fica de fora até ganhar uma.
  */
 export const SCENE_CYCLE: readonly SceneVehicle[] = [
   { id: 'jesko', name: 'Koenigsegg Jesko', classLabel: 'Hipercarro' },
@@ -71,7 +71,34 @@ export function loadVehicles(data: readonly SceneVehicleData[]): LoadedVehicle[]
   return loaded;
 }
 
-/** O próximo veículo do ciclo; depois do último vem o primeiro. */
-export function nextIndex(index: number, count: number): number {
-  return count > 0 ? (index + 1) % count : 0;
+/**
+ * Uma ordem sorteada dos veículos (os índices de 0 a `count - 1`, cada um uma vez).
+ * Com `avoidFirst`, esse veículo não abre a ordem: na virada de uma rodada para a
+ * outra, o mesmo carro não aparece duas vezes seguidas.
+ */
+export function shuffledOrder(count: number, random: () => number = Math.random, avoidFirst?: number): number[] {
+  const order = Array.from({ length: count }, (_, i) => i);
+  const pick = (n: number) => Math.min(n - 1, Math.floor(random() * n));
+  for (let i = count - 1; i > 0; i--) {
+    const j = pick(i + 1);
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  if (avoidFirst !== undefined && count > 1 && order[0] === avoidFirst) {
+    const k = 1 + pick(count - 1);
+    [order[0], order[k]] = [order[k], order[0]];
+  }
+  return order;
+}
+
+/**
+ * O próximo veículo: segue a rodada e, quando ela acaba, começa outra com `shuffle`,
+ * que recebe o último veículo mostrado para não abrir com ele.
+ */
+export function nextInOrder(
+  order: readonly number[],
+  position: number,
+  shuffle: (avoidFirst: number) => number[],
+): { order: readonly number[]; position: number } {
+  if (position + 1 < order.length) return { order, position: position + 1 };
+  return { order: shuffle(order[position]), position: 0 };
 }

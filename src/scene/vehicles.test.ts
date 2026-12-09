@@ -1,5 +1,17 @@
 import { DOT_COUNT, type SceneVehicleData } from './sceneConfig';
-import { SCENE_CYCLE, loadVehicles, nextIndex } from './vehicles';
+import { SCENE_CYCLE, loadVehicles, nextInOrder, shuffledOrder } from './vehicles';
+
+/** Sorteio repetível para os testes (LCG simples), no lugar do Math.random. */
+function seeded(seed: number): () => number {
+  let state = seed;
+  return () => {
+    state = (state * 1664525 + 1013904223) % 4294967296;
+    return state / 4294967296;
+  };
+}
+
+const sorted = (order: readonly number[]) => [...order].sort((a, b) => a - b);
+const identity = (count: number) => Array.from({ length: count }, (_, i) => i);
 
 function fakeData(id: string, first: [number, number, number] = [200, 400, 85], count = DOT_COUNT): SceneVehicleData {
   const dots = new Array<number>(count * 3).fill(100);
@@ -28,11 +40,44 @@ describe('ciclo da cena', () => {
     ]);
   });
 
-  test('nextIndex dá a volta', () => {
-    expect(nextIndex(0, 2)).toBe(1);
-    expect(nextIndex(1, 2)).toBe(0);
-    expect(nextIndex(4, 5)).toBe(0);
-    expect(nextIndex(0, 1)).toBe(0);
+});
+
+describe('ordem aleatória da cena (pedido de 2026-12-09)', () => {
+  test('shuffledOrder: cada veículo aparece uma vez, numa ordem sorteada', () => {
+    for (let seed = 1; seed <= 20; seed++) expect(sorted(shuffledOrder(14, seeded(seed)))).toEqual(identity(14));
+    const orders = new Set(Array.from({ length: 20 }, (_, seed) => shuffledOrder(14, seeded(seed + 1)).join(',')));
+    expect(orders.size).toBeGreaterThan(15);
+    expect(orders.has(identity(14).join(','))).toBe(false);
+  });
+
+  test('o primeiro carro também é sorteado: não abre sempre no mesmo', () => {
+    const firsts = new Set(Array.from({ length: 40 }, (_, seed) => shuffledOrder(14, seeded(seed + 1))[0]));
+    expect(firsts.size).toBeGreaterThan(5);
+  });
+
+  test('com avoidFirst, esse carro nunca abre a rodada (não repete na virada)', () => {
+    for (let seed = 1; seed <= 60; seed++) {
+      const order = shuffledOrder(14, seeded(seed), 7);
+      expect(order[0]).not.toBe(7);
+      expect(sorted(order)).toEqual(identity(14));
+    }
+  });
+
+  test('com um carro só, ou nenhum, não quebra', () => {
+    expect(shuffledOrder(1, seeded(1), 0)).toEqual([0]);
+    expect(shuffledOrder(0, seeded(1))).toEqual([]);
+    // Um sorteio que devolvesse 1 (o Math.random não devolve, mas por segurança) não sai da lista.
+    expect(sorted(shuffledOrder(5, () => 1))).toEqual(identity(5));
+  });
+
+  test('nextInOrder: segue a rodada; no fim, sorteia outra sem repetir o último carro', () => {
+    const shuffle = jest.fn((avoidFirst: number) => [avoidFirst === 2 ? 0 : 2, 1, avoidFirst]);
+    expect(nextInOrder([2, 0, 1], 0, shuffle)).toEqual({ order: [2, 0, 1], position: 1 });
+    expect(nextInOrder([2, 0, 1], 1, shuffle)).toEqual({ order: [2, 0, 1], position: 2 });
+    expect(shuffle).not.toHaveBeenCalled();
+    // No último da rodada (o carro 1), a rodada nova é pedida sem o 1 na frente.
+    expect(nextInOrder([2, 0, 1], 2, shuffle)).toEqual({ order: [2, 1, 1], position: 0 });
+    expect(shuffle).toHaveBeenCalledWith(1);
   });
 });
 

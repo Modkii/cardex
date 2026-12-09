@@ -41,6 +41,21 @@ jest.mock('../../src/ink/LiveInkBackdrop', () => {
 });
 const lastInk = () => mockInk[mockInk.length - 1];
 
+// A ordem dos carros é sorteada (pedido de 2026-12-09). Nos testes, ela é a do ciclo, a não ser que o teste
+// escolha outra em `mockOrder`; assim os testes antigos continuam abrindo no Jesko.
+let mockOrder: ((count: number, avoidFirst?: number) => number[]) | null = null;
+const mockShuffleCalls: { count: number; avoidFirst?: number }[] = [];
+jest.mock('../../src/scene/vehicles', () => {
+  const actual = jest.requireActual('../../src/scene/vehicles') as typeof import('../../src/scene/vehicles');
+  return {
+    ...actual,
+    shuffledOrder: (count: number, _random?: () => number, avoidFirst?: number) => {
+      mockShuffleCalls.push({ count, avoidFirst });
+      return mockOrder ? mockOrder(count, avoidFirst) : Array.from({ length: count }, (_, i) => i);
+    },
+  };
+});
+
 /** O ciclo do mostruário como a cena carrega (os veículos com pontos gerados) e o nome como o rótulo mostra. */
 const CYCLE = loadVehicles(SCENE_DATA);
 const shownName = (index: number) => CYCLE[index].name.toUpperCase();
@@ -48,6 +63,8 @@ const shownName = (index: number) => CYCLE[index].name.toUpperCase();
 beforeEach(() => {
   jest.clearAllMocks();
   mockInk.length = 0;
+  mockOrder = null;
+  mockShuffleCalls.length = 0;
 });
 
 describe('CardexScreen', () => {
@@ -280,6 +297,24 @@ describe('tela Cardex sem rolar', () => {
   test('a página só rola quando não cabe na tela: sem o elástico com tudo à vista', async () => {
     await renderWithProviders(<CardexScreen />);
     expect((await screen.findByTestId('screen-scroll')).props.alwaysBounceVertical).toBe(false);
+  });
+});
+
+describe('ordem aleatória dos carros da cena', () => {
+  test('abre no primeiro da ordem sorteada e segue ela; no fim, sorteia outra sem repetir o último carro', async () => {
+    const last = CYCLE.length - 1;
+    mockOrder = (count, avoidFirst) => (avoidFirst === undefined ? Array.from({ length: count }, (_, i) => count - 1 - i) : [1, 0, ...Array.from({ length: count - 2 }, (_, i) => i + 2)]);
+    await renderWithProviders(<CardexScreen />);
+    expect(await screen.findByText(shownName(last))).toBeTruthy();
+    expect(mockShuffleCalls[0]).toEqual({ count: CYCLE.length, avoidFirst: undefined });
+    await fireEvent.press(screen.getByLabelText(/Trocar de veículo/));
+    expect(screen.getByText(shownName(last - 1))).toBeTruthy();
+    for (let i = 2; i < CYCLE.length; i++) await fireEvent.press(screen.getByLabelText(/Trocar de veículo/));
+    expect(screen.getByText(shownName(0))).toBeTruthy();
+    // A rodada acabou no carro 0: a nova é pedida sem ele na frente e começa no carro 1.
+    await fireEvent.press(screen.getByLabelText(/Trocar de veículo/));
+    expect(mockShuffleCalls[mockShuffleCalls.length - 1]).toEqual({ count: CYCLE.length, avoidFirst: 0 });
+    expect(screen.getByText(shownName(1))).toBeTruthy();
   });
 });
 
