@@ -39,8 +39,16 @@ describe('loadVehicles', () => {
     expect(loaded[0].name).toBe('Koenigsegg Jesko');
     expect(loaded[1].classLabel).toBe('Sedã');
     expect(loaded[0].dots).toHaveLength(DOT_COUNT * 3);
-    expect(loaded[0].dots.slice(0, 3)).toEqual([10, 20, 0.85]);
+    const [x, y, size] = Array.from(loaded[0].dots.slice(0, 3));
+    expect(x).toBeCloseTo(10, 4);
+    expect(y).toBeCloseTo(20, 4);
+    expect(size).toBeCloseTo(0.85, 4);
     expect(loaded[0].silhouette).toEqual({ png: 'AAAA', x: 1, y: 2, width: 3, height: 4 });
+  });
+
+  test('os pontos vêm num Float32Array: ao abrir, a cena manda um bloco de memória por veículo para a thread de UI, não 15.000 números um a um', () => {
+    const loaded = loadVehicles([fakeData('jesko'), fakeData('bronco')]);
+    for (const vehicle of loaded) expect(vehicle.dots).toBeInstanceOf(Float32Array);
   });
 
   test('sem dados, ciclo vazio', () => {

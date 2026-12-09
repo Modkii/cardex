@@ -78,7 +78,7 @@ interface DotResources {
  * ponto em pixels do aparelho, para não borrar) e as transformações iniciais,
  * já no primeiro veículo. Null se o Skia não der a superfície.
  */
-function createDotResources(dots: number[], pixelsPerUnit: number, color: string): DotResources | null {
+function createDotResources(dots: Float32Array, pixelsPerUnit: number, color: string): DotResources | null {
   const radius = Math.max(2, DOT_RADIUS * MAX_DOT_SIZE * pixelsPerUnit);
   const size = Math.ceil(radius * 2) + 2;
   const surface = Skia.Surface.Make(size, size);
@@ -162,13 +162,15 @@ function SceneCanvas({ vehicles, width, visible, onDrop, onShown }: SceneCanvasP
   const [silhouettes] = useState(() => vehicles.map((vehicle) => decodeSilhouette(vehicle.silhouette.png)));
 
   // Tudo o que o worklet lê e escreve a cada quadro mora em shared values, para os
-  // arrays grandes irem para a thread de UI uma vez só.
+  // arrays grandes irem para a thread de UI uma vez só. São Float32Array: cada um
+  // vai como um bloco de memória, e não número a número (com 14 veículos, seriam
+  // mais de 250 mil números atrasando o primeiro quadro do carro).
   const [buffers] = useState(() => ({
     layouts: vehicles.map((vehicle) => vehicle.dots),
     from: vehicles[0].dots.slice(),
     current: vehicles[0].dots.slice(),
-    ctrl: new Array<number>(DOT_COUNT * 2).fill(0),
-    delay: new Array<number>(DOT_COUNT).fill(0),
+    ctrl: new Float32Array(DOT_COUNT * 2),
+    delay: new Float32Array(DOT_COUNT),
     transforms: resources?.transforms ?? [],
   }));
   const layouts = useSharedValue(buffers.layouts);

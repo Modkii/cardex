@@ -22,8 +22,12 @@ export const SCENE_CYCLE: readonly SceneVehicle[] = [
 
 /** Um veículo pronto para desenhar: os pontos já em unidades da cena. */
 export interface LoadedVehicle extends SceneVehicle {
-  /** Trios x, y, tamanho, na ordem da troca. */
-  dots: number[];
+  /**
+   * Trios x, y, tamanho, na ordem da troca. Num Float32Array porque a cena manda
+   * os pontos de todos os veículos para a thread de UI ao abrir: um bloco de
+   * memória vai de uma vez, e um array comum iria número a número.
+   */
+  dots: Float32Array;
   silhouette: SceneVehicleData['silhouette'];
 }
 
@@ -45,7 +49,8 @@ export function loadVehicles(data: readonly SceneVehicleData[]): LoadedVehicle[]
   for (const vehicle of SCENE_CYCLE) {
     const item = data.find((d) => d.id === vehicle.id);
     if (item === undefined) continue;
-    const dots = item.dots.map((v, i) => v / (i % 3 === 2 ? SIZE_SCALE : COORD_SCALE));
+    const dots = new Float32Array(item.dots.length);
+    for (let i = 0; i < dots.length; i++) dots[i] = item.dots[i] / (i % 3 === 2 ? SIZE_SCALE : COORD_SCALE);
     loaded.push({ ...vehicle, dots, silhouette: item.silhouette });
   }
   return loaded;

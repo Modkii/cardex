@@ -12,6 +12,9 @@
  * escrevem em arrays já alocados e não criam objetos no laço.
  */
 
+/** Pontos da cena em trios (ou pares), num array comum ou num Float32Array, como a cena guarda. */
+export type DotArray = number[] | Float32Array;
+
 /** Duração da troca, em segundos. */
 export const MORPH_SECONDS = 1.6;
 
@@ -31,14 +34,14 @@ export function easeInOutCubic(t: number): number {
  * por toque, para o desvio não ser sempre o mesmo.
  */
 export function planMorph(
-  from: number[],
-  to: number[],
+  from: DotArray,
+  to: DotArray,
   count: number,
   tapX: number,
   tapY: number,
   phases: readonly number[],
-  ctrl: number[],
-  delay: number[],
+  ctrl: DotArray,
+  delay: DotArray,
 ): void {
   'worklet';
   let far = 0;
@@ -64,12 +67,12 @@ export function planMorph(
 /** Posição e tamanho de cada ponto com a troca em `progress` (0 a 1), escritos em `out` (trios). */
 export function morphStep(
   progress: number,
-  from: number[],
-  to: number[],
-  ctrl: number[],
-  delay: number[],
+  from: DotArray,
+  to: DotArray,
+  ctrl: DotArray,
+  delay: DotArray,
   count: number,
-  out: number[],
+  out: DotArray,
 ): void {
   'worklet';
   for (let i = 0; i < count; i++) {
