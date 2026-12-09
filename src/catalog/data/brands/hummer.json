@@ -42,6 +42,24 @@
       ]
     },
     {
+      "id": "hummer-h3",
+      "brandId": "hummer",
+      "name": "H3",
+      "generations": [
+        {
+          "id": "hummer-h3",
+          "name": "H3",
+          "years": "2006–2010",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Usava a base das picapes médias da GM, a Chevrolet Colorado e a GMC Canyon."
+        }
+      ]
+    },
+    {
       "id": "hummer-hummer-ev",
       "brandId": "hummer",
       "name": "Hummer EV",

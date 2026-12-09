@@ -1,4 +1,7 @@
 ﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações
 Roadster;Roadster;2008–2012;Épico;;;;;;"Primeiro Tesla, com chassi derivado do Lotus Elise; o carro de Elon Musk foi lançado ao espaço por um foguete da SpaceX em 2018.";tesla-roadster;Cerca de 2.450 unidades. Inclui o Roadster Sport, que fazia de 0 a 60 mph em 3,7 s.
 Model S;Model S;2012–hoje;Comum;;1034;;;;"O Plaid, de 2021, tem três motores e 1.020 hp; a Tesla anuncia 0 a 60 mph em 1,99 s.";tesla-model-s;Ficha do Plaid. Inclui o P85D (modo Insane) e o P100D (modo Ludicrous). Vel. máx. do Plaid: 322 km/h com o pacote de pista. O Model 3 Performance ficou de fora: por fora, é igual ao Model 3 comum.
+Model X;Model X;2015–hoje;Comum;;;;;;As portas traseiras abrem para cima, e a Tesla as chama de asas de falcão.;tesla-model-x;
+Model 3;Model 3;2017–hoje;Comum;;;;;;Na semana da apresentação, em 2016, recebeu mais de 300 mil reservas, antes de qualquer carro ser feito.;tesla-model-3;Inclui o Model 3 Performance, que por fora é quase igual.
+Model Y;Model Y;2020–hoje;Comum;;;;;;Em 2023, foi o carro mais vendido do mundo, segundo a consultoria JATO Dynamics.;tesla-model-y;
 Cybertruck;Cybertruck;2023–hoje;Comum;;857;;;;A carroceria é de aço inoxidável sem pintura, e as chapas são retas porque esse aço não aceita estampagem comum.;tesla-cybertruck;Picape de alto desempenho (regra 2). Ficha do Cyberbeast, a versão de três motores. Raridade é palpite.

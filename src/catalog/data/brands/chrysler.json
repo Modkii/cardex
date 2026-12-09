@@ -6,6 +6,60 @@
   },
   "models": [
     {
+      "id": "chrysler-imperial",
+      "brandId": "chrysler",
+      "name": "Imperial",
+      "generations": [
+        {
+          "id": "chrysler-imperial",
+          "name": "Imperial",
+          "years": "1926–1975",
+          "rarity": "raro",
+          "tags": [
+            "anos-20"
+          ],
+          "specs": {},
+          "fact": "O Black Beauty, carro do herói da série O Besouro Verde, de 1966, era um Imperial Crown 1966."
+        }
+      ]
+    },
+    {
+      "id": "chrysler-airflow",
+      "brandId": "chrysler",
+      "name": "Airflow",
+      "generations": [
+        {
+          "id": "chrysler-airflow",
+          "name": "Airflow",
+          "years": "1934–1937",
+          "rarity": "raro",
+          "tags": [
+            "anos-30"
+          ],
+          "specs": {},
+          "fact": "Desenvolvido com testes em túnel de vento, foi um dos primeiros carros de série aerodinâmicos, mas vendeu pouco."
+        }
+      ]
+    },
+    {
+      "id": "chrysler-town-country",
+      "brandId": "chrysler",
+      "name": "Town & Country",
+      "generations": [
+        {
+          "id": "chrysler-town-country",
+          "name": "Town & Country",
+          "years": "1941–1950",
+          "rarity": "epico",
+          "tags": [
+            "anos-40"
+          ],
+          "specs": {},
+          "fact": "Tinha estrutura de madeira de verdade na carroceria, nas versões perua, sedã e conversível."
+        }
+      ]
+    },
+    {
       "id": "chrysler-300",
       "brandId": "chrysler",
       "name": "300",
@@ -35,6 +89,109 @@
             "hp": 431
           },
           "fact": "Sedã de luxo com o V8 Hemi 6.1 da divisão SRT; na Europa, também foi vendido como perua."
+        },
+        {
+          "id": "chrysler-300",
+          "name": "300",
+          "years": "2005–2023",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Com a frente alta e a grade grande, foi comparado a um Bentley; a versão 300C tinha o V8 Hemi 5.7."
+        }
+      ]
+    },
+    {
+      "id": "chrysler-plymouth-fury",
+      "brandId": "chrysler",
+      "name": "Plymouth Fury",
+      "generations": [
+        {
+          "id": "chrysler-plymouth-fury-fury",
+          "name": "Fury",
+          "years": "1956–1978",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Christine, o carro assassino do livro de Stephen King e do filme de 1983, é um Plymouth Fury 1958 vermelho e branco."
+        }
+      ]
+    },
+    {
+      "id": "chrysler-simca-chambord",
+      "brandId": "chrysler",
+      "name": "Simca Chambord",
+      "generations": [
+        {
+          "id": "chrysler-simca-chambord-chambord",
+          "name": "Chambord",
+          "years": "1959–1967",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Era o carro do inspetor Carlos na série O Vigilante Rodoviário, de 1961, da TV brasileira."
+        }
+      ]
+    },
+    {
+      "id": "chrysler-plymouth-valiant",
+      "brandId": "chrysler",
+      "name": "Plymouth Valiant",
+      "generations": [
+        {
+          "id": "chrysler-plymouth-valiant-valiant",
+          "name": "Valiant",
+          "years": "1960–1976",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "No primeiro ano, 1960, Valiant era uma marca à parte; só em 1961 virou Plymouth Valiant."
+        }
+      ]
+    },
+    {
+      "id": "chrysler-turbine-car",
+      "brandId": "chrysler",
+      "name": "Turbine Car",
+      "generations": [
+        {
+          "id": "chrysler-turbine-car",
+          "name": "Turbine Car",
+          "years": "1963–1964",
+          "rarity": "mitico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "unitsProduced": 55
+          },
+          "fact": "Tinha uma turbina a gás no lugar do motor a pistão; 50 deles foram emprestados a motoristas comuns, por três meses cada, para teste."
+        }
+      ]
+    },
+    {
+      "id": "chrysler-simca-esplanada",
+      "brandId": "chrysler",
+      "name": "Simca Esplanada",
+      "generations": [
+        {
+          "id": "chrysler-simca-esplanada-esplanada",
+          "name": "Esplanada",
+          "years": "1966–1969",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "O V8 tinha origem no motor do Ford Vedette francês: a Simca comprou a Ford da França em 1954."
         }
       ]
     },
@@ -73,6 +230,17 @@
       "name": "Plymouth Barracuda",
       "generations": [
         {
+          "id": "chrysler-plymouth-barracuda-barracuda",
+          "name": "Barracuda",
+          "years": "1964–1969",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Chegou às lojas em abril de 1964, duas semanas antes do Ford Mustang, que ficou com a fama."
+        },
+        {
           "id": "chrysler-plymouth-barracuda-3-geracao-cuda",
           "name": "3ª geração (Cuda)",
           "years": "1970–1974",
@@ -82,6 +250,42 @@
           ],
           "specs": {},
           "fact": "Em 1971, só 11 Hemi Cuda saíram conversíveis, e eles estão entre os muscle cars mais valiosos do mundo."
+        }
+      ]
+    },
+    {
+      "id": "chrysler-cordoba",
+      "brandId": "chrysler",
+      "name": "Cordoba",
+      "generations": [
+        {
+          "id": "chrysler-cordoba",
+          "name": "Cordoba",
+          "years": "1975–1983",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Nos comerciais, o ator Ricardo Montalbán elogiava o couro Corinthian, nome criado pela propaganda."
+        }
+      ]
+    },
+    {
+      "id": "chrysler-lebaron",
+      "brandId": "chrysler",
+      "name": "LeBaron",
+      "generations": [
+        {
+          "id": "chrysler-lebaron",
+          "name": "LeBaron",
+          "years": "1977–1995",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "O conversível de 1982 foi um dos primeiros conversíveis de fábrica dos EUA depois de 1976, quando eles tinham saído de linha."
         }
       ]
     },
@@ -103,6 +307,24 @@
             "unitsProduced": 11702
           },
           "fact": "Hot rod de fábrica com muito alumínio na estrutura; podia vir com um reboque no mesmo formato da traseira do carro."
+        }
+      ]
+    },
+    {
+      "id": "chrysler-pt-cruiser",
+      "brandId": "chrysler",
+      "name": "PT Cruiser",
+      "generations": [
+        {
+          "id": "chrysler-pt-cruiser",
+          "name": "PT Cruiser",
+          "years": "2000–2010",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Desenhado por Bryan Nesbitt, que depois foi para a GM e desenhou o Chevrolet HHR, de estilo parecido."
         }
       ]
     },

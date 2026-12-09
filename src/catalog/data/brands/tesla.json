@@ -44,6 +44,60 @@
       ]
     },
     {
+      "id": "tesla-model-x",
+      "brandId": "tesla",
+      "name": "Model X",
+      "generations": [
+        {
+          "id": "tesla-model-x",
+          "name": "Model X",
+          "years": "2015–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "As portas traseiras abrem para cima, e a Tesla as chama de asas de falcão."
+        }
+      ]
+    },
+    {
+      "id": "tesla-model-3",
+      "brandId": "tesla",
+      "name": "Model 3",
+      "generations": [
+        {
+          "id": "tesla-model-3",
+          "name": "Model 3",
+          "years": "2017–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Na semana da apresentação, em 2016, recebeu mais de 300 mil reservas, antes de qualquer carro ser feito."
+        }
+      ]
+    },
+    {
+      "id": "tesla-model-y",
+      "brandId": "tesla",
+      "name": "Model Y",
+      "generations": [
+        {
+          "id": "tesla-model-y",
+          "name": "Model Y",
+          "years": "2020–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Em 2023, foi o carro mais vendido do mundo, segundo a consultoria JATO Dynamics."
+        }
+      ]
+    },
+    {
       "id": "tesla-cybertruck",
       "brandId": "tesla",
       "name": "Cybertruck",

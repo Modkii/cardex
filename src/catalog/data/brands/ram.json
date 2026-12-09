@@ -24,10 +24,39 @@
       ]
     },
     {
+      "id": "ram-li-l-red-express",
+      "brandId": "ram",
+      "name": "Li'l Red Express",
+      "generations": [
+        {
+          "id": "ram-li-l-red-express",
+          "name": "Li'l Red Express",
+          "years": "1978–1979",
+          "rarity": "epico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Picape com escapamentos verticais cromados atrás da cabine, como num caminhão, e frisos de madeira na caçamba."
+        }
+      ]
+    },
+    {
       "id": "ram-ram",
       "brandId": "ram",
       "name": "Ram",
       "generations": [
+        {
+          "id": "ram-ram",
+          "name": "Ram",
+          "years": "1981–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "O carneiro do nome já enfeitava o capô dos Dodge nos anos 1930."
+        },
         {
           "id": "ram-ram-srt-10",
           "name": "SRT-10",
@@ -53,6 +82,44 @@
             "hp": 712
           },
           "fact": "Usa o V8 com compressor do Hellcat e suspensão feita para saltos; foi lançado como a picape de série mais potente do mundo."
+        }
+      ]
+    },
+    {
+      "id": "ram-dakota",
+      "brandId": "ram",
+      "name": "Dakota",
+      "generations": [
+        {
+          "id": "ram-dakota",
+          "name": "Dakota",
+          "years": "1987–2011",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Foi feita no Brasil, em Campo Largo (PR), de 1998 a 2001."
+        }
+      ]
+    },
+    {
+      "id": "ram-rampage",
+      "brandId": "ram",
+      "name": "Rampage",
+      "generations": [
+        {
+          "id": "ram-rampage",
+          "name": "Rampage",
+          "years": "2023–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 272
+          },
+          "fact": "Primeira picape da RAM feita no Brasil, em Goiana (PE); o nome vem de uma picape compacta da Dodge dos anos 1980."
         }
       ]
     }

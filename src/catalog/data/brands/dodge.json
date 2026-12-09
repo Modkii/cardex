@@ -6,6 +6,42 @@
   },
   "models": [
     {
+      "id": "dodge-dart",
+      "brandId": "dodge",
+      "name": "Dart",
+      "generations": [
+        {
+          "id": "dodge-dart",
+          "name": "Dart",
+          "years": "1960–1981",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "No Brasil, foi feito pela Chrysler de 1969 a 1981, sempre com o V8 318, de 5,2 litros."
+        }
+      ]
+    },
+    {
+      "id": "dodge-monaco",
+      "brandId": "dodge",
+      "name": "Monaco",
+      "generations": [
+        {
+          "id": "dodge-monaco",
+          "name": "Monaco",
+          "years": "1965–1978",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Um Monaco 1974 ex-polícia é o Bluesmobile, o carro do filme Os Irmãos Cara de Pau, de 1980."
+        }
+      ]
+    },
+    {
       "id": "dodge-charger",
       "brandId": "dodge",
       "name": "Charger",
@@ -80,6 +116,17 @@
       "name": "Coronet",
       "generations": [
         {
+          "id": "dodge-coronet",
+          "name": "Coronet",
+          "years": "1949–1976",
+          "rarity": "raro",
+          "tags": [
+            "anos-40"
+          ],
+          "specs": {},
+          "fact": "Em 1953, ganhou o primeiro V8 da Dodge, o Red Ram, com câmaras de combustão hemisféricas."
+        },
+        {
           "id": "dodge-coronet-super-bee",
           "name": "Super Bee",
           "years": "1968–1970",
@@ -139,10 +186,88 @@
       ]
     },
     {
+      "id": "dodge-polara",
+      "brandId": "dodge",
+      "name": "Polara",
+      "generations": [
+        {
+          "id": "dodge-polara",
+          "name": "Polara",
+          "years": "1973–1981",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Derivado do Hillman Avenger inglês, foi lançado como Dodge 1800 e ganhou o nome Polara em 1976."
+        }
+      ]
+    },
+    {
+      "id": "dodge-magnum",
+      "brandId": "dodge",
+      "name": "Magnum",
+      "generations": [
+        {
+          "id": "dodge-magnum-magnum-brasil",
+          "name": "Magnum (Brasil)",
+          "years": "1979–1981",
+          "rarity": "epico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Com o Le Baron, foi um dos últimos Dodge V8 brasileiros: os carros da marca saíram de linha em 1981, depois que a Volkswagen comprou a Chrysler do Brasil."
+        },
+        {
+          "id": "dodge-magnum-magnum-2005",
+          "name": "Magnum (2005)",
+          "years": "2005–2008",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 431
+          },
+          "fact": "Perua de tração traseira feita sobre a base do Chrysler 300; a SRT8 tinha o V8 Hemi 6.1."
+        }
+      ]
+    },
+    {
+      "id": "dodge-aries",
+      "brandId": "dodge",
+      "name": "Aries",
+      "generations": [
+        {
+          "id": "dodge-aries",
+          "name": "Aries",
+          "years": "1981–1989",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Com o gêmeo Plymouth Reliant, formou os K-cars, compactos que ajudaram a Chrysler a escapar da falência no começo dos anos 1980."
+        }
+      ]
+    },
+    {
       "id": "dodge-omni",
       "brandId": "dodge",
       "name": "Omni",
       "generations": [
+        {
+          "id": "dodge-omni",
+          "name": "Omni",
+          "years": "1978–1990",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Com o gêmeo Plymouth Horizon, foi eleito o Carro do Ano da revista Motor Trend em 1978."
+        },
         {
           "id": "dodge-omni-glh",
           "name": "GLH",
@@ -153,6 +278,41 @@
           ],
           "specs": {},
           "fact": "GLH quer dizer Goes Like Hell, algo como anda como o diabo: nome dado por Carroll Shelby a este hatch compacto."
+        }
+      ]
+    },
+    {
+      "id": "dodge-caravan",
+      "brandId": "dodge",
+      "name": "Caravan",
+      "generations": [
+        {
+          "id": "dodge-caravan",
+          "name": "Caravan",
+          "years": "1984–2020",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Lançada no fim de 1983 com a gêmea Plymouth Voyager, criou a moda das minivans nos Estados Unidos."
+        }
+      ]
+    },
+    {
+      "id": "dodge-daytona",
+      "brandId": "dodge",
+      "name": "Daytona",
+      "generations": [
+        {
+          "id": "dodge-daytona",
+          "name": "Daytona",
+          "years": "1984–1993",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {}
         }
       ]
     },
@@ -248,10 +408,39 @@
       ]
     },
     {
+      "id": "dodge-intrepid",
+      "brandId": "dodge",
+      "name": "Intrepid",
+      "generations": [
+        {
+          "id": "dodge-intrepid",
+          "name": "Intrepid",
+          "years": "1993–2004",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Foi um dos primeiros carros com o desenho cab forward da Chrysler, com as rodas nos cantos e o para-brisa bem avançado."
+        }
+      ]
+    },
+    {
       "id": "dodge-neon",
       "brandId": "dodge",
       "name": "Neon",
       "generations": [
+        {
+          "id": "dodge-neon",
+          "name": "Neon",
+          "years": "1994–2005",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Na propaganda de lançamento, o carro aparecia de frente com uma palavra só: Hi, olá em inglês."
+        },
         {
           "id": "dodge-neon-srt-4",
           "name": "SRT-4",
@@ -268,10 +457,55 @@
       ]
     },
     {
+      "id": "dodge-caliber",
+      "brandId": "dodge",
+      "name": "Caliber",
+      "generations": [
+        {
+          "id": "dodge-caliber",
+          "name": "Caliber",
+          "years": "2006–2012",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "dodge-journey",
+      "brandId": "dodge",
+      "name": "Journey",
+      "generations": [
+        {
+          "id": "dodge-journey",
+          "name": "Journey",
+          "years": "2008–2020",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
       "id": "dodge-durango",
       "brandId": "dodge",
       "name": "Durango",
       "generations": [
+        {
+          "id": "dodge-durango",
+          "name": "Durango",
+          "years": "1998–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "A primeira geração usava a base da picape Dakota."
+        },
         {
           "id": "dodge-durango-srt-hellcat",
           "name": "SRT Hellcat",

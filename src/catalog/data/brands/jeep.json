@@ -42,6 +42,42 @@
       ]
     },
     {
+      "id": "jeep-rural",
+      "brandId": "jeep",
+      "name": "Rural",
+      "generations": [
+        {
+          "id": "jeep-rural",
+          "name": "Rural",
+          "years": "1956–1977",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Derivada da perua Jeep Station Wagon americana, foi feita no Brasil pela Willys e, a partir de 1967, pela Ford."
+        }
+      ]
+    },
+    {
+      "id": "jeep-wagoneer",
+      "brandId": "jeep",
+      "name": "Wagoneer",
+      "generations": [
+        {
+          "id": "jeep-wagoneer",
+          "name": "Wagoneer",
+          "years": "1963–1991",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Feito com poucas mudanças de 1963 a 1991, é tido como um dos primeiros SUVs de luxo."
+        }
+      ]
+    },
+    {
       "id": "jeep-cherokee",
       "brandId": "jeep",
       "name": "Cherokee",
@@ -85,6 +121,17 @@
       "name": "Grand Cherokee",
       "generations": [
         {
+          "id": "jeep-grand-cherokee",
+          "name": "Grand Cherokee",
+          "years": "1993–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Foi apresentado em 1992 com Bob Lutz, da Chrysler, subindo de carro a escadaria do Salão de Detroit e atravessando uma vidraça."
+        },
+        {
           "id": "jeep-grand-cherokee-trackhawk",
           "name": "Trackhawk",
           "years": "2018–2021",
@@ -97,6 +144,77 @@
             "topSpeedKmh": 290
           },
           "fact": "Usa o V8 6.2 com compressor do Hellcat e tração integral; foi o SUV de série mais potente do mundo no lançamento."
+        }
+      ]
+    },
+    {
+      "id": "jeep-compass",
+      "brandId": "jeep",
+      "name": "Compass",
+      "generations": [
+        {
+          "id": "jeep-compass",
+          "name": "Compass",
+          "years": "2006–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Feito em Goiana (PE) desde 2016, virou um dos SUVs mais vendidos do Brasil."
+        }
+      ]
+    },
+    {
+      "id": "jeep-renegade",
+      "brandId": "jeep",
+      "name": "Renegade",
+      "generations": [
+        {
+          "id": "jeep-renegade",
+          "name": "Renegade",
+          "years": "2015–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Feito no Brasil, em Goiana (PE), desde 2015; um pequeno desenho do jipe Willys aparece escondido no para-brisa."
+        }
+      ]
+    },
+    {
+      "id": "jeep-gladiator",
+      "brandId": "jeep",
+      "name": "Gladiator",
+      "generations": [
+        {
+          "id": "jeep-gladiator",
+          "name": "Gladiator",
+          "years": "2019–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Picape feita a partir do Wrangler, com teto e portas removíveis e para-brisa que deita sobre o capô."
+        }
+      ]
+    },
+    {
+      "id": "jeep-commander",
+      "brandId": "jeep",
+      "name": "Commander",
+      "generations": [
+        {
+          "id": "jeep-commander",
+          "name": "Commander",
+          "years": "2021–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {}
         }
       ]
     }

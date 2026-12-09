@@ -6,6 +6,78 @@
   },
   "models": [
     {
+      "id": "cadillac-model-thirty",
+      "brandId": "cadillac",
+      "name": "Model Thirty",
+      "generations": [
+        {
+          "id": "cadillac-model-thirty",
+          "name": "Model Thirty",
+          "years": "1909–1914",
+          "rarity": "raro",
+          "tags": [
+            "anos-1900"
+          ],
+          "specs": {},
+          "fact": "O de 1912 foi o primeiro carro de série com motor de arranque elétrico, criado por Charles Kettering, que dispensava a manivela."
+        }
+      ]
+    },
+    {
+      "id": "cadillac-v-16",
+      "brandId": "cadillac",
+      "name": "V-16",
+      "generations": [
+        {
+          "id": "cadillac-v-16",
+          "name": "V-16",
+          "years": "1930–1940",
+          "rarity": "lendario",
+          "tags": [
+            "anos-30"
+          ],
+          "specs": {},
+          "fact": "Lançado em 1930, foi o primeiro carro americano de série com motor V16."
+        }
+      ]
+    },
+    {
+      "id": "cadillac-fleetwood",
+      "brandId": "cadillac",
+      "name": "Fleetwood",
+      "generations": [
+        {
+          "id": "cadillac-fleetwood",
+          "name": "Fleetwood",
+          "years": "1938–1996",
+          "rarity": "raro",
+          "tags": [
+            "anos-30"
+          ],
+          "specs": {},
+          "fact": "O Cadillac cor-de-rosa de Elvis Presley, guardado em Graceland, é um Fleetwood Series 60 de 1955."
+        }
+      ]
+    },
+    {
+      "id": "cadillac-series-62",
+      "brandId": "cadillac",
+      "name": "Series 62",
+      "generations": [
+        {
+          "id": "cadillac-series-62",
+          "name": "Series 62",
+          "years": "1940–1964",
+          "rarity": "raro",
+          "tags": [
+            "anos-40"
+          ],
+          "specs": {},
+          "fact": "Os Cadillac de 1948 estrearam as barbatanas traseiras, inspiradas no caça Lockheed P-38."
+        }
+      ]
+    },
+    {
       "id": "cadillac-le-monstre",
       "brandId": "cadillac",
       "name": "Le Monstre",
@@ -32,6 +104,17 @@
       "name": "Eldorado",
       "generations": [
         {
+          "id": "cadillac-eldorado",
+          "name": "Eldorado",
+          "years": "1953–2002",
+          "rarity": "comum",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "O conversível de 1976 foi anunciado como o último conversível feito nos Estados Unidos."
+        },
+        {
           "id": "cadillac-eldorado-eldorado-1959",
           "name": "Eldorado (1959)",
           "years": "1959",
@@ -41,6 +124,60 @@
           ],
           "specs": {},
           "fact": "As barbatanas traseiras do Cadillac 1959 são as mais altas já usadas num carro de série."
+        }
+      ]
+    },
+    {
+      "id": "cadillac-deville",
+      "brandId": "cadillac",
+      "name": "DeVille",
+      "generations": [
+        {
+          "id": "cadillac-deville",
+          "name": "DeVille",
+          "years": "1959–2005",
+          "rarity": "comum",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "O nome vem do Coupe de Ville, de 1949, versão do Series 62 que virou modelo próprio em 1959."
+        }
+      ]
+    },
+    {
+      "id": "cadillac-seville",
+      "brandId": "cadillac",
+      "name": "Seville",
+      "generations": [
+        {
+          "id": "cadillac-seville",
+          "name": "Seville",
+          "years": "1975–2004",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Foi lançado em 1975 como um Cadillac menor, para enfrentar a Mercedes-Benz nos Estados Unidos."
+        }
+      ]
+    },
+    {
+      "id": "cadillac-allante",
+      "brandId": "cadillac",
+      "name": "Allanté",
+      "generations": [
+        {
+          "id": "cadillac-allante",
+          "name": "Allanté",
+          "years": "1987–1993",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "A carroceria era feita pela Pininfarina, na Itália, e ia de Boeing 747 até a fábrica em Detroit."
         }
       ]
     },
@@ -86,6 +223,62 @@
       ]
     },
     {
+      "id": "cadillac-xlr",
+      "brandId": "cadillac",
+      "name": "XLR",
+      "generations": [
+        {
+          "id": "cadillac-xlr",
+          "name": "XLR",
+          "years": "2004–2009",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Usava a base do Chevrolet Corvette e era montado na mesma fábrica, em Bowling Green."
+        }
+      ]
+    },
+    {
+      "id": "cadillac-ats",
+      "brandId": "cadillac",
+      "name": "ATS",
+      "generations": [
+        {
+          "id": "cadillac-ats-ats-v",
+          "name": "ATS-V",
+          "years": "2016–2019",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 470
+          }
+        }
+      ]
+    },
+    {
+      "id": "cadillac-dpi-v-r",
+      "brandId": "cadillac",
+      "name": "DPi-V.R",
+      "generations": [
+        {
+          "id": "cadillac-dpi-v-r",
+          "name": "DPi-V.R",
+          "years": "2017–2022",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Venceu as 24 Horas de Daytona quatro anos seguidos, de 2017 a 2020."
+        }
+      ]
+    },
+    {
       "id": "cadillac-ct5",
       "brandId": "cadillac",
       "name": "CT5",
@@ -102,6 +295,26 @@
             "hp": 677
           },
           "fact": "Tem um V8 6.2 com compressor de 677 cv e, de série, câmbio manual de seis marchas."
+        }
+      ]
+    },
+    {
+      "id": "cadillac-ct4",
+      "brandId": "cadillac",
+      "name": "CT4",
+      "generations": [
+        {
+          "id": "cadillac-ct4-ct4-v-blackwing",
+          "name": "CT4-V Blackwing",
+          "years": "2022–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 479
+          },
+          "fact": "Foi lançado junto com o CT5-V Blackwing, e os dois vinham de série com câmbio manual de seis marchas."
         }
       ]
     },

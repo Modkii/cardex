@@ -6,6 +6,95 @@
   },
   "models": [
     {
+      "id": "pontiac-chieftain",
+      "brandId": "pontiac",
+      "name": "Chieftain",
+      "generations": [
+        {
+          "id": "pontiac-chieftain",
+          "name": "Chieftain",
+          "years": "1949–1958",
+          "rarity": "raro",
+          "tags": [
+            "anos-40"
+          ],
+          "specs": {},
+          "fact": "As faixas cromadas sobre o capô, chamadas Silver Streak, eram marca da Pontiac desde 1935 e saíram em 1957."
+        }
+      ]
+    },
+    {
+      "id": "pontiac-catalina",
+      "brandId": "pontiac",
+      "name": "Catalina",
+      "generations": [
+        {
+          "id": "pontiac-catalina",
+          "name": "Catalina",
+          "years": "1950–1981",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "pontiac-bonneville",
+      "brandId": "pontiac",
+      "name": "Bonneville",
+      "generations": [
+        {
+          "id": "pontiac-bonneville",
+          "name": "Bonneville",
+          "years": "1957–2005",
+          "rarity": "comum",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "O nome vem das planícies de sal de Bonneville, em Utah, onde se tentam recordes de velocidade."
+        }
+      ]
+    },
+    {
+      "id": "pontiac-tempest",
+      "brandId": "pontiac",
+      "name": "Tempest",
+      "generations": [
+        {
+          "id": "pontiac-tempest",
+          "name": "Tempest",
+          "years": "1961–1970",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "O primeiro, de 1961, tinha o câmbio junto do eixo traseiro e foi eleito o Carro do Ano pela revista Motor Trend."
+        }
+      ]
+    },
+    {
+      "id": "pontiac-grand-prix",
+      "brandId": "pontiac",
+      "name": "Grand Prix",
+      "generations": [
+        {
+          "id": "pontiac-grand-prix",
+          "name": "Grand Prix",
+          "years": "1962–2008",
+          "rarity": "comum",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Richard Petty conseguiu a 200ª vitória na NASCAR, em 1984, com um Pontiac Grand Prix."
+        }
+      ]
+    },
+    {
       "id": "pontiac-gto",
       "brandId": "pontiac",
       "name": "GTO",
@@ -99,6 +188,23 @@
       ]
     },
     {
+      "id": "pontiac-grand-am",
+      "brandId": "pontiac",
+      "name": "Grand Am",
+      "generations": [
+        {
+          "id": "pontiac-grand-am",
+          "name": "Grand Am",
+          "years": "1973–2005",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
       "id": "pontiac-fiero",
       "brandId": "pontiac",
       "name": "Fiero",
@@ -115,6 +221,42 @@
             "hp": 142
           },
           "fact": "Primeiro carro de grande série americano com motor central; a carroceria era de painéis de plástico sobre uma estrutura de aço."
+        }
+      ]
+    },
+    {
+      "id": "pontiac-aztek",
+      "brandId": "pontiac",
+      "name": "Aztek",
+      "generations": [
+        {
+          "id": "pontiac-aztek",
+          "name": "Aztek",
+          "years": "2001–2005",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Sempre aparece nas listas de carros mais feios já feitos; na série Breaking Bad, é o carro de Walter White."
+        }
+      ]
+    },
+    {
+      "id": "pontiac-g6",
+      "brandId": "pontiac",
+      "name": "G6",
+      "generations": [
+        {
+          "id": "pontiac-g6",
+          "name": "G6",
+          "years": "2005–2010",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Em 2004, a apresentadora Oprah Winfrey deu um G6 a cada uma das 276 pessoas da plateia do programa dela."
         }
       ]
     },
