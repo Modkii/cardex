@@ -1,0 +1,65 @@
+{
+  "brand": {
+    "id": "ds",
+    "name": "DS",
+    "country": "FR"
+  },
+  "models": [
+    {
+      "id": "ds-ds-3",
+      "brandId": "ds",
+      "name": "DS 3",
+      "generations": [
+        {
+          "id": "ds-ds-3-performance",
+          "name": "Performance",
+          "years": "2016–2019",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 208
+          },
+          "fact": "Usava o 1.6 turbo e o diferencial Torsen do Peugeot 208 GTi by Peugeot Sport."
+        }
+      ]
+    },
+    {
+      "id": "ds-e-tense",
+      "brandId": "ds",
+      "name": "E-Tense",
+      "generations": [
+        {
+          "id": "ds-e-tense",
+          "name": "E-Tense",
+          "years": "2016",
+          "rarity": "mitico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Protótipo elétrico de grã-turismo mostrado no Salão de Genebra de 2016."
+        }
+      ]
+    },
+    {
+      "id": "ds-ds-7",
+      "brandId": "ds",
+      "name": "DS 7",
+      "generations": [
+        {
+          "id": "ds-ds-7-crossback",
+          "name": "Crossback",
+          "years": "2017–2022",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Antes de chegar às lojas, foi o carro da posse do presidente francês Emmanuel Macron, em 2017."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "brand": {
+    "id": "dacia",
+    "name": "Dacia",
+    "country": "RO"
+  },
+  "models": [
+    {
+      "id": "dacia-1300",
+      "brandId": "dacia",
+      "name": "1300",
+      "generations": [
+        {
+          "id": "dacia-1300",
+          "name": "1300",
+          "years": "1969–1979",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Era o Renault 12 feito sob licença na Romênia; a família, depois chamada 1310, durou até 2004."
+        }
+      ]
+    },
+    {
+      "id": "dacia-sandero",
+      "brandId": "dacia",
+      "name": "Sandero",
+      "generations": [
+        {
+          "id": "dacia-sandero",
+          "name": "Sandero",
+          "years": "2008–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Foi lançado primeiro no Brasil, em 2007, com o emblema da Renault."
+        }
+      ]
+    },
+    {
+      "id": "dacia-duster",
+      "brandId": "dacia",
+      "name": "Duster",
+      "generations": [
+        {
+          "id": "dacia-duster",
+          "name": "Duster",
+          "years": "2010–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "No Brasil, é vendido com o emblema da Renault."
+        }
+      ]
+    }
+  ]
+}

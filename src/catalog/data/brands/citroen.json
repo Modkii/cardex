@@ -1,0 +1,175 @@
+{
+  "brand": {
+    "id": "citroen",
+    "name": "Citroën",
+    "country": "FR"
+  },
+  "models": [
+    {
+      "id": "citroen-sm",
+      "brandId": "citroen",
+      "name": "SM",
+      "generations": [
+        {
+          "id": "citroen-sm",
+          "name": "SM",
+          "years": "1970–1975",
+          "rarity": "epico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {
+            "hp": 170
+          },
+          "fact": "Usa um V6 da Maserati, que era da Citroën na época, e tem faróis que giram com o volante."
+        }
+      ]
+    },
+    {
+      "id": "citroen-bx",
+      "brandId": "citroen",
+      "name": "BX",
+      "generations": [
+        {
+          "id": "citroen-bx-4tc",
+          "name": "4TC",
+          "years": "1985–1986",
+          "rarity": "exotico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 200
+          },
+          "fact": "Depois do fim do Grupo B, a Citroën recomprou boa parte dos carros de rua, e muitos foram destruídos."
+        }
+      ]
+    },
+    {
+      "id": "citroen-zx",
+      "brandId": "citroen",
+      "name": "ZX",
+      "generations": [
+        {
+          "id": "citroen-zx-rallye-raid",
+          "name": "Rallye Raid",
+          "years": "1990–1997",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Venceu o Rali Dakar em 1991, com Ari Vatanen, e de 1994 a 1996, com Pierre Lartigue."
+        }
+      ]
+    },
+    {
+      "id": "citroen-saxo",
+      "brandId": "citroen",
+      "name": "Saxo",
+      "generations": [
+        {
+          "id": "citroen-saxo-vts",
+          "name": "VTS",
+          "years": "1996–2003",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 120
+          },
+          "fact": "Na versão de rali S1600, levou Sébastien Loeb ao título do Mundial de Rali Júnior em 2001."
+        }
+      ]
+    },
+    {
+      "id": "citroen-xsara",
+      "brandId": "citroen",
+      "name": "Xsara",
+      "generations": [
+        {
+          "id": "citroen-xsara-wrc",
+          "name": "WRC",
+          "years": "2001–2006",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Com Sébastien Loeb, ganhou os títulos de pilotos de 2004 a 2006 e deu à Citroën os de marcas de 2003 a 2005."
+        }
+      ]
+    },
+    {
+      "id": "citroen-c4",
+      "brandId": "citroen",
+      "name": "C4",
+      "generations": [
+        {
+          "id": "citroen-c4-wrc",
+          "name": "WRC",
+          "years": "2007–2010",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Deu a Sébastien Loeb os títulos de pilotos de 2007 a 2010 e à Citroën os de marcas de 2008 a 2010."
+        }
+      ]
+    },
+    {
+      "id": "citroen-gt-by-citroen",
+      "brandId": "citroen",
+      "name": "GT by Citroën",
+      "generations": [
+        {
+          "id": "citroen-gt-by-citroen",
+          "name": "GT by Citroën",
+          "years": "2008",
+          "rarity": "mitico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Criado com a Polyphony Digital para o jogo Gran Turismo 5 Prologue."
+        }
+      ]
+    },
+    {
+      "id": "citroen-ds3",
+      "brandId": "citroen",
+      "name": "DS3",
+      "generations": [
+        {
+          "id": "citroen-ds3-racing",
+          "name": "Racing",
+          "years": "2010–2014",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 207
+          }
+        },
+        {
+          "id": "citroen-ds3-wrc",
+          "name": "WRC",
+          "years": "2011–2016",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Deu a Sébastien Loeb o oitavo e o nono títulos seguidos, em 2011 e 2012."
+        }
+      ]
+    }
+  ]
+}

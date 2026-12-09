@@ -1,0 +1,257 @@
+{
+  "brand": {
+    "id": "peugeot",
+    "name": "Peugeot",
+    "country": "FR"
+  },
+  "models": [
+    {
+      "id": "peugeot-504",
+      "brandId": "peugeot",
+      "name": "504",
+      "generations": [
+        {
+          "id": "peugeot-504-coupe",
+          "name": "Coupé",
+          "years": "1969–1983",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Desenhado e montado pela Pininfarina, em Turim."
+        }
+      ]
+    },
+    {
+      "id": "peugeot-205",
+      "brandId": "peugeot",
+      "name": "205",
+      "generations": [
+        {
+          "id": "peugeot-205-gti",
+          "name": "GTI",
+          "years": "1984–1993",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "O 205 é lembrado como o carro que tirou a Peugeot da crise nos anos 1980."
+        },
+        {
+          "id": "peugeot-205-turbo-16",
+          "name": "Turbo 16",
+          "years": "1984–1985",
+          "rarity": "exotico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 200,
+            "unitsProduced": 200
+          },
+          "fact": "Série de rua para homologar o carro de rali do Grupo B; o motor fica atrás dos bancos."
+        },
+        {
+          "id": "peugeot-205-turbo-16-rali",
+          "name": "Turbo 16 (rali)",
+          "years": "1984–1988",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Ganhou os títulos de marcas e de pilotos do Mundial de Rali em 1985 e 1986 e o Rali Dakar em 1987 e 1988."
+        }
+      ]
+    },
+    {
+      "id": "peugeot-405",
+      "brandId": "peugeot",
+      "name": "405",
+      "generations": [
+        {
+          "id": "peugeot-405-t16",
+          "name": "T16",
+          "years": "1988–1990",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Com Ari Vatanen, venceu Pikes Peak em 1988; a subida virou o curta Climb Dance."
+        }
+      ]
+    },
+    {
+      "id": "peugeot-905",
+      "brandId": "peugeot",
+      "name": "905",
+      "generations": [
+        {
+          "id": "peugeot-905",
+          "name": "905",
+          "years": "1990–1993",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Venceu Le Mans em 1992 e 1993; em 1993, a Peugeot fez os três primeiros lugares."
+        }
+      ]
+    },
+    {
+      "id": "peugeot-306",
+      "brandId": "peugeot",
+      "name": "306",
+      "generations": [
+        {
+          "id": "peugeot-306-gti-6",
+          "name": "GTi-6",
+          "years": "1996–2001",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 167
+          },
+          "fact": "O 6 do nome vem do câmbio de seis marchas, raro num hatch daquela época."
+        }
+      ]
+    },
+    {
+      "id": "peugeot-206",
+      "brandId": "peugeot",
+      "name": "206",
+      "generations": [
+        {
+          "id": "peugeot-206-wrc",
+          "name": "WRC",
+          "years": "1999–2003",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Deu à Peugeot três títulos seguidos de marcas no Mundial de Rali, de 2000 a 2002."
+        }
+      ]
+    },
+    {
+      "id": "peugeot-908",
+      "brandId": "peugeot",
+      "name": "908",
+      "generations": [
+        {
+          "id": "peugeot-908",
+          "name": "908",
+          "years": "2007–2011",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Com um V12 a diesel, venceu Le Mans em 2009 com Marc Gené, Alexander Wurz e David Brabham."
+        }
+      ]
+    },
+    {
+      "id": "peugeot-rcz",
+      "brandId": "peugeot",
+      "name": "RCZ",
+      "generations": [
+        {
+          "id": "peugeot-rcz",
+          "name": "RCZ",
+          "years": "2010–2015",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "O teto e o vidro traseiro em forma de dupla bolha são a marca do carro."
+        }
+      ]
+    },
+    {
+      "id": "peugeot-208",
+      "brandId": "peugeot",
+      "name": "208",
+      "generations": [
+        {
+          "id": "peugeot-208-gti",
+          "name": "GTi",
+          "years": "2013–2019",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 200
+          }
+        },
+        {
+          "id": "peugeot-208-t16-pikes-peak",
+          "name": "T16 Pikes Peak",
+          "years": "2013",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 875
+          },
+          "fact": "Com Sébastien Loeb, fez 8min13s878 em Pikes Peak em 2013, recorde que durou até 2018."
+        }
+      ]
+    },
+    {
+      "id": "peugeot-308",
+      "brandId": "peugeot",
+      "name": "308",
+      "generations": [
+        {
+          "id": "peugeot-308-gti",
+          "name": "GTi",
+          "years": "2015–2021",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 270
+          },
+          "fact": "A versão de 270 cv tem diferencial autoblocante Torsen."
+        }
+      ]
+    },
+    {
+      "id": "peugeot-9x8",
+      "brandId": "peugeot",
+      "name": "9X8",
+      "generations": [
+        {
+          "id": "peugeot-9x8",
+          "name": "9X8",
+          "years": "2022–hoje",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Na estreia, em 2022, não tinha asa traseira, coisa rara num protótipo de Le Mans."
+        }
+      ]
+    }
+  ]
+}

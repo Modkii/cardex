@@ -9,6 +9,7 @@ export interface BrandLogo {
 
 /** Logotipo de cada marca que tem um, pelo ID da marca (marca sem logotipo fica de fora). */
 export const BRAND_LOGOS: Readonly<Partial<Record<string, BrandLogo>>> = {
+  alpine: { source: require('../../assets/logos/alpine.png'), aspect: 2.61 },
   apollo: { source: require('../../assets/logos/apollo.png'), aspect: 0.64 },
   'aston-martin': { source: require('../../assets/logos/aston-martin.png'), aspect: 4.39 },
   audi: { source: require('../../assets/logos/audi.png'), aspect: 2.81 },
@@ -18,6 +19,9 @@ export const BRAND_LOGOS: Readonly<Partial<Record<string, BrandLogo>>> = {
   byd: { source: require('../../assets/logos/byd.png'), aspect: 5.22 },
   chery: { source: require('../../assets/logos/chery.png'), aspect: 2.59 },
   chevrolet: { source: require('../../assets/logos/chevrolet.png'), aspect: 2.25 },
+  citroen: { source: require('../../assets/logos/citroen.png'), aspect: 1.02 },
+  dacia: { source: require('../../assets/logos/dacia.png'), aspect: 3.16 },
+  ds: { source: require('../../assets/logos/ds.png'), aspect: 1.59 },
   ferrari: { source: require('../../assets/logos/ferrari.png'), aspect: 0.63 },
   ford: { source: require('../../assets/logos/ford.png'), aspect: 2.67 },
   hennessey: { source: require('../../assets/logos/hennessey.png'), aspect: 1.63 },
@@ -31,7 +35,9 @@ export const BRAND_LOGOS: Readonly<Partial<Record<string, BrandLogo>>> = {
   'mercedes-amg': { source: require('../../assets/logos/mercedes-amg.png'), aspect: 1.00 },
   nissan: { source: require('../../assets/logos/nissan.png'), aspect: 1.20 },
   pagani: { source: require('../../assets/logos/pagani.png'), aspect: 8.57 },
+  peugeot: { source: require('../../assets/logos/peugeot.png'), aspect: 0.91 },
   porsche: { source: require('../../assets/logos/porsche.png'), aspect: 0.78 },
+  renault: { source: require('../../assets/logos/renault.png'), aspect: 1.19 },
   rimac: { source: require('../../assets/logos/rimac.png'), aspect: 1.61 },
   ruf: { source: require('../../assets/logos/ruf.png'), aspect: 2.37 },
   toyota: { source: require('../../assets/logos/toyota.png'), aspect: 1.55 },

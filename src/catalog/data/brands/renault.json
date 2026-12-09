@@ -1,0 +1,265 @@
+{
+  "brand": {
+    "id": "renault",
+    "name": "Renault",
+    "country": "FR"
+  },
+  "models": [
+    {
+      "id": "renault-dauphine",
+      "brandId": "renault",
+      "name": "Dauphine",
+      "generations": [
+        {
+          "id": "renault-dauphine-gordini",
+          "name": "Gordini",
+          "years": "1957–1968",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "No Brasil, feito pela Willys, ganhou o apelido de Leite Glória, que desmancha sem bater, pela fama de ser frágil."
+        }
+      ]
+    },
+    {
+      "id": "renault-r8",
+      "brandId": "renault",
+      "name": "R8",
+      "generations": [
+        {
+          "id": "renault-r8-gordini",
+          "name": "Gordini",
+          "years": "1964–1970",
+          "rarity": "epico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Quase sempre azul com duas faixas brancas, teve um campeonato monomarca, a Coupe Gordini, que revelou pilotos franceses."
+        }
+      ]
+    },
+    {
+      "id": "renault-r5",
+      "brandId": "renault",
+      "name": "R5",
+      "generations": [
+        {
+          "id": "renault-r5-turbo",
+          "name": "Turbo",
+          "years": "1980–1986",
+          "rarity": "lendario",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 160
+          },
+          "fact": "Tem o motor central no lugar do banco traseiro, numa carroceria larga com cara de R5."
+        },
+        {
+          "id": "renault-r5-turbo-rali",
+          "name": "Turbo (rali)",
+          "years": "1981–1986",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Com Jean Ragnotti, venceu o Rali de Monte Carlo de 1981 e, já como Maxi Turbo, o Tour de Corse de 1985."
+        },
+        {
+          "id": "renault-r5-gt-turbo",
+          "name": "GT Turbo",
+          "years": "1985–1991",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 115
+          },
+          "fact": "Pesava cerca de 850 kg, o que deixava o 1.4 turbo muito rápido para a época."
+        }
+      ]
+    },
+    {
+      "id": "renault-clio",
+      "brandId": "renault",
+      "name": "Clio",
+      "generations": [
+        {
+          "id": "renault-clio-williams",
+          "name": "Williams",
+          "years": "1993–1996",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 150
+          },
+          "fact": "Azul com rodas douradas, homenageia a Williams, que corria na Fórmula 1 com motores Renault."
+        },
+        {
+          "id": "renault-clio-rs-ii",
+          "name": "RS (II)",
+          "years": "2000–2006",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 172
+          }
+        },
+        {
+          "id": "renault-clio-v6",
+          "name": "V6",
+          "years": "2001–2005",
+          "rarity": "epico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Tem um V6 3.0 no lugar do banco traseiro; a fase 1 foi montada pela TWR, na Suécia, e a fase 2 pela Alpine, em Dieppe."
+        },
+        {
+          "id": "renault-clio-rs-iii",
+          "name": "RS (III)",
+          "years": "2006–2012",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 197
+          }
+        },
+        {
+          "id": "renault-clio-rs-iv",
+          "name": "RS (IV)",
+          "years": "2013–2018",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 200
+          },
+          "fact": "Primeiro Clio RS com câmbio de dupla embreagem, sem opção manual."
+        }
+      ]
+    },
+    {
+      "id": "renault-sport-spider",
+      "brandId": "renault",
+      "name": "Sport Spider",
+      "generations": [
+        {
+          "id": "renault-sport-spider",
+          "name": "Sport Spider",
+          "years": "1996–1999",
+          "rarity": "lendario",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 150
+          },
+          "fact": "As primeiras saíram sem para-brisa, só com um defletor que jogava o ar por cima dos ocupantes."
+        }
+      ]
+    },
+    {
+      "id": "renault-megane",
+      "brandId": "renault",
+      "name": "Mégane",
+      "generations": [
+        {
+          "id": "renault-megane-rs-ii",
+          "name": "RS (II)",
+          "years": "2004–2009",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 225
+          },
+          "fact": "A série R26.R, de 2008, ficou mais de 120 kg mais leve, com capô de carbono e sem banco traseiro."
+        },
+        {
+          "id": "renault-megane-rs-iii",
+          "name": "RS (III)",
+          "years": "2010–2016",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 250
+          },
+          "fact": "Na série 275 Trophy-R, de 2014, fez 7min54s36 em Nürburgring, recorde de tração dianteira na época."
+        },
+        {
+          "id": "renault-megane-rs-iv",
+          "name": "RS (IV)",
+          "years": "2018–2023",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 280
+          },
+          "fact": "Tem esterçamento nas quatro rodas; o Trophy-R, de 2019, fez 7min40s1 em Nürburgring."
+        }
+      ]
+    },
+    {
+      "id": "renault-r-s-01",
+      "brandId": "renault",
+      "name": "R.S. 01",
+      "generations": [
+        {
+          "id": "renault-r-s-01",
+          "name": "R.S. 01",
+          "years": "2015–2016",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 500
+          },
+          "fact": "Carro de corrida com o V6 biturbo do Nissan GT-R num chassi de fibra de carbono feito pela Dallara."
+        }
+      ]
+    },
+    {
+      "id": "renault-sandero",
+      "brandId": "renault",
+      "name": "Sandero",
+      "generations": [
+        {
+          "id": "renault-sandero-rs",
+          "name": "RS",
+          "years": "2015–2021",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 150
+          },
+          "fact": "Feito em São José dos Pinhais, no Paraná, com acerto da Renault Sport."
+        }
+      ]
+    }
+  ]
+}

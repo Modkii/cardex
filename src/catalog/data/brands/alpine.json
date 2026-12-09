@@ -1,0 +1,171 @@
+{
+  "brand": {
+    "id": "alpine",
+    "name": "Alpine",
+    "country": "FR"
+  },
+  "models": [
+    {
+      "id": "alpine-a108-interlagos",
+      "brandId": "alpine",
+      "name": "A108 / Interlagos",
+      "generations": [
+        {
+          "id": "alpine-a108-interlagos",
+          "name": "A108 / Interlagos",
+          "years": "1958–1966",
+          "rarity": "lendario",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Feito também no Brasil, como Willys Interlagos, o primeiro esportivo de série do país."
+        }
+      ]
+    },
+    {
+      "id": "alpine-a110-1961",
+      "brandId": "alpine",
+      "name": "A110 (1961)",
+      "generations": [
+        {
+          "id": "alpine-a110-1961-berlinette",
+          "name": "Berlinette",
+          "years": "1961–1977",
+          "rarity": "epico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Carroceria de fibra de vidro sobre um chassi de viga central, com o motor Renault atrás do eixo traseiro."
+        },
+        {
+          "id": "alpine-a110-1961-rali",
+          "name": "Rali",
+          "years": "1964–1977",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Venceu o primeiro Mundial de Rali, em 1973, e fez os três primeiros lugares em Monte Carlo naquele ano."
+        }
+      ]
+    },
+    {
+      "id": "alpine-a310",
+      "brandId": "alpine",
+      "name": "A310",
+      "generations": [
+        {
+          "id": "alpine-a310",
+          "name": "A310",
+          "years": "1971–1984",
+          "rarity": "epico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Tinha seis faróis na frente, protegidos por uma cobertura de vidro."
+        }
+      ]
+    },
+    {
+      "id": "alpine-a442b",
+      "brandId": "alpine",
+      "name": "A442B",
+      "generations": [
+        {
+          "id": "alpine-a442b",
+          "name": "A442B",
+          "years": "1978",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Venceu as 24 Horas de Le Mans de 1978 com Didier Pironi e Jean-Pierre Jaussaud."
+        }
+      ]
+    },
+    {
+      "id": "alpine-gta",
+      "brandId": "alpine",
+      "name": "GTA",
+      "generations": [
+        {
+          "id": "alpine-gta",
+          "name": "GTA",
+          "years": "1985–1995",
+          "rarity": "epico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Usava o V6 PRV, aspirado ou turbo; a reestilização A610, de 1991, foi o último Alpine antes da pausa de 1995 a 2017."
+        }
+      ]
+    },
+    {
+      "id": "alpine-a110-2017",
+      "brandId": "alpine",
+      "name": "A110 (2017)",
+      "generations": [
+        {
+          "id": "alpine-a110-2017-a110",
+          "name": "A110",
+          "years": "2017–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 252
+          },
+          "fact": "Estrutura e carroceria de alumínio deixam o carro com pouco mais de 1.100 kg."
+        }
+      ]
+    },
+    {
+      "id": "alpine-a424",
+      "brandId": "alpine",
+      "name": "A424",
+      "generations": [
+        {
+          "id": "alpine-a424",
+          "name": "A424",
+          "years": "2024–hoje",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Protótipo híbrido da classe Hypercar, estreou no Mundial de Endurance em 2024."
+        }
+      ]
+    },
+    {
+      "id": "alpine-a290",
+      "brandId": "alpine",
+      "name": "A290",
+      "generations": [
+        {
+          "id": "alpine-a290",
+          "name": "A290",
+          "years": "2024–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 220
+          },
+          "fact": "Hot hatch elétrico feito sobre o Renault 5 E-Tech."
+        }
+      ]
+    }
+  ]
+}

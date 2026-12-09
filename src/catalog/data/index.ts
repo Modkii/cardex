@@ -1,5 +1,6 @@
 // Gerado por `npm run catalog:import`. Não edite à mão.
 import type { BrandFile, CollectionsFile } from '../../domain/types';
+import alpine from './brands/alpine.json';
 import apollo from './brands/apollo.json';
 import astonMartin from './brands/aston-martin.json';
 import audi from './brands/audi.json';
@@ -9,6 +10,9 @@ import bugatti from './brands/bugatti.json';
 import byd from './brands/byd.json';
 import chery from './brands/chery.json';
 import chevrolet from './brands/chevrolet.json';
+import citroen from './brands/citroen.json';
+import dacia from './brands/dacia.json';
+import ds from './brands/ds.json';
 import ferrari from './brands/ferrari.json';
 import ford from './brands/ford.json';
 import hennessey from './brands/hennessey.json';
@@ -22,7 +26,9 @@ import mclaren from './brands/mclaren.json';
 import mercedesAmg from './brands/mercedes-amg.json';
 import nissan from './brands/nissan.json';
 import pagani from './brands/pagani.json';
+import peugeot from './brands/peugeot.json';
 import porsche from './brands/porsche.json';
+import renault from './brands/renault.json';
 import rimac from './brands/rimac.json';
 import ruf from './brands/ruf.json';
 import toyota from './brands/toyota.json';
@@ -31,5 +37,5 @@ import volvo from './brands/volvo.json';
 import wMotors from './brands/w-motors.json';
 import collections from './collections.json';
 
-export const brandFiles = [apollo, astonMartin, audi, bmwM, brabus, bugatti, byd, chery, chevrolet, ferrari, ford, hennessey, hyundai, jac, kia, koenigsegg, lamborghini, mansory, mclaren, mercedesAmg, nissan, pagani, porsche, rimac, ruf, toyota, volkswagen, volvo, wMotors] as BrandFile[];
+export const brandFiles = [alpine, apollo, astonMartin, audi, bmwM, brabus, bugatti, byd, chery, chevrolet, citroen, dacia, ds, ferrari, ford, hennessey, hyundai, jac, kia, koenigsegg, lamborghini, mansory, mclaren, mercedesAmg, nissan, pagani, peugeot, porsche, renault, rimac, ruf, toyota, volkswagen, volvo, wMotors] as BrandFile[];
 export const collectionsFile = collections as CollectionsFile;
