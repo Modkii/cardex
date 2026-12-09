@@ -1,37 +1,27 @@
-﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações
-Z;240Z (S30);1969–1973;Raro;;151;;;;"Mostrou que um esportivo japonês podia ser bonito, rápido e barato; foi sucesso imediato nos Estados Unidos.";nissan-z-240z-s30;"Vendido como Datsun 240Z; no Japão, Fairlady Z. Potência da versão americana."
-Z;Fairlady Z432 (S30);1969–1972;Exótico;;160;;210;420;"Usa o motor do Skyline GT-R; 432 quer dizer 4 válvulas por cilindro, 3 carburadores e 2 comandos.";nissan-z-fairlady-z432-s30;
-Z;240Z Safari;1971–1973;Mítico;pista;;;;;Venceu o Rali Safari, no Quênia, em 1971 e 1973.;nissan-z-240z-safari;
-Z;300ZX (Z31);1983–1989;Raro;;;;;;Estreou o motor V6 na linha Z.;nissan-z-300zx-z31;
-Z;300ZX Twin Turbo (Z32);1989–2000;Raro;;280;;250;;Um dos primeiros carros de série projetados em computador.;nissan-z-300zx-twin-turbo-z32;"280 cv no Japão e na Europa; 300 hp nos Estados Unidos."
-Z;350Z (Z33);2002–2009;Comum;;280;5,9;250;;Trouxe o Z de volta depois de alguns anos fora do mercado americano.;nissan-z-350z-z33;A partir de 2007, 313 cv.
-Z;370Z (Z34);2008–2020;Comum;;331;5,3;250;;Primeiro carro de câmbio manual que acerta sozinho o giro do motor nas reduções.;nissan-z-370z-z34;
-Z;370Z Nismo;2009–2020;Raro;;344;5,2;250;;;nissan-z-370z-nismo;Raridade é palpite.
-Z;Z (RZ34);2022–hoje;Raro;;405;;250;;"Voltou ao V6 biturbo e manteve o câmbio manual; o desenho cita o 240Z na frente e o 300ZX na traseira.";nissan-z-z-rz34;Raridade é palpite.
-Z;Z Nismo (RZ34);2023–hoje;Épico;;426;;;;;nissan-z-z-nismo-rz34;Raridade é palpite.
-Skyline GT-R;Hakosuka (KPGC10);1969–1972;Lendário;;160;;200;1945;Hakosuka junta hako, caixa em japonês, e suka, de Skyline.;nissan-skyline-gt-r-hakosuka-kpgc10;Unidades: sedã e cupê somados.
-Skyline GT-R;Kenmeri (KPGC110);1973;Exótico;;160;;;197;"Só 197 foram feitos antes de as leis de emissões encerrarem a produção; o GT-R só voltaria em 1989.";nissan-skyline-gt-r-kenmeri-kpgc110;
-Skyline GT-R;R32;1989–1994;Raro;;280;;;43937;A imprensa australiana o apelidou de Godzilla depois de ele dominar as corridas de turismo de lá.;nissan-skyline-gt-r-r32;No Japão, a velocidade era limitada a 180 km/h.
-Skyline GT-R;R32 Nismo;1990;Exótico;;280;;;560;Série de homologação para o Grupo A: 500 de rua e 60 que viraram carros de corrida.;nissan-skyline-gt-r-r32-nismo;
-Skyline GT-R;R32 Grupo A;1990–1993;Mítico;pista;;;;;Venceu as 29 corridas do campeonato japonês de turismo entre 1990 e 1993.;nissan-skyline-gt-r-r32-grupo-a;
-Skyline GT-R;R33;1995–1998;Épico;;280;;;16668;Fez 7min59s em Nürburgring, a primeira volta abaixo de 8 minutos de um carro de série.;nissan-skyline-gt-r-r33;
-Skyline GT-R;R33 LM;1995;Mítico;;;;;1;"Único exemplar de rua, feito para homologar o carro de Le Mans; nunca foi vendido.";nissan-skyline-gt-r-r33-lm;
-Skyline GT-R;R33 Nismo 400R;1996–1998;Exótico;;400;;;44;"O motor 2.8 veio do programa de Le Mans; a meta era fazer 100, mas só 44 saíram.";nissan-skyline-gt-r-r33-nismo-400r;
-Skyline GT-R;R34;1999–2002;Raro;;280;;;11578;Ficou famoso nos jogos Gran Turismo e no filme + Velozes + Furiosos, de 2003.;nissan-skyline-gt-r-r34;
-Skyline GT-R;R34 V-Spec II Nür;2002;Lendário;;280;;;718;"Despedida do R34; Nür é de Nürburgring, onde o GT-R foi desenvolvido.";nissan-skyline-gt-r-r34-v-spec-ii-nur;Houve também 285 M-Spec Nür.
-Skyline GT-R;R34 Nismo Z-Tune;2003–2005;Exótico;;500;;;19;A Nismo comprou carros usados com menos de 30 mil km e os refez à mão, com um motor 2.8 de 500 cv.;nissan-skyline-gt-r-r34-nismo-z-tune;
-GT-R;R35;2007–2025;Comum;;480;3,5;310;;Cada motor é montado à mão por um só artesão, chamado takumi, que assina uma plaquinha no bloco.;nissan-gt-r-r35;"Ficha de 2007; as últimas tinham 570 cv. Cerca de 48 mil unidades."
-GT-R;Nismo GT500;2008–2021;Mítico;pista;;;;;Campeão do Super GT em 2008, 2011, 2012, 2014 e 2015.;nissan-gt-r-nismo-gt500;
-GT-R;Nismo GT3;2012–hoje;Mítico;pista;;;;;Venceu as 12 Horas de Bathurst de 2015.;nissan-gt-r-nismo-gt3;
-GT-R;R35 Nismo;2014–2025;Épico;;600;;315;;Fez 7min08s679 em Nürburgring em 2013.;nissan-gt-r-r35-nismo;Raridade é palpite.
-GT-R;GT-R50 by Italdesign;2020–2022;Exótico;;720;;;50;"Comemora os 50 anos do GT-R e da Italdesign; cada um custava cerca de 1 milhão de euros.";nissan-gt-r-gt-r50-by-italdesign;"Eram 50 previstas; confira quantas foram feitas."
-Silvia;S13;1988–1994;Raro;;;;;;Leve, de tração traseira e fácil de preparar, virou o carro símbolo do drift.;nissan-silvia-s13;
-Silvia;180SX;1989–1998;Raro;;;;;;"Versão hatch do S13, com faróis escamoteáveis; na Europa chamava-se 200SX.";nissan-silvia-180sx;
-Silvia;S14;1993–1998;Raro;;220;;;;;nissan-silvia-s14;
-Silvia;S15;1999–2002;Raro;;250;;;;"Última geração do Silvia; a Spec-R tinha 250 cv e câmbio de seis marchas.";nissan-silvia-s15;Raridade é palpite.
-Pulsar;GTI-R;1990–1994;Épico;;230;;;;Hatch com tração integral e 230 cv, feito para homologar o carro do Mundial de Rali.;nissan-pulsar-gti-r;Raridade é palpite.
-R91CP;R91CP;1991–1992;Mítico;pista;;;;;Venceu as 24 Horas de Daytona de 1992.;nissan-r91cp;
-R390 GT1;R390 GT1;1997–1998;Mítico;pista;;;;;Em Le Mans de 1998, os quatro carros terminaram entre os dez primeiros, com um terceiro lugar.;nissan-r390-gt1;
-R390 GT1;R390 GT1 (rua);1998;Mítico;;550;3,9;354;1;"Versão de rua feita para homologar o carro de Le Mans; ficou no acervo da Nissan.";nissan-r390-gt1-r390-gt1-rua;Unidades: 1 ou 2, conforme a fonte.
-DeltaWing;DeltaWing;2012;Mítico;pista;;;;;Correu em Le Mans em 2012 como carro experimental, com metade do peso e da potência dos outros protótipos.;nissan-deltawing;
-GT-R LM Nismo;GT-R LM Nismo;2015;Mítico;pista;;;;;"Protótipo de Le Mans com motor dianteiro e tração dianteira; correu uma só vez, em 2015.";nissan-gt-r-lm-nismo;
+﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações;IDs antigos
+Z;240Z (S30);1969–1973;Raro;;151;;;;"Mostrou que um esportivo japonês podia ser bonito, rápido e barato; foi sucesso imediato nos Estados Unidos.";nissan-z-240z-s30;"Junta 240Z e Fairlady Z432. Vendido como Datsun 240Z; no Japão, Fairlady Z. Potência da versão americana.";nissan-z-fairlady-z432-s30
+Z;240Z de rali (Safari);1971–1973;Mítico;pista;;;;;Venceu o Rali Safari, no Quênia, em 1971 e 1973.;nissan-z-240z-safari;;
+Z;300ZX (Z31);1983–1989;Raro;;;;;;Estreou o motor V6 na linha Z.;nissan-z-300zx-z31;;
+Z;300ZX Twin Turbo (Z32);1989–2000;Raro;;280;;250;;Um dos primeiros carros de série projetados em computador.;nissan-z-300zx-twin-turbo-z32;"280 cv no Japão e na Europa; 300 hp nos Estados Unidos.";
+Z;350Z (Z33);2002–2009;Comum;;280;5,9;250;;Trouxe o Z de volta depois de alguns anos fora do mercado americano.;nissan-z-350z-z33;A partir de 2007, 313 cv.;
+Z;370Z (Z34);2008–2020;Comum;;331;5,3;250;;Primeiro carro de câmbio manual que acerta sozinho o giro do motor nas reduções.;nissan-z-370z-z34;Junta 370Z e 370Z Nismo.;nissan-z-370z-nismo
+Z;Z (RZ34);2022–hoje;Raro;;405;;250;;"Voltou ao V6 biturbo e manteve o câmbio manual; o desenho cita o 240Z na frente e o 300ZX na traseira.";nissan-z-z-rz34;Junta Z e Z Nismo. Raridade é palpite.;nissan-z-z-nismo-rz34
+Skyline GT-R;Hakosuka (KPGC10);1969–1972;Lendário;;160;;200;1945;Hakosuka junta hako, caixa em japonês, e suka, de Skyline.;nissan-skyline-gt-r-hakosuka-kpgc10;Unidades: sedã e cupê somados.;
+Skyline GT-R;Kenmeri (KPGC110);1973;Exótico;;160;;;197;"Só 197 foram feitos antes de as leis de emissões encerrarem a produção; o GT-R só voltaria em 1989.";nissan-skyline-gt-r-kenmeri-kpgc110;;
+Skyline GT-R;R32;1989–1994;Raro;;280;;;44497;A imprensa australiana o apelidou de Godzilla depois de ele dominar as corridas de turismo de lá.;nissan-skyline-gt-r-r32;"Junta R32 e R32 Nismo. Unidades somadas (43937 + 560); as Nismo podem já estar no total, confira. No Japão, a velocidade era limitada a 180 km/h.";nissan-skyline-gt-r-r32-nismo
+Skyline GT-R;R32 de corrida (Grupo A);1990–1993;Mítico;pista;;;;;Venceu as 29 corridas do campeonato japonês de turismo entre 1990 e 1993.;nissan-skyline-gt-r-r32-grupo-a;;
+Skyline GT-R;R33;1995–1998;Épico;;280;;;16713;Fez 7min59s em Nürburgring, a primeira volta abaixo de 8 minutos de um carro de série.;nissan-skyline-gt-r-r33;Junta R33, R33 LM (exemplar único de rua) e Nismo 400R. Unidades somadas (16668 + 1 + 44).;nissan-skyline-gt-r-r33-lm, nissan-skyline-gt-r-r33-nismo-400r
+Skyline GT-R;R34;1999–2005;Raro;;280;;;12315;Ficou famoso nos jogos Gran Turismo e no filme + Velozes + Furiosos, de 2003.;nissan-skyline-gt-r-r34;"Junta R34, V-Spec II Nür e Nismo Z-Tune. Unidades somadas (11578 + 718 + 19); os Z-Tune foram refeitos de R34 usados e os Nür podem já estar no total, confira. Houve também 285 M-Spec Nür.";nissan-skyline-gt-r-r34-v-spec-ii-nur, nissan-skyline-gt-r-r34-nismo-z-tune
+GT-R;R35;2007–2025;Comum;;480;3,5;310;;Cada motor é montado à mão por um só artesão, chamado takumi, que assina uma plaquinha no bloco.;nissan-gt-r-r35;"Junta R35 e R35 Nismo. Ficha de 2007; as últimas tinham 570 cv. Cerca de 48 mil unidades.";nissan-gt-r-r35-nismo
+GT-R;GT-R de corrida;2008–hoje;Mítico;pista;;;;;"Como GT500, foi campeão do Super GT em 2008, 2011, 2012, 2014 e 2015; como GT3, venceu as 12 Horas de Bathurst de 2015.";nissan-gt-r-nismo-gt500;Junta Nismo GT500 e Nismo GT3.;nissan-gt-r-nismo-gt3
+GT-R;GT-R50 by Italdesign;2020–2022;Exótico;;720;;;50;"Comemora os 50 anos do GT-R e da Italdesign; cada um custava cerca de 1 milhão de euros.";nissan-gt-r-gt-r50-by-italdesign;"Eram 50 previstas; confira quantas foram feitas.";
+Silvia;S13;1988–1994;Raro;;;;;;Leve, de tração traseira e fácil de preparar, virou o carro símbolo do drift.;nissan-silvia-s13;;
+Silvia;180SX;1989–1998;Raro;;;;;;"Versão hatch do S13, com faróis escamoteáveis; na Europa chamava-se 200SX.";nissan-silvia-180sx;;
+Silvia;S14;1993–1998;Raro;;220;;;;;nissan-silvia-s14;;
+Silvia;S15;1999–2002;Raro;;250;;;;"Última geração do Silvia; a Spec-R tinha 250 cv e câmbio de seis marchas.";nissan-silvia-s15;Raridade é palpite.;
+Pulsar;GTI-R;1990–1994;Épico;;230;;;;Hatch com tração integral e 230 cv, feito para homologar o carro do Mundial de Rali.;nissan-pulsar-gti-r;Raridade é palpite.;
+R91CP;R91CP;1991–1992;Mítico;pista;;;;;Venceu as 24 Horas de Daytona de 1992.;nissan-r91cp;;
+R390 GT1;R390 GT1;1997–1998;Mítico;pista;;;;;Em Le Mans de 1998, os quatro carros terminaram entre os dez primeiros, com um terceiro lugar.;nissan-r390-gt1;;
+R390 GT1;R390 GT1 (rua);1998;Mítico;;550;3,9;354;1;"Versão de rua feita para homologar o carro de Le Mans; ficou no acervo da Nissan.";nissan-r390-gt1-r390-gt1-rua;Unidades: 1 ou 2, conforme a fonte.;
+DeltaWing;DeltaWing;2012;Mítico;pista;;;;;Correu em Le Mans em 2012 como carro experimental, com metade do peso e da potência dos outros protótipos.;nissan-deltawing;;
+GT-R LM Nismo;GT-R LM Nismo;2015;Mítico;pista;;;;;"Protótipo de Le Mans com motor dianteiro e tração dianteira; correu uma só vez, em 2015.";nissan-gt-r-lm-nismo;;

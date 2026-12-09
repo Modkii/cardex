@@ -56,7 +56,7 @@
       "generations": [
         {
           "id": "toyota-ae86-sprinter-trueno",
-          "name": "Sprinter Trueno",
+          "name": "AE86",
           "years": "1983–1987",
           "rarity": "raro",
           "tags": [
@@ -65,20 +65,10 @@
           "specs": {
             "hp": 130
           },
-          "fact": "É o carro de Takumi Fujiwara no mangá Initial D; hachi-roku, como é chamado, quer dizer oito-seis."
-        },
-        {
-          "id": "toyota-ae86-corolla-levin",
-          "name": "Corolla Levin",
-          "years": "1983–1987",
-          "rarity": "raro",
-          "tags": [
-            "anos-80"
-          ],
-          "specs": {
-            "hp": 130
-          },
-          "fact": "Irmão do Trueno com faróis fixos; foi com um AE86 que Keiichi Tsuchiya, o Drift King, ficou famoso."
+          "fact": "É o carro de Takumi Fujiwara no mangá Initial D; foi com um AE86 que Keiichi Tsuchiya, o Drift King, ficou famoso.",
+          "formerIds": [
+            "toyota-ae86-corolla-levin"
+          ]
         }
       ]
     },
@@ -168,7 +158,7 @@
         },
         {
           "id": "toyota-celica-gt-four-st185-grupo-a",
-          "name": "GT-Four ST185 Grupo A",
+          "name": "GT-Four de rali (ST185)",
           "years": "1992–1994",
           "rarity": "mitico",
           "tags": [
@@ -209,21 +199,10 @@
           "specs": {
             "hp": 235
           },
-          "fact": "Primeira geração vendida só como Supra, separada do Celica."
-        },
-        {
-          "id": "toyota-supra-a70-turbo-a",
-          "name": "A70 Turbo A",
-          "years": "1988",
-          "rarity": "exotico",
-          "tags": [
-            "anos-80"
-          ],
-          "specs": {
-            "hp": 270,
-            "unitsProduced": 500
-          },
-          "fact": "Série de 500 unidades para homologar o carro do Grupo A; todas pretas."
+          "fact": "Primeira geração vendida só como Supra, separada do Celica.",
+          "formerIds": [
+            "toyota-supra-a70-turbo-a"
+          ]
         },
         {
           "id": "toyota-supra-a80",
@@ -242,15 +221,18 @@
         },
         {
           "id": "toyota-supra-a80-gt500",
-          "name": "A80 GT500",
-          "years": "1995–2005",
+          "name": "Supra de corrida",
+          "years": "1995–hoje",
           "rarity": "mitico",
           "tags": [
             "pista",
             "anos-90"
           ],
           "specs": {},
-          "fact": "Campeão japonês de GT em 1997 com o Castrol TOM'S, pintura que ficou famosa em Gran Turismo."
+          "fact": "O A80 GT500 foi campeão japonês de GT em 1997 com o Castrol TOM'S, pintura que ficou famosa em Gran Turismo.",
+          "formerIds": [
+            "toyota-supra-gr-supra-gt4"
+          ]
         },
         {
           "id": "toyota-supra-gr-supra-a90",
@@ -265,31 +247,10 @@
             "zeroTo100": 4.3,
             "topSpeedKmh": 250
           },
-          "fact": "Desenvolvido com a BMW, que fornece o seis cilindros; é feito na Áustria, ao lado do Z4."
-        },
-        {
-          "id": "toyota-supra-gr-supra-gt4",
-          "name": "GR Supra GT4",
-          "years": "2020–hoje",
-          "rarity": "mitico",
-          "tags": [
-            "pista",
-            "anos-2020"
-          ],
-          "specs": {}
-        },
-        {
-          "id": "toyota-supra-gr-supra-a90-final-edition",
-          "name": "GR Supra A90 Final Edition",
-          "years": "2025",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 441
-          },
-          "fact": "Despedida da geração A90."
+          "fact": "Desenvolvido com a BMW, que fornece o seis cilindros; é feito na Áustria, ao lado do Z4.",
+          "formerIds": [
+            "toyota-supra-gr-supra-a90-final-edition"
+          ]
         }
       ]
     },
@@ -410,21 +371,10 @@
             "zeroTo100": 5.5,
             "topSpeedKmh": 230
           },
-          "fact": "Feito para homologar um carro de rali; o 1.6 turbo era o três cilindros de série mais potente do mundo."
-        },
-        {
-          "id": "toyota-gr-yaris-grmn",
-          "name": "GRMN",
-          "years": "2022",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 272,
-            "unitsProduced": 500
-          },
-          "fact": "Série de 500 unidades só para o Japão, sem banco traseiro."
+          "fact": "Feito para homologar um carro de rali; o 1.6 turbo era o três cilindros de série mais potente do mundo.",
+          "formerIds": [
+            "toyota-gr-yaris-grmn"
+          ]
         }
       ]
     },
@@ -444,20 +394,10 @@
           "specs": {
             "hp": 304
           },
-          "fact": "Usa o três cilindros turbo e a tração integral do GR Yaris."
-        },
-        {
-          "id": "toyota-gr-corolla-morizo-edition",
-          "name": "Morizo Edition",
-          "years": "2023",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 304
-          },
-          "fact": "Sem banco traseiro; Morizo é o apelido que Akio Toyoda, da família fundadora, usa nas corridas."
+          "fact": "Usa o três cilindros turbo e a tração integral do GR Yaris.",
+          "formerIds": [
+            "toyota-gr-corolla-morizo-edition"
+          ]
         }
       ]
     },

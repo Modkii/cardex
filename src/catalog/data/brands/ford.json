@@ -31,17 +31,20 @@
       "name": "Shelby Cobra",
       "generations": [
         {
-          "id": "ford-shelby-cobra-289",
-          "name": "289",
-          "years": "1962–1965",
+          "id": "ford-shelby-cobra-427",
+          "name": "Shelby Cobra",
+          "years": "1962–1967",
           "rarity": "exotico",
           "tags": [
             "anos-60"
           ],
           "specs": {
-            "hp": 275
+            "hp": 431
           },
-          "fact": "Carroll Shelby pôs um V8 Ford num roadster inglês, o AC Ace, e criou um dos esportivos mais copiados do mundo."
+          "fact": "Carroll Shelby pôs um V8 Ford num roadster inglês, o AC Ace, e criou um dos esportivos mais copiados do mundo.",
+          "formerIds": [
+            "ford-shelby-cobra-289"
+          ]
         },
         {
           "id": "ford-shelby-cobra-daytona-coupe",
@@ -56,19 +59,6 @@
             "unitsProduced": 6
           },
           "fact": "Só seis foram feitos; em 1965 deram aos Estados Unidos o primeiro título mundial de GT."
-        },
-        {
-          "id": "ford-shelby-cobra-427",
-          "name": "427",
-          "years": "1965–1967",
-          "rarity": "exotico",
-          "tags": [
-            "anos-60"
-          ],
-          "specs": {
-            "hp": 431
-          },
-          "fact": "Com o V8 7.0, ia de 0 a 160 km/h e freava até parar em menos de 14 segundos."
         }
       ]
     },
@@ -78,8 +68,8 @@
       "name": "GT40",
       "generations": [
         {
-          "id": "ford-gt40-mk-i",
-          "name": "Mk I",
+          "id": "ford-gt40-mk-ii",
+          "name": "GT40 de corrida",
           "years": "1964–1969",
           "rarity": "mitico",
           "tags": [
@@ -87,23 +77,15 @@
             "anos-60"
           ],
           "specs": {},
-          "fact": "O mesmo carro, o chassi 1075, venceu Le Mans em 1968 e 1969; o 40 do nome é a altura em polegadas."
-        },
-        {
-          "id": "ford-gt40-mk-ii",
-          "name": "Mk II",
-          "years": "1966",
-          "rarity": "mitico",
-          "tags": [
-            "pista",
-            "anos-60"
-          ],
-          "specs": {},
-          "fact": "Fez 1-2-3 em Le Mans em 1966 e encerrou o domínio da Ferrari, história contada no filme Ford vs Ferrari."
+          "fact": "O Mk II fez 1-2-3 em Le Mans em 1966, história do filme Ford vs Ferrari; o 40 do nome é a altura do carro em polegadas.",
+          "formerIds": [
+            "ford-gt40-mk-i",
+            "ford-gt40-mk-iv"
+          ]
         },
         {
           "id": "ford-gt40-mk-iii",
-          "name": "Mk III",
+          "name": "GT40 de rua (Mk III)",
           "years": "1967–1969",
           "rarity": "mitico",
           "tags": [
@@ -114,18 +96,6 @@
             "unitsProduced": 7
           },
           "fact": "Versão de rua, com quatro faróis e porta-malas; só sete foram feitas."
-        },
-        {
-          "id": "ford-gt40-mk-iv",
-          "name": "Mk IV",
-          "years": "1967",
-          "rarity": "mitico",
-          "tags": [
-            "pista",
-            "anos-60"
-          ],
-          "specs": {},
-          "fact": "Venceu Le Mans em 1967 com Dan Gurney e A. J. Foyt; no pódio, Gurney inventou o banho de champanhe."
         }
       ]
     },
@@ -143,114 +113,31 @@
             "anos-60"
           ],
           "specs": {},
-          "fact": "Lançado em abril de 1964, teve 22 mil pedidos no primeiro dia e criou a categoria dos pony cars."
+          "fact": "Lançado em abril de 1964, teve 22 mil pedidos no primeiro dia e criou a categoria dos pony cars.",
+          "formerIds": [
+            "ford-mustang-shelby-gt350-1965",
+            "ford-mustang-shelby-gt500-1967",
+            "ford-mustang-gt-390-fastback-1968",
+            "ford-mustang-shelby-gt500kr",
+            "ford-mustang-mach-1-1969",
+            "ford-mustang-boss-302",
+            "ford-mustang-boss-429"
+          ]
         },
         {
-          "id": "ford-mustang-shelby-gt350-1965",
-          "name": "Shelby GT350 (1965)",
-          "years": "1965–1966",
-          "rarity": "lendario",
-          "tags": [
-            "anos-60"
-          ],
-          "specs": {
-            "hp": 310,
-            "unitsProduced": 2940
-          },
-          "fact": "Carroll Shelby transformou o Mustang em carro de corrida para a rua; os de 1965 eram todos brancos."
-        },
-        {
-          "id": "ford-mustang-shelby-gt350r-1965",
-          "name": "Shelby GT350R (1965)",
-          "years": "1965",
+          "id": "ford-mustang-gt3",
+          "name": "Mustang de corrida",
+          "years": "1965–hoje",
           "rarity": "mitico",
           "tags": [
             "pista",
             "anos-60"
           ],
-          "specs": {
-            "unitsProduced": 36
-          },
-          "fact": "Na primeira corrida, com Ken Miles, saltou com as quatro rodas no ar e ganhou o apelido de Flying Mustang."
-        },
-        {
-          "id": "ford-mustang-shelby-gt500-1967",
-          "name": "Shelby GT500 (1967)",
-          "years": "1967",
-          "rarity": "lendario",
-          "tags": [
-            "anos-60"
-          ],
-          "specs": {
-            "hp": 360,
-            "unitsProduced": 2048
-          },
-          "fact": "O Eleanor do filme 60 Segundos, de 2000, é um Mustang 1967 caracterizado como GT500."
-        },
-        {
-          "id": "ford-mustang-gt-390-fastback-1968",
-          "name": "GT 390 Fastback (1968)",
-          "years": "1968",
-          "rarity": "raro",
-          "tags": [
-            "anos-60"
-          ],
-          "specs": {
-            "hp": 329
-          },
-          "fact": "É o carro de Steve McQueen na perseguição do filme Bullitt."
-        },
-        {
-          "id": "ford-mustang-shelby-gt500kr",
-          "name": "Shelby GT500KR",
-          "years": "1968",
-          "rarity": "lendario",
-          "tags": [
-            "anos-60"
-          ],
-          "specs": {
-            "hp": 340
-          },
-          "fact": "KR é King of the Road, rei da estrada."
-        },
-        {
-          "id": "ford-mustang-mach-1-1969",
-          "name": "Mach 1 (1969)",
-          "years": "1969–1970",
-          "rarity": "raro",
-          "tags": [
-            "anos-60"
-          ],
           "specs": {},
-          "fact": "Tinha capô preto fosco e podia vir com uma tomada de ar que vibrava junto com o motor."
-        },
-        {
-          "id": "ford-mustang-boss-302",
-          "name": "Boss 302",
-          "years": "1969–1970",
-          "rarity": "epico",
-          "tags": [
-            "anos-60"
-          ],
-          "specs": {
-            "hp": 294,
-            "unitsProduced": 8641
-          },
-          "fact": "Feito para homologar o carro da Trans-Am, campeão em 1970 com Parnelli Jones."
-        },
-        {
-          "id": "ford-mustang-boss-429",
-          "name": "Boss 429",
-          "years": "1969–1970",
-          "rarity": "lendario",
-          "tags": [
-            "anos-60"
-          ],
-          "specs": {
-            "hp": 380,
-            "unitsProduced": 1358
-          },
-          "fact": "Existiu para homologar um motor da NASCAR; o V8 era tão largo que o cofre precisou ser refeito."
+          "fact": "O GT3 levou o Mustang de volta a Le Mans em 2024; em 1965, o Shelby GT350R de Ken Miles saltou com as quatro rodas no ar e ganhou o apelido de Flying Mustang.",
+          "formerIds": [
+            "ford-mustang-shelby-gt350r-1965"
+          ]
         },
         {
           "id": "ford-mustang-fox-body-3-geracao",
@@ -261,20 +148,10 @@
             "anos-70"
           ],
           "specs": {},
-          "fact": "Ficou 15 anos em linha; o 5.0 leve e barato fez dele o queridinho das arrancadas."
-        },
-        {
-          "id": "ford-mustang-svt-cobra-r-1993",
-          "name": "SVT Cobra R (1993)",
-          "years": "1993",
-          "rarity": "exotico",
-          "tags": [
-            "anos-90"
-          ],
-          "specs": {
-            "hp": 238,
-            "unitsProduced": 107
-          }
+          "fact": "Ficou 15 anos em linha; o 5.0 leve e barato fez dele o queridinho das arrancadas.",
+          "formerIds": [
+            "ford-mustang-svt-cobra-r-1993"
+          ]
         },
         {
           "id": "ford-mustang-sn95-4-geracao",
@@ -284,34 +161,12 @@
           "tags": [
             "anos-90"
           ],
-          "specs": {}
-        },
-        {
-          "id": "ford-mustang-svt-cobra-r-2000",
-          "name": "SVT Cobra R (2000)",
-          "years": "2000",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 390,
-            "unitsProduced": 300
-          },
-          "fact": "Sem banco traseiro, rádio nem ar-condicionado; as 300 unidades eram vermelhas."
-        },
-        {
-          "id": "ford-mustang-svt-cobra-2003",
-          "name": "SVT Cobra (2003)",
-          "years": "2003–2004",
-          "rarity": "raro",
-          "tags": [
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 395
-          },
-          "fact": "O V8 com compressor rendeu o apelido de Terminator."
+          "specs": {},
+          "fact": "O SVT Cobra de 2003 e 2004 ganhou o apelido de Terminator por causa do V8 com compressor.",
+          "formerIds": [
+            "ford-mustang-svt-cobra-r-2000",
+            "ford-mustang-svt-cobra-2003"
+          ]
         },
         {
           "id": "ford-mustang-s197-5-geracao",
@@ -324,32 +179,11 @@
           "specs": {
             "hp": 304
           },
-          "fact": "O desenho retrô retomou as linhas dos fastbacks dos anos 60."
-        },
-        {
-          "id": "ford-mustang-shelby-gt500-s197",
-          "name": "Shelby GT500 (S197)",
-          "years": "2007–2014",
-          "rarity": "raro",
-          "tags": [
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 507
-          },
-          "fact": "A versão de 2013, com 671 cv, passava de 320 km/h."
-        },
-        {
-          "id": "ford-mustang-boss-302-2012",
-          "name": "Boss 302 (2012)",
-          "years": "2012–2013",
-          "rarity": "raro",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 450
-          }
+          "fact": "O desenho retrô retomou as linhas dos fastbacks dos anos 60.",
+          "formerIds": [
+            "ford-mustang-shelby-gt500-s197",
+            "ford-mustang-boss-302-2012"
+          ]
         },
         {
           "id": "ford-mustang-s550-6-geracao",
@@ -364,59 +198,13 @@
             "zeroTo100": 4.8,
             "topSpeedKmh": 250
           },
-          "fact": "Primeiro Mustang vendido oficialmente no mundo todo, com suspensão traseira independente."
-        },
-        {
-          "id": "ford-mustang-shelby-gt350-s550",
-          "name": "Shelby GT350 (S550)",
-          "years": "2015–2020",
-          "rarity": "raro",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 533
-          },
-          "fact": "O V8 5.2 de virabrequim plano, apelidado de Voodoo, gira a 8.250 rpm."
-        },
-        {
-          "id": "ford-mustang-shelby-gt350r-s550",
-          "name": "Shelby GT350R (S550)",
-          "years": "2015–2020",
-          "rarity": "epico",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 533
-          },
-          "fact": "Primeiro carro de grande série com rodas de fibra de carbono."
-        },
-        {
-          "id": "ford-mustang-shelby-gt500-s550",
-          "name": "Shelby GT500 (S550)",
-          "years": "2020–2022",
-          "rarity": "raro",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 771,
-            "topSpeedKmh": 290
-          },
-          "fact": "Com 771 cv, era o Ford de rua mais potente até então."
-        },
-        {
-          "id": "ford-mustang-mach-1-s550",
-          "name": "Mach 1 (S550)",
-          "years": "2021–2023",
-          "rarity": "raro",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 483
-          }
+          "fact": "Primeiro Mustang vendido oficialmente no mundo todo, com suspensão traseira independente.",
+          "formerIds": [
+            "ford-mustang-shelby-gt350-s550",
+            "ford-mustang-shelby-gt350r-s550",
+            "ford-mustang-shelby-gt500-s550",
+            "ford-mustang-mach-1-s550"
+          ]
         },
         {
           "id": "ford-mustang-s650-7-geracao",
@@ -428,32 +216,11 @@
           ],
           "specs": {
             "hp": 488
-          }
-        },
-        {
-          "id": "ford-mustang-dark-horse",
-          "name": "Dark Horse",
-          "years": "2024–hoje",
-          "rarity": "raro",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 507
           },
-          "fact": "Primeiro nome novo entre as versões esportivas do Mustang em mais de vinte anos."
-        },
-        {
-          "id": "ford-mustang-gt3",
-          "name": "GT3",
-          "years": "2024–hoje",
-          "rarity": "mitico",
-          "tags": [
-            "pista",
-            "anos-2020"
-          ],
-          "specs": {},
-          "fact": "Levou o Mustang de volta às 24 Horas de Le Mans em 2024."
+          "fact": "O Dark Horse foi o primeiro nome novo entre as versões esportivas do Mustang em mais de vinte anos.",
+          "formerIds": [
+            "ford-mustang-dark-horse"
+          ]
         },
         {
           "id": "ford-mustang-gtd",
@@ -604,22 +371,12 @@
           ],
           "specs": {
             "hp": 250,
-            "unitsProduced": 200
+            "unitsProduced": 224
           },
-          "fact": "Motor central e tração integral para o Grupo B, que acabou em 1986, antes de o carro mostrar serviço."
-        },
-        {
-          "id": "ford-rs200-evolution",
-          "name": "Evolution",
-          "years": "1986",
-          "rarity": "mitico",
-          "tags": [
-            "anos-80"
-          ],
-          "specs": {
-            "unitsProduced": 24
-          },
-          "fact": "Por 12 anos teve o recorde de aceleração do Guinness: de 0 a 96 km/h em cerca de 3 segundos."
+          "fact": "Motor central e tração integral para o Grupo B; a Evolution teve por 12 anos o recorde de aceleração do Guinness, de 0 a 96 km/h em cerca de 3 segundos.",
+          "formerIds": [
+            "ford-rs200-evolution"
+          ]
         }
       ]
     },
@@ -639,23 +396,12 @@
           "specs": {
             "hp": 204,
             "topSpeedKmh": 240,
-            "unitsProduced": 5545
+            "unitsProduced": 6045
           },
-          "fact": "Hatch familiar com motor turbo Cosworth e um aerofólio enorme, feito para homologar o carro de turismo."
-        },
-        {
-          "id": "ford-sierra-rs500-cosworth",
-          "name": "RS500 Cosworth",
-          "years": "1987",
-          "rarity": "exotico",
-          "tags": [
-            "anos-80"
-          ],
-          "specs": {
-            "hp": 227,
-            "unitsProduced": 500
-          },
-          "fact": "Dominou os campeonatos de turismo do fim dos anos 80 e venceu Bathurst em 1988 e 1989."
+          "fact": "Hatch familiar com turbo Cosworth e aerofólio enorme, feito para homologar o carro de turismo; a RS500 venceu Bathurst em 1988 e 1989.",
+          "formerIds": [
+            "ford-sierra-rs500-cosworth"
+          ]
         }
       ]
     },
@@ -702,25 +448,12 @@
             "hp": 305,
             "zeroTo100": 5.9,
             "topSpeedKmh": 263,
-            "unitsProduced": 11500
+            "unitsProduced": 12000
           },
-          "fact": "Usa um cinco cilindros turbo de origem Volvo."
-        },
-        {
-          "id": "ford-focus-rs-mk2-rs500",
-          "name": "Mk2 RS500",
-          "years": "2010",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 350,
-            "zeroTo100": 5.6,
-            "topSpeedKmh": 265,
-            "unitsProduced": 500
-          },
-          "fact": "Série final de 500 unidades, todas em preto fosco."
+          "fact": "Usa um cinco cilindros turbo de origem Volvo.",
+          "formerIds": [
+            "ford-focus-rs-mk2-rs500"
+          ]
         },
         {
           "id": "ford-focus-rs-mk3",
@@ -777,43 +510,19 @@
         },
         {
           "id": "ford-gt-gt-lm-gte",
-          "name": "GT LM GTE",
-          "years": "2016–2019",
+          "name": "GT de corrida",
+          "years": "2016–2023",
           "rarity": "mitico",
           "tags": [
             "pista",
             "anos-2010"
           ],
           "specs": {},
-          "fact": "Venceu a classe em Le Mans em 2016, exatos 50 anos depois do 1-2-3 do GT40."
-        },
-        {
-          "id": "ford-gt-gt-mk-ii",
-          "name": "GT Mk II",
-          "years": "2019–2022",
-          "rarity": "exotico",
-          "tags": [
-            "pista",
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 710,
-            "unitsProduced": 45
-          }
-        },
-        {
-          "id": "ford-gt-gt-mk-iv",
-          "name": "GT Mk IV",
-          "years": "2023",
-          "rarity": "exotico",
-          "tags": [
-            "pista",
-            "anos-2020"
-          ],
-          "specs": {
-            "unitsProduced": 67
-          },
-          "fact": "Despedida do GT: foram 67, em referência à vitória de 1967 em Le Mans."
+          "fact": "Venceu a classe em Le Mans em 2016, exatos 50 anos depois do 1-2-3 do GT40.",
+          "formerIds": [
+            "ford-gt-gt-mk-ii",
+            "ford-gt-gt-mk-iv"
+          ]
         }
       ]
     },

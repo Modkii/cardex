@@ -1,58 +1,32 @@
-﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações
-Thunderbird;Thunderbird (1955);1955–1957;Raro;;;;;53166;"Resposta da Ford ao Corvette, com dois lugares; vendeu muito mais que o rival nos primeiros anos.";ford-thunderbird-thunderbird-1955;
-Shelby Cobra;289;1962–1965;Exótico;;275;;;;Carroll Shelby pôs um V8 Ford num roadster inglês, o AC Ace, e criou um dos esportivos mais copiados do mundo.;ford-shelby-cobra-289;"É Shelby/AC com motor Ford; tire se quiser só Ford. Cerca de 650 unidades."
-Shelby Cobra;Daytona Coupe;1964–1965;Mítico;pista;;;;6;"Só seis foram feitos; em 1965 deram aos Estados Unidos o primeiro título mundial de GT.";ford-shelby-cobra-daytona-coupe;
-Shelby Cobra;427;1965–1967;Exótico;;431;;;;Com o V8 7.0, ia de 0 a 160 km/h e freava até parar em menos de 14 segundos.;ford-shelby-cobra-427;Cerca de 350 unidades. É o carro copiado pela maioria das réplicas.
-GT40;Mk I;1964–1969;Mítico;pista;;;;;"O mesmo carro, o chassi 1075, venceu Le Mans em 1968 e 1969; o 40 do nome é a altura em polegadas.";ford-gt40-mk-i;
-GT40;Mk II;1966;Mítico;pista;;;;;Fez 1-2-3 em Le Mans em 1966 e encerrou o domínio da Ferrari, história contada no filme Ford vs Ferrari.;ford-gt40-mk-ii;
-GT40;Mk III;1967–1969;Mítico;;310;;;7;"Versão de rua, com quatro faróis e porta-malas; só sete foram feitas.";ford-gt40-mk-iii;
-GT40;Mk IV;1967;Mítico;pista;;;;;"Venceu Le Mans em 1967 com Dan Gurney e A. J. Foyt; no pódio, Gurney inventou o banho de champanhe.";ford-gt40-mk-iv;
-Mustang;1ª geração;1964–1973;Raro;;;;;;Lançado em abril de 1964, teve 22 mil pedidos no primeiro dia e criou a categoria dos pony cars.;ford-mustang-1-geracao;
-Mustang;Shelby GT350 (1965);1965–1966;Lendário;;310;;;2940;"Carroll Shelby transformou o Mustang em carro de corrida para a rua; os de 1965 eram todos brancos.";ford-mustang-shelby-gt350-1965;
-Mustang;Shelby GT350R (1965);1965;Mítico;pista;;;;36;Na primeira corrida, com Ken Miles, saltou com as quatro rodas no ar e ganhou o apelido de Flying Mustang.;ford-mustang-shelby-gt350r-1965;
-Mustang;Shelby GT500 (1967);1967;Lendário;;360;;;2048;O Eleanor do filme 60 Segundos, de 2000, é um Mustang 1967 caracterizado como GT500.;ford-mustang-shelby-gt500-1967;
-Mustang;GT 390 Fastback (1968);1968;Raro;;329;;;;É o carro de Steve McQueen na perseguição do filme Bullitt.;ford-mustang-gt-390-fastback-1968;
-Mustang;Shelby GT500KR;1968;Lendário;;340;;;;KR é King of the Road, rei da estrada.;ford-mustang-shelby-gt500kr;Cerca de 1.570 unidades, somando fastback e conversível. Potência declarada.
-Mustang;Mach 1 (1969);1969–1970;Raro;;;;;;Tinha capô preto fosco e podia vir com uma tomada de ar que vibrava junto com o motor.;ford-mustang-mach-1-1969;
-Mustang;Boss 302;1969–1970;Épico;;294;;;8641;Feito para homologar o carro da Trans-Am, campeão em 1970 com Parnelli Jones.;ford-mustang-boss-302;
-Mustang;Boss 429;1969–1970;Lendário;;380;;;1358;"Existiu para homologar um motor da NASCAR; o V8 era tão largo que o cofre precisou ser refeito.";ford-mustang-boss-429;
-Mustang;Fox Body (3ª geração);1979–1993;Raro;;;;;;"Ficou 15 anos em linha; o 5.0 leve e barato fez dele o queridinho das arrancadas.";ford-mustang-fox-body-3-geracao;
-Mustang;SVT Cobra R (1993);1993;Exótico;;238;;;107;;ford-mustang-svt-cobra-r-1993;
-Mustang;SN95 (4ª geração);1994–2004;Raro;;;;;;;ford-mustang-sn95-4-geracao;
-Mustang;SVT Cobra R (2000);2000;Lendário;;390;;;300;"Sem banco traseiro, rádio nem ar-condicionado; as 300 unidades eram vermelhas.";ford-mustang-svt-cobra-r-2000;
-Mustang;SVT Cobra (2003);2003–2004;Raro;;395;;;;O V8 com compressor rendeu o apelido de Terminator.;ford-mustang-svt-cobra-2003;Cerca de 19 mil unidades.
-Mustang;S197 (5ª geração);2005–2014;Comum;;304;;;;O desenho retrô retomou as linhas dos fastbacks dos anos 60.;ford-mustang-s197-5-geracao;Ficha do GT 4.6.
-Mustang;Shelby GT500 (S197);2007–2014;Raro;;507;;;;A versão de 2013, com 671 cv, passava de 320 km/h.;ford-mustang-shelby-gt500-s197;Raridade é palpite.
-Mustang;Boss 302 (2012);2012–2013;Raro;;450;;;;;ford-mustang-boss-302-2012;Cerca de 8 mil unidades.
-Mustang;S550 (6ª geração);2015–2023;Comum;;421;4,8;250;;Primeiro Mustang vendido oficialmente no mundo todo, com suspensão traseira independente.;ford-mustang-s550-6-geracao;Ficha do GT 5.0 europeu.
-Mustang;Shelby GT350 (S550);2015–2020;Raro;;533;;;;O V8 5.2 de virabrequim plano, apelidado de Voodoo, gira a 8.250 rpm.;ford-mustang-shelby-gt350-s550;Raridade é palpite.
-Mustang;Shelby GT350R (S550);2015–2020;Épico;;533;;;;Primeiro carro de grande série com rodas de fibra de carbono.;ford-mustang-shelby-gt350r-s550;Raridade é palpite.
-Mustang;Shelby GT500 (S550);2020–2022;Raro;;771;;290;;Com 771 cv, era o Ford de rua mais potente até então.;ford-mustang-shelby-gt500-s550;Raridade é palpite.
-Mustang;Mach 1 (S550);2021–2023;Raro;;483;;;;;ford-mustang-mach-1-s550;Potência da versão vendida no Brasil.
-Mustang;S650 (7ª geração);2024–hoje;Comum;;488;;;;;ford-mustang-s650-7-geracao;Potência do GT vendido no Brasil.
-Mustang;Dark Horse;2024–hoje;Raro;;507;;;;Primeiro nome novo entre as versões esportivas do Mustang em mais de vinte anos.;ford-mustang-dark-horse;Raridade é palpite.
-Mustang;GT3;2024–hoje;Mítico;pista;;;;;Levou o Mustang de volta às 24 Horas de Le Mans em 2024.;ford-mustang-gt3;
-Mustang;GTD;2025–hoje;Épico;;826;;325;;Primeiro carro de série americano a baixar de 7 minutos em Nürburgring.;ford-mustang-gtd;Raridade é palpite.
-Capri;RS2600;1970–1974;Lendário;;150;;;3532;Campeão europeu de turismo em 1971 e 1972.;ford-capri-rs2600;
-Capri;Zakspeed Turbo;1978–1983;Mítico;pista;;;;;Campeão do DRM alemão em 1981 com Klaus Ludwig.;ford-capri-zakspeed-turbo;
-Escort;RS1600 (Mk1);1970–1974;Lendário;;;;;;Estreou o motor Cosworth BDA de 16 válvulas, que dominaria os ralis dos anos 70.;ford-escort-rs1600-mk1;Cerca de 1.100 unidades.
-Escort;RS1800 (Mk2);1975–1977;Exótico;;;;;;;ford-escort-rs1800-mk2;Cerca de 100 de rua, sem certeza.
-Escort;RS1800 (rali);1975–1981;Mítico;pista;;;;;Deu à Ford o título de construtores do Mundial de Rali em 1979 e os de pilotos a Björn Waldegård, em 1979, e Ari Vatanen, em 1981.;ford-escort-rs1800-rali;
-Escort;XR3;1980–1995;Raro;;;;;;Foi o esportivo dos sonhos no Brasil dos anos 80, onde ganhou também uma versão conversível.;ford-escort-xr3;No Brasil, de 1983 a 1995.
-Escort;RS Cosworth;1992–1996;Épico;;227;;;7145;"Por baixo da carroceria está a mecânica encurtada do Sierra Cosworth 4x4; o aerofólio duplo virou sua marca.";ford-escort-rs-cosworth;
-Maverick;GT;1973–1979;Épico;;197;;;;Com o V8 302, de 5 litros, é o muscle car brasileiro mais lembrado.;ford-maverick-gt;"Clássico brasileiro; tire se quiser só os americanos e europeus. Potência bruta. Raridade é palpite."
-RS200;RS200;1984–1986;Exótico;;250;;;200;Motor central e tração integral para o Grupo B, que acabou em 1986, antes de o carro mostrar serviço.;ford-rs200;Das 200 previstas, cerca de 150 foram vendidas.
-RS200;Evolution;1986;Mítico;;;;;24;Por 12 anos teve o recorde de aceleração do Guinness: de 0 a 96 km/h em cerca de 3 segundos.;ford-rs200-evolution;
-Sierra;RS Cosworth;1986–1987;Épico;;204;;240;5545;Hatch familiar com motor turbo Cosworth e um aerofólio enorme, feito para homologar o carro de turismo.;ford-sierra-rs-cosworth;
-Sierra;RS500 Cosworth;1987;Exótico;;227;;;500;Dominou os campeonatos de turismo do fim dos anos 80 e venceu Bathurst em 1988 e 1989.;ford-sierra-rs500-cosworth;
-Focus RS;RS WRC;1999–2010;Mítico;pista;;;;;Deu à Ford os títulos de construtores do Mundial de Rali em 2006 e 2007.;ford-focus-rs-rs-wrc;
-Focus RS;Mk1;2002–2003;Épico;;215;;;4501;Todas as unidades saíram no mesmo azul.;ford-focus-rs-mk1;
-Focus RS;Mk2;2009–2010;Raro;;305;5,9;263;11500;Usa um cinco cilindros turbo de origem Volvo.;ford-focus-rs-mk2;
-Focus RS;Mk2 RS500;2010;Lendário;;350;5,6;265;500;Série final de 500 unidades, todas em preto fosco.;ford-focus-rs-mk2-rs500;
-Focus RS;Mk3;2016–2018;Raro;;350;4,7;266;;"Primeiro Focus RS com tração integral; tinha um modo Drift de fábrica.";ford-focus-rs-mk3;Raridade é palpite.
-GT;GT (2005);2004–2006;Épico;;558;;330;4038;"Feito para o centenário da Ford; o desenho é quase um GT40 ampliado.";ford-gt-gt-2005;
-GT;GT (2017);2016–2022;Épico;;656;2,8;347;1350;Quem queria um precisava se candidatar, e a Ford escolhia os compradores.;ford-gt-gt-2017;
-GT;GT LM GTE;2016–2019;Mítico;pista;;;;;Venceu a classe em Le Mans em 2016, exatos 50 anos depois do 1-2-3 do GT40.;ford-gt-gt-lm-gte;
-GT;GT Mk II;2019–2022;Exótico;pista;710;;;45;;ford-gt-gt-mk-ii;Só de pista.
-GT;GT Mk IV;2023;Exótico;pista;;;;67;Despedida do GT: foram 67, em referência à vitória de 1967 em Le Mans.;ford-gt-gt-mk-iv;Só de pista.
-Fiesta WRC;Fiesta WRC;2017–2021;Mítico;pista;;;;;Com ele Sébastien Ogier foi campeão mundial de rali em 2017 e 2018.;ford-fiesta-wrc;
+﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações;IDs antigos
+Thunderbird;Thunderbird (1955);1955–1957;Raro;;;;;53166;"Resposta da Ford ao Corvette, com dois lugares; vendeu muito mais que o rival nos primeiros anos.";ford-thunderbird-thunderbird-1955;;
+Shelby Cobra;Shelby Cobra;1962–1967;Exótico;;431;;;;Carroll Shelby pôs um V8 Ford num roadster inglês, o AC Ace, e criou um dos esportivos mais copiados do mundo.;ford-shelby-cobra-427;"Junta 289 e 427. Potência do 427, o copiado pela maioria das réplicas. Cerca de 650 do 289 e 350 do 427. É Shelby/AC com motor Ford; tire se quiser só Ford.";ford-shelby-cobra-289
+Shelby Cobra;Daytona Coupe;1964–1965;Mítico;pista;;;;6;"Só seis foram feitos; em 1965 deram aos Estados Unidos o primeiro título mundial de GT.";ford-shelby-cobra-daytona-coupe;;
+GT40;GT40 de corrida;1964–1969;Mítico;pista;;;;;"O Mk II fez 1-2-3 em Le Mans em 1966, história do filme Ford vs Ferrari; o 40 do nome é a altura do carro em polegadas.";ford-gt40-mk-ii;Junta Mk I, Mk II e Mk IV.;ford-gt40-mk-i, ford-gt40-mk-iv
+GT40;GT40 de rua (Mk III);1967–1969;Mítico;;310;;;7;"Versão de rua, com quatro faróis e porta-malas; só sete foram feitas.";ford-gt40-mk-iii;;
+Mustang;1ª geração;1964–1973;Raro;;;;;;Lançado em abril de 1964, teve 22 mil pedidos no primeiro dia e criou a categoria dos pony cars.;ford-mustang-1-geracao;Junta a 1ª geração com Shelby GT350 e GT500 (inclusive o GT500KR), GT 390 Fastback (o do filme Bullitt), Mach 1, Boss 302 e Boss 429.;ford-mustang-shelby-gt350-1965, ford-mustang-shelby-gt500-1967, ford-mustang-gt-390-fastback-1968, ford-mustang-shelby-gt500kr, ford-mustang-mach-1-1969, ford-mustang-boss-302, ford-mustang-boss-429
+Mustang;Mustang de corrida;1965–hoje;Mítico;pista;;;;;"O GT3 levou o Mustang de volta a Le Mans em 2024; em 1965, o Shelby GT350R de Ken Miles saltou com as quatro rodas no ar e ganhou o apelido de Flying Mustang.";ford-mustang-gt3;Junta Shelby GT350R (1965) e Mustang GT3.;ford-mustang-shelby-gt350r-1965
+Mustang;Fox Body (3ª geração);1979–1993;Raro;;;;;;"Ficou 15 anos em linha; o 5.0 leve e barato fez dele o queridinho das arrancadas.";ford-mustang-fox-body-3-geracao;Junta Fox Body e SVT Cobra R (1993).;ford-mustang-svt-cobra-r-1993
+Mustang;SN95 (4ª geração);1994–2004;Raro;;;;;;O SVT Cobra de 2003 e 2004 ganhou o apelido de Terminator por causa do V8 com compressor.;ford-mustang-sn95-4-geracao;Junta SN95, SVT Cobra R (2000) e SVT Cobra (2003).;ford-mustang-svt-cobra-r-2000, ford-mustang-svt-cobra-2003
+Mustang;S197 (5ª geração);2005–2014;Comum;;304;;;;O desenho retrô retomou as linhas dos fastbacks dos anos 60.;ford-mustang-s197-5-geracao;Junta S197, Shelby GT500 (S197) e Boss 302 (2012). Ficha do GT 4.6.;ford-mustang-shelby-gt500-s197, ford-mustang-boss-302-2012
+Mustang;S550 (6ª geração);2015–2023;Comum;;421;4,8;250;;Primeiro Mustang vendido oficialmente no mundo todo, com suspensão traseira independente.;ford-mustang-s550-6-geracao;Junta S550, Shelby GT350, GT350R, GT500 e Mach 1. Ficha do GT 5.0 europeu.;ford-mustang-shelby-gt350-s550, ford-mustang-shelby-gt350r-s550, ford-mustang-shelby-gt500-s550, ford-mustang-mach-1-s550
+Mustang;S650 (7ª geração);2024–hoje;Comum;;488;;;;O Dark Horse foi o primeiro nome novo entre as versões esportivas do Mustang em mais de vinte anos.;ford-mustang-s650-7-geracao;Junta S650 e Dark Horse. Potência do GT vendido no Brasil.;ford-mustang-dark-horse
+Mustang;GTD;2025–hoje;Épico;;826;;325;;Primeiro carro de série americano a baixar de 7 minutos em Nürburgring.;ford-mustang-gtd;Raridade é palpite.;
+Capri;RS2600;1970–1974;Lendário;;150;;;3532;Campeão europeu de turismo em 1971 e 1972.;ford-capri-rs2600;;
+Capri;Zakspeed Turbo;1978–1983;Mítico;pista;;;;;Campeão do DRM alemão em 1981 com Klaus Ludwig.;ford-capri-zakspeed-turbo;;
+Escort;RS1600 (Mk1);1970–1974;Lendário;;;;;;Estreou o motor Cosworth BDA de 16 válvulas, que dominaria os ralis dos anos 70.;ford-escort-rs1600-mk1;Cerca de 1.100 unidades.;
+Escort;RS1800 (Mk2);1975–1977;Exótico;;;;;;;ford-escort-rs1800-mk2;Cerca de 100 de rua, sem certeza.;
+Escort;RS1800 (rali);1975–1981;Mítico;pista;;;;;Deu à Ford o título de construtores do Mundial de Rali em 1979 e os de pilotos a Björn Waldegård, em 1979, e Ari Vatanen, em 1981.;ford-escort-rs1800-rali;;
+Escort;XR3;1980–1995;Raro;;;;;;Foi o esportivo dos sonhos no Brasil dos anos 80, onde ganhou também uma versão conversível.;ford-escort-xr3;No Brasil, de 1983 a 1995.;
+Escort;RS Cosworth;1992–1996;Épico;;227;;;7145;"Por baixo da carroceria está a mecânica encurtada do Sierra Cosworth 4x4; o aerofólio duplo virou sua marca.";ford-escort-rs-cosworth;;
+Maverick;GT;1973–1979;Épico;;197;;;;Com o V8 302, de 5 litros, é o muscle car brasileiro mais lembrado.;ford-maverick-gt;"Clássico brasileiro; tire se quiser só os americanos e europeus. Potência bruta. Raridade é palpite.";
+RS200;RS200;1984–1986;Exótico;;250;;;224;"Motor central e tração integral para o Grupo B; a Evolution teve por 12 anos o recorde de aceleração do Guinness, de 0 a 96 km/h em cerca de 3 segundos.";ford-rs200;"Junta RS200 e Evolution. Unidades somadas (200 + 24); as Evolution podem ter saído das 200, confira. Das 200 previstas, cerca de 150 foram vendidas.";ford-rs200-evolution
+Sierra;RS Cosworth;1986–1987;Épico;;204;;240;6045;"Hatch familiar com turbo Cosworth e aerofólio enorme, feito para homologar o carro de turismo; a RS500 venceu Bathurst em 1988 e 1989.";ford-sierra-rs-cosworth;"Junta RS Cosworth e RS500 Cosworth. Unidades somadas (5545 + 500); se as RS500 saíram das RS Cosworth, o total é 5545.";ford-sierra-rs500-cosworth
+Focus RS;RS WRC;1999–2010;Mítico;pista;;;;;Deu à Ford os títulos de construtores do Mundial de Rali em 2006 e 2007.;ford-focus-rs-rs-wrc;;
+Focus RS;Mk1;2002–2003;Épico;;215;;;4501;Todas as unidades saíram no mesmo azul.;ford-focus-rs-mk1;;
+Focus RS;Mk2;2009–2010;Raro;;305;5,9;263;12000;Usa um cinco cilindros turbo de origem Volvo.;ford-focus-rs-mk2;Junta Mk2 e RS500 (500 em preto fosco). Unidades somadas (11500 + 500).;ford-focus-rs-mk2-rs500
+Focus RS;Mk3;2016–2018;Raro;;350;4,7;266;;"Primeiro Focus RS com tração integral; tinha um modo Drift de fábrica.";ford-focus-rs-mk3;Raridade é palpite.;
+GT;GT (2005);2004–2006;Épico;;558;;330;4038;"Feito para o centenário da Ford; o desenho é quase um GT40 ampliado.";ford-gt-gt-2005;;
+GT;GT (2017);2016–2022;Épico;;656;2,8;347;1350;Quem queria um precisava se candidatar, e a Ford escolhia os compradores.;ford-gt-gt-2017;;
+GT;GT de corrida;2016–2023;Mítico;pista;;;;;Venceu a classe em Le Mans em 2016, exatos 50 anos depois do 1-2-3 do GT40.;ford-gt-gt-lm-gte;Junta GT LM GTE e as versões só de pista Mk II (45 unidades) e Mk IV (67).;ford-gt-gt-mk-ii, ford-gt-gt-mk-iv
+Fiesta WRC;Fiesta WRC;2017–2021;Mítico;pista;;;;;Com ele Sébastien Ogier foi campeão mundial de rali em 2017 e 2018.;ford-fiesta-wrc;;

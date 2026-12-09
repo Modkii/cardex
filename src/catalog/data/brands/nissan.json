@@ -21,26 +21,14 @@
           "specs": {
             "hp": 151
           },
-          "fact": "Mostrou que um esportivo japonês podia ser bonito, rápido e barato; foi sucesso imediato nos Estados Unidos."
-        },
-        {
-          "id": "nissan-z-fairlady-z432-s30",
-          "name": "Fairlady Z432 (S30)",
-          "years": "1969–1972",
-          "rarity": "exotico",
-          "tags": [
-            "anos-60"
-          ],
-          "specs": {
-            "hp": 160,
-            "topSpeedKmh": 210,
-            "unitsProduced": 420
-          },
-          "fact": "Usa o motor do Skyline GT-R; 432 quer dizer 4 válvulas por cilindro, 3 carburadores e 2 comandos."
+          "fact": "Mostrou que um esportivo japonês podia ser bonito, rápido e barato; foi sucesso imediato nos Estados Unidos.",
+          "formerIds": [
+            "nissan-z-fairlady-z432-s30"
+          ]
         },
         {
           "id": "nissan-z-240z-safari",
-          "name": "240Z Safari",
+          "name": "240Z de rali (Safari)",
           "years": "1971–1973",
           "rarity": "mitico",
           "tags": [
@@ -103,21 +91,10 @@
             "zeroTo100": 5.3,
             "topSpeedKmh": 250
           },
-          "fact": "Primeiro carro de câmbio manual que acerta sozinho o giro do motor nas reduções."
-        },
-        {
-          "id": "nissan-z-370z-nismo",
-          "name": "370Z Nismo",
-          "years": "2009–2020",
-          "rarity": "raro",
-          "tags": [
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 344,
-            "zeroTo100": 5.2,
-            "topSpeedKmh": 250
-          }
+          "fact": "Primeiro carro de câmbio manual que acerta sozinho o giro do motor nas reduções.",
+          "formerIds": [
+            "nissan-z-370z-nismo"
+          ]
         },
         {
           "id": "nissan-z-z-rz34",
@@ -131,19 +108,10 @@
             "hp": 405,
             "topSpeedKmh": 250
           },
-          "fact": "Voltou ao V6 biturbo e manteve o câmbio manual; o desenho cita o 240Z na frente e o 300ZX na traseira."
-        },
-        {
-          "id": "nissan-z-z-nismo-rz34",
-          "name": "Z Nismo (RZ34)",
-          "years": "2023–hoje",
-          "rarity": "epico",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 426
-          }
+          "fact": "Voltou ao V6 biturbo e manteve o câmbio manual; o desenho cita o 240Z na frente e o 300ZX na traseira.",
+          "formerIds": [
+            "nissan-z-z-nismo-rz34"
+          ]
         }
       ]
     },
@@ -191,27 +159,16 @@
           ],
           "specs": {
             "hp": 280,
-            "unitsProduced": 43937
+            "unitsProduced": 44497
           },
-          "fact": "A imprensa australiana o apelidou de Godzilla depois de ele dominar as corridas de turismo de lá."
-        },
-        {
-          "id": "nissan-skyline-gt-r-r32-nismo",
-          "name": "R32 Nismo",
-          "years": "1990",
-          "rarity": "exotico",
-          "tags": [
-            "anos-90"
-          ],
-          "specs": {
-            "hp": 280,
-            "unitsProduced": 560
-          },
-          "fact": "Série de homologação para o Grupo A: 500 de rua e 60 que viraram carros de corrida."
+          "fact": "A imprensa australiana o apelidou de Godzilla depois de ele dominar as corridas de turismo de lá.",
+          "formerIds": [
+            "nissan-skyline-gt-r-r32-nismo"
+          ]
         },
         {
           "id": "nissan-skyline-gt-r-r32-grupo-a",
-          "name": "R32 Grupo A",
+          "name": "R32 de corrida (Grupo A)",
           "years": "1990–1993",
           "rarity": "mitico",
           "tags": [
@@ -231,78 +188,31 @@
           ],
           "specs": {
             "hp": 280,
-            "unitsProduced": 16668
+            "unitsProduced": 16713
           },
-          "fact": "Fez 7min59s em Nürburgring, a primeira volta abaixo de 8 minutos de um carro de série."
-        },
-        {
-          "id": "nissan-skyline-gt-r-r33-lm",
-          "name": "R33 LM",
-          "years": "1995",
-          "rarity": "mitico",
-          "tags": [
-            "anos-90"
-          ],
-          "specs": {
-            "unitsProduced": 1
-          },
-          "fact": "Único exemplar de rua, feito para homologar o carro de Le Mans; nunca foi vendido."
-        },
-        {
-          "id": "nissan-skyline-gt-r-r33-nismo-400r",
-          "name": "R33 Nismo 400R",
-          "years": "1996–1998",
-          "rarity": "exotico",
-          "tags": [
-            "anos-90"
-          ],
-          "specs": {
-            "hp": 400,
-            "unitsProduced": 44
-          },
-          "fact": "O motor 2.8 veio do programa de Le Mans; a meta era fazer 100, mas só 44 saíram."
+          "fact": "Fez 7min59s em Nürburgring, a primeira volta abaixo de 8 minutos de um carro de série.",
+          "formerIds": [
+            "nissan-skyline-gt-r-r33-lm",
+            "nissan-skyline-gt-r-r33-nismo-400r"
+          ]
         },
         {
           "id": "nissan-skyline-gt-r-r34",
           "name": "R34",
-          "years": "1999–2002",
+          "years": "1999–2005",
           "rarity": "raro",
           "tags": [
             "anos-90"
           ],
           "specs": {
             "hp": 280,
-            "unitsProduced": 11578
+            "unitsProduced": 12315
           },
-          "fact": "Ficou famoso nos jogos Gran Turismo e no filme + Velozes + Furiosos, de 2003."
-        },
-        {
-          "id": "nissan-skyline-gt-r-r34-v-spec-ii-nur",
-          "name": "R34 V-Spec II Nür",
-          "years": "2002",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 280,
-            "unitsProduced": 718
-          },
-          "fact": "Despedida do R34; Nür é de Nürburgring, onde o GT-R foi desenvolvido."
-        },
-        {
-          "id": "nissan-skyline-gt-r-r34-nismo-z-tune",
-          "name": "R34 Nismo Z-Tune",
-          "years": "2003–2005",
-          "rarity": "exotico",
-          "tags": [
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 500,
-            "unitsProduced": 19
-          },
-          "fact": "A Nismo comprou carros usados com menos de 30 mil km e os refez à mão, com um motor 2.8 de 500 cv."
+          "fact": "Ficou famoso nos jogos Gran Turismo e no filme + Velozes + Furiosos, de 2003.",
+          "formerIds": [
+            "nissan-skyline-gt-r-r34-v-spec-ii-nur",
+            "nissan-skyline-gt-r-r34-nismo-z-tune"
+          ]
         }
       ]
     },
@@ -324,45 +234,25 @@
             "zeroTo100": 3.5,
             "topSpeedKmh": 310
           },
-          "fact": "Cada motor é montado à mão por um só artesão, chamado takumi, que assina uma plaquinha no bloco."
+          "fact": "Cada motor é montado à mão por um só artesão, chamado takumi, que assina uma plaquinha no bloco.",
+          "formerIds": [
+            "nissan-gt-r-r35-nismo"
+          ]
         },
         {
           "id": "nissan-gt-r-nismo-gt500",
-          "name": "Nismo GT500",
-          "years": "2008–2021",
+          "name": "GT-R de corrida",
+          "years": "2008–hoje",
           "rarity": "mitico",
           "tags": [
             "pista",
             "anos-2000"
           ],
           "specs": {},
-          "fact": "Campeão do Super GT em 2008, 2011, 2012, 2014 e 2015."
-        },
-        {
-          "id": "nissan-gt-r-nismo-gt3",
-          "name": "Nismo GT3",
-          "years": "2012–hoje",
-          "rarity": "mitico",
-          "tags": [
-            "pista",
-            "anos-2010"
-          ],
-          "specs": {},
-          "fact": "Venceu as 12 Horas de Bathurst de 2015."
-        },
-        {
-          "id": "nissan-gt-r-r35-nismo",
-          "name": "R35 Nismo",
-          "years": "2014–2025",
-          "rarity": "epico",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 600,
-            "topSpeedKmh": 315
-          },
-          "fact": "Fez 7min08s679 em Nürburgring em 2013."
+          "fact": "Como GT500, foi campeão do Super GT em 2008, 2011, 2012, 2014 e 2015; como GT3, venceu as 12 Horas de Bathurst de 2015.",
+          "formerIds": [
+            "nissan-gt-r-nismo-gt3"
+          ]
         },
         {
           "id": "nissan-gt-r-gt-r50-by-italdesign",

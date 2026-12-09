@@ -1,34 +1,28 @@
-﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações
-Sports 800;Sports 800;1965–1969;Lendário;;45;;155;3131;"Primeiro esportivo da Toyota; pesava só 580 kg e tinha teto removível antes do Porsche 911 Targa.";toyota-sports-800;
-2000GT;2000GT;1967–1970;Exótico;;150;;220;351;"Feito com a Yamaha; uma versão conversível aparece no filme Com 007 Só Se Vive Duas Vezes, de 1967.";toyota-2000gt;
-AE86;Sprinter Trueno;1983–1987;Raro;;130;;;;"É o carro de Takumi Fujiwara no mangá Initial D; hachi-roku, como é chamado, quer dizer oito-seis.";toyota-ae86-sprinter-trueno;Potência da versão japonesa.
-AE86;Corolla Levin;1983–1987;Raro;;130;;;;"Irmão do Trueno com faróis fixos; foi com um AE86 que Keiichi Tsuchiya, o Drift King, ficou famoso.";toyota-ae86-corolla-levin;
-MR2;AW11;1984–1989;Raro;;;;;;Primeiro carro de série japonês com motor central.;toyota-mr2-aw11;
-MR2;222D;1985–1986;Mítico;pista;;;;;Protótipo do Grupo S de rali, que nunca correu: a categoria foi cancelada em 1986.;toyota-mr2-222d;
-MR2;SW20;1989–1999;Raro;;;;;;As linhas lembravam as dos esportivos italianos e renderam o apelido de Ferrari dos pobres.;toyota-mr2-sw20;
-MR2;MR-S (ZZW30);1999–2007;Comum;;140;;210;;Conversível que pesava menos de uma tonelada.;toyota-mr2-mr-s-zzw30;
-Celica;GT-Four (ST165);1986–1989;Épico;;185;;;;Com ele Carlos Sainz deu à Toyota o primeiro título de pilotos do Mundial de Rali, em 1990.;toyota-celica-gt-four-st165;Raridade é palpite.
-Celica;GT-Four (ST185);1989–1993;Épico;;;;;;Teve uma série de 5 mil unidades de homologação, chamada Carlos Sainz na Europa.;toyota-celica-gt-four-st185;Raridade é palpite.
-Celica;GT-Four ST185 Grupo A;1992–1994;Mítico;pista;;;;;Deu à Toyota os títulos de pilotos do Mundial de Rali em 1992, 1993 e 1994.;toyota-celica-gt-four-st185-grupo-a;
-Celica;GT-Four (ST205);1994–1999;Épico;;242;;;;A versão de rali levou a Toyota a ser excluída do Mundial de 1995 por um turbo fora do regulamento.;toyota-celica-gt-four-st205;Raridade é palpite.
-Supra;A70;1986–1993;Raro;;235;;;;Primeira geração vendida só como Supra, separada do Celica.;toyota-supra-a70;
-Supra;A70 Turbo A;1988;Exótico;;270;;;500;"Série de 500 unidades para homologar o carro do Grupo A; todas pretas.";toyota-supra-a70-turbo-a;
-Supra;A80;1993–2002;Raro;;330;5,1;250;;"O motor 2JZ aguenta preparações de mais de mil cavalos; o carro laranja de Velozes e Furiosos, de 2001, fez dele um ícone.";toyota-supra-a80;"Ficha da versão biturbo de exportação; no Japão, 280 cv."
-Supra;A80 GT500;1995–2005;Mítico;pista;;;;;Campeão japonês de GT em 1997 com o Castrol TOM'S, pintura que ficou famosa em Gran Turismo.;toyota-supra-a80-gt500;
-Supra;GR Supra (A90);2019–hoje;Comum;;340;4,3;250;;"Desenvolvido com a BMW, que fornece o seis cilindros; é feito na Áustria, ao lado do Z4.";toyota-supra-gr-supra-a90;
-Supra;GR Supra GT4;2020–hoje;Mítico;pista;;;;;;toyota-supra-gr-supra-gt4;
-Supra;GR Supra A90 Final Edition;2025;Lendário;;441;;;;Despedida da geração A90.;toyota-supra-gr-supra-a90-final-edition;"Cerca de 300 unidades e 441 cv, sem certeza; confira."
-GT-One;GT-One (TS020);1998–1999;Mítico;pista;;;;;Liderou Le Mans em 1998 e 1999 e terminou em segundo em 1999.;toyota-gt-one-gt-one-ts020;
-GT-One;GT-One (rua);1998;Mítico;;600;;;2;Para homologar o carro, a Toyota convenceu os fiscais de que o tanque de combustível vazio servia de porta-malas.;toyota-gt-one-gt-one-rua;Unidades: 1 ou 2, conforme a fonte.
-GT86;GT86;2012–2021;Comum;;200;7,6;226;;"Feito com a Subaru, que fornece o motor boxer; o nome homenageia o AE86.";toyota-gt86;
-GR86;GR86;2021–hoje;Comum;;234;6,3;226;;;toyota-gr86;
-Yaris GRMN;Yaris GRMN;2018;Lendário;;212;6,3;230;400;"Hatch com um 1.8 com compressor; foram 400 para a Europa.";toyota-yaris-grmn;
-GR Yaris;GR Yaris;2020–hoje;Comum;;261;5,5;230;;"Feito para homologar um carro de rali; o 1.6 turbo era o três cilindros de série mais potente do mundo.";toyota-gr-yaris;A partir de 2024, 280 cv.
-GR Yaris;GRMN;2022;Lendário;;272;;;500;Série de 500 unidades só para o Japão, sem banco traseiro.;toyota-gr-yaris-grmn;
-GR Corolla;GR Corolla;2022–hoje;Raro;;304;;;;Usa o três cilindros turbo e a tração integral do GR Yaris.;toyota-gr-corolla;Raridade é palpite.
-GR Corolla;Morizo Edition;2023;Lendário;;304;;;;"Sem banco traseiro; Morizo é o apelido que Akio Toyoda, da família fundadora, usa nas corridas.";toyota-gr-corolla-morizo-edition;Cerca de 200 unidades nos Estados Unidos e 70 no Japão, sem certeza.
-Corolla WRC;Corolla WRC;1997–1999;Mítico;pista;;;;;Deu à Toyota o título de construtores do Mundial de Rali em 1999.;toyota-corolla-wrc;
-TS050 Hybrid;TS050 Hybrid;2016–2020;Mítico;pista;;;;;"Perdeu Le Mans em 2016 a três minutos do fim; depois venceu em 2018, 2019 e 2020.";toyota-ts050-hybrid;
-Yaris WRC;Yaris WRC;2017–2021;Mítico;pista;;;;;Campeão de pilotos do Mundial de Rali em 2019, 2020 e 2021.;toyota-yaris-wrc;
-GR010 Hybrid;GR010 Hybrid;2021–hoje;Mítico;pista;;;;;Venceu as 24 Horas de Le Mans em 2021 e 2022, as duas primeiras da era dos hipercarros.;toyota-gr010-hybrid;
-GR Yaris Rally1;GR Yaris Rally1;2022–hoje;Mítico;pista;;;;;Com ele Kalle Rovanperä foi, aos 22 anos, o campeão mais jovem do Mundial de Rali, em 2022.;toyota-gr-yaris-rally1;
+﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações;IDs antigos
+Sports 800;Sports 800;1965–1969;Lendário;;45;;155;3131;"Primeiro esportivo da Toyota; pesava só 580 kg e tinha teto removível antes do Porsche 911 Targa.";toyota-sports-800;;
+2000GT;2000GT;1967–1970;Exótico;;150;;220;351;"Feito com a Yamaha; uma versão conversível aparece no filme Com 007 Só Se Vive Duas Vezes, de 1967.";toyota-2000gt;;
+AE86;AE86;1983–1987;Raro;;130;;;;"É o carro de Takumi Fujiwara no mangá Initial D; foi com um AE86 que Keiichi Tsuchiya, o Drift King, ficou famoso.";toyota-ae86-sprinter-trueno;Junta Sprinter Trueno e Corolla Levin (o de faróis fixos). Potência da versão japonesa.;toyota-ae86-corolla-levin
+MR2;AW11;1984–1989;Raro;;;;;;Primeiro carro de série japonês com motor central.;toyota-mr2-aw11;;
+MR2;222D;1985–1986;Mítico;pista;;;;;Protótipo do Grupo S de rali, que nunca correu: a categoria foi cancelada em 1986.;toyota-mr2-222d;;
+MR2;SW20;1989–1999;Raro;;;;;;As linhas lembravam as dos esportivos italianos e renderam o apelido de Ferrari dos pobres.;toyota-mr2-sw20;;
+MR2;MR-S (ZZW30);1999–2007;Comum;;140;;210;;Conversível que pesava menos de uma tonelada.;toyota-mr2-mr-s-zzw30;;
+Celica;GT-Four (ST165);1986–1989;Épico;;185;;;;Com ele Carlos Sainz deu à Toyota o primeiro título de pilotos do Mundial de Rali, em 1990.;toyota-celica-gt-four-st165;Raridade é palpite.;
+Celica;GT-Four (ST185);1989–1993;Épico;;;;;;Teve uma série de 5 mil unidades de homologação, chamada Carlos Sainz na Europa.;toyota-celica-gt-four-st185;Raridade é palpite.;
+Celica;GT-Four de rali (ST185);1992–1994;Mítico;pista;;;;;Deu à Toyota os títulos de pilotos do Mundial de Rali em 1992, 1993 e 1994.;toyota-celica-gt-four-st185-grupo-a;;
+Celica;GT-Four (ST205);1994–1999;Épico;;242;;;;A versão de rali levou a Toyota a ser excluída do Mundial de 1995 por um turbo fora do regulamento.;toyota-celica-gt-four-st205;Raridade é palpite.;
+Supra;A70;1986–1993;Raro;;235;;;;Primeira geração vendida só como Supra, separada do Celica.;toyota-supra-a70;Junta A70 e A70 Turbo A (500 pretos para homologar o carro do Grupo A).;toyota-supra-a70-turbo-a
+Supra;A80;1993–2002;Raro;;330;5,1;250;;"O motor 2JZ aguenta preparações de mais de mil cavalos; o carro laranja de Velozes e Furiosos, de 2001, fez dele um ícone.";toyota-supra-a80;"Ficha da versão biturbo de exportação; no Japão, 280 cv.";
+Supra;Supra de corrida;1995–hoje;Mítico;pista;;;;;O A80 GT500 foi campeão japonês de GT em 1997 com o Castrol TOM'S, pintura que ficou famosa em Gran Turismo.;toyota-supra-a80-gt500;Junta A80 GT500 e GR Supra GT4.;toyota-supra-gr-supra-gt4
+Supra;GR Supra (A90);2019–hoje;Comum;;340;4,3;250;;"Desenvolvido com a BMW, que fornece o seis cilindros; é feito na Áustria, ao lado do Z4.";toyota-supra-gr-supra-a90;Junta GR Supra e Final Edition.;toyota-supra-gr-supra-a90-final-edition
+GT-One;GT-One (TS020);1998–1999;Mítico;pista;;;;;Liderou Le Mans em 1998 e 1999 e terminou em segundo em 1999.;toyota-gt-one-gt-one-ts020;;
+GT-One;GT-One (rua);1998;Mítico;;600;;;2;Para homologar o carro, a Toyota convenceu os fiscais de que o tanque de combustível vazio servia de porta-malas.;toyota-gt-one-gt-one-rua;Unidades: 1 ou 2, conforme a fonte.;
+GT86;GT86;2012–2021;Comum;;200;7,6;226;;"Feito com a Subaru, que fornece o motor boxer; o nome homenageia o AE86.";toyota-gt86;;
+GR86;GR86;2021–hoje;Comum;;234;6,3;226;;;toyota-gr86;;
+Yaris GRMN;Yaris GRMN;2018;Lendário;;212;6,3;230;400;"Hatch com um 1.8 com compressor; foram 400 para a Europa.";toyota-yaris-grmn;;
+GR Yaris;GR Yaris;2020–hoje;Comum;;261;5,5;230;;"Feito para homologar um carro de rali; o 1.6 turbo era o três cilindros de série mais potente do mundo.";toyota-gr-yaris;Junta GR Yaris e GRMN. A partir de 2024, 280 cv.;toyota-gr-yaris-grmn
+GR Corolla;GR Corolla;2022–hoje;Raro;;304;;;;Usa o três cilindros turbo e a tração integral do GR Yaris.;toyota-gr-corolla;Junta GR Corolla e Morizo Edition. Raridade é palpite.;toyota-gr-corolla-morizo-edition
+Corolla WRC;Corolla WRC;1997–1999;Mítico;pista;;;;;Deu à Toyota o título de construtores do Mundial de Rali em 1999.;toyota-corolla-wrc;;
+TS050 Hybrid;TS050 Hybrid;2016–2020;Mítico;pista;;;;;"Perdeu Le Mans em 2016 a três minutos do fim; depois venceu em 2018, 2019 e 2020.";toyota-ts050-hybrid;;
+Yaris WRC;Yaris WRC;2017–2021;Mítico;pista;;;;;Campeão de pilotos do Mundial de Rali em 2019, 2020 e 2021.;toyota-yaris-wrc;;
+GR010 Hybrid;GR010 Hybrid;2021–hoje;Mítico;pista;;;;;Venceu as 24 Horas de Le Mans em 2021 e 2022, as duas primeiras da era dos hipercarros.;toyota-gr010-hybrid;;
+GR Yaris Rally1;GR Yaris Rally1;2022–hoje;Mítico;pista;;;;;Com ele Kalle Rovanperä foi, aos 22 anos, o campeão mais jovem do Mundial de Rali, em 2022.;toyota-gr-yaris-rally1;;
