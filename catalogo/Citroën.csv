@@ -1,10 +1,38 @@
 ﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações
+Traction Avant;Traction Avant;1934–1957;Raro;;;;;;Foi um dos primeiros carros de série com tração dianteira e carroceria monobloco, sem chassi separado.;citroen-traction-avant;Junta as versões 7, 11 e 15 Six.
+Type H;Type H;1947–1981;Raro;;;;;;A lataria de chapa ondulada deixava a carroceria mais firme sem pesar muito.;citroen-type-h;Van. Também chamada H Van ou HY.
+2CV;2CV;1948–1990;Raro;;;;;;Foi pensado para atravessar um campo arado levando uma cesta de ovos sem quebrar nenhum.;citroen-2cv;Inclui o furgão e o 2CV Sahara, com dois motores e tração nas quatro rodas.
+DS;DS;1955–1975;Raro;;;;;;Em 1962, um DS levou o presidente Charles de Gaulle para longe de um atentado, mesmo com pneus furados a tiros.;citroen-ds;Inclui o ID, versão mais simples, a perua e o conversível. A marca DS de hoje tem arquivo próprio.
+Ami (1961);Ami (1961);1961–1978;Raro;;;;;;O Ami 6 tinha o vidro traseiro inclinado para dentro, ao contrário do comum.;citroen-ami-1961;Junta o Ami 6, o Ami 8 e o Ami Super.
+Méhari;Méhari;1968–1988;Raro;;;;;;Tinha carroceria de plástico ABS colorido, sobre a mecânica do 2CV.;citroen-mehari;
 SM;SM;1970–1975;Épico;;170;;;;Usa um V6 da Maserati, que era da Citroën na época, e tem faróis que giram com o volante.;citroen-sm;Cerca de 12.900 unidades. Potência da versão de carburadores.
+GS;GS;1970–1986;Raro;;;;;;Foi eleito Carro do Ano na Europa em 1971.;citroen-gs;Inclui o GSA e o GS Birotor, com motor Wankel.
+CX;CX;1974–1991;Raro;;;;;;O nome vem do Cx, o coeficiente de arrasto aerodinâmico em francês.;citroen-cx;Inclui a perua e as versões GTi e Turbo. Eleito Carro do Ano na Europa em 1975.
+BX;BX;1982–1994;Raro;;;;;;Desenhado por Marcello Gandini, na Bertone.;citroen-bx;Inclui a perua e o BX GTi 16V. O 4TC já tem card próprio.
 BX;4TC;1985–1986;Exótico;;200;;;;Depois do fim do Grupo B, a Citroën recomprou boa parte dos carros de rua, e muitos foram destruídos.;citroen-bx-4tc;"Cerca de 200 unidades. A versão de rali correu só três provas do Mundial de 1986; está junta aqui."
+AX;AX;1986–1998;Comum;;;;;;;citroen-ax;Inclui o AX GT e o AX GTi.
+XM;XM;1989–2000;Comum;;;;;;Foi eleito Carro do Ano na Europa em 1990.;citroen-xm;Inclui a perua.
 ZX;Rallye Raid;1990–1997;Mítico;pista;;;;;Venceu o Rali Dakar em 1991, com Ari Vatanen, e de 1994 a 1996, com Pierre Lartigue.;citroen-zx-rallye-raid;
+ZX;ZX;1991–1998;Comum;;;;;;;citroen-zx;Inclui o ZX Volcane, a versão esportiva. O carro do Dakar já tem card próprio.
+Xantia;Xantia;1993–2001;Comum;;;;;;Na versão Activa, a suspensão hidráulica quase eliminava a inclinação da carroceria nas curvas.;citroen-xantia;Inclui a perua.
 Saxo;VTS;1996–2003;Raro;;120;;;;Na versão de rali S1600, levou Sébastien Loeb ao título do Mundial de Rali Júnior em 2001.;citroen-saxo-vts;Raridade é palpite.
+Saxo;Saxo;1996–2003;Comum;;;;;;;citroen-saxo;O VTS já tem card próprio.
+Berlingo;Berlingo;1996–hoje;Comum;;;;;;;citroen-berlingo;É o mesmo carro do Peugeot Partner, que fica neste card. Junta as gerações, as versões de passageiros e de carga.
+Xsara;Xsara;1997–2006;Comum;;;;;;;citroen-xsara;Junta o hatch, o cupê de três portas e a perua. O Xsara Picasso e o WRC têm card próprio.
 Xsara;WRC;2001–2006;Mítico;pista;;;;;Com Sébastien Loeb, ganhou os títulos de pilotos de 2004 a 2006 e deu à Citroën os de marcas de 2003 a 2005.;citroen-xsara-wrc;Inclui o Xsara Kit Car, de tração dianteira, com que Philippe Bugalski venceu dois ralis do Mundial em 1999.
+Xsara Picasso;Xsara Picasso;1999–2012;Comum;;;;;;Leva o nome do pintor Pablo Picasso, com autorização da família dele.;citroen-xsara-picasso;Feito também no Brasil, em Porto Real. O ano de fim é o da produção no Brasil. Confira.
+C5;C5;2001–hoje;Comum;;;;;;A segunda geração, que saiu de linha em 2017, foi o último Citroën com suspensão hidropneumática.;citroen-c5;Junta as duas gerações do sedã e da perua e o C5 X, de 2021. O C5 Aircross fica de fora.
+C3;C3;2002–hoje;Comum;;;;;;A versão Pluriel, de 2003, virava conversível tirando o teto de lona e as barras laterais.;citroen-c3;Junta as gerações europeias e brasileiras, o C3 Picasso e o C3 Pluriel. Feito também no Brasil, em Porto Real.
+C3;WRC;2017–2019;Mítico;pista;;;;;Último carro da Citroën no Mundial de Rali, venceu o Rali de Monte Carlo de 2019 com Sébastien Ogier.;citroen-c3-wrc;
+C4;C4;2004–hoje;Comum;;;;;;O primeiro C4 tinha o centro do volante fixo: os botões ficavam parados enquanto o aro girava.;citroen-c4;Junta as gerações, o C4 VTR (cupê), os sedãs C4 Pallas e C4 Lounge, vendidos no Brasil, e o C4 X. O WRC já tem card próprio.
 C4;WRC;2007–2010;Mítico;pista;;;;;Deu a Sébastien Loeb os títulos de pilotos de 2007 a 2010 e à Citroën os de marcas de 2008 a 2010.;citroen-c4-wrc;
+C6;C6;2005–2012;Comum;;;;;;Tem o vidro traseiro côncavo, curvado para dentro, como o do CX.;citroen-c6;Cerca de 23 mil unidades. Raridade é palpite.
 GT by Citroën;GT by Citroën;2008;Mítico;;;;;;Criado com a Polyphony Digital para o jogo Gran Turismo 5 Prologue.;citroen-gt-by-citroen;"Protótipo; poucos exemplares foram feitos."
 DS3;Racing;2010–2014;Épico;;207;;;;;citroen-ds3-racing;"Era Citroën DS3; a DS virou marca própria em 2014. Anos aproximados; começou como série limitada. Raridade é palpite."
+DS3;DS3;2010–2019;Comum;;;;;;;citroen-ds3;Era Citroën DS3 até 2016, quando passou para a marca DS como DS 3. Inclui o conversível. O Racing e o WRC já têm card próprio.
 DS3;WRC;2011–2016;Mítico;pista;;;;;Deu a Sébastien Loeb o oitavo e o nono títulos seguidos, em 2011 e 2012.;citroen-ds3-wrc;
+Aircross;Aircross;2010–hoje;Comum;;;;;;;citroen-aircross;Junta o Aircross brasileiro, feito sobre o C3 Picasso, e o C3 Aircross de hoje. Confira os anos.
+DS4;DS4;2011–2018;Comum;;;;;;Os vidros das portas de trás não abriam.;citroen-ds4;Era Citroën DS4 até 2015 e depois DS 4, com o emblema da DS. O DS 4 de 2021 é outro carro e está em DS.
+DS5;DS5;2011–2018;Comum;;;;;;;citroen-ds5;Era Citroën DS5 até 2015 e depois DS 5, com o emblema da DS. Raridade é palpite.
+C4 Cactus;C4 Cactus;2014–2024;Comum;;;;;;Tem os Airbumps, painéis de plástico com bolhas de ar nas portas, contra batidas leves.;citroen-c4-cactus;Feito também no Brasil, em Porto Real. Ano de fim é palpite.
+Ami (2020);Ami (2020);2020–hoje;Comum;;;;;;Elétrico de dois lugares que, na França, pode ser dirigido a partir dos 14 anos.;citroen-ami-2020;Raridade é palpite.

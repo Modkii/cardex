@@ -6,6 +6,24 @@
   },
   "models": [
     {
+      "id": "bugatti-type-13",
+      "brandId": "bugatti",
+      "name": "Type 13",
+      "generations": [
+        {
+          "id": "bugatti-type-13-brescia",
+          "name": "Brescia",
+          "years": "1910–1926",
+          "rarity": "lendario",
+          "tags": [
+            "anos-10"
+          ],
+          "specs": {},
+          "fact": "Ganhou o apelido depois de fazer os quatro primeiros lugares numa corrida em Brescia, na Itália, em 1921."
+        }
+      ]
+    },
+    {
       "id": "bugatti-type-35",
       "brandId": "bugatti",
       "name": "Type 35",
@@ -25,10 +43,61 @@
       ]
     },
     {
+      "id": "bugatti-type-41",
+      "brandId": "bugatti",
+      "name": "Type 41",
+      "generations": [
+        {
+          "id": "bugatti-type-41-royale",
+          "name": "Royale",
+          "years": "1927–1933",
+          "rarity": "mitico",
+          "tags": [
+            "anos-20"
+          ],
+          "specs": {
+            "unitsProduced": 6
+          },
+          "fact": "Tem um motor de oito cilindros em linha com 12,7 litros, e só seis foram feitos."
+        }
+      ]
+    },
+    {
+      "id": "bugatti-type-55",
+      "brandId": "bugatti",
+      "name": "Type 55",
+      "generations": [
+        {
+          "id": "bugatti-type-55",
+          "name": "Type 55",
+          "years": "1932–1935",
+          "rarity": "mitico",
+          "tags": [
+            "anos-30"
+          ],
+          "specs": {
+            "unitsProduced": 38
+          },
+          "fact": "Roadster de rua com o motor de oito cilindros e compressor do carro de corrida Type 51."
+        }
+      ]
+    },
+    {
       "id": "bugatti-type-57",
       "brandId": "bugatti",
       "name": "Type 57",
       "generations": [
+        {
+          "id": "bugatti-type-57",
+          "name": "Type 57",
+          "years": "1934–1940",
+          "rarity": "exotico",
+          "tags": [
+            "anos-30"
+          ],
+          "specs": {},
+          "fact": "Projetado por Jean Bugatti, filho de Ettore."
+        },
         {
           "id": "bugatti-type-57-sc-atlantic",
           "name": "SC Atlantic",
@@ -56,6 +125,24 @@
             "unitsProduced": 3
           },
           "fact": "Venceu as 24 Horas de Le Mans de 1937."
+        }
+      ]
+    },
+    {
+      "id": "bugatti-type-101",
+      "brandId": "bugatti",
+      "name": "Type 101",
+      "generations": [
+        {
+          "id": "bugatti-type-101",
+          "name": "Type 101",
+          "years": "1951–1956",
+          "rarity": "mitico",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Tentativa de retomar a marca depois da guerra, feita sobre a base do Type 57."
         }
       ]
     },

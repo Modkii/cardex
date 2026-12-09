@@ -24,6 +24,24 @@
       ]
     },
     {
+      "id": "dacia-logan",
+      "brandId": "dacia",
+      "name": "Logan",
+      "generations": [
+        {
+          "id": "dacia-logan",
+          "name": "Logan",
+          "years": "2004–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Foi criado para ser um carro novo de cerca de 5 mil euros, e no Brasil teve o emblema da Renault."
+        }
+      ]
+    },
+    {
       "id": "dacia-sandero",
       "brandId": "dacia",
       "name": "Sandero",
@@ -56,6 +74,77 @@
           ],
           "specs": {},
           "fact": "No Brasil, é vendido com o emblema da Renault."
+        }
+      ]
+    },
+    {
+      "id": "dacia-spring",
+      "brandId": "dacia",
+      "name": "Spring",
+      "generations": [
+        {
+          "id": "dacia-spring",
+          "name": "Spring",
+          "years": "2021–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Chegou à Europa como o carro elétrico mais barato à venda por lá."
+        }
+      ]
+    },
+    {
+      "id": "dacia-jogger",
+      "brandId": "dacia",
+      "name": "Jogger",
+      "generations": [
+        {
+          "id": "dacia-jogger",
+          "name": "Jogger",
+          "years": "2021–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "dacia-bigster",
+      "brandId": "dacia",
+      "name": "Bigster",
+      "generations": [
+        {
+          "id": "dacia-bigster",
+          "name": "Bigster",
+          "years": "2025–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "dacia-sandrider",
+      "brandId": "dacia",
+      "name": "Sandrider",
+      "generations": [
+        {
+          "id": "dacia-sandrider",
+          "name": "Sandrider",
+          "years": "2025–hoje",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Protótipo feito para o Rali Dakar, onde estreou em 2025, com Sébastien Loeb e Nasser Al-Attiyah entre os pilotos."
         }
       ]
     }

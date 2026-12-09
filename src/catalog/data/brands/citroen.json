@@ -6,6 +6,114 @@
   },
   "models": [
     {
+      "id": "citroen-traction-avant",
+      "brandId": "citroen",
+      "name": "Traction Avant",
+      "generations": [
+        {
+          "id": "citroen-traction-avant",
+          "name": "Traction Avant",
+          "years": "1934–1957",
+          "rarity": "raro",
+          "tags": [
+            "anos-30"
+          ],
+          "specs": {},
+          "fact": "Foi um dos primeiros carros de série com tração dianteira e carroceria monobloco, sem chassi separado."
+        }
+      ]
+    },
+    {
+      "id": "citroen-type-h",
+      "brandId": "citroen",
+      "name": "Type H",
+      "generations": [
+        {
+          "id": "citroen-type-h",
+          "name": "Type H",
+          "years": "1947–1981",
+          "rarity": "raro",
+          "tags": [
+            "anos-40"
+          ],
+          "specs": {},
+          "fact": "A lataria de chapa ondulada deixava a carroceria mais firme sem pesar muito."
+        }
+      ]
+    },
+    {
+      "id": "citroen-2cv",
+      "brandId": "citroen",
+      "name": "2CV",
+      "generations": [
+        {
+          "id": "citroen-2cv",
+          "name": "2CV",
+          "years": "1948–1990",
+          "rarity": "raro",
+          "tags": [
+            "anos-40"
+          ],
+          "specs": {},
+          "fact": "Foi pensado para atravessar um campo arado levando uma cesta de ovos sem quebrar nenhum."
+        }
+      ]
+    },
+    {
+      "id": "citroen-ds",
+      "brandId": "citroen",
+      "name": "DS",
+      "generations": [
+        {
+          "id": "citroen-ds",
+          "name": "DS",
+          "years": "1955–1975",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Em 1962, um DS levou o presidente Charles de Gaulle para longe de um atentado, mesmo com pneus furados a tiros."
+        }
+      ]
+    },
+    {
+      "id": "citroen-ami-1961",
+      "brandId": "citroen",
+      "name": "Ami (1961)",
+      "generations": [
+        {
+          "id": "citroen-ami-1961",
+          "name": "Ami (1961)",
+          "years": "1961–1978",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "O Ami 6 tinha o vidro traseiro inclinado para dentro, ao contrário do comum."
+        }
+      ]
+    },
+    {
+      "id": "citroen-mehari",
+      "brandId": "citroen",
+      "name": "Méhari",
+      "generations": [
+        {
+          "id": "citroen-mehari",
+          "name": "Méhari",
+          "years": "1968–1988",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Tinha carroceria de plástico ABS colorido, sobre a mecânica do 2CV."
+        }
+      ]
+    },
+    {
       "id": "citroen-sm",
       "brandId": "citroen",
       "name": "SM",
@@ -26,10 +134,57 @@
       ]
     },
     {
+      "id": "citroen-gs",
+      "brandId": "citroen",
+      "name": "GS",
+      "generations": [
+        {
+          "id": "citroen-gs",
+          "name": "GS",
+          "years": "1970–1986",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Foi eleito Carro do Ano na Europa em 1971."
+        }
+      ]
+    },
+    {
+      "id": "citroen-cx",
+      "brandId": "citroen",
+      "name": "CX",
+      "generations": [
+        {
+          "id": "citroen-cx",
+          "name": "CX",
+          "years": "1974–1991",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "O nome vem do Cx, o coeficiente de arrasto aerodinâmico em francês."
+        }
+      ]
+    },
+    {
       "id": "citroen-bx",
       "brandId": "citroen",
       "name": "BX",
       "generations": [
+        {
+          "id": "citroen-bx",
+          "name": "BX",
+          "years": "1982–1994",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Desenhado por Marcello Gandini, na Bertone."
+        },
         {
           "id": "citroen-bx-4tc",
           "name": "4TC",
@@ -42,6 +197,41 @@
             "hp": 200
           },
           "fact": "Depois do fim do Grupo B, a Citroën recomprou boa parte dos carros de rua, e muitos foram destruídos."
+        }
+      ]
+    },
+    {
+      "id": "citroen-ax",
+      "brandId": "citroen",
+      "name": "AX",
+      "generations": [
+        {
+          "id": "citroen-ax",
+          "name": "AX",
+          "years": "1986–1998",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "citroen-xm",
+      "brandId": "citroen",
+      "name": "XM",
+      "generations": [
+        {
+          "id": "citroen-xm",
+          "name": "XM",
+          "years": "1989–2000",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Foi eleito Carro do Ano na Europa em 1990."
         }
       ]
     },
@@ -61,6 +251,34 @@
           ],
           "specs": {},
           "fact": "Venceu o Rali Dakar em 1991, com Ari Vatanen, e de 1994 a 1996, com Pierre Lartigue."
+        },
+        {
+          "id": "citroen-zx",
+          "name": "ZX",
+          "years": "1991–1998",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "citroen-xantia",
+      "brandId": "citroen",
+      "name": "Xantia",
+      "generations": [
+        {
+          "id": "citroen-xantia",
+          "name": "Xantia",
+          "years": "1993–2001",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Na versão Activa, a suspensão hidráulica quase eliminava a inclinação da carroceria nas curvas."
         }
       ]
     },
@@ -81,6 +299,33 @@
             "hp": 120
           },
           "fact": "Na versão de rali S1600, levou Sébastien Loeb ao título do Mundial de Rali Júnior em 2001."
+        },
+        {
+          "id": "citroen-saxo",
+          "name": "Saxo",
+          "years": "1996–2003",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "citroen-berlingo",
+      "brandId": "citroen",
+      "name": "Berlingo",
+      "generations": [
+        {
+          "id": "citroen-berlingo",
+          "name": "Berlingo",
+          "years": "1996–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
         }
       ]
     },
@@ -89,6 +334,16 @@
       "brandId": "citroen",
       "name": "Xsara",
       "generations": [
+        {
+          "id": "citroen-xsara",
+          "name": "Xsara",
+          "years": "1997–2006",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
+        },
         {
           "id": "citroen-xsara-wrc",
           "name": "WRC",
@@ -104,10 +359,87 @@
       ]
     },
     {
+      "id": "citroen-xsara-picasso",
+      "brandId": "citroen",
+      "name": "Xsara Picasso",
+      "generations": [
+        {
+          "id": "citroen-xsara-picasso",
+          "name": "Xsara Picasso",
+          "years": "1999–2012",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Leva o nome do pintor Pablo Picasso, com autorização da família dele."
+        }
+      ]
+    },
+    {
+      "id": "citroen-c5",
+      "brandId": "citroen",
+      "name": "C5",
+      "generations": [
+        {
+          "id": "citroen-c5",
+          "name": "C5",
+          "years": "2001–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "A segunda geração, que saiu de linha em 2017, foi o último Citroën com suspensão hidropneumática."
+        }
+      ]
+    },
+    {
+      "id": "citroen-c3",
+      "brandId": "citroen",
+      "name": "C3",
+      "generations": [
+        {
+          "id": "citroen-c3",
+          "name": "C3",
+          "years": "2002–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "A versão Pluriel, de 2003, virava conversível tirando o teto de lona e as barras laterais."
+        },
+        {
+          "id": "citroen-c3-wrc",
+          "name": "WRC",
+          "years": "2017–2019",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Último carro da Citroën no Mundial de Rali, venceu o Rali de Monte Carlo de 2019 com Sébastien Ogier."
+        }
+      ]
+    },
+    {
       "id": "citroen-c4",
       "brandId": "citroen",
       "name": "C4",
       "generations": [
+        {
+          "id": "citroen-c4",
+          "name": "C4",
+          "years": "2004–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "O primeiro C4 tinha o centro do volante fixo: os botões ficavam parados enquanto o aro girava."
+        },
         {
           "id": "citroen-c4-wrc",
           "name": "WRC",
@@ -119,6 +451,24 @@
           ],
           "specs": {},
           "fact": "Deu a Sébastien Loeb os títulos de pilotos de 2007 a 2010 e à Citroën os de marcas de 2008 a 2010."
+        }
+      ]
+    },
+    {
+      "id": "citroen-c6",
+      "brandId": "citroen",
+      "name": "C6",
+      "generations": [
+        {
+          "id": "citroen-c6",
+          "name": "C6",
+          "years": "2005–2012",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Tem o vidro traseiro côncavo, curvado para dentro, como o do CX."
         }
       ]
     },
@@ -158,6 +508,16 @@
           }
         },
         {
+          "id": "citroen-ds3",
+          "name": "DS3",
+          "years": "2010–2019",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        },
+        {
           "id": "citroen-ds3-wrc",
           "name": "WRC",
           "years": "2011–2016",
@@ -168,6 +528,94 @@
           ],
           "specs": {},
           "fact": "Deu a Sébastien Loeb o oitavo e o nono títulos seguidos, em 2011 e 2012."
+        }
+      ]
+    },
+    {
+      "id": "citroen-aircross",
+      "brandId": "citroen",
+      "name": "Aircross",
+      "generations": [
+        {
+          "id": "citroen-aircross",
+          "name": "Aircross",
+          "years": "2010–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "citroen-ds4",
+      "brandId": "citroen",
+      "name": "DS4",
+      "generations": [
+        {
+          "id": "citroen-ds4",
+          "name": "DS4",
+          "years": "2011–2018",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Os vidros das portas de trás não abriam."
+        }
+      ]
+    },
+    {
+      "id": "citroen-ds5",
+      "brandId": "citroen",
+      "name": "DS5",
+      "generations": [
+        {
+          "id": "citroen-ds5",
+          "name": "DS5",
+          "years": "2011–2018",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "citroen-c4-cactus",
+      "brandId": "citroen",
+      "name": "C4 Cactus",
+      "generations": [
+        {
+          "id": "citroen-c4-cactus",
+          "name": "C4 Cactus",
+          "years": "2014–2024",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Tem os Airbumps, painéis de plástico com bolhas de ar nas portas, contra batidas leves."
+        }
+      ]
+    },
+    {
+      "id": "citroen-ami-2020",
+      "brandId": "citroen",
+      "name": "Ami (2020)",
+      "generations": [
+        {
+          "id": "citroen-ami-2020",
+          "name": "Ami (2020)",
+          "years": "2020–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Elétrico de dois lugares que, na França, pode ser dirigido a partir dos 14 anos."
         }
       ]
     }

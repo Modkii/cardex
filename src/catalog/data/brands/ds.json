@@ -22,6 +22,16 @@
             "hp": 208
           },
           "fact": "Usava o 1.6 turbo e o diferencial Torsen do Peugeot 208 GTi by Peugeot Sport."
+        },
+        {
+          "id": "ds-ds-3-crossback",
+          "name": "Crossback",
+          "years": "2019–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
         }
       ]
     },
@@ -58,6 +68,40 @@
           ],
           "specs": {},
           "fact": "Antes de chegar às lojas, foi o carro da posse do presidente francês Emmanuel Macron, em 2017."
+        }
+      ]
+    },
+    {
+      "id": "ds-ds-9",
+      "brandId": "ds",
+      "name": "DS 9",
+      "generations": [
+        {
+          "id": "ds-ds-9",
+          "name": "DS 9",
+          "years": "2020–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "ds-ds-4",
+      "brandId": "ds",
+      "name": "DS 4",
+      "generations": [
+        {
+          "id": "ds-ds-4",
+          "name": "DS 4",
+          "years": "2021–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {}
         }
       ]
     }

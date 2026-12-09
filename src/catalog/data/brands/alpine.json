@@ -6,6 +6,24 @@
   },
   "models": [
     {
+      "id": "alpine-a106",
+      "brandId": "alpine",
+      "name": "A106",
+      "generations": [
+        {
+          "id": "alpine-a106",
+          "name": "A106",
+          "years": "1955–1961",
+          "rarity": "exotico",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Primeiro carro da Alpine, feito sobre a mecânica do Renault 4CV."
+        }
+      ]
+    },
+    {
       "id": "alpine-a108-interlagos",
       "brandId": "alpine",
       "name": "A108 / Interlagos",
@@ -164,6 +182,23 @@
             "hp": 220
           },
           "fact": "Hot hatch elétrico feito sobre o Renault 5 E-Tech."
+        }
+      ]
+    },
+    {
+      "id": "alpine-a390",
+      "brandId": "alpine",
+      "name": "A390",
+      "generations": [
+        {
+          "id": "alpine-a390",
+          "name": "A390",
+          "years": "2025–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {}
         }
       ]
     }

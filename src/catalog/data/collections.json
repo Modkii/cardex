@@ -8,6 +8,13 @@
       }
     },
     {
+      "id": "anos-10",
+      "name": "Carros dos anos 10",
+      "rule": {
+        "tag": "anos-10"
+      }
+    },
+    {
       "id": "anos-20",
       "name": "Esportivos dos anos 20",
       "rule": {

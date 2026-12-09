@@ -1,17 +1,52 @@
 ﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações
+4CV;4CV;1947–1961;Raro;;;;;;Foi o primeiro carro francês a passar de 1 milhão de unidades.;renault-4cv;
+Dauphine;Dauphine;1956–1967;Raro;;;;;;Passou de 2 milhões de unidades e foi feito também no Brasil, pela Willys-Overland.;renault-dauphine;O Gordini, versão mais forte, já tem card próprio.
 Dauphine;Gordini;1957–1968;Raro;;;;;;No Brasil, feito pela Willys, ganhou o apelido de Leite Glória, que desmancha sem bater, pela fama de ser frágil.;renault-dauphine-gordini;Junta o Dauphine Gordini francês (câmbio de quatro marchas, preparado por Amédée Gordini) e o Willys Gordini, feito no Brasil pela Willys-Overland sob licença de 1962 a 1968. Raridade é palpite.
+Floride;Floride;1958–1968;Raro;;;;;;Desenhado por Pietro Frua, na Ghia, sobre a mecânica do Dauphine.;renault-floride;Cupê e conversível. Também vendido como Caravelle.
+R4;R4;1961–1994;Raro;;;;;;Mais de 8 milhões foram feitos, e na França ele é chamado até hoje de 4L.;renault-r4;Inclui o furgão.
+R8;R8;1962–1973;Raro;;;;;;Foi um dos primeiros carros de série com freio a disco nas quatro rodas.;renault-r8;Inclui o R10, versão mais comprida. Na Romênia, foi feito como Dacia 1100. O Gordini já tem card próprio.
 R8;Gordini;1964–1970;Épico;;;;;;Quase sempre azul com duas faixas brancas, teve um campeonato monomarca, a Coupe Gordini, que revelou pilotos franceses.;renault-r8-gordini;Raridade é palpite.
+R16;R16;1965–1980;Raro;;;;;;Foi o primeiro Renault eleito Carro do Ano na Europa, em 1966.;renault-r16;
+R12;Gordini;1970–1974;Épico;;;;;;Sucessor do R8 Gordini, trocou o motor traseiro por um 1.6 na frente, com tração dianteira.;renault-r12-gordini;O R12 comum é o Dacia 1300, que já tem card em Dacia, por isso ficou só o Gordini aqui. Raridade é palpite.
+R17;R17;1971–1979;Raro;;;;;;;renault-r17;Cupê. Inclui o R15, o irmão mais simples, e o R17 Gordini.
+R5;R5;1972–1996;Raro;;;;;;A segunda geração, de 1984, foi desenhada por Marcello Gandini, o mesmo do Lamborghini Countach.;renault-r5;Junta as duas gerações (a segunda vendida como Super 5) e o R5 Alpine, chamado Gordini no Reino Unido. O Turbo e o GT Turbo já têm card próprio.
 R5;Turbo;1980–1986;Lendário;;160;;;;Tem o motor central no lugar do banco traseiro, numa carroceria larga com cara de R5.;renault-r5-turbo;Junta o Turbo (1980–1982) e o Turbo 2 (1983–1986), mais barato, com peças de aço no lugar das de alumínio. Cerca de 5 mil ao todo, conforme a fonte. Raridade é palpite.
 R5;Turbo (rali);1981–1986;Mítico;pista;;;;;Com Jean Ragnotti, venceu o Rali de Monte Carlo de 1981 e, já como Maxi Turbo, o Tour de Corse de 1985.;renault-r5-turbo-rali;Junta as versões de rali do R5 Turbo.
 R5;GT Turbo;1985–1991;Raro;;115;;;;Pesava cerca de 850 kg, o que deixava o 1.4 turbo muito rápido para a época.;renault-r5-gt-turbo;Segunda geração do R5. 120 cv na fase 2, a partir de 1987. Raridade é palpite.
+R18;R18;1978–1986;Raro;;;;;;;renault-r18;Inclui a perua e o R18 Turbo. Feito por mais tempo fora da França, como na Argentina.
+Fuego;Fuego;1980–1992;Raro;;;;;;Cupê com um grande vidro traseiro em bolha, que também é a tampa do porta-malas.;renault-fuego;Feito na França até 1986 e na Argentina até 1992. Inclui o Fuego Turbo.
+Trafic;Trafic;1980–hoje;Comum;;;;;;;renault-trafic;Van. Junta todas as gerações.
+Master;Master;1980–hoje;Comum;;;;;;;renault-master;Van grande. Junta todas as gerações. Muito usada no Brasil como ambulância e van de passageiros.
+R9;R9;1981–1989;Raro;;;;;;Foi Carro do Ano na Europa em 1982 e, nos EUA, foi feito pela AMC com o nome Renault Alliance.;renault-r9;Inclui o R11, a versão hatch. Tire o R11 se quiser.
+R25;R25;1984–1992;Raro;;;;;;A versão Limousine, mais comprida, foi usada pelo presidente François Mitterrand.;renault-r25;
+Espace;Espace;1984–hoje;Comum;;;;;;A primeira geração foi criada com a Matra e tinha carroceria de plástico reforçado sobre um chassi de aço.;renault-espace;Junta todas as gerações. A sexta, de 2023, é um SUV.
+R21;R21;1986–1995;Raro;;;;;;Usava o motor 1.7 de lado e o 2.0 de frente, com entre-eixos diferentes em cada caso.;renault-r21;Inclui a perua Nevada e o R21 Turbo.
+R19;R19;1988–2000;Comum;;;;;;;renault-r19;Junta o hatch, o sedã (Chamade na Europa), o conversível e o 19 16S. Vendido no Brasil nos anos 1990. O ano de fim conta a produção fora da Europa.
+Clio;Clio;1990–hoje;Comum;;;;;;Foi o primeiro carro eleito duas vezes Carro do Ano na Europa, em 1991 e em 2006.;renault-clio;Junta todas as gerações, o hatch, o sedã, a perua e o Symbol, sedã derivado dele. Feito também no Brasil. As versões esportivas já têm card próprio.
 Clio;Williams;1993–1996;Épico;;150;;;;Azul com rodas douradas, homenageia a Williams, que corria na Fórmula 1 com motores Renault.;renault-clio-williams;Unidades: cerca de 12 mil nas três séries, conforme a fonte. Raridade é palpite.
 Clio;RS (II);2000–2006;Raro;;172;;;;;renault-clio-rs-ii;"182 cv a partir de 2004; inclui a série 182 Trophy, de 2005, com amortecedores Sachs. Raridade é palpite."
 Clio;V6;2001–2005;Épico;;;;;;"Tem um V6 3.0 no lugar do banco traseiro; a fase 1 foi montada pela TWR, na Suécia, e a fase 2 pela Alpine, em Dieppe.";renault-clio-v6;230 cv na fase 1 e 255 cv na fase 2. Cerca de 2.800 unidades somando as duas, conforme a fonte.
 Clio;RS (III);2006–2012;Raro;;197;;;;;renault-clio-rs-iii;200 cv a partir de 2009. Raridade é palpite.
 Clio;RS (IV);2013–2018;Raro;;200;;;;Primeiro Clio RS com câmbio de dupla embreagem, sem opção manual.;renault-clio-rs-iv;Trophy de 220 cv a partir de 2015. Raridade é palpite.
+Safrane;Safrane;1992–2000;Comum;;;;;;A versão Biturbo tinha um V6 com dois turbos e tração integral, preparada com a Hartge e a Irmscher.;renault-safrane;Raridade é palpite.
+Twingo;Twingo;1993–2024;Comum;;;;;;A primeira geração tinha um banco traseiro que corria para a frente e para trás, para dar espaço às pernas ou à bagagem.;renault-twingo;Junta as três gerações e o Twingo RS. Ano de fim é palpite.
+Laguna;Laguna;1993–2015;Comum;;;;;;Na versão de corrida, deu a Alain Menu o título do Campeonato Britânico de Turismo de 1997.;renault-laguna;Junta as três gerações, a perua e o Laguna Coupé.
 Sport Spider;Sport Spider;1996–1999;Lendário;;150;;;;As primeiras saíram sem para-brisa, só com um defletor que jogava o ar por cima dos ocupantes.;renault-sport-spider;Cerca de 1.700 unidades de rua, sem certeza. Feito na fábrica da Alpine, em Dieppe.
+Mégane;Mégane;1995–hoje;Comum;;;;;;A segunda geração foi eleita Carro do Ano na Europa em 2003.;renault-megane;Junta todas as gerações, o hatch, o sedã, a perua Grand Tour, o Mégane CC e o elétrico Mégane E-Tech, de 2022. O Scénic e os RS têm card próprio.
 Mégane;RS (II);2004–2009;Raro;;225;;;;A série R26.R, de 2008, ficou mais de 120 kg mais leve, com capô de carbono e sem banco traseiro.;renault-megane-rs-ii;"230 cv no R26 e no R26.R; o R26.R teve 450 unidades. Raridade é palpite."
 Mégane;RS (III);2010–2016;Raro;;250;;;;Na série 275 Trophy-R, de 2014, fez 7min54s36 em Nürburgring, recorde de tração dianteira na época.;renault-megane-rs-iii;265 e 275 cv nas versões seguintes. Raridade é palpite.
 Mégane;RS (IV);2018–2023;Raro;;280;;;;"Tem esterçamento nas quatro rodas; o Trophy-R, de 2019, fez 7min40s1 em Nürburgring.";renault-megane-rs-iv;300 cv no Trophy. Inclui o Trophy-R (500 unidades) e a série final Ultime, de 2023 (1.976 unidades). Raridade é palpite.
+Scénic;Scénic;1996–hoje;Comum;;;;;;Foi eleito Carro do Ano na Europa em 1997 e de novo, já elétrico, em 2024.;renault-scenic;Junta todas as gerações. Feito também no Brasil, no Paraná.
+Kangoo;Kangoo;1997–hoje;Comum;;;;;;;renault-kangoo;Junta as gerações, as versões de passageiros e de carga e o elétrico.
+Avantime;Avantime;2001–2003;Raro;;;;;;Feito pela Matra, misturava minivan e cupê, com só duas portas e sem coluna central.;renault-avantime;Cerca de 8.500 unidades.
+Vel Satis;Vel Satis;2002–2009;Comum;;;;;;;renault-vel-satis;Raridade é palpite.
+Fluence;Fluence;2009–2018;Comum;;;;;;;renault-fluence;Sedã vendido no Brasil, feito na Argentina. Inclui o Fluence GT, com motor turbo, e o elétrico Fluence Z.E. Ano de fim é palpite.
+Zoe;Zoe;2012–2024;Comum;;;;;;Em 2020, foi o carro elétrico mais vendido da Europa.;renault-zoe;Vendido também no Brasil.
+Twizy;Twizy;2012–2023;Comum;;;;;;Elétrico de dois lugares, um atrás do outro, que vinha sem vidros nas laterais.;renault-twizy;Raridade é palpite.
+Captur;Captur;2013–hoje;Comum;;;;;;;renault-captur;Junta o Captur europeu e o brasileiro, que era outro carro, feito sobre a base do Duster.
 R.S. 01;R.S. 01;2015–2016;Mítico;pista;500;;;;Carro de corrida com o V6 biturbo do Nissan GT-R num chassi de fibra de carbono feito pela Dallara.;renault-r-s-01;Corria na Renault Sport Trophy. Apresentado em 2014.
 Sandero;RS;2015–2021;Raro;;150;;;;Feito em São José dos Pinhais, no Paraná, com acerto da Renault Sport.;renault-sandero-rs;Potência com etanol. Ano de fim e raridade são palpite.
+Kwid;Kwid;2015–hoje;Comum;;;;;;Lançado na Índia em 2015, chegou ao Brasil em 2017.;renault-kwid;O Kwid E-Tech elétrico, vendido no Brasil, é o Dacia Spring, que tem card em Dacia.
+Oroch;Oroch;2015–hoje;Comum;;;;;;Picape feita no Brasil sobre a base do Duster.;renault-oroch;Chamada Duster Oroch no lançamento.
+5 E-Tech;5 E-Tech;2024–hoje;Comum;;;;;;Retoma o desenho do R5 dos anos 1970 e foi eleito Carro do Ano na Europa em 2025, junto com o Alpine A290.;renault-5-e-tech;Elétrico. Outro carro com o nome do R5, décadas depois.
+Kardian;Kardian;2024–hoje;Comum;;;;;;SUV compacto feito no Paraná e lançado primeiro no Brasil.;renault-kardian;

@@ -6,10 +6,39 @@
   },
   "models": [
     {
+      "id": "renault-4cv",
+      "brandId": "renault",
+      "name": "4CV",
+      "generations": [
+        {
+          "id": "renault-4cv",
+          "name": "4CV",
+          "years": "1947–1961",
+          "rarity": "raro",
+          "tags": [
+            "anos-40"
+          ],
+          "specs": {},
+          "fact": "Foi o primeiro carro francês a passar de 1 milhão de unidades."
+        }
+      ]
+    },
+    {
       "id": "renault-dauphine",
       "brandId": "renault",
       "name": "Dauphine",
       "generations": [
+        {
+          "id": "renault-dauphine",
+          "name": "Dauphine",
+          "years": "1956–1967",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Passou de 2 milhões de unidades e foi feito também no Brasil, pela Willys-Overland."
+        },
         {
           "id": "renault-dauphine-gordini",
           "name": "Gordini",
@@ -24,10 +53,57 @@
       ]
     },
     {
+      "id": "renault-floride",
+      "brandId": "renault",
+      "name": "Floride",
+      "generations": [
+        {
+          "id": "renault-floride",
+          "name": "Floride",
+          "years": "1958–1968",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Desenhado por Pietro Frua, na Ghia, sobre a mecânica do Dauphine."
+        }
+      ]
+    },
+    {
+      "id": "renault-r4",
+      "brandId": "renault",
+      "name": "R4",
+      "generations": [
+        {
+          "id": "renault-r4",
+          "name": "R4",
+          "years": "1961–1994",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Mais de 8 milhões foram feitos, e na França ele é chamado até hoje de 4L."
+        }
+      ]
+    },
+    {
       "id": "renault-r8",
       "brandId": "renault",
       "name": "R8",
       "generations": [
+        {
+          "id": "renault-r8",
+          "name": "R8",
+          "years": "1962–1973",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Foi um dos primeiros carros de série com freio a disco nas quatro rodas."
+        },
         {
           "id": "renault-r8-gordini",
           "name": "Gordini",
@@ -42,10 +118,74 @@
       ]
     },
     {
+      "id": "renault-r16",
+      "brandId": "renault",
+      "name": "R16",
+      "generations": [
+        {
+          "id": "renault-r16",
+          "name": "R16",
+          "years": "1965–1980",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Foi o primeiro Renault eleito Carro do Ano na Europa, em 1966."
+        }
+      ]
+    },
+    {
+      "id": "renault-r12",
+      "brandId": "renault",
+      "name": "R12",
+      "generations": [
+        {
+          "id": "renault-r12-gordini",
+          "name": "Gordini",
+          "years": "1970–1974",
+          "rarity": "epico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Sucessor do R8 Gordini, trocou o motor traseiro por um 1.6 na frente, com tração dianteira."
+        }
+      ]
+    },
+    {
+      "id": "renault-r17",
+      "brandId": "renault",
+      "name": "R17",
+      "generations": [
+        {
+          "id": "renault-r17",
+          "name": "R17",
+          "years": "1971–1979",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
       "id": "renault-r5",
       "brandId": "renault",
       "name": "R5",
       "generations": [
+        {
+          "id": "renault-r5",
+          "name": "R5",
+          "years": "1972–1996",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "A segunda geração, de 1984, foi desenhada por Marcello Gandini, o mesmo do Lamborghini Countach."
+        },
         {
           "id": "renault-r5-turbo",
           "name": "Turbo",
@@ -87,10 +227,179 @@
       ]
     },
     {
+      "id": "renault-r18",
+      "brandId": "renault",
+      "name": "R18",
+      "generations": [
+        {
+          "id": "renault-r18",
+          "name": "R18",
+          "years": "1978–1986",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "renault-fuego",
+      "brandId": "renault",
+      "name": "Fuego",
+      "generations": [
+        {
+          "id": "renault-fuego",
+          "name": "Fuego",
+          "years": "1980–1992",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Cupê com um grande vidro traseiro em bolha, que também é a tampa do porta-malas."
+        }
+      ]
+    },
+    {
+      "id": "renault-trafic",
+      "brandId": "renault",
+      "name": "Trafic",
+      "generations": [
+        {
+          "id": "renault-trafic",
+          "name": "Trafic",
+          "years": "1980–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "renault-master",
+      "brandId": "renault",
+      "name": "Master",
+      "generations": [
+        {
+          "id": "renault-master",
+          "name": "Master",
+          "years": "1980–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "renault-r9",
+      "brandId": "renault",
+      "name": "R9",
+      "generations": [
+        {
+          "id": "renault-r9",
+          "name": "R9",
+          "years": "1981–1989",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Foi Carro do Ano na Europa em 1982 e, nos EUA, foi feito pela AMC com o nome Renault Alliance."
+        }
+      ]
+    },
+    {
+      "id": "renault-r25",
+      "brandId": "renault",
+      "name": "R25",
+      "generations": [
+        {
+          "id": "renault-r25",
+          "name": "R25",
+          "years": "1984–1992",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "A versão Limousine, mais comprida, foi usada pelo presidente François Mitterrand."
+        }
+      ]
+    },
+    {
+      "id": "renault-espace",
+      "brandId": "renault",
+      "name": "Espace",
+      "generations": [
+        {
+          "id": "renault-espace",
+          "name": "Espace",
+          "years": "1984–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "A primeira geração foi criada com a Matra e tinha carroceria de plástico reforçado sobre um chassi de aço."
+        }
+      ]
+    },
+    {
+      "id": "renault-r21",
+      "brandId": "renault",
+      "name": "R21",
+      "generations": [
+        {
+          "id": "renault-r21",
+          "name": "R21",
+          "years": "1986–1995",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Usava o motor 1.7 de lado e o 2.0 de frente, com entre-eixos diferentes em cada caso."
+        }
+      ]
+    },
+    {
+      "id": "renault-r19",
+      "brandId": "renault",
+      "name": "R19",
+      "generations": [
+        {
+          "id": "renault-r19",
+          "name": "R19",
+          "years": "1988–2000",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
       "id": "renault-clio",
       "brandId": "renault",
       "name": "Clio",
       "generations": [
+        {
+          "id": "renault-clio",
+          "name": "Clio",
+          "years": "1990–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Foi o primeiro carro eleito duas vezes Carro do Ano na Europa, em 1991 e em 2006."
+        },
         {
           "id": "renault-clio-williams",
           "name": "Williams",
@@ -155,6 +464,60 @@
       ]
     },
     {
+      "id": "renault-safrane",
+      "brandId": "renault",
+      "name": "Safrane",
+      "generations": [
+        {
+          "id": "renault-safrane",
+          "name": "Safrane",
+          "years": "1992–2000",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "A versão Biturbo tinha um V6 com dois turbos e tração integral, preparada com a Hartge e a Irmscher."
+        }
+      ]
+    },
+    {
+      "id": "renault-twingo",
+      "brandId": "renault",
+      "name": "Twingo",
+      "generations": [
+        {
+          "id": "renault-twingo",
+          "name": "Twingo",
+          "years": "1993–2024",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "A primeira geração tinha um banco traseiro que corria para a frente e para trás, para dar espaço às pernas ou à bagagem."
+        }
+      ]
+    },
+    {
+      "id": "renault-laguna",
+      "brandId": "renault",
+      "name": "Laguna",
+      "generations": [
+        {
+          "id": "renault-laguna",
+          "name": "Laguna",
+          "years": "1993–2015",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Na versão de corrida, deu a Alain Menu o título do Campeonato Britânico de Turismo de 1997."
+        }
+      ]
+    },
+    {
       "id": "renault-sport-spider",
       "brandId": "renault",
       "name": "Sport Spider",
@@ -179,6 +542,17 @@
       "brandId": "renault",
       "name": "Mégane",
       "generations": [
+        {
+          "id": "renault-megane",
+          "name": "Mégane",
+          "years": "1995–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "A segunda geração foi eleita Carro do Ano na Europa em 2003."
+        },
         {
           "id": "renault-megane-rs-ii",
           "name": "RS (II)",
@@ -221,6 +595,146 @@
       ]
     },
     {
+      "id": "renault-scenic",
+      "brandId": "renault",
+      "name": "Scénic",
+      "generations": [
+        {
+          "id": "renault-scenic",
+          "name": "Scénic",
+          "years": "1996–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Foi eleito Carro do Ano na Europa em 1997 e de novo, já elétrico, em 2024."
+        }
+      ]
+    },
+    {
+      "id": "renault-kangoo",
+      "brandId": "renault",
+      "name": "Kangoo",
+      "generations": [
+        {
+          "id": "renault-kangoo",
+          "name": "Kangoo",
+          "years": "1997–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "renault-avantime",
+      "brandId": "renault",
+      "name": "Avantime",
+      "generations": [
+        {
+          "id": "renault-avantime",
+          "name": "Avantime",
+          "years": "2001–2003",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Feito pela Matra, misturava minivan e cupê, com só duas portas e sem coluna central."
+        }
+      ]
+    },
+    {
+      "id": "renault-vel-satis",
+      "brandId": "renault",
+      "name": "Vel Satis",
+      "generations": [
+        {
+          "id": "renault-vel-satis",
+          "name": "Vel Satis",
+          "years": "2002–2009",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "renault-fluence",
+      "brandId": "renault",
+      "name": "Fluence",
+      "generations": [
+        {
+          "id": "renault-fluence",
+          "name": "Fluence",
+          "years": "2009–2018",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "renault-zoe",
+      "brandId": "renault",
+      "name": "Zoe",
+      "generations": [
+        {
+          "id": "renault-zoe",
+          "name": "Zoe",
+          "years": "2012–2024",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Em 2020, foi o carro elétrico mais vendido da Europa."
+        }
+      ]
+    },
+    {
+      "id": "renault-twizy",
+      "brandId": "renault",
+      "name": "Twizy",
+      "generations": [
+        {
+          "id": "renault-twizy",
+          "name": "Twizy",
+          "years": "2012–2023",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Elétrico de dois lugares, um atrás do outro, que vinha sem vidros nas laterais."
+        }
+      ]
+    },
+    {
+      "id": "renault-captur",
+      "brandId": "renault",
+      "name": "Captur",
+      "generations": [
+        {
+          "id": "renault-captur",
+          "name": "Captur",
+          "years": "2013–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
       "id": "renault-r-s-01",
       "brandId": "renault",
       "name": "R.S. 01",
@@ -258,6 +772,78 @@
             "hp": 150
           },
           "fact": "Feito em São José dos Pinhais, no Paraná, com acerto da Renault Sport."
+        }
+      ]
+    },
+    {
+      "id": "renault-kwid",
+      "brandId": "renault",
+      "name": "Kwid",
+      "generations": [
+        {
+          "id": "renault-kwid",
+          "name": "Kwid",
+          "years": "2015–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Lançado na Índia em 2015, chegou ao Brasil em 2017."
+        }
+      ]
+    },
+    {
+      "id": "renault-oroch",
+      "brandId": "renault",
+      "name": "Oroch",
+      "generations": [
+        {
+          "id": "renault-oroch",
+          "name": "Oroch",
+          "years": "2015–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Picape feita no Brasil sobre a base do Duster."
+        }
+      ]
+    },
+    {
+      "id": "renault-5-e-tech",
+      "brandId": "renault",
+      "name": "5 E-Tech",
+      "generations": [
+        {
+          "id": "renault-5-e-tech",
+          "name": "5 E-Tech",
+          "years": "2024–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Retoma o desenho do R5 dos anos 1970 e foi eleito Carro do Ano na Europa em 2025, junto com o Alpine A290."
+        }
+      ]
+    },
+    {
+      "id": "renault-kardian",
+      "brandId": "renault",
+      "name": "Kardian",
+      "generations": [
+        {
+          "id": "renault-kardian",
+          "name": "Kardian",
+          "years": "2024–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "SUV compacto feito no Paraná e lançado primeiro no Brasil."
         }
       ]
     }

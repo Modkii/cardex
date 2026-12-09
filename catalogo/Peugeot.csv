@@ -1,15 +1,45 @@
 ﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações
+201;201;1929–1937;Raro;;;;;;Primeiro Peugeot com o zero no meio do nome, costume que a marca mantém até hoje.;peugeot-201;
+203;203;1948–1960;Raro;;;;;;Primeiro carro novo da Peugeot depois da Segunda Guerra Mundial.;peugeot-203;
+403;403;1955–1966;Raro;;;;;;Um 403 conversível era o carro do detetive Columbo, na série de TV.;peugeot-403;Inclui a perua e o conversível.
+404;404;1960–1975;Raro;;;;;;Venceu o Rali Safari, na África, quatro vezes nos anos 1960.;peugeot-404;Feito na França até 1975 e por mais tempo em outros países. Inclui a perua, a picape, o cupê e o conversível.
+204;204;1965–1976;Raro;;;;;;Foi o primeiro Peugeot com tração dianteira.;peugeot-204;
+504;504;1968–2006;Comum;;;;;;Foi eleito Carro do Ano na Europa em 1969.;peugeot-504;Junta o sedã, a perua e a picape. O ano de fim é o da produção na Nigéria. Na França, foi até 1983. O Coupé já tem card próprio.
 504;Coupé;1969–1983;Raro;;;;;;Desenhado e montado pela Pininfarina, em Turim.;peugeot-504-coupe;Inclui o conversível. Raridade é palpite.
+104;104;1972–1988;Raro;;;;;;;peugeot-104;Inclui o 104 cupê, de entre-eixos mais curto.
+505;505;1979–1992;Raro;;;;;;Foi o último Peugeot de tração traseira.;peugeot-505;Inclui a perua e o 505 Turbo.
+205;205;1983–1998;Comum;;;;;;Mais de 5 milhões foram feitos até 1998.;peugeot-205;Junta as versões de rua e o conversível CTI. O GTI e o Turbo 16 já têm card próprio.
 205;GTI;1984–1993;Raro;;;;;;O 205 é lembrado como o carro que tirou a Peugeot da crise nos anos 1980.;peugeot-205-gti;Motor 1.6 de 105 a 115 cv ou 1.9 de 130 cv. Raridade é palpite.
 205;Turbo 16;1984–1985;Exótico;;200;;;200;"Série de rua para homologar o carro de rali do Grupo B; o motor fica atrás dos bancos.";peugeot-205-turbo-16;
 205;Turbo 16 (rali);1984–1988;Mítico;pista;;;;;Ganhou os títulos de marcas e de pilotos do Mundial de Rali em 1985 e 1986 e o Rali Dakar em 1987 e 1988.;peugeot-205-turbo-16-rali;Junta as versões do Grupo B e a Grand Raid.
+309;309;1985–1993;Raro;;;;;;Nasceu como projeto da Talbot, com o nome Arizona, e virou Peugeot pouco antes do lançamento.;peugeot-309;Inclui o 309 GTI.
+405;405;1987–1997;Comum;;;;;;Foi eleito Carro do Ano na Europa em 1988.;peugeot-405;Junta o sedã, a perua e o 405 Mi16. O T16 de corrida já tem card próprio.
 405;T16;1988–1990;Mítico;pista;;;;;"Com Ari Vatanen, venceu Pikes Peak em 1988; a subida virou o curta Climb Dance.";peugeot-405-t16;Junta a versão de Pikes Peak e a Grand Raid, que venceu o Rali Dakar em 1989 e 1990.
+605;605;1989–1999;Comum;;;;;;;peugeot-605;Raridade é palpite.
 905;905;1990–1993;Mítico;pista;;;;;"Venceu Le Mans em 1992 e 1993; em 1993, a Peugeot fez os três primeiros lugares.";peugeot-905;
+106;106;1991–2003;Comum;;;;;;;peugeot-106;Inclui o 106 Rallye e o 106 GTI.
+306;306;1993–2002;Comum;;;;;;A versão conversível foi desenhada pela Pininfarina.;peugeot-306;Junta o hatch, o sedã, a perua e o conversível. O GTi-6 já tem card próprio.
 306;GTi-6;1996–2001;Raro;;167;;;;O 6 do nome vem do câmbio de seis marchas, raro num hatch daquela época.;peugeot-306-gti-6;Raridade é palpite.
+406;406;1995–2004;Comum;;;;;;Um 406 preparado era o táxi dos primeiros filmes da série Táxi, escrita por Luc Besson.;peugeot-406;Junta o sedã e a perua.
+406;Coupé;1997–2004;Comum;;;;;;Desenhado e montado pela Pininfarina, na Itália.;peugeot-406-coupe;Carroceria própria, sem peças de fora em comum com o sedã. Junte ao 406 se quiser.
+206;206;1998–2012;Comum;;;;;;Foi feito também no Brasil, na fábrica de Porto Real, no Rio de Janeiro.;peugeot-206;Junta o hatch, a perua SW, o sedã, o 206 CC e o 206 RC. O WRC já tem card próprio.
 206;WRC;1999–2003;Mítico;pista;;;;;Deu à Peugeot três títulos seguidos de marcas no Mundial de Rali, de 2000 a 2002.;peugeot-206-wrc;
+607;607;1999–2010;Comum;;;;;;;peugeot-607;Raridade é palpite.
+307;307;2001–2008;Comum;;;;;;Foi eleito Carro do Ano na Europa em 2002.;peugeot-307;Junta o hatch, o sedã, a perua SW e o 307 CC. Feito por mais tempo na Argentina, de onde vinha para o Brasil.
+407;407;2004–2011;Comum;;;;;;Foi o táxi do filme Táxi 4, de 2007.;peugeot-407;Junta o sedã, a perua SW e o 407 Coupé.
+207;207;2006–2015;Comum;;;;;;O 207 brasileiro, de 2008, era um 206 com frente e traseira novas, e não o 207 europeu.;peugeot-207;Junta o 207 europeu e o brasileiro, com as peruas, o sedã Passion e o 207 CC. Ano de fim é palpite.
 908;908;2007–2011;Mítico;pista;;;;;Com um V12 a diesel, venceu Le Mans em 2009 com Marc Gené, Alexander Wurz e David Brabham.;peugeot-908;Chamado 908 HDi FAP.
+3008;3008;2009–hoje;Comum;;;;;;A segunda geração foi eleita Carro do Ano na Europa em 2017.;peugeot-3008;Junta as três gerações.
+3008;DKR;2015–2018;Mítico;pista;;;;;Venceu o Rali Dakar com Stéphane Peterhansel em 2017 e com Carlos Sainz em 2018.;peugeot-3008-dkr;Junta o 2008 DKR, que venceu o Dakar de 2016 com Peterhansel, e o 3008 DKR Maxi.
+5008;5008;2009–hoje;Comum;;;;;;;peugeot-5008;Junta a primeira geração, uma minivan, e as seguintes, SUVs de sete lugares.
 RCZ;RCZ;2010–2015;Comum;;;;;;O teto e o vidro traseiro em forma de dupla bolha são a marca do carro.;peugeot-rcz;"De 156 a 200 cv; inclui o RCZ R (2013–2015), de 270 cv."
+408;408;2010–hoje;Comum;;;;;;;peugeot-408;Junta o sedã vendido no Brasil, feito na Argentina, e o 408 de 2022, outro carro, com cara de cupê.
+508;508;2010–hoje;Comum;;;;;;;peugeot-508;Junta as duas gerações, a perua SW e o 508 Peugeot Sport Engineered, híbrido. Confira se ainda é feito.
+Hoggar;Hoggar;2010–2014;Raro;;;;;;Picape pequena criada no Brasil, sobre a base do 207 brasileiro.;peugeot-hoggar;Raridade é palpite.
+208;208;2012–hoje;Comum;;;;;;A segunda geração foi eleita Carro do Ano na Europa em 2020.;peugeot-208;Junta as duas gerações e o elétrico e-208. A primeira foi feita no Brasil, em Porto Real. O GTi já tem card próprio.
 208;GTi;2013–2019;Raro;;200;;;;;peugeot-208-gti;208 cv no GTi by Peugeot Sport. Raridade é palpite.
 208;T16 Pikes Peak;2013;Mítico;pista;875;;;;Com Sébastien Loeb, fez 8min13s878 em Pikes Peak em 2013, recorde que durou até 2018.;peugeot-208-t16-pikes-peak;
+308;308;2007–hoje;Comum;;;;;;A segunda geração foi eleita Carro do Ano na Europa em 2014.;peugeot-308;Junta as três gerações, a perua SW e o 308 CC. O GTi já tem card próprio.
 308;GTi;2015–2021;Raro;;270;;;;A versão de 270 cv tem diferencial autoblocante Torsen.;peugeot-308-gti;250 cv na versão de entrada. Raridade é palpite.
+2008;2008;2013–hoje;Comum;;;;;;O zero duplo no nome marca os SUVs da Peugeot, como o 3008 e o 5008.;peugeot-2008;Junta as duas gerações. Feito também no Brasil.
 9X8;9X8;2022–hoje;Mítico;pista;;;;;Na estreia, em 2022, não tinha asa traseira, coisa rara num protótipo de Le Mans.;peugeot-9x8;
