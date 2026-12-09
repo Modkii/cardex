@@ -1,0 +1,91 @@
+{
+  "brand": {
+    "id": "kia",
+    "name": "Kia",
+    "country": "KR"
+  },
+  "models": [
+    {
+      "id": "kia-elan",
+      "brandId": "kia",
+      "name": "Elan",
+      "generations": [
+        {
+          "id": "kia-elan",
+          "name": "Elan",
+          "years": "1996–1999",
+          "rarity": "lendario",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Era o Lotus Elan de tração dianteira: a Kia comprou o projeto e passou a fazê-lo na Coreia, com motor próprio."
+        }
+      ]
+    },
+    {
+      "id": "kia-stinger",
+      "brandId": "kia",
+      "name": "Stinger",
+      "generations": [
+        {
+          "id": "kia-stinger-gt",
+          "name": "GT",
+          "years": "2017–2023",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 370,
+            "zeroTo100": 4.9,
+            "topSpeedKmh": 270
+          },
+          "fact": "Foi acertado por Albert Biermann, que antes chefiava a engenharia da divisão M da BMW."
+        }
+      ]
+    },
+    {
+      "id": "kia-proceed",
+      "brandId": "kia",
+      "name": "ProCeed",
+      "generations": [
+        {
+          "id": "kia-proceed-gt",
+          "name": "GT",
+          "years": "2019–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 204
+          },
+          "fact": "Perua de cinco portas e teto baixo, desenhada no estúdio europeu da Kia, em Frankfurt."
+        }
+      ]
+    },
+    {
+      "id": "kia-ev6",
+      "brandId": "kia",
+      "name": "EV6",
+      "generations": [
+        {
+          "id": "kia-ev6-gt",
+          "name": "GT",
+          "years": "2022–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 585,
+            "zeroTo100": 3.5,
+            "topSpeedKmh": 260
+          },
+          "fact": "Divide a plataforma elétrica E-GMP com o Hyundai Ioniq 5."
+        }
+      ]
+    }
+  ]
+}

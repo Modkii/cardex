@@ -1,0 +1,148 @@
+{
+  "brand": {
+    "id": "volvo",
+    "name": "Volvo",
+    "country": "SE"
+  },
+  "models": [
+    {
+      "id": "volvo-p1900",
+      "brandId": "volvo",
+      "name": "P1900",
+      "generations": [
+        {
+          "id": "volvo-p1900",
+          "name": "P1900",
+          "years": "1956–1957",
+          "rarity": "mitico",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {
+            "unitsProduced": 68
+          },
+          "fact": "Primeiro esportivo da Volvo, um roadster de fibra de vidro."
+        }
+      ]
+    },
+    {
+      "id": "volvo-p1800",
+      "brandId": "volvo",
+      "name": "P1800",
+      "generations": [
+        {
+          "id": "volvo-p1800",
+          "name": "P1800",
+          "years": "1961–1973",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Era o carro de Simon Templar, vivido por Roger Moore na série O Santo; a perua ES ganhou o apelido de caixão da Branca de Neve."
+        }
+      ]
+    },
+    {
+      "id": "volvo-240",
+      "brandId": "volvo",
+      "name": "240",
+      "generations": [
+        {
+          "id": "volvo-240-turbo-grupo-a",
+          "name": "Turbo Grupo A",
+          "years": "1985–1986",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Apelidado de tijolo voador, venceu o Campeonato Europeu de Turismo e o DTM em 1985."
+        }
+      ]
+    },
+    {
+      "id": "volvo-850",
+      "brandId": "volvo",
+      "name": "850",
+      "generations": [
+        {
+          "id": "volvo-850-btcc",
+          "name": "BTCC",
+          "years": "1994–1996",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Em 1994 correu no campeonato inglês de turismo como perua, com a TWR; em 1995 passou a correr como sedã."
+        },
+        {
+          "id": "volvo-850-t-5r",
+          "name": "T-5R",
+          "years": "1995–1996",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "volvo-s60",
+      "brandId": "volvo",
+      "name": "S60",
+      "generations": [
+        {
+          "id": "volvo-s60-polestar",
+          "name": "Polestar",
+          "years": "2014–2018",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 350
+          },
+          "fact": "Em 2016 trocou o seis cilindros 3.0 por um quatro cilindros 2.0 com turbo e compressor, de 367 cv."
+        },
+        {
+          "id": "volvo-s60-polestar-engineered",
+          "name": "Polestar Engineered",
+          "years": "2019–2024",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Híbrido plug-in com amortecedores Öhlins reguláveis e freios Brembo de pinças douradas."
+        }
+      ]
+    },
+    {
+      "id": "volvo-polestar-1",
+      "brandId": "volvo",
+      "name": "Polestar 1",
+      "generations": [
+        {
+          "id": "volvo-polestar-1",
+          "name": "Polestar 1",
+          "years": "2019–2021",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 609,
+            "zeroTo100": 4.2,
+            "topSpeedKmh": 250
+          },
+          "fact": "Cupê híbrido plug-in com carroceria de fibra de carbono; foi o primeiro carro da Polestar."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "brand": {
+    "id": "byd",
+    "name": "BYD",
+    "country": "CN"
+  },
+  "models": [
+    {
+      "id": "byd-dolphin",
+      "brandId": "byd",
+      "name": "Dolphin",
+      "generations": [
+        {
+          "id": "byd-dolphin",
+          "name": "Dolphin",
+          "years": "2021–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Faz parte da série Ocean da BYD, de nomes de animais marinhos, como o Seal."
+        }
+      ]
+    },
+    {
+      "id": "byd-seal",
+      "brandId": "byd",
+      "name": "Seal",
+      "generations": [
+        {
+          "id": "byd-seal",
+          "name": "Seal",
+          "years": "2022–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 530,
+            "zeroTo100": 3.8
+          },
+          "fact": "A bateria faz parte da estrutura da carroceria, solução que a BYD chama de CTB."
+        }
+      ]
+    },
+    {
+      "id": "byd-yangwang-u9",
+      "brandId": "byd",
+      "name": "Yangwang U9",
+      "generations": [
+        {
+          "id": "byd-yangwang-u9-u9",
+          "name": "U9",
+          "years": "2024–hoje",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "A suspensão ativa DiSus-X deixa o carro pular no lugar, truque que a BYD mostrou em vídeos."
+        }
+      ]
+    }
+  ]
+}

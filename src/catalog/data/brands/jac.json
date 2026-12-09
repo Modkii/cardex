@@ -1,0 +1,44 @@
+{
+  "brand": {
+    "id": "jac",
+    "name": "JAC",
+    "country": "CN"
+  },
+  "models": [
+    {
+      "id": "jac-j3",
+      "brandId": "jac",
+      "name": "J3",
+      "generations": [
+        {
+          "id": "jac-j3",
+          "name": "J3",
+          "years": "2008–2016",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Chegou ao Brasil em 2011 com uma grande campanha de TV estrelada pelo apresentador Faustão."
+        }
+      ]
+    },
+    {
+      "id": "jac-e-js1",
+      "brandId": "jac",
+      "name": "E-JS1",
+      "generations": [
+        {
+          "id": "jac-e-js1",
+          "name": "E-JS1",
+          "years": "2021–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {}
+        }
+      ]
+    }
+  ]
+}

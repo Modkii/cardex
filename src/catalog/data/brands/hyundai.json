@@ -1,0 +1,162 @@
+{
+  "brand": {
+    "id": "hyundai",
+    "name": "Hyundai",
+    "country": "KR"
+  },
+  "models": [
+    {
+      "id": "hyundai-tiburon",
+      "brandId": "hyundai",
+      "name": "Tiburon",
+      "generations": [
+        {
+          "id": "hyundai-tiburon",
+          "name": "Tiburon",
+          "years": "2001–2008",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Tiburon quer dizer tubarão em espanhol; na Europa, o carro se chamava Coupé, e na Coreia, Tuscani."
+        }
+      ]
+    },
+    {
+      "id": "hyundai-genesis-coupe",
+      "brandId": "hyundai",
+      "name": "Genesis Coupé",
+      "generations": [
+        {
+          "id": "hyundai-genesis-coupe",
+          "name": "Genesis Coupé",
+          "years": "2008–2016",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Cupê de tração traseira feito sobre a plataforma do sedã Genesis."
+        }
+      ]
+    },
+    {
+      "id": "hyundai-i20",
+      "brandId": "hyundai",
+      "name": "i20",
+      "generations": [
+        {
+          "id": "hyundai-i20-wrc",
+          "name": "WRC",
+          "years": "2014–hoje",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Deu à Hyundai os títulos de construtores do Mundial de Rali em 2019 e 2020, e a Thierry Neuville o de pilotos em 2024."
+        },
+        {
+          "id": "hyundai-i20-n",
+          "name": "N",
+          "years": "2021–2024",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 204,
+            "topSpeedKmh": 230
+          },
+          "fact": "Faz o punta-tacco sozinho nas reduções, função que a Hyundai chama de Rev Matching."
+        }
+      ]
+    },
+    {
+      "id": "hyundai-i30",
+      "brandId": "hyundai",
+      "name": "i30",
+      "generations": [
+        {
+          "id": "hyundai-i30-n",
+          "name": "N",
+          "years": "2017–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 275,
+            "zeroTo100": 6.1,
+            "topSpeedKmh": 250
+          },
+          "fact": "O N vem de Namyang, onde fica o centro de pesquisa da Hyundai, e de Nürburgring, onde o carro foi acertado."
+        }
+      ]
+    },
+    {
+      "id": "hyundai-veloster",
+      "brandId": "hyundai",
+      "name": "Veloster",
+      "generations": [
+        {
+          "id": "hyundai-veloster-n",
+          "name": "N",
+          "years": "2018–2022",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 275
+          },
+          "fact": "Tem uma porta do lado do motorista e duas do outro lado; foi o primeiro N vendido nos Estados Unidos."
+        }
+      ]
+    },
+    {
+      "id": "hyundai-elantra",
+      "brandId": "hyundai",
+      "name": "Elantra",
+      "generations": [
+        {
+          "id": "hyundai-elantra-n",
+          "name": "N",
+          "years": "2021–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 280
+          },
+          "fact": "Com câmbio automático, o botão N Grin Shift libera 10 cv a mais por 20 segundos."
+        }
+      ]
+    },
+    {
+      "id": "hyundai-ioniq-5",
+      "brandId": "hyundai",
+      "name": "Ioniq 5",
+      "generations": [
+        {
+          "id": "hyundai-ioniq-5-n",
+          "name": "N",
+          "years": "2023–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 650,
+            "zeroTo100": 3.5,
+            "topSpeedKmh": 260
+          },
+          "fact": "Simula as trocas de marcha e o ronco de um motor a combustão, com a função N e-Shift."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "brand": {
+    "id": "volkswagen",
+    "name": "Volkswagen",
+    "country": "DE"
+  },
+  "models": [
+    {
+      "id": "volkswagen-karmann-ghia",
+      "brandId": "volkswagen",
+      "name": "Karmann-Ghia",
+      "generations": [
+        {
+          "id": "volkswagen-karmann-ghia",
+          "name": "Karmann-Ghia",
+          "years": "1955–1974",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Desenhado pelo estúdio Ghia, de Turim, e montado pela Karmann sobre a mecânica do Fusca; também foi feito no Brasil."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-sp2",
+      "brandId": "volkswagen",
+      "name": "SP2",
+      "generations": [
+        {
+          "id": "volkswagen-sp2",
+          "name": "SP2",
+          "years": "1972–1976",
+          "rarity": "epico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Projetado pela Volkswagen do Brasil, tinha motor a ar de 1,7 litro; o nome SP é explicado como São Paulo ou Sport Prototype."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-scirocco",
+      "brandId": "volkswagen",
+      "name": "Scirocco",
+      "generations": [
+        {
+          "id": "volkswagen-scirocco-mk1",
+          "name": "Mk1",
+          "years": "1974–1981",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Desenhado por Giorgetto Giugiaro, chegou às lojas meses antes do Golf, com a mesma mecânica."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-golf",
+      "brandId": "volkswagen",
+      "name": "Golf",
+      "generations": [
+        {
+          "id": "volkswagen-golf-gti-mk1",
+          "name": "GTI Mk1",
+          "years": "1976–1983",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {
+            "hp": 110,
+            "topSpeedKmh": 182
+          },
+          "fact": "A bola de golfe na manopla do câmbio e o friso vermelho na grade nasceram com ele e viraram marcas do GTI."
+        },
+        {
+          "id": "volkswagen-golf-gti-mk2",
+          "name": "GTI Mk2",
+          "years": "1984–1992",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 112
+          },
+          "fact": "O Rallye, de 1989, tinha compressor G60 e tração integral para homologar o Golf de rali do Grupo A."
+        },
+        {
+          "id": "volkswagen-golf-gti-mk3",
+          "name": "GTI Mk3",
+          "years": "1991–1997",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 115
+          },
+          "fact": "O VR6 desta geração tinha seis cilindros num V tão fechado, de 15 graus, que cabiam sob um só cabeçote."
+        },
+        {
+          "id": "volkswagen-golf-gti-mk4",
+          "name": "GTI Mk4",
+          "years": "1998–2004",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 150
+          },
+          "fact": "Primeiro GTI com turbo; esta geração do Golf também foi feita no Brasil, em São José dos Pinhais (PR)."
+        },
+        {
+          "id": "volkswagen-golf-gti-mk5",
+          "name": "GTI Mk5",
+          "years": "2004–2009",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 200,
+            "zeroTo100": 7.2,
+            "topSpeedKmh": 235
+          },
+          "fact": "O xadrez dos bancos voltou nesta geração com o nome Interlagos, o mesmo do autódromo de São Paulo."
+        },
+        {
+          "id": "volkswagen-golf-gti-mk6",
+          "name": "GTI Mk6",
+          "years": "2009–2013",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 211,
+            "zeroTo100": 6.9,
+            "topSpeedKmh": 238
+          },
+          "fact": "Nesta geração o R32 virou Golf R e trocou o VR6 por um 2.0 turbo de quatro cilindros, com 270 cv."
+        },
+        {
+          "id": "volkswagen-golf-gti-mk7",
+          "name": "GTI Mk7",
+          "years": "2013–2020",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 220,
+            "zeroTo100": 6.5,
+            "topSpeedKmh": 246
+          },
+          "fact": "Em 2016, o GTI Clubsport S, sem banco traseiro, fez 7min49s21 em Nürburgring, recorde na época dos carros de tração dianteira."
+        },
+        {
+          "id": "volkswagen-golf-gti-mk8",
+          "name": "GTI Mk8",
+          "years": "2020–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 245,
+            "zeroTo100": 6.3,
+            "topSpeedKmh": 250
+          },
+          "fact": "Trocou muitos botões por comandos sensíveis ao toque; a reestilização de 2024 trouxe de volta botões físicos no volante."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-corrado",
+      "brandId": "volkswagen",
+      "name": "Corrado",
+      "generations": [
+        {
+          "id": "volkswagen-corrado",
+          "name": "Corrado",
+          "years": "1988–1995",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "O G60 tinha um compressor em espiral, em forma de G, que dá nome à versão; o aerofólio traseiro sobe sozinho em velocidade."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-gol",
+      "brandId": "volkswagen",
+      "name": "Gol",
+      "generations": [
+        {
+          "id": "volkswagen-gol-gti",
+          "name": "GTI",
+          "years": "1988–1994",
+          "rarity": "epico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Primeiro carro fabricado no Brasil com injeção eletrônica de combustível."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-xl1",
+      "brandId": "volkswagen",
+      "name": "XL1",
+      "generations": [
+        {
+          "id": "volkswagen-xl1",
+          "name": "XL1",
+          "years": "2013–2016",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "topSpeedKmh": 160
+          },
+          "fact": "Híbrido a diesel que gastava menos de 1 litro a cada 100 km na medição oficial europeia; as portas abrem para cima."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-polo",
+      "brandId": "volkswagen",
+      "name": "Polo",
+      "generations": [
+        {
+          "id": "volkswagen-polo-r-wrc",
+          "name": "R WRC",
+          "years": "2013–2016",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Sébastien Ogier foi campeão mundial de rali com ele quatro vezes seguidas, de 2013 a 2016."
+        },
+        {
+          "id": "volkswagen-polo-gts",
+          "name": "GTS",
+          "years": "2020–2023",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 150
+          },
+          "fact": "Resgatou a sigla GTS, usada pela Volkswagen do Brasil no Gol esportivo dos anos 80."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-i-d-r",
+      "brandId": "volkswagen",
+      "name": "I.D. R",
+      "generations": [
+        {
+          "id": "volkswagen-i-d-r",
+          "name": "I.D. R",
+          "years": "2018–2019",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 680
+          },
+          "fact": "Elétrico, bateu o recorde de Pikes Peak em 2018 (7min57s148) e o dos elétricos em Nürburgring em 2019."
+        }
+      ]
+    }
+  ]
+}

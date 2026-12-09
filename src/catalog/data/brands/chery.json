@@ -1,0 +1,45 @@
+{
+  "brand": {
+    "id": "chery",
+    "name": "Chery",
+    "country": "CN"
+  },
+  "models": [
+    {
+      "id": "chery-qq",
+      "brandId": "chery",
+      "name": "QQ",
+      "generations": [
+        {
+          "id": "chery-qq",
+          "name": "QQ",
+          "years": "2003–2013",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "A GM acusou a Chery de copiar o Daewoo Matiz, vendido também como Chevrolet Spark."
+        }
+      ]
+    },
+    {
+      "id": "chery-tiggo-8",
+      "brandId": "chery",
+      "name": "Tiggo 8",
+      "generations": [
+        {
+          "id": "chery-tiggo-8",
+          "name": "Tiggo 8",
+          "years": "2018–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Utilitário de sete lugares; no Brasil, é vendido como Caoa Chery."
+        }
+      ]
+    }
+  ]
+}
