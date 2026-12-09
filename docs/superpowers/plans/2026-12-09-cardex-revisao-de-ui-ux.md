@@ -8,6 +8,21 @@
 
 **Spec:** `docs/superpowers/specs/2026-12-03-cardex-design.md`, seção 11.
 
+## Estado (2026-12-09): as seis etapas estão no app; falta o Gabriel conferir no iPhone
+Commits, um ou dois por etapa: `f77be7f` (tema), `a89b435` (tela inicial), `9437c4d` (aba Coleção), `f4edfe1` (perfil), `829ff09` e `d15c627` (Liquid Glass e tinta de fundo), `28a8dd8` (mostruário), `cfc339d` (modo claro).
+
+O que um próximo trabalho precisa saber:
+- **Nada disso foi visto num iPhone.** Foi conferido com `npx jest`, `npx tsc --noEmit`, o bundle do Metro e um quadro parado da cena desenhado no CanvasKit. Espaçamento, desfoque, contraste e desempenho dependem do olho do Gabriel.
+- **Cor só pelo tema:** `useTheme()` e `themedStyles()`, de `src/theme/theme.tsx`. O `tokens.ts` ficou só com medidas e tipografia.
+- **O vidro** é `src/components/Glass.tsx` (`expo-blur` com um véu por cima). Trocar pelo `expo-glass-effect` (iOS 26) é mexer só nesse arquivo.
+- **A tinta de fundo** é `src/ink/InkField.tsx`: o shader dos cards com a disposição de gotas e o balanço do portfólio (`src/ink/inkChain.ts`), em meia resolução e 20 quadros por segundo.
+- **A foto de perfil na nuvem não foi testada no Supabase real.** Usa o bucket `sightings`, em `<usuário>/avatar-<momento>.jpg`, sem migration nova.
+- **Badges:** só os espaços, um por coleção que tem carros. Nenhuma regra de conquista existe.
+- **Cena de pontos:** Vantage, Focus RS e GT 63 S esperam as imagens que o Gabriel ficou de mandar (`cena/fontes/`, fora do git; gerar com `npm run scene:build`).
+- **Tela de registro:** a busca ainda é a antiga (`searchGenerations`), com o corte em 30 sem aviso e rótulos como "Ferrari · F40 · F40". A busca da aba Coleção é a nova (`src/catalog/search.ts`).
+- **Web/desktop:** as grades usam mais colunas em tela larga, mas o app nunca foi rodado na web.
+- **O `CLAUDE.md` ainda diz que a revisão de UI/UX é o próximo passo:** a edição do trecho "Onde paramos" foi barrada pelas permissões da sessão. Só a regra de design de lá foi atualizada.
+
 ## Restrições globais
 - Custo zero; nada fora das contas modkii; nenhuma migration nova no Supabase.
 - Só bibliotecas incluídas no Expo Go, instaladas com `npx expo install`.

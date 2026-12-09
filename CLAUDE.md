@@ -43,7 +43,7 @@ Ao terminar uma fase, mostre ao Gabriel o resultado dos critérios de "pronto" e
 - Commits pequenos e frequentes.
 
 ## Design: igual ao portfólio do Gabriel
-- **Preto e branco, minimalista, um pouco brutalista:** bordas retas de 1px, grade visível, tipografia forte, sem sombras e sem cantos arredondados. Na Fase 1, só o tema escuro (fundo `#000000`, texto `#FFFFFF`).
+- **Preto e branco, minimalista, perto do Liquid Glass da Apple.** O Gabriel pediu isso em 2026-12-09 (spec, seção 11), no lugar da regra antiga de bordas retas e grade visível: cantos levemente arredondados, superfícies translúcidas com desfoque, linhas curtas e discretas, tipografia mono forte, sem sombras. Dois temas: escuro (padrão; fundo `#000000`, texto `#FFFFFF`) e claro (fundo `#FFFFFF`, texto cinza-escuro, tinta em cinza).
 - **A cor aparece só na raridade.** Cada raridade tem uma cor e uma **tinta suminagashi feita de pontos** nessa cor, em volta do card. É a mesma ideia das animações de tinta em pontos do portfólio. Se o código do portfólio estiver acessível, reaproveite o algoritmo e as fontes de lá.
 - **Fontes:** pergunte ao Gabriel quais são as do portfólio. Até ele responder, use Space Grotesk + JetBrains Mono.
 - Raridades, cores e intensidades estão no spec (seção 6.4). Os nomes são: Comum, Raro, Épico, Lendário, Exótico e Mítico.
