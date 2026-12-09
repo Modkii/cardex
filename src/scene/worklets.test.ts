@@ -1,3 +1,4 @@
+import { groundUniforms } from './groundShader';
 import { easeInOutCubic, morphStep, planMorph, silhouetteOpacity } from './morph';
 import { SPARK_COUNT, SPARK_STRIDE, planSparks, sparkStep } from './sparks';
 
@@ -63,5 +64,13 @@ describe('as contas da cena rodam na thread de animação', () => {
       expect(onUiThread(easeInOutCubic)(p)).toBe(easeInOutCubic(p));
       expect(onUiThread(silhouetteOpacity)(p)).toEqual(silhouetteOpacity(p));
     }
+  });
+
+  test('os uniforms do chão e do céu também', () => {
+    const ui = onUiThread(groundUniforms)(12.5, 3, 0.4, 0.5, [1, 1, 1]);
+    expect(ui).toEqual(groundUniforms(12.5, 3, 0.4, 0.5, [1, 1, 1]));
+    // 12,5 s a uma gota a cada 5,2 s, mais 3 gotas das trocas: não é uma comparação entre dois vazios.
+    expect(ui.uClock).toBeCloseTo(12.5 / 5.2 + 3, 9);
+    expect(ui.uPulse).toBe(0.4);
   });
 });

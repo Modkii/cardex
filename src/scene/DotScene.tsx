@@ -1,45 +1,58 @@
 /**
  * A cena de pontos do topo da tela Cardex (spec, seção 10).
  *
- * Um veículo feito de 5.000 pontos sobre a tinta ao vivo do mostruário
- * (`LiveInkBackdrop`, na mesma caixa, atrás da cena). Um toque desfaz o
- * veículo, os mesmos pontos formam o próximo do ciclo e uma gota cai na água
- * onde o dedo tocou (`onDrop`); sem toque, a troca acontece sozinha a cada
- * alguns segundos (`useAutoAdvance.ts`), enquanto a cena está à vista. Depois
- * do primeiro quadro do carro, a cena avisa (`onShown`): é quando a tinta
- * começa, para não disputar o JavaScript com a cena enquanto ela monta.
+ * Um veículo feito de 5.000 pontos sobre ondas de pontos no chão, com pontos
+ * soltos no céu, em cima dele. Um toque desfaz o veículo e os mesmos pontos
+ * formam o próximo do ciclo; sem toque, a troca acontece sozinha a cada alguns
+ * segundos (`useAutoAdvance.ts`), enquanto a cena está à vista. A cada troca o
+ * chão e o céu reagem: uma gota a mais cai no chão e empurra as ondas para
+ * fora, e uma onda sai do carro e passa pelos pontos do céu.
  *
- * O desenho é do Skia, numa cena de 390 × 330 escalada pela largura: a
- * silhueta do carro na cor do fundo, que esconde a tinta que passa atrás dele,
- * e os pontos, um Atlas (um sprite de ponto e uma transformação por ponto).
- * Durante a troca, um worklet recalcula a posição dos pontos (`morph.ts`) e
- * regrava as transformações no lugar. Na troca, alguns pontos a mais se soltam
- * do carro, vão um pouco para fora e somem (`sparks.ts`), num segundo Atlas.
+ * O desenho é do Skia, numa cena de 390 × 330 escalada pela largura, em dois
+ * canvases. Atrás, o chão e o céu, um shader só (`groundShader.ts`), redesenhado
+ * a cada quadro. Na frente, a silhueta do carro na cor do fundo, que esconde as
+ * ondas e os pontos que passam atrás dele, e os pontos do carro, um Atlas (um
+ * sprite de ponto e uma transformação por ponto); este só muda durante a troca.
+ * O JS só cuida do tempo: um worklet avança o relógio do chão a cada quadro e,
+ * durante a troca, recalcula a posição dos pontos (`morph.ts`) e regrava as
+ * transformações no lugar. Na troca, alguns pontos a mais se soltam do carro,
+ * vão um pouco para fora e somem (`sparks.ts`), num segundo Atlas.
  */
 import {
   Atlas,
   BlendColor,
   Canvas,
+  Fill,
   FilterMode,
   Group,
   Image,
   MipmapMode,
+  Shader,
   Skia,
   notifyChange,
   type SkImage,
   type SkRSXform,
   type SkRect,
+  type SkRuntimeEffect,
 } from '@shopify/react-native-skia';
 import { useIsFocused } from 'expo-router';
-import { useEffect, useEffectEvent, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { PixelRatio, Pressable, StyleSheet, View, type GestureResponderEvent } from 'react-native';
-import { useDerivedValue, useFrameCallback, useReducedMotion, useSharedValue } from 'react-native-reanimated';
+import {
+  Easing,
+  useDerivedValue,
+  useFrameCallback,
+  useReducedMotion,
+  useSharedValue,
+  withTiming,
+} from 'react-native-reanimated';
 
 import { AppText } from '@/components/AppText';
 import { useTheme } from '@/theme/theme';
 import { tokens } from '@/theme/tokens';
 
 import { SCENE_DATA } from './data';
+import { GROUND_SKSL, groundUniforms, inkRgb } from './groundShader';
 import { MORPH_SECONDS, morphStep, planMorph, silhouetteOpacity } from './morph';
 import { DOT_COUNT, DOT_RADIUS, sceneLayout } from './sceneConfig';
 import { SPARK_COUNT, SPARK_STRIDE, planSparks, sparkStep } from './sparks';
@@ -49,6 +62,19 @@ import { loadVehicles, nextInOrder, shuffledOrder, type LoadedVehicle } from './
 /** O maior ponto tem tamanho 1,12; o sprite é desenhado com folga para ele. */
 const MAX_DOT_SIZE = 1.2;
 const ATLAS_SAMPLING = { filter: FilterMode.Linear, mipmap: MipmapMode.None };
+/** Quanto dura o empurrão que a gota de cada troca dá nas ondas do chão. */
+const SURGE_MS = 1800;
+
+let effectCache: SkRuntimeEffect | null | undefined;
+
+/** O shader do chão e do céu, compilado uma vez. Se o aparelho recusar, a cena fica só com o carro. */
+function groundEffect(): SkRuntimeEffect | null {
+  if (effectCache === undefined) {
+    effectCache = Skia.RuntimeEffect.Make(GROUND_SKSL);
+    if (effectCache === null) console.warn('Cena: o shader do chão não compilou neste aparelho.');
+  }
+  return effectCache;
+}
 
 let vehiclesCache: LoadedVehicle[] | undefined;
 
@@ -131,29 +157,23 @@ export interface DotSceneProps {
   width: number;
   /** false quando a cena saiu da vista (página rolada, painel por cima): pausa o movimento e a troca automática. */
   visible?: boolean;
-  /** Um toque de verdade na cena (não a troca automática), em pontos dentro da cena: onde a gota de tinta cai. */
-  onDrop?: (x: number, y: number) => void;
-  /** O carro já foi desenhado: dois quadros depois de a cena montar. Sem veículos, a cena não monta e não avisa. */
-  onShown?: () => void;
 }
 
-export function DotScene({ width, visible = true, onDrop, onShown }: DotSceneProps) {
+export function DotScene({ width, visible = true }: DotSceneProps) {
   const vehicles = sceneVehicles();
   const theme = useTheme();
   if (vehicles.length === 0 || width <= 0) return null;
   // O sprite dos pontos é pintado uma vez, na cor do tema: trocar de tema monta a cena de novo.
-  return <SceneCanvas key={theme.name} vehicles={vehicles} width={width} visible={visible} onDrop={onDrop} onShown={onShown} />;
+  return <SceneCanvas key={theme.name} vehicles={vehicles} width={width} visible={visible} />;
 }
 
 interface SceneCanvasProps {
   vehicles: LoadedVehicle[];
   width: number;
   visible: boolean;
-  onDrop?: (x: number, y: number) => void;
-  onShown?: () => void;
 }
 
-function SceneCanvas({ vehicles, width, visible, onDrop, onShown }: SceneCanvasProps) {
+function SceneCanvas({ vehicles, width, visible }: SceneCanvasProps) {
   const theme = useTheme();
   const layout = sceneLayout(width);
   const focused = useIsFocused();
@@ -167,7 +187,8 @@ function SceneCanvas({ vehicles, width, visible, onDrop, onShown }: SceneCanvasP
   const [first] = useState(index);
   const [previous, setPrevious] = useState(first);
 
-  // Criados uma vez: o sprite, as transformações e as silhuetas.
+  // Criados uma vez: o shader do chão, o sprite, as transformações e as silhuetas.
+  const effect = groundEffect();
   const [pixelsPerUnit] = useState(() => layout.scale * PixelRatio.get());
   const [resources] = useState(() => createDotResources(vehicles[first].dots, pixelsPerUnit, theme.colors.text));
   const [silhouettes] = useState(() => vehicles.map((vehicle) => decodeSilhouette(vehicle.silhouette.png)));
@@ -201,13 +222,20 @@ function SceneCanvas({ vehicles, width, visible, onDrop, onShown }: SceneCanvasP
   const target = useSharedValue(first);
   /** Segundos desde o começo da troca; negativo quando não há troca. */
   const morphElapsed = useSharedValue(-1);
+  /** A troca em curso, de 0 a 1; 1 em repouso. Também é a onda que passa pelos pontos do céu. */
   const progress = useSharedValue(1);
+  /** O relógio do chão e do céu, em segundos; só anda com a cena à vista. */
+  const seconds = useSharedValue(0);
+  /** Gotas que as trocas adiantaram no chão. */
+  const surge = useSharedValue(0);
   const requestCount = useRef(0);
 
   const unit = resources?.unit ?? 0;
   const half = resources?.half ?? 0;
   const frame = useFrameCallback((info) => {
     const step = Math.min(0.1, (info.timeSincePreviousFrame ?? 0) / 1000);
+    // Com "reduzir movimento" ligado no aparelho, o chão e o céu ficam parados.
+    if (!reducedMotion) seconds.value += step;
 
     const pending = request.value;
     if (pending.id !== handled.value) {
@@ -254,18 +282,9 @@ function SceneCanvas({ vehicles, width, visible, onDrop, onShown }: SceneCanvasP
     frame.setActive(showing);
   }, [showing, frame]);
 
-  // Dois quadros depois de montar, o carro já está na tela: avisa quem espera por ele (a tinta).
-  const shown = useEffectEvent(() => onShown?.());
-  useEffect(() => {
-    let second = 0;
-    const first = requestAnimationFrame(() => {
-      second = requestAnimationFrame(() => shown());
-    });
-    return () => {
-      cancelAnimationFrame(first);
-      cancelAnimationFrame(second);
-    };
-  }, []);
+  const pixel = 1 / pixelsPerUnit;
+  const ink = useMemo(() => inkRgb(theme.colors.ink), [theme.colors.ink]);
+  const uniforms = useDerivedValue(() => groundUniforms(seconds.value, surge.value, progress.value, pixel, ink));
 
   const previousOpacity = useDerivedValue(() => silhouetteOpacity(progress.value).previous);
   const currentOpacity = useDerivedValue(() => silhouetteOpacity(progress.value).current);
@@ -292,10 +311,9 @@ function SceneCanvas({ vehicles, width, visible, onDrop, onShown }: SceneCanvasP
       y,
       phases: [Math.random() * 6.2832, Math.random() * 6.2832, Math.random() * 6.2832, Math.random() * 6.2832],
     };
-    // Um toque de verdade (com o evento; a troca automática não tem) solta uma gota na tinta, que ocupa a mesma caixa da cena.
-    const touch = event?.nativeEvent;
-    if (touch !== undefined && Number.isFinite(touch.locationX) && Number.isFinite(touch.locationY)) {
-      onDrop?.(touch.locationX, touch.locationY);
+    // Cada troca, do toque ou automática, adianta uma gota no chão. (A onda do céu é o próprio `progress`.)
+    if (!reducedMotion) {
+      surge.value = withTiming(requestCount.current, { duration: SURGE_MS, easing: Easing.out(Easing.cubic) });
     }
     setPrevious(index);
     setRound(upcoming);
@@ -315,11 +333,20 @@ function SceneCanvas({ vehicles, width, visible, onDrop, onShown }: SceneCanvasP
       onPress={handlePress}
       accessibilityRole="button"
       accessibilityLabel={`${vehicle.name}, ${vehicle.classLabel}. Trocar de veículo.`}
-      // Sem fundo: atrás da cena aparece a tinta ao vivo do mostruário.
       style={{ width: layout.width, height: layout.height }}
     >
-      {/* O carro: a silhueta na cor do fundo, que esconde a tinta atrás dele, e os pontos. */}
-      <Canvas style={StyleSheet.absoluteFill} pointerEvents="none">
+      {/* Dois canvases: o chão e o céu são redesenhados a cada quadro; o carro, só durante a troca. */}
+      {effect !== null ? (
+        <Canvas testID="scene-ground" style={StyleSheet.absoluteFill} pointerEvents="none">
+          <Group transform={[{ scale: layout.scale }]}>
+            <Fill>
+              <Shader source={effect} uniforms={uniforms} />
+            </Fill>
+          </Group>
+        </Canvas>
+      ) : null}
+      {/* O carro: a silhueta na cor do fundo, que esconde o chão e o céu atrás dele, e os pontos. */}
+      <Canvas testID="scene-car" style={StyleSheet.absoluteFill} pointerEvents="none">
         <Group transform={[{ scale: layout.scale }]}>
           {previousImage ? (
             <Image

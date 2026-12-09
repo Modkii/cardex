@@ -1,8 +1,8 @@
 import { act, fireEvent, screen, waitFor, within } from '@testing-library/react-native';
 import CardexScreen from '../../src/app/(tabs)/index';
 import type { LiveInkBackdropProps } from '../../src/ink/LiveInkBackdrop';
-import { INK_PLATES } from '../../src/ink/plates';
 import { SCENE_DATA } from '../../src/scene/data';
+import { GROUND, type GroundUniforms } from '../../src/scene/groundShader';
 import { sceneLayout, sceneWindow } from '../../src/scene/sceneConfig';
 import { AUTO_ADVANCE_MS } from '../../src/scene/useAutoAdvance';
 import { loadVehicles } from '../../src/scene/vehicles';
@@ -39,7 +39,38 @@ jest.mock('../../src/ink/LiveInkBackdrop', () => {
     },
   };
 });
-const lastInk = () => mockInk[mockInk.length - 1];
+
+// O Skia é um mock (jest.setup.ts) em que Group, Fill e Shader não desenham nada. Neste arquivo os dois
+// primeiros deixam os filhos passarem e o Shader guarda o que recebe: assim os testes leem os uniforms
+// que a cena manda de verdade para o shader do chão e do céu.
+type SentUniforms = { value: Partial<GroundUniforms> };
+const mockShaders: { uniforms?: SentUniforms }[] = [];
+{
+  const skia = jest.requireMock('@shopify/react-native-skia') as Record<string, unknown>;
+  const passChildren = ({ children }: { children?: unknown }) => children ?? null;
+  skia.Group = passChildren;
+  skia.Fill = passChildren;
+  skia.Shader = (props: { uniforms?: SentUniforms }) => {
+    mockShaders.push(props);
+    return null;
+  };
+}
+
+/** Os uniforms que a cena mandou por último para o chão e o céu. */
+function groundSent(): GroundUniforms {
+  const sent = mockShaders.filter((props) => props.uniforms?.value.uPulse !== undefined).pop();
+  if (sent?.uniforms === undefined) throw new Error('A cena não desenhou o chão.');
+  return sent.uniforms.value as GroundUniforms;
+}
+/** Quantas gotas as trocas de carro adiantaram no chão, além das que o tempo traz. */
+const dropsAhead = (sent: GroundUniforms) => sent.uClock - sent.uTime / GROUND.period;
+
+let mockReducedMotion = false;
+jest.mock('react-native-reanimated', () => ({
+  __esModule: true,
+  ...(jest.requireActual('react-native-reanimated') as typeof import('react-native-reanimated')),
+  useReducedMotion: () => mockReducedMotion,
+}));
 
 // A ordem dos carros é sorteada (pedido de 2026-12-09). Nos testes, ela é a do ciclo, a não ser que o teste
 // escolha outra em `mockOrder`; assim os testes antigos continuam abrindo no Jesko.
@@ -63,6 +94,8 @@ const shownName = (index: number) => CYCLE[index].name.toUpperCase();
 beforeEach(() => {
   jest.clearAllMocks();
   mockInk.length = 0;
+  mockShaders.length = 0;
+  mockReducedMotion = false;
   mockOrder = null;
   mockShuffleCalls.length = 0;
 });
@@ -241,43 +274,68 @@ describe('cena de pontos na tela Cardex', () => {
   });
 });
 
-describe('tinta do mostruário', () => {
-  test('a tinta fica só na caixa da cena, atrás do carro, e começa depois do primeiro quadro dele', async () => {
-    await renderWithProviders(<CardexScreen />);
-    await screen.findByText('KOENIGSEGG JESKO');
-    const first = mockInk[0];
-    expect(first?.plate).toBe(INK_PLATES.mostruario);
-    // Nos testes a janela tem 750 de largura.
-    expect(first?.width).toBe(750);
-    expect(first?.height).toBeCloseTo(sceneLayout(750).height, 6);
-    // Na primeira passada a água ainda não começa: a cena monta sem disputar o JavaScript com ela.
-    expect(first?.start).toBe(false);
-    await waitFor(() => expect(lastInk()?.start).toBe(true));
-    expect(screen.getAllByTestId('mostruario-ink')).toHaveLength(1);
-  });
+// No Jest o relógio de quadros do Reanimated não roda: estes testes olham o que a troca dispara pelo
+// JavaScript (a onda do céu recomeça e a gota do chão é adiantada). O desenho em si, com o relógio e o
+// pulso andando, é conferido nos pixels em `src/scene/groundShader.test.ts`.
+describe('o chão e o céu do mostruário', () => {
+  beforeEach(() => jest.useFakeTimers());
+  afterEach(() => jest.useRealTimers());
 
-  test('tocar na cena solta uma gota onde o dedo tocou, em pontos da caixa da tinta', async () => {
-    await renderWithProviders(<CardexScreen />);
-    await fireEvent.press(await screen.findByLabelText(/Trocar de veículo/), {
-      nativeEvent: { locationX: 120, locationY: 80, pageX: 300, pageY: 520 },
+  const wait = (ms: number) =>
+    act(async () => {
+      jest.advanceTimersByTime(ms);
     });
-    expect(mockDrop).toHaveBeenCalledTimes(1);
-    const [x, y, scale] = mockDrop.mock.calls[0] as [number, number, number];
-    expect([x, y]).toEqual([120, 80]);
-    expect(scale).toBeGreaterThanOrEqual(0.7);
-    expect(scale).toBeLessThanOrEqual(1.3);
+  /** A gota que a troca adianta no chão leva 1,8 s para abrir. */
+  const SETTLED_MS = 2500;
+
+  test('a tinta suminagashi saiu: a cena desenha as ondas do chão e os pontos do céu, atrás do carro', async () => {
+    await renderWithProviders(<CardexScreen />);
+    const scene = await screen.findByLabelText(/Trocar de veículo/);
+    expect(screen.queryByTestId('mostruario-ink')).toBeNull();
+    // O chão vem antes do carro: a silhueta do carro esconde as ondas e os pontos que passam atrás dele.
+    const layers = within(scene).getAllByTestId(/^scene-(ground|car)$/);
+    expect(layers.map((layer) => layer.props.testID)).toEqual(['scene-ground', 'scene-car']);
+    // Em repouso: nenhuma troca em curso e nenhuma gota adiantada.
+    expect(groundSent().uPulse).toBe(1);
+    expect(dropsAhead(groundSent())).toBeCloseTo(0, 6);
   });
 
-  test('a troca automática não solta gota; rolar a página mexe na água e, com a cena fora da vista, a tinta para', async () => {
+  test('o toque troca o carro, solta a onda pelo céu e adianta uma gota no chão', async () => {
+    await renderWithProviders(<CardexScreen />);
+    await fireEvent.press(await screen.findByLabelText(/Trocar de veículo/));
+    expect(screen.getByText('FORD BRONCO')).toBeTruthy();
+    // A onda recomeça no carro.
+    await wait(20);
+    expect(groundSent().uPulse).toBeLessThan(0.1);
+    // A gota abre aos poucos, e não de uma vez.
+    await wait(300);
+    expect(dropsAhead(groundSent())).toBeGreaterThan(0.05);
+    expect(dropsAhead(groundSent())).toBeLessThan(0.95);
+    await wait(SETTLED_MS);
+    expect(dropsAhead(groundSent())).toBeCloseTo(1, 3);
+  });
+
+  test('a troca automática também mexe no chão e no céu, e cada troca adianta mais uma gota', async () => {
     await renderWithProviders(<CardexScreen />);
     await screen.findByText('KOENIGSEGG JESKO');
-    expect(lastInk()?.visible).toBe(true);
-    const list = screen.getByTestId('screen-scroll');
-    await fireEvent.scroll(list, { nativeEvent: { contentOffset: { x: 0, y: 300 } }, timeStamp: 1000 });
-    await fireEvent.scroll(list, { nativeEvent: { contentOffset: { x: 0, y: 900 } }, timeStamp: 1100 });
-    expect(mockScrollInk).toHaveBeenCalled();
-    expect(lastInk()?.visible).toBe(false);
-    expect(mockDrop).not.toHaveBeenCalled();
+    await wait(AUTO_ADVANCE_MS);
+    expect(screen.getByText('FORD BRONCO')).toBeTruthy();
+    await wait(20);
+    expect(groundSent().uPulse).toBeLessThan(0.1);
+    await wait(SETTLED_MS);
+    expect(dropsAhead(groundSent())).toBeCloseTo(1, 3);
+    await fireEvent.press(screen.getByLabelText(/Trocar de veículo/));
+    await wait(SETTLED_MS);
+    expect(dropsAhead(groundSent())).toBeCloseTo(2, 3);
+  });
+
+  test('com "reduzir movimento" ligado no aparelho, a troca não mexe nas ondas do chão', async () => {
+    mockReducedMotion = true;
+    await renderWithProviders(<CardexScreen />);
+    await fireEvent.press(await screen.findByLabelText(/Trocar de veículo/));
+    expect(screen.getByText('FORD BRONCO')).toBeTruthy();
+    await wait(SETTLED_MS);
+    expect(dropsAhead(groundSent())).toBe(0);
   });
 });
 
@@ -291,7 +349,8 @@ describe('tela Cardex sem rolar', () => {
     expect(overflow).toBe('hidden');
     const inner = Object.assign({}, ...[screen.getByTestId('scene-inner').props.style].flat());
     expect(inner.marginTop).toBeCloseTo(-sceneWindow(750).cropTop, 6);
-    expect(lastInk()?.height).toBeCloseTo(sceneLayout(750).height, 6);
+    const scene = Object.assign({}, ...[screen.getByLabelText(/Trocar de veículo/).props.style].flat());
+    expect(scene.height).toBeCloseTo(sceneLayout(750).height, 6);
   });
 
   test('a página só rola quando não cabe na tela: sem o elástico com tudo à vista', async () => {

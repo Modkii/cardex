@@ -33,8 +33,8 @@ export interface SceneVehicleData {
 
 /**
  * Quanto do alto da cena fica fora da tela Cardex. O carro mais alto começa em
- * `baseY - maxHeight` (64), então o corte só tira céu vazio e o começo do
- * esmaecimento da tinta. Assim a página cabe sem rolar (pedido do Gabriel, 2026-12-09).
+ * `baseY - maxHeight` (64), então o corte só tira um pedaço do céu, nunca do
+ * carro. Assim a página cabe sem rolar (pedido do Gabriel, 2026-12-09).
  */
 export const SCENE_CROP_TOP = 44;
 
