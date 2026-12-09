@@ -22,6 +22,11 @@ export interface ScreenProps {
   top?: ReactNode;
   /** Tela de uma aba: reserva no fim o espaço da barra de abas flutuante e segue o dedo ao deslizar entre as abas. */
   tabs?: boolean;
+  /**
+   * Com `scroll`: quando false, a página só rola se o conteúdo não couber. Com tudo à vista,
+   * não há o "elástico" do iOS (a tela Cardex, que cabe inteira).
+   */
+  bounce?: boolean;
   /** Avisa a rolagem (só com `scroll`), para quem pausa animações fora da vista. */
   onScroll?: ScrollViewProps['onScroll'];
   children: ReactNode;
@@ -35,6 +40,7 @@ export function Screen({
   onBack,
   top,
   tabs = false,
+  bounce = true,
   onScroll,
   children,
 }: ScreenProps) {
@@ -74,6 +80,7 @@ export function Screen({
             // Com o teclado aberto, o fim da lista continua alcançável, e arrastar a página o recolhe.
             keyboardDismissMode="on-drag"
             automaticallyAdjustKeyboardInsets
+            alwaysBounceVertical={bounce}
             onScroll={onScroll}
             scrollEventThrottle={onScroll ? 64 : undefined}
           >

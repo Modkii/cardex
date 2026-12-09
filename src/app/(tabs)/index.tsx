@@ -10,7 +10,7 @@ import { scrollVelocity, tapDropScale, type ScrollSample } from '@/ink/liveGestu
 import { INK_PLATES } from '@/ink/plates';
 import { formatProgress, progressFor } from '@/progress/progress';
 import { DotScene } from '@/scene/DotScene';
-import { sceneLayout } from '@/scene/sceneConfig';
+import { sceneLayout, sceneWindow } from '@/scene/sceneConfig';
 import { ShowroomSection } from '@/showroom/ShowroomSection';
 import { useCardexData } from '@/state/useCardexData';
 import { themedStyles, useTheme } from '@/theme/theme';
@@ -35,9 +35,11 @@ export default function CardexScreen() {
   // (Com um pedaço à vista ela ainda recebe toques, então não pode estar pausada.)
   // A rolagem também mexe na água do mostruário, como no portfólio.
   const sceneHeight = sceneLayout(width).height;
+  // O alto da cena (céu vazio) fica escondido: tudo sobe e a página cabe sem rolar.
+  const sceneShown = sceneWindow(width);
   function handleScroll(event: NativeSyntheticEvent<NativeScrollEvent>) {
     const offset = event.nativeEvent.contentOffset.y;
-    setSceneInView(offset < sceneHeight);
+    setSceneInView(offset < sceneShown.height);
     const sample: ScrollSample = { offset, at: event.timeStamp };
     const velocity = scrollVelocity(lastScroll.current, sample);
     lastScroll.current = sample;
@@ -56,27 +58,31 @@ export default function CardexScreen() {
       title={title}
       scroll
       tabs
+      bounce={false}
       onScroll={handleScroll}
       top={
         <>
-          {/* O mostruário: a tinta ao vivo na caixa da cena, atrás do carro. As abas não têm tinta de fundo. */}
-          <View>
-            <LiveInkBackdrop
-              plate={INK_PLATES.mostruario}
-              width={width}
-              height={sceneHeight}
-              start={carShown}
-              visible={sceneInView && !capturing}
-              opacity={theme.inkOpacity + SHOWCASE_INK_BOOST}
-              ref={ink}
-            />
-            {/* Cena de pontos: um toque troca o veículo e solta uma gota na tinta; ela troca sozinha de tempos em tempos (spec, seção 10). */}
-            <DotScene
-              width={width}
-              visible={sceneInView && !capturing}
-              onDrop={(x, y) => ink.current?.drop(x, y, tapDropScale(Math.random()))}
-              onShown={() => setCarShown(true)}
-            />
+          {/* O mostruário: a tinta ao vivo na caixa da cena, atrás do carro. As abas não têm tinta de fundo.
+              A janela esconde o alto da cena; por dentro, a cena e a tinta continuam com o tamanho inteiro. */}
+          <View testID="scene-window" style={{ height: sceneShown.height, overflow: 'hidden' }}>
+            <View testID="scene-inner" style={{ marginTop: -sceneShown.cropTop }}>
+              <LiveInkBackdrop
+                plate={INK_PLATES.mostruario}
+                width={width}
+                height={sceneHeight}
+                start={carShown}
+                visible={sceneInView && !capturing}
+                opacity={theme.inkOpacity + SHOWCASE_INK_BOOST}
+                ref={ink}
+              />
+              {/* Cena de pontos: um toque troca o veículo e solta uma gota na tinta; ela troca sozinha de tempos em tempos (spec, seção 10). */}
+              <DotScene
+                width={width}
+                visible={sceneInView && !capturing}
+                onDrop={(x, y) => ink.current?.drop(x, y, tapDropScale(Math.random()))}
+                onShown={() => setCarShown(true)}
+              />
+            </View>
           </View>
           <View style={styles.hero}>
             <Button label="Capturar" size="large" onPress={() => setCapturing(true)} />
@@ -98,7 +104,8 @@ export default function CardexScreen() {
 }
 
 const useStyles = themedStyles((theme) => ({
-  hero: { paddingHorizontal: tokens.space.lg, paddingTop: tokens.space.xl, paddingBottom: tokens.space.sm },
+  // Mais junto da cena e do progresso que antes (24 em cima, 8 embaixo), para a página caber sem rolar.
+  hero: { paddingHorizontal: tokens.space.lg, paddingTop: tokens.space.sm },
   loadError: {
     gap: tokens.space.md,
     padding: tokens.space.lg,

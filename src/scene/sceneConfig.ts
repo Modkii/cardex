@@ -31,6 +31,19 @@ export interface SceneVehicleData {
   silhouette: { png: string; x: number; y: number; width: number; height: number };
 }
 
+/**
+ * Quanto do alto da cena fica fora da tela Cardex. O carro mais alto começa em
+ * `baseY - maxHeight` (64), então o corte só tira céu vazio e o começo do
+ * esmaecimento da tinta. Assim a página cabe sem rolar (pedido do Gabriel, 2026-12-09).
+ */
+export const SCENE_CROP_TOP = 44;
+
+/** A parte da cena que aparece: `cropTop` pontos escondidos em cima e a altura que sobra. */
+export function sceneWindow(screenWidth: number): { cropTop: number; height: number } {
+  const { scale } = sceneLayout(screenWidth);
+  return { cropTop: SCENE_CROP_TOP * scale, height: (SCENE_HEIGHT - SCENE_CROP_TOP) * scale };
+}
+
 /** Tamanho da cena numa tela com esta largura. */
 export function sceneLayout(screenWidth: number): { scale: number; width: number; height: number } {
   const scale = screenWidth / SCENE_WIDTH;

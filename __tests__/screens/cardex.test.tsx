@@ -3,7 +3,7 @@ import CardexScreen from '../../src/app/(tabs)/index';
 import type { LiveInkBackdropProps } from '../../src/ink/LiveInkBackdrop';
 import { INK_PLATES } from '../../src/ink/plates';
 import { SCENE_DATA } from '../../src/scene/data';
-import { sceneLayout } from '../../src/scene/sceneConfig';
+import { sceneLayout, sceneWindow } from '../../src/scene/sceneConfig';
 import { AUTO_ADVANCE_MS } from '../../src/scene/useAutoAdvance';
 import { loadVehicles } from '../../src/scene/vehicles';
 import { emptyShowroom, placeCard } from '../../src/showroom/showroom';
@@ -261,6 +261,25 @@ describe('tinta do mostruário', () => {
     expect(mockScrollInk).toHaveBeenCalled();
     expect(lastInk()?.visible).toBe(false);
     expect(mockDrop).not.toHaveBeenCalled();
+  });
+});
+
+describe('tela Cardex sem rolar', () => {
+  test('a cena sobe: a janela dela corta o céu vazio de cima, com a cena inteira por dentro', async () => {
+    await renderWithProviders(<CardexScreen />);
+    await screen.findByText('KOENIGSEGG JESKO');
+    const window = screen.getByTestId('scene-window');
+    const { height, overflow } = Object.assign({}, ...[window.props.style].flat());
+    expect(height).toBeCloseTo(sceneWindow(750).height, 6);
+    expect(overflow).toBe('hidden');
+    const inner = Object.assign({}, ...[screen.getByTestId('scene-inner').props.style].flat());
+    expect(inner.marginTop).toBeCloseTo(-sceneWindow(750).cropTop, 6);
+    expect(lastInk()?.height).toBeCloseTo(sceneLayout(750).height, 6);
+  });
+
+  test('a página só rola quando não cabe na tela: sem o elástico com tudo à vista', async () => {
+    await renderWithProviders(<CardexScreen />);
+    expect((await screen.findByTestId('screen-scroll')).props.alwaysBounceVertical).toBe(false);
   });
 });
 
