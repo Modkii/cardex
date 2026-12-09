@@ -6,6 +6,42 @@
   },
   "models": [
     {
+      "id": "lexus-ls",
+      "brandId": "lexus",
+      "name": "LS",
+      "generations": [
+        {
+          "id": "lexus-ls",
+          "name": "LS",
+          "years": "1989–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Primeiro carro da Lexus. Um comercial de 1989 mostrou taças de champanhe empilhadas no capô, sem cair, com o motor girando alto."
+        }
+      ]
+    },
+    {
+      "id": "lexus-es",
+      "brandId": "lexus",
+      "name": "ES",
+      "generations": [
+        {
+          "id": "lexus-es",
+          "name": "ES",
+          "years": "1989–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Estreou junto com o LS, em 1989, e no começo era derivado do Camry."
+        }
+      ]
+    },
+    {
       "id": "lexus-sc",
       "brandId": "lexus",
       "name": "SC",
@@ -20,6 +56,71 @@
           ],
           "specs": {},
           "fact": "Desenhado no estúdio da Toyota na Califórnia, o Calty. O SC 300 usava o seis cilindros 2JZ do Supra, sem turbo."
+        },
+        {
+          "id": "lexus-sc-sc-430",
+          "name": "SC 430",
+          "years": "2001–2010",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Conversível com teto rígido que se recolhe eletricamente no porta-malas."
+        }
+      ]
+    },
+    {
+      "id": "lexus-gs",
+      "brandId": "lexus",
+      "name": "GS",
+      "generations": [
+        {
+          "id": "lexus-gs",
+          "name": "GS",
+          "years": "1991–2020",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "No Japão, as duas primeiras gerações eram o Toyota Aristo, que teve o seis cilindros 2JZ biturbo do Supra."
+        }
+      ]
+    },
+    {
+      "id": "lexus-is",
+      "brandId": "lexus",
+      "name": "IS",
+      "generations": [
+        {
+          "id": "lexus-is",
+          "name": "IS",
+          "years": "1998–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "As lanternas transparentes da primeira geração viraram moda e ganharam o apelido de lanternas Altezza."
+        }
+      ]
+    },
+    {
+      "id": "lexus-rx",
+      "brandId": "lexus",
+      "name": "RX",
+      "generations": [
+        {
+          "id": "lexus-rx",
+          "name": "RX",
+          "years": "1998–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "O RX 400h, de 2005, foi o primeiro SUV de luxo híbrido do mundo."
         }
       ]
     },
@@ -99,6 +200,44 @@
           ],
           "specs": {},
           "fact": "Campeão da classe GT500 do Super GT em 2016, com Heikki Kovalainen e Kohei Hirate."
+        }
+      ]
+    },
+    {
+      "id": "lexus-nx",
+      "brandId": "lexus",
+      "name": "NX",
+      "generations": [
+        {
+          "id": "lexus-nx",
+          "name": "NX",
+          "years": "2014–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "O NX 200t foi o primeiro Lexus com motor turbo."
+        }
+      ]
+    },
+    {
+      "id": "lexus-gs-f",
+      "brandId": "lexus",
+      "name": "GS F",
+      "generations": [
+        {
+          "id": "lexus-gs-f",
+          "name": "GS F",
+          "years": "2015–2020",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 477
+          },
+          "fact": "Usava o mesmo V8 5.0 aspirado do RC F, num sedã de quatro portas."
         }
       ]
     },

@@ -6,6 +6,110 @@
   },
   "models": [
     {
+      "id": "toyota-aa",
+      "brandId": "toyota",
+      "name": "AA",
+      "generations": [
+        {
+          "id": "toyota-aa",
+          "name": "AA",
+          "years": "1936–1943",
+          "rarity": "lendario",
+          "tags": [
+            "anos-30"
+          ],
+          "specs": {
+            "hp": 65,
+            "unitsProduced": 1404
+          },
+          "fact": "Primeiro carro de passeio da Toyota, inspirado no Chrysler Airflow. O museu da marca expõe uma réplica."
+        }
+      ]
+    },
+    {
+      "id": "toyota-land-cruiser",
+      "brandId": "toyota",
+      "name": "Land Cruiser",
+      "generations": [
+        {
+          "id": "toyota-land-cruiser",
+          "name": "Land Cruiser",
+          "years": "1951–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "A Série 70, lançada em 1984, ainda é fabricada para o trabalho pesado em lugares como Austrália, África e Oriente Médio."
+        },
+        {
+          "id": "toyota-land-cruiser-fj40",
+          "name": "FJ40",
+          "years": "1960–1984",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Fabricado de 1960 a 1984, é o Land Cruiser mais famoso e hoje é disputado por colecionadores."
+        }
+      ]
+    },
+    {
+      "id": "toyota-crown",
+      "brandId": "toyota",
+      "name": "Crown",
+      "generations": [
+        {
+          "id": "toyota-crown",
+          "name": "Crown",
+          "years": "1955–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Em 1958, foi o primeiro Toyota vendido nos Estados Unidos, com o nome Toyopet Crown."
+        }
+      ]
+    },
+    {
+      "id": "toyota-corona",
+      "brandId": "toyota",
+      "name": "Corona",
+      "generations": [
+        {
+          "id": "toyota-corona",
+          "name": "Corona",
+          "years": "1957–2001",
+          "rarity": "comum",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "A geração de 1964 foi o primeiro grande sucesso da Toyota nos Estados Unidos."
+        }
+      ]
+    },
+    {
+      "id": "toyota-bandeirante",
+      "brandId": "toyota",
+      "name": "Bandeirante",
+      "generations": [
+        {
+          "id": "toyota-bandeirante",
+          "name": "Bandeirante",
+          "years": "1962–2001",
+          "rarity": "comum",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Feito pela Toyota do Brasil, primeira filial da marca fora do Japão. Usou por décadas motor diesel Mercedes-Benz."
+        }
+      ]
+    },
+    {
       "id": "toyota-sports-800",
       "brandId": "toyota",
       "name": "Sports 800",
@@ -28,6 +132,24 @@
       ]
     },
     {
+      "id": "toyota-corolla",
+      "brandId": "toyota",
+      "name": "Corolla",
+      "generations": [
+        {
+          "id": "toyota-corolla",
+          "name": "Corolla",
+          "years": "1966–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "É o carro mais vendido da história, com mais de 50 milhões de unidades desde 1966."
+        }
+      ]
+    },
+    {
       "id": "toyota-2000gt",
       "brandId": "toyota",
       "name": "2000GT",
@@ -46,6 +168,191 @@
             "unitsProduced": 351
           },
           "fact": "Feito com a Yamaha; uma versão conversível aparece no filme Com 007 Só Se Vive Duas Vezes, de 1967."
+        }
+      ]
+    },
+    {
+      "id": "toyota-century",
+      "brandId": "toyota",
+      "name": "Century",
+      "generations": [
+        {
+          "id": "toyota-century",
+          "name": "Century",
+          "years": "1967–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "A geração de 1997 teve o único motor V12 de um carro de série japonês."
+        }
+      ]
+    },
+    {
+      "id": "toyota-hiace",
+      "brandId": "toyota",
+      "name": "HiAce",
+      "generations": [
+        {
+          "id": "toyota-hiace",
+          "name": "HiAce",
+          "years": "1967–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Lançada em 1967, é fabricada até hoje e roda pelo mundo como furgão, ambulância e lotação."
+        }
+      ]
+    },
+    {
+      "id": "toyota-mark-ii",
+      "brandId": "toyota",
+      "name": "Mark II",
+      "generations": [
+        {
+          "id": "toyota-mark-ii",
+          "name": "Mark II",
+          "years": "1968–2004",
+          "rarity": "comum",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Começou como Corona Mark II. As versões com o seis cilindros 1JZ turbo viraram ícones do drift."
+        }
+      ]
+    },
+    {
+      "id": "toyota-hilux",
+      "brandId": "toyota",
+      "name": "Hilux",
+      "generations": [
+        {
+          "id": "toyota-hilux",
+          "name": "Hilux",
+          "years": "1968–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "O programa Top Gear afundou uma Hilux no mar, pôs fogo nela e a deixou num prédio demolido, e ela continuou funcionando."
+        },
+        {
+          "id": "toyota-hilux-hilux-de-rali",
+          "name": "Hilux de rali",
+          "years": "2012–hoje",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Em 2019, com Nasser Al-Attiyah, deu à Toyota a primeira vitória geral no Rali Dakar."
+        }
+      ]
+    },
+    {
+      "id": "toyota-starlet",
+      "brandId": "toyota",
+      "name": "Starlet",
+      "generations": [
+        {
+          "id": "toyota-starlet",
+          "name": "Starlet",
+          "years": "1973–1999",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "A geração KP61, de 1978 a 1984, foi a última com tração traseira e é querida nas corridas amadoras."
+        }
+      ]
+    },
+    {
+      "id": "toyota-chaser",
+      "brandId": "toyota",
+      "name": "Chaser",
+      "generations": [
+        {
+          "id": "toyota-chaser",
+          "name": "Chaser",
+          "years": "1977–2001",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Dividia a mecânica com o Mark II e o Cresta, cada um vendido numa rede de lojas da Toyota."
+        }
+      ]
+    },
+    {
+      "id": "toyota-tercel",
+      "brandId": "toyota",
+      "name": "Tercel",
+      "generations": [
+        {
+          "id": "toyota-tercel",
+          "name": "Tercel",
+          "years": "1978–1999",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Foi o primeiro Toyota com tração dianteira, em 1978."
+        }
+      ]
+    },
+    {
+      "id": "toyota-soarer",
+      "brandId": "toyota",
+      "name": "Soarer",
+      "generations": [
+        {
+          "id": "toyota-soarer",
+          "name": "Soarer",
+          "years": "1981–1991",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "toyota-camry",
+      "brandId": "toyota",
+      "name": "Camry",
+      "generations": [
+        {
+          "id": "toyota-camry",
+          "name": "Camry",
+          "years": "1982–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Foi por muitos anos o carro de passeio mais vendido dos Estados Unidos."
+        },
+        {
+          "id": "toyota-camry-camry-de-corrida",
+          "name": "Camry de corrida",
+          "years": "2007–hoje",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Corre na Nascar Cup desde 2007. Kyle Busch foi campeão com ele em 2015 e 2019."
         }
       ]
     },
@@ -133,6 +440,17 @@
       "name": "Celica",
       "generations": [
         {
+          "id": "toyota-celica",
+          "name": "Celica",
+          "years": "1970–2006",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "O nome vem do latim e quer dizer celestial."
+        },
+        {
           "id": "toyota-celica-gt-four-st165",
           "name": "GT-Four (ST165)",
           "years": "1986–1989",
@@ -188,6 +506,17 @@
       "brandId": "toyota",
       "name": "Supra",
       "generations": [
+        {
+          "id": "toyota-supra-celica-supra",
+          "name": "Celica Supra",
+          "years": "1978–1986",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Nasceu como uma versão mais longa do Celica, com motor de seis cilindros. No Japão, chamava-se Celica XX."
+        },
         {
           "id": "toyota-supra-a70",
           "name": "A70",
@@ -255,6 +584,135 @@
       ]
     },
     {
+      "id": "toyota-hilux-sw4",
+      "brandId": "toyota",
+      "name": "Hilux SW4",
+      "generations": [
+        {
+          "id": "toyota-hilux-sw4",
+          "name": "Hilux SW4",
+          "years": "1984–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "A SW4 vendida no Brasil é feita na Argentina, em Zárate, na mesma fábrica da Hilux."
+        }
+      ]
+    },
+    {
+      "id": "toyota-previa",
+      "brandId": "toyota",
+      "name": "Previa",
+      "generations": [
+        {
+          "id": "toyota-previa",
+          "name": "Previa",
+          "years": "1990–2019",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "A primeira geração tinha o motor deitado embaixo do banco da frente, entre os eixos."
+        }
+      ]
+    },
+    {
+      "id": "toyota-sera",
+      "brandId": "toyota",
+      "name": "Sera",
+      "generations": [
+        {
+          "id": "toyota-sera",
+          "name": "Sera",
+          "years": "1990–1996",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 110,
+            "unitsProduced": 15941
+          },
+          "fact": "Tinha portas do tipo borboleta, que abrem para cima, e teto quase todo de vidro."
+        }
+      ]
+    },
+    {
+      "id": "toyota-paseo",
+      "brandId": "toyota",
+      "name": "Paseo",
+      "generations": [
+        {
+          "id": "toyota-paseo",
+          "name": "Paseo",
+          "years": "1991–1999",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Cupê compacto feito sobre a base do Tercel. A segunda geração teve versão conversível."
+        }
+      ]
+    },
+    {
+      "id": "toyota-rav4",
+      "brandId": "toyota",
+      "name": "RAV4",
+      "generations": [
+        {
+          "id": "toyota-rav4",
+          "name": "RAV4",
+          "years": "1994–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "O nome é a sigla, em inglês, de veículo recreativo ativo com tração nas quatro rodas."
+        }
+      ]
+    },
+    {
+      "id": "toyota-tacoma",
+      "brandId": "toyota",
+      "name": "Tacoma",
+      "generations": [
+        {
+          "id": "toyota-tacoma",
+          "name": "Tacoma",
+          "years": "1995–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Feita para os Estados Unidos, tomou lá o lugar da Hilux em 1995."
+        }
+      ]
+    },
+    {
+      "id": "toyota-prius",
+      "brandId": "toyota",
+      "name": "Prius",
+      "generations": [
+        {
+          "id": "toyota-prius",
+          "name": "Prius",
+          "years": "1997–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Primeiro carro híbrido produzido em série no mundo, lançado no Japão em 1997."
+        }
+      ]
+    },
+    {
       "id": "toyota-gt-one",
       "brandId": "toyota",
       "name": "GT-One",
@@ -288,6 +746,168 @@
       ]
     },
     {
+      "id": "toyota-tundra",
+      "brandId": "toyota",
+      "name": "Tundra",
+      "generations": [
+        {
+          "id": "toyota-tundra",
+          "name": "Tundra",
+          "years": "1999–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Em 2012, uma Tundra rebocou o ônibus espacial Endeavour por uma ponte de Los Angeles."
+        }
+      ]
+    },
+    {
+      "id": "toyota-yaris",
+      "brandId": "toyota",
+      "name": "Yaris",
+      "generations": [
+        {
+          "id": "toyota-yaris",
+          "name": "Yaris",
+          "years": "1999–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Foi eleito Carro do Ano na Europa em 2000 e de novo em 2021."
+        }
+      ]
+    },
+    {
+      "id": "toyota-highlander",
+      "brandId": "toyota",
+      "name": "Highlander",
+      "generations": [
+        {
+          "id": "toyota-highlander",
+          "name": "Highlander",
+          "years": "2000–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Foi um dos primeiros SUVs médios montados sobre a base de um carro, a do Camry."
+        }
+      ]
+    },
+    {
+      "id": "toyota-alphard",
+      "brandId": "toyota",
+      "name": "Alphard",
+      "generations": [
+        {
+          "id": "toyota-alphard",
+          "name": "Alphard",
+          "years": "2002–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Virou o carro preferido de executivos e artistas no Japão e na China."
+        }
+      ]
+    },
+    {
+      "id": "toyota-copen",
+      "brandId": "toyota",
+      "name": "Copen",
+      "generations": [
+        {
+          "id": "toyota-copen",
+          "name": "Copen",
+          "years": "2002–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Roadster kei de 660 cc com teto rígido que se recolhe eletricamente no porta-malas."
+        }
+      ]
+    },
+    {
+      "id": "toyota-aygo",
+      "brandId": "toyota",
+      "name": "Aygo",
+      "generations": [
+        {
+          "id": "toyota-aygo",
+          "name": "Aygo",
+          "years": "2005–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "O programa Top Gear fez uma partida de futebol com dois times de Aygo."
+        }
+      ]
+    },
+    {
+      "id": "toyota-fj-cruiser",
+      "brandId": "toyota",
+      "name": "FJ Cruiser",
+      "generations": [
+        {
+          "id": "toyota-fj-cruiser",
+          "name": "FJ Cruiser",
+          "years": "2006–2022",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "O teto branco e a grade com o nome Toyota lembram o Land Cruiser FJ40."
+        }
+      ]
+    },
+    {
+      "id": "toyota-iq",
+      "brandId": "toyota",
+      "name": "iQ",
+      "generations": [
+        {
+          "id": "toyota-iq",
+          "name": "iQ",
+          "years": "2008–2015",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Com menos de 3 metros, tinha lugar para três adultos e uma criança. Deu origem ao Aston Martin Cygnet."
+        }
+      ]
+    },
+    {
+      "id": "toyota-etios",
+      "brandId": "toyota",
+      "name": "Etios",
+      "generations": [
+        {
+          "id": "toyota-etios",
+          "name": "Etios",
+          "years": "2010–2021",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Foi o primeiro compacto feito pela Toyota no Brasil, na fábrica de Sorocaba."
+        }
+      ]
+    },
+    {
       "id": "toyota-gt86",
       "brandId": "toyota",
       "name": "GT86",
@@ -306,6 +926,97 @@
             "topSpeedKmh": 226
           },
           "fact": "Feito com a Subaru, que fornece o motor boxer; o nome homenageia o AE86."
+        }
+      ]
+    },
+    {
+      "id": "toyota-ts040-hybrid",
+      "brandId": "toyota",
+      "name": "TS040 Hybrid",
+      "generations": [
+        {
+          "id": "toyota-ts040-hybrid",
+          "name": "TS040 Hybrid",
+          "years": "2014–2015",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Deu à Toyota os títulos de pilotos e de construtores do Mundial de Endurance em 2014."
+        }
+      ]
+    },
+    {
+      "id": "toyota-mirai",
+      "brandId": "toyota",
+      "name": "Mirai",
+      "generations": [
+        {
+          "id": "toyota-mirai",
+          "name": "Mirai",
+          "years": "2014–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Mirai quer dizer futuro em japonês. Anda com hidrogênio e solta só água pelo escapamento."
+        }
+      ]
+    },
+    {
+      "id": "toyota-c-hr",
+      "brandId": "toyota",
+      "name": "C-HR",
+      "generations": [
+        {
+          "id": "toyota-c-hr",
+          "name": "C-HR",
+          "years": "2016–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "O nome vem de Coupé High-Rider: um SUV com cara de cupê."
+        }
+      ]
+    },
+    {
+      "id": "toyota-jpn-taxi",
+      "brandId": "toyota",
+      "name": "JPN Taxi",
+      "generations": [
+        {
+          "id": "toyota-jpn-taxi",
+          "name": "JPN Taxi",
+          "years": "2017–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Feito para os táxis do Japão e lançado em 2017, de olho nos Jogos Olímpicos de Tóquio."
+        }
+      ]
+    },
+    {
+      "id": "toyota-corolla-cross",
+      "brandId": "toyota",
+      "name": "Corolla Cross",
+      "generations": [
+        {
+          "id": "toyota-corolla-cross",
+          "name": "Corolla Cross",
+          "years": "2020–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Feito em Sorocaba (SP) desde 2021, também com motor híbrido flex."
         }
       ]
     },

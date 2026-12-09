@@ -1,22 +1,63 @@
 ﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações;IDs antigos
+AA;AA;1936–1943;Lendário;;65;;;1404;Primeiro carro de passeio da Toyota, inspirado no Chrysler Airflow. O museu da marca expõe uma réplica.;toyota-aa;Épico pelas unidades, mais um nível pela idade. Potência e unidades de memória, confira.;
+Land Cruiser;Land Cruiser;1951–hoje;Comum;;;;;;A Série 70, lançada em 1984, ainda é fabricada para o trabalho pesado em lugares como Austrália, África e Oriente Médio.;toyota-land-cruiser;Junta todas as gerações e o Prado, menos o FJ40, que tem card próprio. Até 1954, chamava-se Toyota Jeep BJ. A Lexus vende a versão de luxo como LX.;
+Land Cruiser;FJ40;1960–1984;Raro;;;;;;Fabricado de 1960 a 1984, é o Land Cruiser mais famoso e hoje é disputado por colecionadores.;toyota-land-cruiser-fj40;No Brasil, o parente é o Bandeirante (card próprio). Em alguns países foi feito depois de 1984. Raridade é palpite: Comum, mais um nível pela idade.;
+Crown;Crown;1955–hoje;Comum;;;;;;Em 1958, foi o primeiro Toyota vendido nos Estados Unidos, com o nome Toyopet Crown.;toyota-crown;Junta todas as gerações, inclusive o Crown Crossover, de 2022.;
+Corona;Corona;1957–2001;Comum;;;;;;A geração de 1964 foi o primeiro grande sucesso da Toyota nos Estados Unidos.;toyota-corona;Junta todas as gerações. O Corona Mark II está no card Mark II.;
+Bandeirante;Bandeirante;1962–2001;Comum;;;;;;Feito pela Toyota do Brasil, primeira filial da marca fora do Japão. Usou por décadas motor diesel Mercedes-Benz.;toyota-bandeirante;Antes de 1962, era vendido como Land Cruiser (ano do nome de memória, confira). Junta jipe, perua e picape. Raridade é palpite.;
 Sports 800;Sports 800;1965–1969;Lendário;;45;;155;3131;"Primeiro esportivo da Toyota; pesava só 580 kg e tinha teto removível antes do Porsche 911 Targa.";toyota-sports-800;;
+Corolla;Corolla;1966–hoje;Comum;;;;;;É o carro mais vendido da história, com mais de 50 milhões de unidades desde 1966.;toyota-corolla;Junta todas as gerações, o sedã, o hatch (Auris em parte da Europa) e a perua Fielder. AE86, GR Corolla e Corolla WRC têm cards próprios.;
 2000GT;2000GT;1967–1970;Exótico;;150;;220;351;"Feito com a Yamaha; uma versão conversível aparece no filme Com 007 Só Se Vive Duas Vezes, de 1967.";toyota-2000gt;;
+Century;Century;1967–hoje;Raro;;;;;;A geração de 1997 teve o único motor V12 de um carro de série japonês.;toyota-century;Usado por autoridades e pela família imperial do Japão. Junta o Century SUV, de 2023. Raridade é palpite.;
+HiAce;HiAce;1967–hoje;Comum;;;;;;Lançada em 1967, é fabricada até hoje e roda pelo mundo como furgão, ambulância e lotação.;toyota-hiace;Junta todas as gerações.;
+Mark II;Mark II;1968–2004;Comum;;;;;;Começou como Corona Mark II. As versões com o seis cilindros 1JZ turbo viraram ícones do drift.;toyota-mark-ii;Junta o Cresta, irmão com a mesma mecânica. Lá fora, vendido como Cressida até 1992. O Chaser tem card próprio.;
+Hilux;Hilux;1968–hoje;Comum;;;;;;O programa Top Gear afundou uma Hilux no mar, pôs fogo nela e a deixou num prédio demolido, e ela continuou funcionando.;toyota-hilux;Junta todas as gerações e cabines. Nos EUA, até 1995, vendida como Toyota Pickup.;
+Hilux;Hilux de rali;2012–hoje;Mítico;pista;;;;;Em 2019, com Nasser Al-Attiyah, deu à Toyota a primeira vitória geral no Rali Dakar.;toyota-hilux-hilux-de-rali;Junta as Hilux de rali cross-country, inclusive a do Dakar de hoje. Ano de estreia de memória, confira.;
+Starlet;Starlet;1973–1999;Comum;;;;;;A geração KP61, de 1978 a 1984, foi a última com tração traseira e é querida nas corridas amadoras.;toyota-starlet;Junta todas as gerações e o Starlet GT Turbo (Glanza no Japão).;
+Chaser;Chaser;1977–2001;Comum;;;;;;Dividia a mecânica com o Mark II e o Cresta, cada um vendido numa rede de lojas da Toyota.;toyota-chaser;O Tourer V (JZX100), com o 1JZ turbo, é o preferido no drift. Raridade é palpite.;
+Tercel;Tercel;1978–1999;Comum;;;;;;Foi o primeiro Toyota com tração dianteira, em 1978.;toyota-tercel;Junta todas as gerações. O Paseo, feito sobre ele, tem card próprio.;
+Soarer;Soarer;1981–1991;Raro;;;;;;;toyota-soarer;Junta a 1ª e a 2ª geração. A 3ª e a 4ª estão na Lexus, como SC. Raridade é palpite: Comum, mais um nível pela idade.;
+Camry;Camry;1982–hoje;Comum;;;;;;Foi por muitos anos o carro de passeio mais vendido dos Estados Unidos.;toyota-camry;Junta todas as gerações.;
+Camry;Camry de corrida;2007–hoje;Mítico;pista;;;;;Corre na Nascar Cup desde 2007. Kyle Busch foi campeão com ele em 2015 e 2019.;toyota-camry-camry-de-corrida;Do carro de rua, só tem o nome e o desenho.;
 AE86;AE86;1983–1987;Raro;;130;;;;"É o carro de Takumi Fujiwara no mangá Initial D; foi com um AE86 que Keiichi Tsuchiya, o Drift King, ficou famoso.";toyota-ae86-sprinter-trueno;Junta Sprinter Trueno e Corolla Levin (o de faróis fixos). Potência da versão japonesa.;toyota-ae86-corolla-levin
 MR2;AW11;1984–1989;Raro;;;;;;Primeiro carro de série japonês com motor central.;toyota-mr2-aw11;;
 MR2;222D;1985–1986;Mítico;pista;;;;;Protótipo do Grupo S de rali, que nunca correu: a categoria foi cancelada em 1986.;toyota-mr2-222d;;
 MR2;SW20;1989–1999;Raro;;;;;;As linhas lembravam as dos esportivos italianos e renderam o apelido de Ferrari dos pobres.;toyota-mr2-sw20;;
 MR2;MR-S (ZZW30);1999–2007;Comum;;140;;210;;Conversível que pesava menos de uma tonelada.;toyota-mr2-mr-s-zzw30;;
+Celica;Celica;1970–2006;Comum;;;;;;O nome vem do latim e quer dizer celestial.;toyota-celica;Junta as sete gerações. Os GT-Four têm cards próprios.;
 Celica;GT-Four (ST165);1986–1989;Épico;;185;;;;Com ele Carlos Sainz deu à Toyota o primeiro título de pilotos do Mundial de Rali, em 1990.;toyota-celica-gt-four-st165;Raridade é palpite.;
 Celica;GT-Four (ST185);1989–1993;Épico;;;;;;Teve uma série de 5 mil unidades de homologação, chamada Carlos Sainz na Europa.;toyota-celica-gt-four-st185;Raridade é palpite.;
 Celica;GT-Four de rali (ST185);1992–1994;Mítico;pista;;;;;Deu à Toyota os títulos de pilotos do Mundial de Rali em 1992, 1993 e 1994.;toyota-celica-gt-four-st185-grupo-a;;
 Celica;GT-Four (ST205);1994–1999;Épico;;242;;;;A versão de rali levou a Toyota a ser excluída do Mundial de 1995 por um turbo fora do regulamento.;toyota-celica-gt-four-st205;Raridade é palpite.;
+Supra;Celica Supra;1978–1986;Raro;;;;;;Nasceu como uma versão mais longa do Celica, com motor de seis cilindros. No Japão, chamava-se Celica XX.;toyota-supra-celica-supra;"Junta a 1ª e a 2ª geração (A40 e A60). É o 4º card de rua do Supra; tire se achar demais. Raridade é palpite: Comum, mais um nível pela idade.";
 Supra;A70;1986–1993;Raro;;235;;;;Primeira geração vendida só como Supra, separada do Celica.;toyota-supra-a70;Junta A70 e A70 Turbo A (500 pretos para homologar o carro do Grupo A).;toyota-supra-a70-turbo-a
 Supra;A80;1993–2002;Raro;;330;5,1;250;;"O motor 2JZ aguenta preparações de mais de mil cavalos; o carro laranja de Velozes e Furiosos, de 2001, fez dele um ícone.";toyota-supra-a80;"Ficha da versão biturbo de exportação; no Japão, 280 cv.";
 Supra;Supra de corrida;1995–hoje;Mítico;pista;;;;;O A80 GT500 foi campeão japonês de GT em 1997 com o Castrol TOM'S, pintura que ficou famosa em Gran Turismo.;toyota-supra-a80-gt500;Junta A80 GT500 e GR Supra GT4.;toyota-supra-gr-supra-gt4
 Supra;GR Supra (A90);2019–hoje;Comum;;340;4,3;250;;"Desenvolvido com a BMW, que fornece o seis cilindros; é feito na Áustria, ao lado do Z4.";toyota-supra-gr-supra-a90;Junta GR Supra e Final Edition.;toyota-supra-gr-supra-a90-final-edition
+Hilux SW4;Hilux SW4;1984–hoje;Comum;;;;;;A SW4 vendida no Brasil é feita na Argentina, em Zárate, na mesma fábrica da Hilux.;toyota-hilux-sw4;Junta o 4Runner, nome lá fora das primeiras gerações, e o Fortuner, base da SW4 desde 2005. No Brasil, chegou nos anos 90.;
+Previa;Previa;1990–2019;Comum;;;;;;A primeira geração tinha o motor deitado embaixo do banco da frente, entre os eixos.;toyota-previa;No Japão, Estima.;
+Sera;Sera;1990–1996;Épico;;110;;;15941;Tinha portas do tipo borboleta, que abrem para cima, e teto quase todo de vidro.;toyota-sera;Vendido só no Japão. Raro pelas unidades, mais um nível pela idade. Unidades de memória, confira.;
+Paseo;Paseo;1991–1999;Comum;;;;;;Cupê compacto feito sobre a base do Tercel. A segunda geração teve versão conversível.;toyota-paseo;No Japão, Cynos.;
+RAV4;RAV4;1994–hoje;Comum;;;;;;O nome é a sigla, em inglês, de veículo recreativo ativo com tração nas quatro rodas.;toyota-rav4;Junta todas as gerações.;
+Tacoma;Tacoma;1995–hoje;Comum;;;;;;Feita para os Estados Unidos, tomou lá o lugar da Hilux em 1995.;toyota-tacoma;;
+Prius;Prius;1997–hoje;Comum;;;;;;Primeiro carro híbrido produzido em série no mundo, lançado no Japão em 1997.;toyota-prius;Junta todas as gerações e o Prius C (Aqua no Japão).;
 GT-One;GT-One (TS020);1998–1999;Mítico;pista;;;;;Liderou Le Mans em 1998 e 1999 e terminou em segundo em 1999.;toyota-gt-one-gt-one-ts020;;
 GT-One;GT-One (rua);1998;Mítico;;600;;;2;Para homologar o carro, a Toyota convenceu os fiscais de que o tanque de combustível vazio servia de porta-malas.;toyota-gt-one-gt-one-rua;Unidades: 1 ou 2, conforme a fonte.;
+Tundra;Tundra;1999–hoje;Comum;;;;;;Em 2012, uma Tundra rebocou o ônibus espacial Endeavour por uma ponte de Los Angeles.;toyota-tundra;;
+Yaris;Yaris;1999–hoje;Comum;;;;;;Foi eleito Carro do Ano na Europa em 2000 e de novo em 2021.;toyota-yaris;Junta todas as gerações e o Yaris feito no Brasil a partir de 2018, que é outro carro com o mesmo nome. No Japão, chamou-se Vitz até 2020. O GR Yaris tem card próprio.;
+Highlander;Highlander;2000–hoje;Comum;;;;;;Foi um dos primeiros SUVs médios montados sobre a base de um carro, a do Camry.;toyota-highlander;Na Austrália, Kluger. Junta todas as gerações.;
+Alphard;Alphard;2002–hoje;Comum;;;;;;Virou o carro preferido de executivos e artistas no Japão e na China.;toyota-alphard;Junta o irmão Vellfire.;
+Copen;Copen;2002–hoje;Comum;;;;;;Roadster kei de 660 cc com teto rígido que se recolhe eletricamente no porta-malas.;toyota-copen;"É Daihatsu, marca do grupo Toyota; tire se quiser só Toyota. Acho que a Daihatsu anunciou o fim da produção para 2026, confira.";
+Aygo;Aygo;2005–hoje;Comum;;;;;;O programa Top Gear fez uma partida de futebol com dois times de Aygo.;toyota-aygo;Irmão dos Citroën C1 e Peugeot 107, feitos na mesma fábrica. Junta o Aygo X.;
+FJ Cruiser;FJ Cruiser;2006–2022;Comum;;;;;;O teto branco e a grade com o nome Toyota lembram o Land Cruiser FJ40.;toyota-fj-cruiser;Fim de produção em 2022 é de memória, confira.;
+iQ;iQ;2008–2015;Comum;;;;;;Com menos de 3 metros, tinha lugar para três adultos e uma criança. Deu origem ao Aston Martin Cygnet.;toyota-iq;Nos EUA, Scion iQ. Raridade é palpite.;
+Etios;Etios;2010–2021;Comum;;;;;;Foi o primeiro compacto feito pela Toyota no Brasil, na fábrica de Sorocaba.;toyota-etios;"Junta hatch, sedã e Etios Cross. Lançado na Índia em 2010; no Brasil, de 2012 a 2021 (fim de memória, confira).";
 GT86;GT86;2012–2021;Comum;;200;7,6;226;;"Feito com a Subaru, que fornece o motor boxer; o nome homenageia o AE86.";toyota-gt86;;
+TS040 Hybrid;TS040 Hybrid;2014–2015;Mítico;pista;;;;;Deu à Toyota os títulos de pilotos e de construtores do Mundial de Endurance em 2014.;toyota-ts040-hybrid;;
+Mirai;Mirai;2014–hoje;Comum;;;;;;Mirai quer dizer futuro em japonês. Anda com hidrogênio e solta só água pelo escapamento.;toyota-mirai;Raridade é palpite: vendeu pouco e pode ser Raro.;
+C-HR;C-HR;2016–hoje;Comum;;;;;;O nome vem de Coupé High-Rider: um SUV com cara de cupê.;toyota-c-hr;;
+JPN Taxi;JPN Taxi;2017–hoje;Comum;;;;;;Feito para os táxis do Japão e lançado em 2017, de olho nos Jogos Olímpicos de Tóquio.;toyota-jpn-taxi;"Vendido quase só no Japão; tire se achar que não vale. Raridade é palpite.";
+Corolla Cross;Corolla Cross;2020–hoje;Comum;;;;;;Feito em Sorocaba (SP) desde 2021, também com motor híbrido flex.;toyota-corolla-cross;;
 GR86;GR86;2021–hoje;Comum;;234;6,3;226;;;toyota-gr86;;
 Yaris GRMN;Yaris GRMN;2018;Lendário;;212;6,3;230;400;"Hatch com um 1.8 com compressor; foram 400 para a Europa.";toyota-yaris-grmn;;
 GR Yaris;GR Yaris;2020–hoje;Comum;;261;5,5;230;;"Feito para homologar um carro de rali; o 1.6 turbo era o três cilindros de série mais potente do mundo.";toyota-gr-yaris;Junta GR Yaris e GRMN. A partir de 2024, 280 cv.;toyota-gr-yaris-grmn
