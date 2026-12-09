@@ -255,6 +255,8 @@ function SceneCanvas({ vehicles, width, visible }: { vehicles: LoadedVehicle[]; 
   const vehicle = vehicles[index];
 
   function handlePress(event?: GestureResponderEvent) {
+    // Com a cena pausada o worklet não atenderia o pedido: o rótulo mudaria e os pontos, não.
+    if (!showing) return;
     const next = nextIndex(index, vehicles.length);
     if (next === index) return;
     // O toque chega em pontos da tela; a cena pensa em 390 × 330.

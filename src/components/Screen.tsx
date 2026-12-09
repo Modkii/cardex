@@ -74,6 +74,9 @@ export function Screen({
             testID="screen-scroll"
             contentContainerStyle={[styles.scroll, { paddingBottom: bottomSpace }]}
             keyboardShouldPersistTaps="handled"
+            // Com o teclado aberto, o fim da lista continua alcançável, e arrastar a página o recolhe.
+            keyboardDismissMode="on-drag"
+            automaticallyAdjustKeyboardInsets
             onScroll={onScroll}
             scrollEventThrottle={onScroll ? 64 : undefined}
           >

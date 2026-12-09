@@ -33,10 +33,11 @@ export default function CardexScreen() {
   const [capturing, setCapturing] = useState(false);
   const [sceneInView, setSceneInView] = useState(true);
 
-  // A cena só se mexe e troca de veículo sozinha enquanto está à vista: mais da metade dela na tela.
+  // A cena só se mexe e troca de veículo sozinha enquanto algum pedaço dela está na tela.
+  // (Com um pedaço à vista ela ainda recebe toques, então não pode estar pausada.)
   const sceneHeight = sceneLayout(width).height;
   function handleScroll(event: NativeSyntheticEvent<NativeScrollEvent>) {
-    setSceneInView(event.nativeEvent.contentOffset.y < sceneHeight * 0.5);
+    setSceneInView(event.nativeEvent.contentOffset.y < sceneHeight);
   }
 
   const allIds = useMemo(() => catalog.models.flatMap((m) => m.generations.map((g) => g.id)), [catalog]);

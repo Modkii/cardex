@@ -138,6 +138,17 @@ describe('cena de pontos na tela Cardex', () => {
       expect(screen.getByText('FORD BRONCO')).toBeTruthy();
     });
 
+    test('com a cena só em parte à vista, ela continua viva: o toque troca o veículo e a troca automática segue', async () => {
+      await renderWithProviders(<CardexScreen />);
+      await screen.findByText('KOENIGSEGG JESKO');
+      // Nos testes a janela tem 750 de largura: a cena mede ~635 de altura. Em 400, mais da metade já rolou.
+      await fireEvent.scroll(screen.getByTestId('screen-scroll'), { nativeEvent: { contentOffset: { x: 0, y: 400 } } });
+      await fireEvent.press(screen.getByLabelText(/Trocar de veículo/));
+      expect(screen.getByText('FORD BRONCO')).toBeTruthy();
+      await wait(AUTO_ADVANCE_MS);
+      expect(screen.getByText('KOENIGSEGG JESKO')).toBeTruthy();
+    });
+
     test('com o painel de captura aberto, nada troca por trás dele', async () => {
       await renderWithProviders(<CardexScreen />);
       await screen.findByText('KOENIGSEGG JESKO');

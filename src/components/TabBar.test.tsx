@@ -56,6 +56,19 @@ describe('TabBar', () => {
   });
 });
 
+describe('Screen com rolagem', () => {
+  test('arrastar a página recolhe o teclado, e o teclado aberto não cobre o fim da lista', async () => {
+    await render(
+      <Screen title="Coleção" scroll>
+        <AppText>conteúdo</AppText>
+      </Screen>,
+    );
+    const scroll = screen.getByTestId('screen-scroll');
+    expect(scroll.props.keyboardDismissMode).toBe('on-drag');
+    expect(scroll.props.automaticallyAdjustKeyboardInsets).toBe(true);
+  });
+});
+
 describe('espaço da barra de abas', () => {
   test('cobre a cápsula, a margem de baixo e uma folga', () => {
     expect(tabBarSpace(0)).toBe(TAB_BAR_HEIGHT + 12 + 16);

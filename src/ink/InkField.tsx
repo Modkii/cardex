@@ -45,7 +45,7 @@ const CLOSED: InkState = { spread: 0, dropRadii: [0, 0, 0, 0] };
 function fieldUniforms(
   drop: ChainDrop | undefined,
   t: number,
-  moving: boolean,
+  swaying: boolean,
   color: string,
   seed: number,
   scale: number,
@@ -61,7 +61,7 @@ function fieldUniforms(
     radius: d.radius / DOWNSCALE,
     colors: [color],
     seed,
-    animated: moving,
+    animated: swaying,
     // O balanço encolhe junto com a corrente, para a tinta pequena ser a mesma tinta, só menor.
     sway: { amplitude: (SWAY_AMP * scale) / DOWNSCALE, scale: (SWAY_SCALE * DOWNSCALE) / scale },
     edge: 0.6 / DOWNSCALE,
@@ -104,10 +104,12 @@ export function InkField({ width, height, seed, active, scale, heroAt, opacity }
   }, [frame, moving]);
 
   // Um uniform por vaga da corrente (o número de hooks não pode mudar com o tamanho da tela).
-  const u0 = useDerivedValue(() => fieldUniforms(chain[0], reduced ? Number.POSITIVE_INFINITY : clock.value, moving, color, seed, k));
-  const u1 = useDerivedValue(() => fieldUniforms(chain[1], reduced ? Number.POSITIVE_INFINITY : clock.value, moving, color, seed + 1, k));
-  const u2 = useDerivedValue(() => fieldUniforms(chain[2], reduced ? Number.POSITIVE_INFINITY : clock.value, moving, color, seed + 2, k));
-  const u3 = useDerivedValue(() => fieldUniforms(chain[3], reduced ? Number.POSITIVE_INFINITY : clock.value, moving, color, seed + 3, k));
+  // O balanço só é desligado por "reduzir movimento": numa pausa o relógio para e a tinta fica
+  // onde estava, em vez de pular de volta para a posição sem balanço.
+  const u0 = useDerivedValue(() => fieldUniforms(chain[0], reduced ? Number.POSITIVE_INFINITY : clock.value, !reduced, color, seed, k));
+  const u1 = useDerivedValue(() => fieldUniforms(chain[1], reduced ? Number.POSITIVE_INFINITY : clock.value, !reduced, color, seed + 1, k));
+  const u2 = useDerivedValue(() => fieldUniforms(chain[2], reduced ? Number.POSITIVE_INFINITY : clock.value, !reduced, color, seed + 2, k));
+  const u3 = useDerivedValue(() => fieldUniforms(chain[3], reduced ? Number.POSITIVE_INFINITY : clock.value, !reduced, color, seed + 3, k));
   const slots = [u0, u1, u2, u3].slice(0, MAX_CHAIN);
 
   const effect = inkEffect();
