@@ -12,30 +12,20 @@
       "generations": [
         {
           "id": "mercedes-amg-300-sl-gullwing-w198",
-          "name": "Gullwing (W198)",
-          "years": "1954–1957",
+          "name": "300 SL",
+          "years": "1954–1963",
           "rarity": "lendario",
           "tags": [
             "anos-50"
           ],
           "specs": {
             "hp": 215,
-            "unitsProduced": 1400
+            "unitsProduced": 3258
           },
-          "fact": "As portas asa de gaivota nasceram do chassi tubular alto; foi o primeiro carro de série com injeção direta de gasolina."
-        },
-        {
-          "id": "mercedes-amg-300-sl-roadster",
-          "name": "Roadster",
-          "years": "1957–1963",
-          "rarity": "lendario",
-          "tags": [
-            "anos-50"
-          ],
-          "specs": {
-            "hp": 215,
-            "unitsProduced": 1858
-          }
+          "fact": "As portas asa de gaivota nasceram do chassi tubular alto; foi o primeiro carro de série com injeção direta de gasolina.",
+          "formerIds": [
+            "mercedes-amg-300-sl-roadster"
+          ]
         }
       ]
     },
@@ -187,7 +177,7 @@
       "generations": [
         {
           "id": "mercedes-amg-clk-gtr-clk-gtr-corrida",
-          "name": "CLK GTR (corrida)",
+          "name": "CLK GTR de corrida",
           "years": "1997–1998",
           "rarity": "mitico",
           "tags": [
@@ -199,8 +189,8 @@
         },
         {
           "id": "mercedes-amg-clk-gtr-strassenversion",
-          "name": "Strassenversion",
-          "years": "1998–1999",
+          "name": "CLK GTR",
+          "years": "1998–2002",
           "rarity": "exotico",
           "tags": [
             "hipercarro",
@@ -210,23 +200,12 @@
             "hp": 612,
             "zeroTo100": 3.8,
             "topSpeedKmh": 320,
-            "unitsProduced": 20
+            "unitsProduced": 26
           },
-          "fact": "Versão de rua do carro de corrida; era o carro de série mais caro do mundo na época."
-        },
-        {
-          "id": "mercedes-amg-clk-gtr-roadster",
-          "name": "Roadster",
-          "years": "2002",
-          "rarity": "mitico",
-          "tags": [
-            "hipercarro",
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 612,
-            "unitsProduced": 6
-          }
+          "fact": "Versão de rua do carro de corrida; era o carro de série mais caro do mundo na época.",
+          "formerIds": [
+            "mercedes-amg-clk-gtr-roadster"
+          ]
         }
       ]
     },
@@ -277,46 +256,18 @@
       "generations": [
         {
           "id": "mercedes-amg-classe-e-amg-e-55-amg-w211",
-          "name": "E 55 AMG (W211)",
-          "years": "2003–2006",
+          "name": "E 55 e E 63",
+          "years": "2003–2023",
           "rarity": "raro",
           "tags": [
             "anos-2000"
           ],
-          "specs": {
-            "hp": 476,
-            "zeroTo100": 4.7,
-            "topSpeedKmh": 250
-          },
-          "fact": "Com o V8 com compressor, era o sedã de série mais rápido do mundo no lançamento."
-        },
-        {
-          "id": "mercedes-amg-classe-e-amg-e-63-amg-w212",
-          "name": "E 63 AMG (W212)",
-          "years": "2009–2016",
-          "rarity": "raro",
-          "tags": [
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 525,
-            "zeroTo100": 4.5,
-            "topSpeedKmh": 250
-          }
-        },
-        {
-          "id": "mercedes-amg-classe-e-amg-e-63-s-w213",
-          "name": "E 63 S (W213)",
-          "years": "2017–2023",
-          "rarity": "raro",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 612,
-            "zeroTo100": 3.4,
-            "topSpeedKmh": 300
-          }
+          "specs": {},
+          "fact": "Com o V8 com compressor, o E 55 (W211) era o sedã de série mais rápido do mundo no lançamento.",
+          "formerIds": [
+            "mercedes-amg-classe-e-amg-e-63-amg-w212",
+            "mercedes-amg-classe-e-amg-e-63-s-w213"
+          ]
         }
       ]
     },
@@ -338,37 +289,11 @@
             "zeroTo100": 3.8,
             "topSpeedKmh": 334
           },
-          "fact": "Feito na Inglaterra em parceria com a McLaren; o V8 com compressor era montado à mão pela AMG."
-        },
-        {
-          "id": "mercedes-amg-slr-mclaren-722-edition",
-          "name": "722 Edition",
-          "years": "2006–2007",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 650,
-            "zeroTo100": 3.6,
-            "topSpeedKmh": 337,
-            "unitsProduced": 150
-          },
-          "fact": "O número é o da largada de Stirling Moss na Mille Miglia de 1955: 7h22 da manhã."
-        },
-        {
-          "id": "mercedes-amg-slr-mclaren-roadster",
-          "name": "Roadster",
-          "years": "2007–2009",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 626,
-            "zeroTo100": 3.8,
-            "topSpeedKmh": 332
-          }
+          "fact": "Feito na Inglaterra em parceria com a McLaren; o V8 com compressor era montado à mão pela AMG.",
+          "formerIds": [
+            "mercedes-amg-slr-mclaren-722-edition",
+            "mercedes-amg-slr-mclaren-roadster"
+          ]
         },
         {
           "id": "mercedes-amg-slr-mclaren-stirling-moss",
@@ -437,62 +362,19 @@
       "generations": [
         {
           "id": "mercedes-amg-c-63-w204",
-          "name": "W204",
-          "years": "2007–2015",
+          "name": "C 63",
+          "years": "2007–hoje",
           "rarity": "comum",
           "tags": [
             "anos-2000"
           ],
-          "specs": {
-            "hp": 457,
-            "zeroTo100": 4.5,
-            "topSpeedKmh": 250
-          },
-          "fact": "O V8 6.2 aspirado foi o primeiro motor projetado inteiramente pela AMG."
-        },
-        {
-          "id": "mercedes-amg-c-63-w204-coupe-black-series",
-          "name": "W204 Coupé Black Series",
-          "years": "2011–2013",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 517,
-            "zeroTo100": 4.2,
-            "topSpeedKmh": 300,
-            "unitsProduced": 800
-          }
-        },
-        {
-          "id": "mercedes-amg-c-63-w205",
-          "name": "W205",
-          "years": "2015–2021",
-          "rarity": "comum",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 476,
-            "zeroTo100": 4.1,
-            "topSpeedKmh": 250
-          }
-        },
-        {
-          "id": "mercedes-amg-c-63-w206-s-e-performance",
-          "name": "W206 S E Performance",
-          "years": "2022–hoje",
-          "rarity": "raro",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 680,
-            "zeroTo100": 3.4,
-            "topSpeedKmh": 280
-          },
-          "fact": "Trocou o V8 por um 2.0 de quatro cilindros híbrido."
+          "specs": {},
+          "fact": "O V8 6.2 aspirado do W204 foi o primeiro motor projetado inteiramente pela AMG; o W206 trocou o V8 por um 2.0 de quatro cilindros híbrido.",
+          "formerIds": [
+            "mercedes-amg-c-63-w204-coupe-black-series",
+            "mercedes-amg-c-63-w205",
+            "mercedes-amg-c-63-w206-s-e-performance"
+          ]
         }
       ]
     },
@@ -536,21 +418,13 @@
             "zeroTo100": 3.8,
             "topSpeedKmh": 317
           },
-          "fact": "Primeiro carro desenvolvido do zero pela AMG; trouxe de volta as portas asa de gaivota."
-        },
-        {
-          "id": "mercedes-amg-sls-amg-roadster",
-          "name": "Roadster",
-          "years": "2011–2014",
-          "rarity": "epico",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 571,
-            "zeroTo100": 3.8,
-            "topSpeedKmh": 317
-          }
+          "fact": "Primeiro carro desenvolvido do zero pela AMG; trouxe de volta as portas asa de gaivota.",
+          "formerIds": [
+            "mercedes-amg-sls-amg-roadster",
+            "mercedes-amg-sls-amg-gt",
+            "mercedes-amg-sls-amg-black-series",
+            "mercedes-amg-sls-amg-electric-drive"
+          ]
         },
         {
           "id": "mercedes-amg-sls-amg-gt3",
@@ -563,49 +437,6 @@
           ],
           "specs": {},
           "fact": "Venceu as 24 Horas de Nürburgring e as 24 Horas de Spa em 2013."
-        },
-        {
-          "id": "mercedes-amg-sls-amg-gt",
-          "name": "GT",
-          "years": "2012–2014",
-          "rarity": "epico",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 591,
-            "zeroTo100": 3.7,
-            "topSpeedKmh": 320
-          }
-        },
-        {
-          "id": "mercedes-amg-sls-amg-black-series",
-          "name": "Black Series",
-          "years": "2013–2014",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 631,
-            "zeroTo100": 3.6,
-            "topSpeedKmh": 315
-          }
-        },
-        {
-          "id": "mercedes-amg-sls-amg-electric-drive",
-          "name": "Electric Drive",
-          "years": "2013–2014",
-          "rarity": "exotico",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 751,
-            "zeroTo100": 3.9,
-            "topSpeedKmh": 250
-          },
-          "fact": "Elétrico com quatro motores, um por roda; menos de cem foram feitos."
         }
       ]
     },
@@ -616,32 +447,17 @@
       "generations": [
         {
           "id": "mercedes-amg-a-45-w176",
-          "name": "W176",
-          "years": "2013–2018",
+          "name": "A 45",
+          "years": "2013–hoje",
           "rarity": "comum",
           "tags": [
             "anos-2010"
           ],
-          "specs": {
-            "hp": 360,
-            "zeroTo100": 4.6,
-            "topSpeedKmh": 250
-          }
-        },
-        {
-          "id": "mercedes-amg-a-45-s-w177",
-          "name": "S (W177)",
-          "years": "2019–hoje",
-          "rarity": "comum",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 421,
-            "zeroTo100": 3.9,
-            "topSpeedKmh": 270
-          },
-          "fact": "O 2.0 de 421 cv era o quatro cilindros de série mais potente do mundo no lançamento."
+          "specs": {},
+          "fact": "O 2.0 de 421 cv do A 45 S (W177) era o quatro cilindros de série mais potente do mundo no lançamento.",
+          "formerIds": [
+            "mercedes-amg-a-45-s-w177"
+          ]
         }
       ]
     },
@@ -652,32 +468,22 @@
       "generations": [
         {
           "id": "mercedes-amg-amg-gt-gt-s",
-          "name": "GT S",
-          "years": "2014–2020",
+          "name": "AMG GT",
+          "years": "2014–hoje",
           "rarity": "raro",
           "tags": [
             "anos-2010"
           ],
-          "specs": {
-            "hp": 510,
-            "zeroTo100": 3.8,
-            "topSpeedKmh": 310
-          },
-          "fact": "Segundo carro desenvolvido inteiramente pela AMG, depois do SLS."
-        },
-        {
-          "id": "mercedes-amg-amg-gt-gt",
-          "name": "GT",
-          "years": "2015–2021",
-          "rarity": "raro",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 462,
-            "zeroTo100": 4,
-            "topSpeedKmh": 304
-          }
+          "specs": {},
+          "fact": "Segundo carro desenvolvido inteiramente pela AMG; o Black Series fez 6min43s616 em Nürburgring em 2020, recorde para carros de série na época.",
+          "formerIds": [
+            "mercedes-amg-amg-gt-gt",
+            "mercedes-amg-amg-gt-gt-r",
+            "mercedes-amg-amg-gt-gt-r-pro",
+            "mercedes-amg-amg-gt-black-series",
+            "mercedes-amg-amg-gt-gt-63-c192",
+            "mercedes-amg-amg-gt-gt-63-s-e-performance-c192"
+          ]
         },
         {
           "id": "mercedes-amg-amg-gt-gt3",
@@ -690,80 +496,6 @@
           ],
           "specs": {},
           "fact": "Venceu as 24 Horas de Nürburgring de 2016, com quatro AMG GT3 nos quatro primeiros lugares."
-        },
-        {
-          "id": "mercedes-amg-amg-gt-gt-r",
-          "name": "GT R",
-          "years": "2016–2021",
-          "rarity": "epico",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 585,
-            "zeroTo100": 3.6,
-            "topSpeedKmh": 318
-          },
-          "fact": "O verde do lançamento lembra o apelido de Nürburgring, Inferno Verde, onde o carro foi desenvolvido."
-        },
-        {
-          "id": "mercedes-amg-amg-gt-gt-r-pro",
-          "name": "GT R Pro",
-          "years": "2019",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 585,
-            "zeroTo100": 3.6,
-            "topSpeedKmh": 318,
-            "unitsProduced": 750
-          }
-        },
-        {
-          "id": "mercedes-amg-amg-gt-black-series",
-          "name": "Black Series",
-          "years": "2020–2021",
-          "rarity": "epico",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 730,
-            "zeroTo100": 3.2,
-            "topSpeedKmh": 325
-          },
-          "fact": "Fez 6min43s616 em Nürburgring em 2020, recorde para carros de série na época."
-        },
-        {
-          "id": "mercedes-amg-amg-gt-gt-63-c192",
-          "name": "GT 63 (C192)",
-          "years": "2023–hoje",
-          "rarity": "raro",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 585,
-            "zeroTo100": 3.2,
-            "topSpeedKmh": 315
-          },
-          "fact": "A segunda geração ganhou tração integral e dois bancos traseiros."
-        },
-        {
-          "id": "mercedes-amg-amg-gt-gt-63-s-e-performance-c192",
-          "name": "GT 63 S E Performance (C192)",
-          "years": "2024–hoje",
-          "rarity": "epico",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 816,
-            "zeroTo100": 2.8,
-            "topSpeedKmh": 320
-          }
         }
       ]
     },

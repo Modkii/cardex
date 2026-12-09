@@ -27,16 +27,19 @@
           "fact": "Levou a tração integral permanente aos carros esportivos e mudou os ralis para sempre."
         },
         {
-          "id": "audi-quattro-quattro-a2",
-          "name": "Quattro A2",
-          "years": "1983–1984",
+          "id": "audi-quattro-sport-quattro-s1-e2",
+          "name": "Quattro de rali",
+          "years": "1983–1987",
           "rarity": "mitico",
           "tags": [
             "pista",
             "anos-80"
           ],
           "specs": {},
-          "fact": "Deu à Audi o título mundial de construtores de rali em 1984."
+          "fact": "Deu à Audi o título mundial de construtores de rali em 1984; com um S1, Walter Röhrl venceu a subida de Pikes Peak em 1987.",
+          "formerIds": [
+            "audi-quattro-quattro-a2"
+          ]
         },
         {
           "id": "audi-quattro-sport-quattro",
@@ -53,18 +56,6 @@
             "unitsProduced": 214
           },
           "fact": "Entre-eixos 32 cm mais curto, feito para homologar o carro do Grupo B."
-        },
-        {
-          "id": "audi-quattro-sport-quattro-s1-e2",
-          "name": "Sport Quattro S1 E2",
-          "years": "1985–1987",
-          "rarity": "mitico",
-          "tags": [
-            "pista",
-            "anos-80"
-          ],
-          "specs": {},
-          "fact": "Walter Röhrl venceu a subida de Pikes Peak em 1987 com um S1."
         }
       ]
     },
@@ -149,70 +140,26 @@
             "zeroTo100": 6.4,
             "topSpeedKmh": 243
           },
-          "fact": "O desenho inspirado na Bauhaus chegou às ruas quase igual ao do conceito de 1995."
-        },
-        {
-          "id": "audi-tt-8n-quattro-sport",
-          "name": "8N quattro Sport",
-          "years": "2005",
-          "rarity": "epico",
-          "tags": [
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 240,
-            "zeroTo100": 5.9,
-            "topSpeedKmh": 250
-          }
+          "fact": "O desenho inspirado na Bauhaus chegou às ruas quase igual ao do conceito de 1995.",
+          "formerIds": [
+            "audi-tt-8n-quattro-sport"
+          ]
         },
         {
           "id": "audi-tt-8j",
-          "name": "8J",
-          "years": "2006–2014",
+          "name": "8J e 8S",
+          "years": "2006–2023",
           "rarity": "comum",
           "tags": [
             "anos-2000"
           ],
-          "specs": {}
-        },
-        {
-          "id": "audi-tt-rs-8j",
-          "name": "RS (8J)",
-          "years": "2009–2014",
-          "rarity": "raro",
-          "tags": [
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 340,
-            "zeroTo100": 4.6,
-            "topSpeedKmh": 250
-          },
-          "fact": "Trouxe de volta o cinco cilindros turbo à Audi."
-        },
-        {
-          "id": "audi-tt-8s",
-          "name": "8S",
-          "years": "2014–2023",
-          "rarity": "comum",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {}
-        },
-        {
-          "id": "audi-tt-rs-8s",
-          "name": "RS (8S)",
-          "years": "2016–2023",
-          "rarity": "raro",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 400,
-            "zeroTo100": 3.7,
-            "topSpeedKmh": 250
-          }
+          "specs": {},
+          "fact": "O TT RS (8J) trouxe de volta o cinco cilindros turbo à Audi.",
+          "formerIds": [
+            "audi-tt-rs-8j",
+            "audi-tt-8s",
+            "audi-tt-rs-8s"
+          ]
         }
       ]
     },
@@ -223,62 +170,21 @@
       "generations": [
         {
           "id": "audi-rs4-b5-avant",
-          "name": "B5 Avant",
-          "years": "2000–2001",
+          "name": "RS4",
+          "years": "2000–2025",
           "rarity": "raro",
           "tags": [
             "anos-2000"
           ],
           "specs": {
-            "hp": 380,
-            "zeroTo100": 4.9,
-            "topSpeedKmh": 250,
-            "unitsProduced": 6030
-          },
-          "fact": "V6 biturbo preparado pela Cosworth; só existiu como perua."
-        },
-        {
-          "id": "audi-rs4-b7",
-          "name": "B7",
-          "years": "2006–2008",
-          "rarity": "raro",
-          "tags": [
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 420,
-            "zeroTo100": 4.8,
             "topSpeedKmh": 250
           },
-          "fact": "V8 4.2 aspirado que gira a 8.250 rpm, base do motor do primeiro R8."
-        },
-        {
-          "id": "audi-rs4-b8-avant",
-          "name": "B8 Avant",
-          "years": "2012–2015",
-          "rarity": "raro",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 450,
-            "zeroTo100": 4.7,
-            "topSpeedKmh": 250
-          }
-        },
-        {
-          "id": "audi-rs4-b9-avant",
-          "name": "B9 Avant",
-          "years": "2018–2025",
-          "rarity": "raro",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 450,
-            "zeroTo100": 4.1,
-            "topSpeedKmh": 250
-          }
+          "fact": "O primeiro RS4 (B5) tinha V6 biturbo preparado pela Cosworth e só existiu como perua.",
+          "formerIds": [
+            "audi-rs4-b7",
+            "audi-rs4-b8-avant",
+            "audi-rs4-b9-avant"
+          ]
         }
       ]
     },
@@ -308,77 +214,22 @@
       "generations": [
         {
           "id": "audi-rs6-c5",
-          "name": "C5",
-          "years": "2002–2004",
+          "name": "RS6",
+          "years": "2002–hoje",
           "rarity": "raro",
           "tags": [
             "anos-2000"
           ],
           "specs": {
-            "hp": 450,
-            "zeroTo100": 4.7,
-            "topSpeedKmh": 250,
-            "unitsProduced": 8081
-          }
-        },
-        {
-          "id": "audi-rs6-c6",
-          "name": "C6",
-          "years": "2008–2010",
-          "rarity": "raro",
-          "tags": [
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 580,
-            "zeroTo100": 4.6,
             "topSpeedKmh": 250
           },
-          "fact": "V10 5.0 biturbo de 580 cv, o Audi de série mais potente até então."
-        },
-        {
-          "id": "audi-rs6-c7-avant",
-          "name": "C7 Avant",
-          "years": "2013–2018",
-          "rarity": "raro",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 560,
-            "zeroTo100": 3.9,
-            "topSpeedKmh": 250
-          }
-        },
-        {
-          "id": "audi-rs6-c8-avant",
-          "name": "C8 Avant",
-          "years": "2019–hoje",
-          "rarity": "raro",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 600,
-            "zeroTo100": 3.6,
-            "topSpeedKmh": 250
-          }
-        },
-        {
-          "id": "audi-rs6-c8-avant-gt",
-          "name": "C8 Avant GT",
-          "years": "2024",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 630,
-            "zeroTo100": 3.3,
-            "topSpeedKmh": 305,
-            "unitsProduced": 660
-          },
-          "fact": "Homenagem ao 90 quattro IMSA GTO: foram 660 unidades."
+          "fact": "O C6 tinha um V10 5.0 biturbo de 580 cv, o Audi de série mais potente até então.",
+          "formerIds": [
+            "audi-rs6-c6",
+            "audi-rs6-c7-avant",
+            "audi-rs6-c8-avant",
+            "audi-rs6-c8-avant-gt"
+          ]
         }
       ]
     },
@@ -408,33 +259,22 @@
       "generations": [
         {
           "id": "audi-r8-v8-typ-42",
-          "name": "V8 (Typ 42)",
-          "years": "2006–2015",
+          "name": "R8",
+          "years": "2006–2024",
           "rarity": "raro",
           "tags": [
             "anos-2000"
           ],
-          "specs": {
-            "hp": 420,
-            "zeroTo100": 4.6,
-            "topSpeedKmh": 301
-          },
-          "fact": "Primeiro superesportivo de motor central da Audi; é o carro de Tony Stark em Homem de Ferro."
-        },
-        {
-          "id": "audi-r8-v10-typ-42",
-          "name": "V10 (Typ 42)",
-          "years": "2009–2015",
-          "rarity": "raro",
-          "tags": [
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 525,
-            "zeroTo100": 3.9,
-            "topSpeedKmh": 316
-          },
-          "fact": "O V10 5.2 é aparentado com o do Lamborghini Gallardo."
+          "specs": {},
+          "fact": "Primeiro superesportivo de motor central da Audi; é o carro de Tony Stark em Homem de Ferro.",
+          "formerIds": [
+            "audi-r8-v10-typ-42",
+            "audi-r8-gt-typ-42",
+            "audi-r8-v10-typ-4s",
+            "audi-r8-v10-plus-typ-4s",
+            "audi-r8-v10-rwd-typ-4s",
+            "audi-r8-gt-typ-4s"
+          ]
         },
         {
           "id": "audi-r8-lms",
@@ -447,80 +287,6 @@
           ],
           "specs": {},
           "fact": "Venceu as 24 Horas de Nürburgring seis vezes entre 2012 e 2022."
-        },
-        {
-          "id": "audi-r8-gt-typ-42",
-          "name": "GT (Typ 42)",
-          "years": "2010–2012",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 560,
-            "zeroTo100": 3.6,
-            "topSpeedKmh": 320,
-            "unitsProduced": 333
-          }
-        },
-        {
-          "id": "audi-r8-v10-typ-4s",
-          "name": "V10 (Typ 4S)",
-          "years": "2015–2024",
-          "rarity": "raro",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 540,
-            "zeroTo100": 3.5,
-            "topSpeedKmh": 320
-          }
-        },
-        {
-          "id": "audi-r8-v10-plus-typ-4s",
-          "name": "V10 plus (Typ 4S)",
-          "years": "2015–2024",
-          "rarity": "raro",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 610,
-            "zeroTo100": 3.2,
-            "topSpeedKmh": 330
-          }
-        },
-        {
-          "id": "audi-r8-v10-rwd-typ-4s",
-          "name": "V10 RWD (Typ 4S)",
-          "years": "2018–2024",
-          "rarity": "epico",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 540,
-            "zeroTo100": 3.7,
-            "topSpeedKmh": 320
-          },
-          "fact": "Primeiro R8 de série com tração só traseira."
-        },
-        {
-          "id": "audi-r8-gt-typ-4s",
-          "name": "GT (Typ 4S)",
-          "years": "2023–2024",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 620,
-            "zeroTo100": 3.4,
-            "topSpeedKmh": 320,
-            "unitsProduced": 333
-          },
-          "fact": "Despedida do R8: 333 unidades com tração traseira."
         }
       ]
     },
@@ -550,32 +316,20 @@
       "generations": [
         {
           "id": "audi-rs5-b8",
-          "name": "B8",
-          "years": "2010–2015",
+          "name": "RS5",
+          "years": "2010–2024",
           "rarity": "raro",
           "tags": [
             "anos-2010"
           ],
           "specs": {
             "hp": 450,
-            "zeroTo100": 4.6,
-            "topSpeedKmh": 250
-          }
-        },
-        {
-          "id": "audi-rs5-b9",
-          "name": "B9",
-          "years": "2017–2024",
-          "rarity": "raro",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 450,
-            "zeroTo100": 3.9,
             "topSpeedKmh": 250
           },
-          "fact": "Trocou o V8 aspirado por um V6 biturbo."
+          "fact": "O B9 trocou o V8 aspirado por um V6 biturbo.",
+          "formerIds": [
+            "audi-rs5-b9"
+          ]
         }
       ]
     },
@@ -585,47 +339,21 @@
       "name": "RS3",
       "generations": [
         {
-          "id": "audi-rs3-8p",
-          "name": "8P",
-          "years": "2011–2012",
-          "rarity": "raro",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 340,
-            "zeroTo100": 4.6,
-            "topSpeedKmh": 250
-          }
-        },
-        {
           "id": "audi-rs3-8v",
-          "name": "8V",
-          "years": "2015–2020",
+          "name": "RS3",
+          "years": "2011–hoje",
           "rarity": "comum",
           "tags": [
             "anos-2010"
           ],
           "specs": {
-            "hp": 367,
-            "zeroTo100": 4.3,
-            "topSpeedKmh": 250
-          }
-        },
-        {
-          "id": "audi-rs3-8y",
-          "name": "8Y",
-          "years": "2021–hoje",
-          "rarity": "comum",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 400,
-            "zeroTo100": 3.8,
             "topSpeedKmh": 250
           },
-          "fact": "O cinco cilindros turbo tem a ordem de ignição 1-2-4-5-3, a mesma do Quattro original."
+          "fact": "O cinco cilindros turbo tem a ordem de ignição 1-2-4-5-3, a mesma do Quattro original.",
+          "formerIds": [
+            "audi-rs3-8p",
+            "audi-rs3-8y"
+          ]
         }
       ]
     },
@@ -655,31 +383,18 @@
       "generations": [
         {
           "id": "audi-rs7-c7",
-          "name": "C7",
-          "years": "2013–2018",
+          "name": "RS7",
+          "years": "2013–hoje",
           "rarity": "raro",
           "tags": [
             "anos-2010"
           ],
           "specs": {
-            "hp": 560,
-            "zeroTo100": 3.9,
             "topSpeedKmh": 250
-          }
-        },
-        {
-          "id": "audi-rs7-c8",
-          "name": "C8",
-          "years": "2019–hoje",
-          "rarity": "raro",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 600,
-            "zeroTo100": 3.6,
-            "topSpeedKmh": 250
-          }
+          },
+          "formerIds": [
+            "audi-rs7-c8"
+          ]
         }
       ]
     },

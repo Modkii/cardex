@@ -133,22 +133,12 @@
             "hp": 315,
             "zeroTo100": 6.3,
             "topSpeedKmh": 250,
-            "unitsProduced": 12254
-          }
-        },
-        {
-          "id": "bmw-m-m5-e34-touring",
-          "name": "E34 Touring",
-          "years": "1992–1995",
-          "rarity": "exotico",
-          "tags": [
-            "anos-90"
-          ],
-          "specs": {
-            "hp": 340,
-            "unitsProduced": 891
+            "unitsProduced": 13145
           },
-          "fact": "Primeira perua da BMW M."
+          "fact": "O E34 Touring foi a primeira perua da BMW M.",
+          "formerIds": [
+            "bmw-m-m5-e34-touring"
+          ]
         },
         {
           "id": "bmw-m-m5-e39",
@@ -178,69 +168,29 @@
             "hp": 507,
             "zeroTo100": 4.7,
             "topSpeedKmh": 250,
-            "unitsProduced": 19564
+            "unitsProduced": 20589
           },
-          "fact": "V10 5.0 aspirado inspirado na Fórmula 1, que gira a 8.250 rpm."
-        },
-        {
-          "id": "bmw-m-m5-e61-touring",
-          "name": "E61 Touring",
-          "years": "2007–2010",
-          "rarity": "epico",
-          "tags": [
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 507,
-            "zeroTo100": 4.8,
-            "topSpeedKmh": 250,
-            "unitsProduced": 1025
-          }
+          "fact": "V10 5.0 aspirado inspirado na Fórmula 1, que gira a 8.250 rpm.",
+          "formerIds": [
+            "bmw-m-m5-e61-touring"
+          ]
         },
         {
           "id": "bmw-m-m5-f10",
-          "name": "F10",
-          "years": "2011–2016",
+          "name": "F10 e F90",
+          "years": "2011–2023",
           "rarity": "raro",
           "tags": [
             "anos-2010"
           ],
           "specs": {
-            "hp": 560,
-            "zeroTo100": 4.4,
             "topSpeedKmh": 250
           },
-          "fact": "Primeiro M5 com motor turbo."
-        },
-        {
-          "id": "bmw-m-m5-f90",
-          "name": "F90",
-          "years": "2017–2023",
-          "rarity": "raro",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 600,
-            "zeroTo100": 3.4,
-            "topSpeedKmh": 250
-          },
-          "fact": "Primeiro M5 com tração integral, que pode ser desligada."
-        },
-        {
-          "id": "bmw-m-m5-f90-cs",
-          "name": "F90 CS",
-          "years": "2021",
-          "rarity": "epico",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 635,
-            "zeroTo100": 3,
-            "topSpeedKmh": 305
-          },
-          "fact": "Com 635 cv, era o BMW de série mais potente até então."
+          "fact": "O F10 foi o primeiro M5 com motor turbo; o F90, o primeiro com tração integral, que pode ser desligada.",
+          "formerIds": [
+            "bmw-m-m5-f90",
+            "bmw-m-m5-f90-cs"
+          ]
         },
         {
           "id": "bmw-m-m5-g90",
@@ -255,21 +205,10 @@
             "zeroTo100": 3.5,
             "topSpeedKmh": 250
           },
-          "fact": "Primeiro M5 híbrido plug-in."
-        },
-        {
-          "id": "bmw-m-m5-g99-touring",
-          "name": "G99 Touring",
-          "years": "2024–hoje",
-          "rarity": "epico",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 727,
-            "zeroTo100": 3.6,
-            "topSpeedKmh": 250
-          }
+          "fact": "Primeiro M5 híbrido plug-in.",
+          "formerIds": [
+            "bmw-m-m5-g99-touring"
+          ]
         }
       ]
     },
@@ -290,36 +229,27 @@
             "hp": 195,
             "zeroTo100": 6.7,
             "topSpeedKmh": 235,
-            "unitsProduced": 17970
+            "unitsProduced": 18570
           },
-          "fact": "Nasceu para homologar o carro de turismo e virou um dos modelos mais vitoriosos da história das corridas."
+          "fact": "Nasceu para homologar o carro de turismo e virou um dos modelos mais vitoriosos da história das corridas.",
+          "formerIds": [
+            "bmw-m-m3-e30-sport-evolution"
+          ]
         },
         {
           "id": "bmw-m-m3-e30-dtm",
-          "name": "E30 DTM",
-          "years": "1987–1992",
+          "name": "M3 de corrida",
+          "years": "1987–2001",
           "rarity": "mitico",
           "tags": [
             "pista",
             "anos-80"
           ],
           "specs": {},
-          "fact": "Campeão do DTM em 1987 e 1989."
-        },
-        {
-          "id": "bmw-m-m3-e30-sport-evolution",
-          "name": "E30 Sport Evolution",
-          "years": "1990",
-          "rarity": "exotico",
-          "tags": [
-            "anos-90"
-          ],
-          "specs": {
-            "hp": 238,
-            "zeroTo100": 6.5,
-            "topSpeedKmh": 248,
-            "unitsProduced": 600
-          }
+          "fact": "O E30 foi campeão do DTM em 1987 e 1989; o E46 GTR ficou famoso como o carro do jogo Need for Speed: Most Wanted.",
+          "formerIds": [
+            "bmw-m-m3-e46-gtr"
+          ]
         },
         {
           "id": "bmw-m-m3-e36",
@@ -333,21 +263,11 @@
             "hp": 286,
             "zeroTo100": 6,
             "topSpeedKmh": 250,
-            "unitsProduced": 71242
-          }
-        },
-        {
-          "id": "bmw-m-m3-e36-gt",
-          "name": "E36 GT",
-          "years": "1995",
-          "rarity": "exotico",
-          "tags": [
-            "anos-90"
-          ],
-          "specs": {
-            "hp": 295,
-            "unitsProduced": 356
-          }
+            "unitsProduced": 71598
+          },
+          "formerIds": [
+            "bmw-m-m3-e36-gt"
+          ]
         },
         {
           "id": "bmw-m-m3-e46",
@@ -361,36 +281,12 @@
             "hp": 343,
             "zeroTo100": 5.2,
             "topSpeedKmh": 250,
-            "unitsProduced": 85766
-          }
-        },
-        {
-          "id": "bmw-m-m3-e46-gtr",
-          "name": "E46 GTR",
-          "years": "2001",
-          "rarity": "mitico",
-          "tags": [
-            "pista",
-            "anos-2000"
-          ],
-          "specs": {},
-          "fact": "Ficou famoso como o carro do jogo Need for Speed: Most Wanted."
-        },
-        {
-          "id": "bmw-m-m3-e46-csl",
-          "name": "E46 CSL",
-          "years": "2003–2004",
-          "rarity": "epico",
-          "tags": [
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 360,
-            "zeroTo100": 4.9,
-            "topSpeedKmh": 250,
-            "unitsProduced": 1383
+            "unitsProduced": 87149
           },
-          "fact": "Teto de fibra de carbono e uma caixa de ar de carbono de ronco famoso; fez 7min50s em Nürburgring."
+          "fact": "O CSL tinha teto de fibra de carbono e uma caixa de ar de carbono de ronco famoso; fez 7min50s em Nürburgring.",
+          "formerIds": [
+            "bmw-m-m3-e46-csl"
+          ]
         },
         {
           "id": "bmw-m-m3-e92",
@@ -405,35 +301,11 @@
             "zeroTo100": 4.8,
             "topSpeedKmh": 250
           },
-          "fact": "Único M3 com motor V8."
-        },
-        {
-          "id": "bmw-m-m3-e92-gts",
-          "name": "E92 GTS",
-          "years": "2010–2011",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 450,
-            "zeroTo100": 4.4,
-            "topSpeedKmh": 305
-          }
-        },
-        {
-          "id": "bmw-m-m3-e90-crt",
-          "name": "E90 CRT",
-          "years": "2011",
-          "rarity": "exotico",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 450,
-            "zeroTo100": 4.4,
-            "unitsProduced": 67
-          }
+          "fact": "Único M3 com motor V8.",
+          "formerIds": [
+            "bmw-m-m3-e92-gts",
+            "bmw-m-m3-e90-crt"
+          ]
         },
         {
           "id": "bmw-m-m3-f80",
@@ -448,22 +320,10 @@
             "zeroTo100": 4.1,
             "topSpeedKmh": 250
           },
-          "fact": "Com esta geração o cupê passou a se chamar M4; o M3 ficou só como sedã."
-        },
-        {
-          "id": "bmw-m-m3-f80-cs",
-          "name": "F80 CS",
-          "years": "2018",
-          "rarity": "epico",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 460,
-            "zeroTo100": 3.9,
-            "topSpeedKmh": 280,
-            "unitsProduced": 1200
-          }
+          "fact": "Com esta geração o cupê passou a se chamar M4; o M3 ficou só como sedã.",
+          "formerIds": [
+            "bmw-m-m3-f80-cs"
+          ]
         },
         {
           "id": "bmw-m-m3-g80",
@@ -477,36 +337,12 @@
             "hp": 480,
             "zeroTo100": 4.2,
             "topSpeedKmh": 250
-          }
-        },
-        {
-          "id": "bmw-m-m3-g81-touring",
-          "name": "G81 Touring",
-          "years": "2022–hoje",
-          "rarity": "raro",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 510,
-            "zeroTo100": 3.6,
-            "topSpeedKmh": 250
           },
-          "fact": "Primeira perua M3 de série."
-        },
-        {
-          "id": "bmw-m-m3-g80-cs",
-          "name": "G80 CS",
-          "years": "2023–2024",
-          "rarity": "epico",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 550,
-            "zeroTo100": 3.4,
-            "topSpeedKmh": 302
-          }
+          "fact": "O G81 Touring foi a primeira perua M3 de série.",
+          "formerIds": [
+            "bmw-m-m3-g81-touring",
+            "bmw-m-m3-g80-cs"
+          ]
         }
       ]
     },
@@ -517,7 +353,7 @@
       "generations": [
         {
           "id": "bmw-m-z3-m-roadster",
-          "name": "Roadster",
+          "name": "Z3 M",
           "years": "1997–2002",
           "rarity": "raro",
           "tags": [
@@ -527,24 +363,12 @@
             "hp": 321,
             "zeroTo100": 5.4,
             "topSpeedKmh": 250,
-            "unitsProduced": 15322
-          }
-        },
-        {
-          "id": "bmw-m-z3-m-coupe",
-          "name": "Coupé",
-          "years": "1998–2002",
-          "rarity": "raro",
-          "tags": [
-            "anos-90"
-          ],
-          "specs": {
-            "hp": 321,
-            "zeroTo100": 5.4,
-            "topSpeedKmh": 250,
-            "unitsProduced": 6291
+            "unitsProduced": 21613
           },
-          "fact": "O formato rendeu o apelido de sapato de palhaço."
+          "fact": "O formato do Coupé rendeu o apelido de sapato de palhaço.",
+          "formerIds": [
+            "bmw-m-z3-m-coupe"
+          ]
         }
       ]
     },
@@ -622,7 +446,7 @@
       "generations": [
         {
           "id": "bmw-m-z4-m-roadster",
-          "name": "Roadster",
+          "name": "Z4 M",
           "years": "2006–2008",
           "rarity": "raro",
           "tags": [
@@ -632,23 +456,11 @@
             "hp": 343,
             "zeroTo100": 5,
             "topSpeedKmh": 250,
-            "unitsProduced": 5070
-          }
-        },
-        {
-          "id": "bmw-m-z4-m-coupe",
-          "name": "Coupé",
-          "years": "2006–2008",
-          "rarity": "epico",
-          "tags": [
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 343,
-            "zeroTo100": 5,
-            "topSpeedKmh": 250,
-            "unitsProduced": 4275
-          }
+            "unitsProduced": 9345
+          },
+          "formerIds": [
+            "bmw-m-z4-m-coupe"
+          ]
         }
       ]
     },
@@ -692,37 +504,12 @@
             "hp": 431,
             "zeroTo100": 4.1,
             "topSpeedKmh": 250
-          }
-        },
-        {
-          "id": "bmw-m-m4-f82-gts",
-          "name": "F82 GTS",
-          "years": "2016",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 500,
-            "zeroTo100": 3.8,
-            "topSpeedKmh": 305,
-            "unitsProduced": 700
           },
-          "fact": "Usa injeção de água para resfriar o ar da admissão."
-        },
-        {
-          "id": "bmw-m-m4-f82-cs",
-          "name": "F82 CS",
-          "years": "2017–2019",
-          "rarity": "epico",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 460,
-            "zeroTo100": 3.9,
-            "topSpeedKmh": 280
-          }
+          "fact": "O GTS usa injeção de água para resfriar o ar da admissão.",
+          "formerIds": [
+            "bmw-m-m4-f82-gts",
+            "bmw-m-m4-f82-cs"
+          ]
         },
         {
           "id": "bmw-m-m4-g82",
@@ -736,7 +523,11 @@
             "hp": 480,
             "zeroTo100": 4.2,
             "topSpeedKmh": 250
-          }
+          },
+          "formerIds": [
+            "bmw-m-m4-g82-csl",
+            "bmw-m-m4-g82-cs"
+          ]
         },
         {
           "id": "bmw-m-m4-gt3",
@@ -749,35 +540,6 @@
           ],
           "specs": {},
           "fact": "Venceu as 24 Horas de Spa de 2023."
-        },
-        {
-          "id": "bmw-m-m4-g82-csl",
-          "name": "G82 CSL",
-          "years": "2022",
-          "rarity": "epico",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 550,
-            "zeroTo100": 3.7,
-            "topSpeedKmh": 307,
-            "unitsProduced": 1000
-          }
-        },
-        {
-          "id": "bmw-m-m4-g82-cs",
-          "name": "G82 CS",
-          "years": "2024–hoje",
-          "rarity": "epico",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 550,
-            "zeroTo100": 3.4,
-            "topSpeedKmh": 302
-          }
         }
       ]
     },
@@ -788,75 +550,22 @@
       "generations": [
         {
           "id": "bmw-m-m2-f87",
-          "name": "F87",
-          "years": "2015–2018",
+          "name": "M2",
+          "years": "2015–hoje",
           "rarity": "raro",
           "tags": [
             "anos-2010"
           ],
           "specs": {
-            "hp": 370,
-            "zeroTo100": 4.3,
-            "topSpeedKmh": 250
-          }
-        },
-        {
-          "id": "bmw-m-m2-f87-competition",
-          "name": "F87 Competition",
-          "years": "2018–2021",
-          "rarity": "raro",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 410,
-            "zeroTo100": 4.2,
             "topSpeedKmh": 250
           },
-          "fact": "Recebeu o seis cilindros biturbo do M3 e do M4."
-        },
-        {
-          "id": "bmw-m-m2-f87-cs",
-          "name": "F87 CS",
-          "years": "2020–2021",
-          "rarity": "epico",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 450,
-            "zeroTo100": 4,
-            "topSpeedKmh": 280,
-            "unitsProduced": 2200
-          }
-        },
-        {
-          "id": "bmw-m-m2-g87",
-          "name": "G87",
-          "years": "2022–hoje",
-          "rarity": "raro",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 460,
-            "zeroTo100": 4.1,
-            "topSpeedKmh": 250
-          }
-        },
-        {
-          "id": "bmw-m-m2-g87-cs",
-          "name": "G87 CS",
-          "years": "2025–hoje",
-          "rarity": "epico",
-          "tags": [
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 530,
-            "zeroTo100": 3.8,
-            "topSpeedKmh": 302
-          }
+          "fact": "O M2 Competition recebeu o seis cilindros biturbo do M3 e do M4.",
+          "formerIds": [
+            "bmw-m-m2-f87-competition",
+            "bmw-m-m2-f87-cs",
+            "bmw-m-m2-g87",
+            "bmw-m-m2-g87-cs"
+          ]
         }
       ]
     },

@@ -1,57 +1,33 @@
-﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações
-3.0 CSL;3.0 CSL;1972–1975;Lendário;;206;;;1265;"Primeiro projeto da BMW Motorsport; o kit aerodinâmico rendeu o apelido de Batmóvel.";bmw-m-3-0-csl;
-3.0 CSL;3.0 CSL (2022);2022–2023;Exótico;;560;;;50;Homenagem pelos 50 anos da BMW M: 50 unidades, todas com câmbio manual.;bmw-m-3-0-csl-3-0-csl-2022;
-M1;M1;1978–1981;Exótico;;277;5,6;262;399;"Primeiro carro com a letra M no nome e único BMW de motor central até o i8; o desenho é de Giugiaro.";bmw-m-m1;"399 de rua; com os de corrida, cerca de 453."
-M1;Procar;1979–1980;Mítico;pista;470;;;;Correu na Procar, preliminar da Fórmula 1 vencida por Niki Lauda em 1979 e Nelson Piquet em 1980.;bmw-m-m1-procar;
-M635CSi;M635CSi (E24);1983–1989;Épico;;286;6,4;255;5855;Usa o seis cilindros do M1.;bmw-m-m635csi-m635csi-e24;
-M5;E28;1985–1988;Lendário;;286;6,5;245;2241;Montado à mão, era o sedã de série mais rápido do mundo em 1985.;bmw-m-m5-e28;
-M5;E34;1988–1995;Épico;;315;6,3;250;12254;;bmw-m-m5-e34;"Ficha do 3.6; a partir de 1992, 3.8 com 340 cv."
-M5;E34 Touring;1992–1995;Exótico;;340;;;891;Primeira perua da BMW M.;bmw-m-m5-e34-touring;
-M5;E39;1998–2003;Comum;;400;5,3;250;20482;Primeiro M5 com motor V8.;bmw-m-m5-e39;
-M5;E60;2005–2010;Raro;;507;4,7;250;19564;V10 5.0 aspirado inspirado na Fórmula 1, que gira a 8.250 rpm.;bmw-m-m5-e60;
-M5;E61 Touring;2007–2010;Épico;;507;4,8;250;1025;;bmw-m-m5-e61-touring;
-M5;F10;2011–2016;Raro;;560;4,4;250;;Primeiro M5 com motor turbo.;bmw-m-m5-f10;
-M5;F90;2017–2023;Raro;;600;3,4;250;;Primeiro M5 com tração integral, que pode ser desligada.;bmw-m-m5-f90;
-M5;F90 CS;2021;Épico;;635;3;305;;Com 635 cv, era o BMW de série mais potente até então.;bmw-m-m5-f90-cs;Cerca de 1.100 unidades, sem certeza.
-M5;G90;2024–hoje;Raro;;727;3,5;250;;Primeiro M5 híbrido plug-in.;bmw-m-m5-g90;
-M5;G99 Touring;2024–hoje;Épico;;727;3,6;250;;;bmw-m-m5-g99-touring;
-M3;E30;1986–1991;Épico;;195;6,7;235;17970;Nasceu para homologar o carro de turismo e virou um dos modelos mais vitoriosos da história das corridas.;bmw-m-m3-e30;"Potência com catalisador; sem ele, 200 cv."
-M3;E30 DTM;1987–1992;Mítico;pista;;;;;Campeão do DTM em 1987 e 1989.;bmw-m-m3-e30-dtm;
-M3;E30 Sport Evolution;1990;Exótico;;238;6,5;248;600;;bmw-m-m3-e30-sport-evolution;
-M3;E36;1992–1999;Raro;;286;6;250;71242;;bmw-m-m3-e36;"Ficha do 3.0; a partir de 1995, 3.2 com 321 cv."
-M3;E36 GT;1995;Exótico;;295;;;356;;bmw-m-m3-e36-gt;
-M3;E46;2000–2006;Comum;;343;5,2;250;85766;;bmw-m-m3-e46;
-M3;E46 GTR;2001;Mítico;pista;;;;;Ficou famoso como o carro do jogo Need for Speed: Most Wanted.;bmw-m-m3-e46-gtr;
-M3;E46 CSL;2003–2004;Épico;;360;4,9;250;1383;"Teto de fibra de carbono e uma caixa de ar de carbono de ronco famoso; fez 7min50s em Nürburgring.";bmw-m-m3-e46-csl;
-M3;E92;2007–2013;Comum;;420;4,8;250;;Único M3 com motor V8.;bmw-m-m3-e92;Vale também para o sedã E90 e o conversível E93.
-M3;E92 GTS;2010–2011;Lendário;;450;4,4;305;;;bmw-m-m3-e92-gts;Unidades: de 135 a 150, conforme a fonte.
-M3;E90 CRT;2011;Exótico;;450;4,4;;67;;bmw-m-m3-e90-crt;
-M3;F80;2014–2018;Comum;;431;4,1;250;;"Com esta geração o cupê passou a se chamar M4; o M3 ficou só como sedã.";bmw-m-m3-f80;
-M3;F80 CS;2018;Épico;;460;3,9;280;1200;;bmw-m-m3-f80-cs;
-M3;G80;2020–hoje;Comum;;480;4,2;250;;;bmw-m-m3-g80;"Ficha da versão manual; a Competition tem 510 cv."
-M3;G81 Touring;2022–hoje;Raro;;510;3,6;250;;Primeira perua M3 de série.;bmw-m-m3-g81-touring;
-M3;G80 CS;2023–2024;Épico;;550;3,4;302;;;bmw-m-m3-g80-cs;
-Z3 M;Roadster;1997–2002;Raro;;321;5,4;250;15322;;bmw-m-z3-m-roadster;
-Z3 M;Coupé;1998–2002;Raro;;321;5,4;250;6291;O formato rendeu o apelido de sapato de palhaço.;bmw-m-z3-m-coupe;
-V12 LMR;V12 LMR;1999–2000;Mítico;pista;;;;;Venceu as 24 Horas de Le Mans de 1999, única vitória geral da BMW na prova.;bmw-m-v12-lmr;
-M6;E63;2005–2010;Raro;;507;4,6;250;9087;;bmw-m-m6-e63;
-M6;F13;2012–2018;Épico;;560;4,2;250;;;bmw-m-m6-f13;
-M6;GT3;2016–2021;Mítico;pista;;;;;Venceu as 24 Horas de Spa em 2016 e 2018 e as 24 Horas de Nürburgring em 2020.;bmw-m-m6-gt3;
-Z4 M;Roadster;2006–2008;Raro;;343;5;250;5070;;bmw-m-z4-m-roadster;
-Z4 M;Coupé;2006–2008;Épico;;343;5;250;4275;;bmw-m-z4-m-coupe;
-1M;1M Coupé;2011–2012;Raro;;340;4,9;250;6309;"A previsão era fazer 2.700; a procura levou a mais de 6 mil.";bmw-m-1m-1m-coupe;
-M4;F82;2014–2020;Comum;;431;4,1;250;;;bmw-m-m4-f82;
-M4;F82 GTS;2016;Lendário;;500;3,8;305;700;Usa injeção de água para resfriar o ar da admissão.;bmw-m-m4-f82-gts;
-M4;F82 CS;2017–2019;Épico;;460;3,9;280;;;bmw-m-m4-f82-cs;Cerca de 3 mil unidades, sem certeza.
-M4;G82;2020–hoje;Comum;;480;4,2;250;;;bmw-m-m4-g82;"Ficha da versão manual; a Competition tem 510 cv."
-M4;GT3;2022–hoje;Mítico;pista;;;;;Venceu as 24 Horas de Spa de 2023.;bmw-m-m4-gt3;
-M4;G82 CSL;2022;Épico;;550;3,7;307;1000;;bmw-m-m4-g82-csl;
-M4;G82 CS;2024–hoje;Épico;;550;3,4;302;;;bmw-m-m4-g82-cs;
-M2;F87;2015–2018;Raro;;370;4,3;250;;;bmw-m-m2-f87;
-M2;F87 Competition;2018–2021;Raro;;410;4,2;250;;Recebeu o seis cilindros biturbo do M3 e do M4.;bmw-m-m2-f87-competition;
-M2;F87 CS;2020–2021;Épico;;450;4;280;2200;;bmw-m-m2-f87-cs;
-M2;G87;2022–hoje;Raro;;460;4,1;250;;;bmw-m-m2-g87;
-M2;G87 CS;2025–hoje;Épico;;530;3,8;302;;;bmw-m-m2-g87-cs;"Lançado em 2025; confira a ficha."
-M8;GTE;2018–2021;Mítico;pista;;;;;Venceu a classe GTLM nas 24 Horas de Daytona em 2019 e 2020.;bmw-m-m8-gte;
-M8;F92 Competition;2019–2025;Épico;;625;3,2;305;;;bmw-m-m8-f92-competition;
-M Hybrid V8;M Hybrid V8;2023–hoje;Mítico;pista;;;;;"Protótipo LMDh; em 2024 levou a BMW de volta à classe principal de Le Mans.";bmw-m-m-hybrid-v8;
+﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações;IDs antigos
+3.0 CSL;3.0 CSL;1972–1975;Lendário;;206;;;1265;"Primeiro projeto da BMW Motorsport; o kit aerodinâmico rendeu o apelido de Batmóvel.";bmw-m-3-0-csl;;
+3.0 CSL;3.0 CSL (2022);2022–2023;Exótico;;560;;;50;Homenagem pelos 50 anos da BMW M: 50 unidades, todas com câmbio manual.;bmw-m-3-0-csl-3-0-csl-2022;;
+M1;M1;1978–1981;Exótico;;277;5,6;262;399;"Primeiro carro com a letra M no nome e único BMW de motor central até o i8; o desenho é de Giugiaro.";bmw-m-m1;"399 de rua; com os de corrida, cerca de 453.";
+M1;Procar;1979–1980;Mítico;pista;470;;;;Correu na Procar, preliminar da Fórmula 1 vencida por Niki Lauda em 1979 e Nelson Piquet em 1980.;bmw-m-m1-procar;;
+M635CSi;M635CSi (E24);1983–1989;Épico;;286;6,4;255;5855;Usa o seis cilindros do M1.;bmw-m-m635csi-m635csi-e24;;
+M5;E28;1985–1988;Lendário;;286;6,5;245;2241;Montado à mão, era o sedã de série mais rápido do mundo em 1985.;bmw-m-m5-e28;;
+M5;E34;1988–1995;Épico;;315;6,3;250;13145;O E34 Touring foi a primeira perua da BMW M.;bmw-m-m5-e34;"Junta sedã e Touring (891 unidades). Ficha do 3.6; a partir de 1992, 3.8 com 340 cv. Unidades somadas: confira se as 12.254 do sedã já incluíam as Touring.";bmw-m-m5-e34-touring
+M5;E39;1998–2003;Comum;;400;5,3;250;20482;Primeiro M5 com motor V8.;bmw-m-m5-e39;;
+M5;E60;2005–2010;Raro;;507;4,7;250;20589;V10 5.0 aspirado inspirado na Fórmula 1, que gira a 8.250 rpm.;bmw-m-m5-e60;Junta sedã (E60) e Touring (E61, 1.025 unidades).;bmw-m-m5-e61-touring
+M5;F10 e F90;2011–2023;Raro;;;;250;;"O F10 foi o primeiro M5 com motor turbo; o F90, o primeiro com tração integral, que pode ser desligada.";bmw-m-m5-f10;"Junta F10, F90 e F90 CS (cerca de 1.100 unidades, sem certeza); de 560 a 635 cv.";bmw-m-m5-f90, bmw-m-m5-f90-cs
+M5;G90;2024–hoje;Raro;;727;3,5;250;;Primeiro M5 híbrido plug-in.;bmw-m-m5-g90;Junta sedã (G90) e Touring (G99).;bmw-m-m5-g99-touring
+M3;E30;1986–1991;Épico;;195;6,7;235;18570;Nasceu para homologar o carro de turismo e virou um dos modelos mais vitoriosos da história das corridas.;bmw-m-m3-e30;"Junta E30 e Sport Evolution (600 unidades). Potência com catalisador; sem ele, 200 cv. Unidades somadas: confira se as 17.970 já incluíam o Sport Evolution.";bmw-m-m3-e30-sport-evolution
+M3;M3 de corrida;1987–2001;Mítico;pista;;;;;"O E30 foi campeão do DTM em 1987 e 1989; o E46 GTR ficou famoso como o carro do jogo Need for Speed: Most Wanted.";bmw-m-m3-e30-dtm;Junta E30 DTM e E46 GTR.;bmw-m-m3-e46-gtr
+M3;E36;1992–1999;Raro;;286;6;250;71598;;bmw-m-m3-e36;"Junta E36 e E36 GT (356 unidades). Ficha do 3.0; a partir de 1995, 3.2 com 321 cv. Unidades somadas: confira se as 71.242 já incluíam o GT.";bmw-m-m3-e36-gt
+M3;E46;2000–2006;Comum;;343;5,2;250;87149;"O CSL tinha teto de fibra de carbono e uma caixa de ar de carbono de ronco famoso; fez 7min50s em Nürburgring.";bmw-m-m3-e46;Junta E46 e CSL (1.383 unidades). Unidades somadas: confira se as 85.766 já incluíam o CSL.;bmw-m-m3-e46-csl
+M3;E92;2007–2013;Comum;;420;4,8;250;;Único M3 com motor V8.;bmw-m-m3-e92;Junta E92, GTS (de 135 a 150 unidades) e E90 CRT (67). Vale também para o sedã E90 e o conversível E93.;bmw-m-m3-e92-gts, bmw-m-m3-e90-crt
+M3;F80;2014–2018;Comum;;431;4,1;250;;"Com esta geração o cupê passou a se chamar M4; o M3 ficou só como sedã.";bmw-m-m3-f80;Junta F80 e F80 CS (1.200 unidades).;bmw-m-m3-f80-cs
+M3;G80;2020–hoje;Comum;;480;4,2;250;;O G81 Touring foi a primeira perua M3 de série.;bmw-m-m3-g80;"Junta sedã (G80), Touring (G81) e G80 CS. Ficha da versão manual; a Competition tem 510 cv.";bmw-m-m3-g81-touring, bmw-m-m3-g80-cs
+Z3 M;Z3 M;1997–2002;Raro;;321;5,4;250;21613;O formato do Coupé rendeu o apelido de sapato de palhaço.;bmw-m-z3-m-roadster;Junta Roadster (15.322 unidades) e Coupé (6.291).;bmw-m-z3-m-coupe
+V12 LMR;V12 LMR;1999–2000;Mítico;pista;;;;;Venceu as 24 Horas de Le Mans de 1999, única vitória geral da BMW na prova.;bmw-m-v12-lmr;;
+M6;E63;2005–2010;Raro;;507;4,6;250;9087;;bmw-m-m6-e63;;
+M6;F13;2012–2018;Épico;;560;4,2;250;;;bmw-m-m6-f13;;
+M6;GT3;2016–2021;Mítico;pista;;;;;Venceu as 24 Horas de Spa em 2016 e 2018 e as 24 Horas de Nürburgring em 2020.;bmw-m-m6-gt3;;
+Z4 M;Z4 M;2006–2008;Raro;;343;5;250;9345;;bmw-m-z4-m-roadster;Junta Roadster (5.070 unidades) e Coupé (4.275).;bmw-m-z4-m-coupe
+1M;1M Coupé;2011–2012;Raro;;340;4,9;250;6309;"A previsão era fazer 2.700; a procura levou a mais de 6 mil.";bmw-m-1m-1m-coupe;;
+M4;F82;2014–2020;Comum;;431;4,1;250;;O GTS usa injeção de água para resfriar o ar da admissão.;bmw-m-m4-f82;Junta F82, GTS (700 unidades) e CS (cerca de 3 mil, sem certeza).;bmw-m-m4-f82-gts, bmw-m-m4-f82-cs
+M4;G82;2020–hoje;Comum;;480;4,2;250;;;bmw-m-m4-g82;"Junta G82, CSL (1.000 unidades) e CS. Ficha da versão manual; a Competition tem 510 cv.";bmw-m-m4-g82-csl, bmw-m-m4-g82-cs
+M4;GT3;2022–hoje;Mítico;pista;;;;;Venceu as 24 Horas de Spa de 2023.;bmw-m-m4-gt3;;
+M2;M2;2015–hoje;Raro;;;;250;;O M2 Competition recebeu o seis cilindros biturbo do M3 e do M4.;bmw-m-m2-f87;"Junta as duas gerações: F87, Competition e CS (2.200 unidades) e G87 e G87 CS; de 370 a 530 cv.";bmw-m-m2-f87-competition, bmw-m-m2-f87-cs, bmw-m-m2-g87, bmw-m-m2-g87-cs
+M8;GTE;2018–2021;Mítico;pista;;;;;Venceu a classe GTLM nas 24 Horas de Daytona em 2019 e 2020.;bmw-m-m8-gte;;
+M8;F92 Competition;2019–2025;Épico;;625;3,2;305;;;bmw-m-m8-f92-competition;;
+M Hybrid V8;M Hybrid V8;2023–hoje;Mítico;pista;;;;;"Protótipo LMDh; em 2024 levou a BMW de volta à classe principal de Le Mans.";bmw-m-m-hybrid-v8;;

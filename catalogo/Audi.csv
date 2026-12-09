@@ -1,44 +1,22 @@
-﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações
-Quattro;Quattro;1980–1991;Épico;;200;7,1;220;11452;Levou a tração integral permanente aos carros esportivos e mudou os ralis para sempre.;audi-quattro;
-Quattro;Quattro A2;1983–1984;Mítico;pista;;;;;Deu à Audi o título mundial de construtores de rali em 1984.;audi-quattro-quattro-a2;
-Quattro;Sport Quattro;1984–1985;Exótico;;306;4,9;250;214;Entre-eixos 32 cm mais curto, feito para homologar o carro do Grupo B.;audi-quattro-sport-quattro;Há fontes com 224 unidades.
-Quattro;Sport Quattro S1 E2;1985–1987;Mítico;pista;;;;;Walter Röhrl venceu a subida de Pikes Peak em 1987 com um S1.;audi-quattro-sport-quattro-s1-e2;
-90 quattro IMSA GTO;90 quattro IMSA GTO;1989;Mítico;pista;720;;;;Com um cinco cilindros turbo de cerca de 720 cv, venceu 7 corridas da IMSA GTO em 1989.;audi-90-quattro-imsa-gto;Potência aproximada.
-V8 quattro DTM;V8 quattro DTM;1990–1992;Mítico;pista;;;;;Campeão do DTM em 1990 e 1991.;audi-v8-quattro-dtm;
-RS2 Avant;RS2 Avant;1994–1995;Lendário;;315;5,4;262;2891;"Primeiro Audi RS, feito com a Porsche; rodas, freios e retrovisores vieram do 911.";audi-rs2-avant;
-TT;8N;1998–2006;Comum;;225;6,4;243;;O desenho inspirado na Bauhaus chegou às ruas quase igual ao do conceito de 1995.;audi-tt-8n;Ficha do 1.8 turbo de 225 cv.
-TT;8N quattro Sport;2005;Épico;;240;5,9;250;;;audi-tt-8n-quattro-sport;Cerca de 1.165 unidades.
-TT;8J;2006–2014;Comum;;;;;;;audi-tt-8j;
-TT;RS (8J);2009–2014;Raro;;340;4,6;250;;Trouxe de volta o cinco cilindros turbo à Audi.;audi-tt-rs-8j;
-TT;8S;2014–2023;Comum;;;;;;;audi-tt-8s;
-TT;RS (8S);2016–2023;Raro;;400;3,7;250;;;audi-tt-rs-8s;
-RS4;B5 Avant;2000–2001;Raro;;380;4,9;250;6030;"V6 biturbo preparado pela Cosworth; só existiu como perua.";audi-rs4-b5-avant;
-RS4;B7;2006–2008;Raro;;420;4,8;250;;V8 4.2 aspirado que gira a 8.250 rpm, base do motor do primeiro R8.;audi-rs4-b7;
-RS4;B8 Avant;2012–2015;Raro;;450;4,7;250;;;audi-rs4-b8-avant;
-RS4;B9 Avant;2018–2025;Raro;;450;4,1;250;;;audi-rs4-b9-avant;
-R8 LMP;R8 LMP;2000–2005;Mítico;pista;;;;;Venceu as 24 Horas de Le Mans cinco vezes, entre 2000 e 2005.;audi-r8-lmp;
-RS6;C5;2002–2004;Raro;;450;4,7;250;8081;;audi-rs6-c5;
-RS6;C6;2008–2010;Raro;;580;4,6;250;;V10 5.0 biturbo de 580 cv, o Audi de série mais potente até então.;audi-rs6-c6;
-RS6;C7 Avant;2013–2018;Raro;;560;3,9;250;;;audi-rs6-c7-avant;
-RS6;C8 Avant;2019–hoje;Raro;;600;3,6;250;;;audi-rs6-c8-avant;
-RS6;C8 Avant GT;2024;Lendário;;630;3,3;305;660;Homenagem ao 90 quattro IMSA GTO: foram 660 unidades.;audi-rs6-c8-avant-gt;
-R10 TDI;R10 TDI;2006–2008;Mítico;pista;;;;;Primeiro carro a diesel a vencer as 24 Horas de Le Mans, em 2006.;audi-r10-tdi;
-R8;V8 (Typ 42);2006–2015;Raro;;420;4,6;301;;"Primeiro superesportivo de motor central da Audi; é o carro de Tony Stark em Homem de Ferro.";audi-r8-v8-typ-42;
-R8;V10 (Typ 42);2009–2015;Raro;;525;3,9;316;;O V10 5.2 é aparentado com o do Lamborghini Gallardo.;audi-r8-v10-typ-42;
-R8;LMS;2009–hoje;Mítico;pista;;;;;Venceu as 24 Horas de Nürburgring seis vezes entre 2012 e 2022.;audi-r8-lms;
-R8;GT (Typ 42);2010–2012;Lendário;;560;3,6;320;333;;audi-r8-gt-typ-42;"333 cupês; houve também 333 Spyder."
-R8;V10 (Typ 4S);2015–2024;Raro;;540;3,5;320;;;audi-r8-v10-typ-4s;
-R8;V10 plus (Typ 4S);2015–2024;Raro;;610;3,2;330;;;audi-r8-v10-plus-typ-4s;A partir de 2019 chamou-se V10 performance, com 620 cv.
-R8;V10 RWD (Typ 4S);2018–2024;Épico;;540;3,7;320;;Primeiro R8 de série com tração só traseira.;audi-r8-v10-rwd-typ-4s;
-R8;GT (Typ 4S);2023–2024;Lendário;;620;3,4;320;333;Despedida do R8: 333 unidades com tração traseira.;audi-r8-gt-typ-4s;
-R15 TDI;R15 TDI;2009–2010;Mítico;pista;;;;;Venceu Le Mans em 2010 com recorde de distância: 5.410 km.;audi-r15-tdi;
-RS5;B8;2010–2015;Raro;;450;4,6;250;;;audi-rs5-b8;
-RS5;B9;2017–2024;Raro;;450;3,9;250;;Trocou o V8 aspirado por um V6 biturbo.;audi-rs5-b9;
-RS3;8P;2011–2012;Raro;;340;4,6;250;;;audi-rs3-8p;
-RS3;8V;2015–2020;Comum;;367;4,3;250;;;audi-rs3-8v;A partir de 2017, 400 cv.
-RS3;8Y;2021–hoje;Comum;;400;3,8;250;;O cinco cilindros turbo tem a ordem de ignição 1-2-4-5-3, a mesma do Quattro original.;audi-rs3-8y;
-R18;R18;2011–2016;Mítico;pista;;;;;O R18 e-tron quattro foi o primeiro híbrido a vencer as 24 Horas de Le Mans, em 2012.;audi-r18;
-RS7;C7;2013–2018;Raro;;560;3,9;250;;;audi-rs7-c7;
-RS7;C8;2019–hoje;Raro;;600;3,6;250;;;audi-rs7-c8;
-RS e-tron GT;RS e-tron GT;2021–hoje;Raro;;646;3,3;250;;"Primeiro RS elétrico; divide a plataforma com o Porsche Taycan.";audi-rs-e-tron-gt;Potência no modo de arrancada.
-RS Q e-tron;RS Q e-tron;2022–2024;Mítico;pista;;;;;Venceu o Rali Dakar de 2024 com Carlos Sainz.;audi-rs-q-e-tron;
+﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações;IDs antigos
+Quattro;Quattro;1980–1991;Épico;;200;7,1;220;11452;Levou a tração integral permanente aos carros esportivos e mudou os ralis para sempre.;audi-quattro;;
+Quattro;Quattro de rali;1983–1987;Mítico;pista;;;;;"Deu à Audi o título mundial de construtores de rali em 1984; com um S1, Walter Röhrl venceu a subida de Pikes Peak em 1987.";audi-quattro-sport-quattro-s1-e2;Junta Quattro A2 e Sport Quattro S1 E2.;audi-quattro-quattro-a2
+Quattro;Sport Quattro;1984–1985;Exótico;;306;4,9;250;214;Entre-eixos 32 cm mais curto, feito para homologar o carro do Grupo B.;audi-quattro-sport-quattro;Há fontes com 224 unidades.;
+90 quattro IMSA GTO;90 quattro IMSA GTO;1989;Mítico;pista;720;;;;Com um cinco cilindros turbo de cerca de 720 cv, venceu 7 corridas da IMSA GTO em 1989.;audi-90-quattro-imsa-gto;Potência aproximada.;
+V8 quattro DTM;V8 quattro DTM;1990–1992;Mítico;pista;;;;;Campeão do DTM em 1990 e 1991.;audi-v8-quattro-dtm;;
+RS2 Avant;RS2 Avant;1994–1995;Lendário;;315;5,4;262;2891;"Primeiro Audi RS, feito com a Porsche; rodas, freios e retrovisores vieram do 911.";audi-rs2-avant;;
+TT;8N;1998–2006;Comum;;225;6,4;243;;O desenho inspirado na Bauhaus chegou às ruas quase igual ao do conceito de 1995.;audi-tt-8n;Junta 8N e quattro Sport (cerca de 1.165 unidades). Ficha do 1.8 turbo de 225 cv.;audi-tt-8n-quattro-sport
+TT;8J e 8S;2006–2023;Comum;;;;;;O TT RS (8J) trouxe de volta o cinco cilindros turbo à Audi.;audi-tt-8j;"Junta 8J, TT RS (8J), 8S e TT RS (8S); o TT RS tem de 340 a 400 cv.";audi-tt-rs-8j, audi-tt-8s, audi-tt-rs-8s
+RS4;RS4;2000–2025;Raro;;;;250;;O primeiro RS4 (B5) tinha V6 biturbo preparado pela Cosworth e só existiu como perua.;audi-rs4-b5-avant;"Junta B5 Avant (6.030 unidades), B7, B8 Avant e B9 Avant; de 380 a 450 cv.";audi-rs4-b7, audi-rs4-b8-avant, audi-rs4-b9-avant
+R8 LMP;R8 LMP;2000–2005;Mítico;pista;;;;;Venceu as 24 Horas de Le Mans cinco vezes, entre 2000 e 2005.;audi-r8-lmp;;
+RS6;RS6;2002–hoje;Raro;;;;250;;O C6 tinha um V10 5.0 biturbo de 580 cv, o Audi de série mais potente até então.;audi-rs6-c5;"Junta C5 (8.081 unidades), C6, C7 Avant, C8 Avant e C8 Avant GT (660 unidades); de 450 a 630 cv.";audi-rs6-c6, audi-rs6-c7-avant, audi-rs6-c8-avant, audi-rs6-c8-avant-gt
+R10 TDI;R10 TDI;2006–2008;Mítico;pista;;;;;Primeiro carro a diesel a vencer as 24 Horas de Le Mans, em 2006.;audi-r10-tdi;;
+R8;R8;2006–2024;Raro;;;;;;"Primeiro superesportivo de motor central da Audi; é o carro de Tony Stark em Homem de Ferro.";audi-r8-v8-typ-42;"Junta as duas gerações: V8, V10 e GT (Typ 42) e V10, V10 plus, V10 RWD e GT (Typ 4S); de 420 a 620 cv. O GT teve 333 cupês em cada geração (e mais 333 Spyder no Typ 42).";audi-r8-v10-typ-42, audi-r8-gt-typ-42, audi-r8-v10-typ-4s, audi-r8-v10-plus-typ-4s, audi-r8-v10-rwd-typ-4s, audi-r8-gt-typ-4s
+R8;LMS;2009–hoje;Mítico;pista;;;;;Venceu as 24 Horas de Nürburgring seis vezes entre 2012 e 2022.;audi-r8-lms;;
+R15 TDI;R15 TDI;2009–2010;Mítico;pista;;;;;Venceu Le Mans em 2010 com recorde de distância: 5.410 km.;audi-r15-tdi;;
+RS5;RS5;2010–2024;Raro;;450;;250;;O B9 trocou o V8 aspirado por um V6 biturbo.;audi-rs5-b8;"Junta B8 e B9; 0–100 de 4,6 s (B8) e 3,9 s (B9).";audi-rs5-b9
+RS3;RS3;2011–hoje;Comum;;;;250;;O cinco cilindros turbo tem a ordem de ignição 1-2-4-5-3, a mesma do Quattro original.;audi-rs3-8v;"Junta 8P, 8V e 8Y; de 340 a 400 cv.";audi-rs3-8p, audi-rs3-8y
+R18;R18;2011–2016;Mítico;pista;;;;;O R18 e-tron quattro foi o primeiro híbrido a vencer as 24 Horas de Le Mans, em 2012.;audi-r18;;
+RS7;RS7;2013–hoje;Raro;;;;250;;;audi-rs7-c7;"Junta C7 e C8; de 560 a 600 cv.";audi-rs7-c8
+RS e-tron GT;RS e-tron GT;2021–hoje;Raro;;646;3,3;250;;"Primeiro RS elétrico; divide a plataforma com o Porsche Taycan.";audi-rs-e-tron-gt;Potência no modo de arrancada.;
+RS Q e-tron;RS Q e-tron;2022–2024;Mítico;pista;;;;;Venceu o Rali Dakar de 2024 com Carlos Sainz.;audi-rs-q-e-tron;;
