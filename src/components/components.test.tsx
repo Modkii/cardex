@@ -3,7 +3,6 @@ import { useAppFonts } from '../theme/fonts';
 import { themes } from '../theme/theme';
 import { tokens } from '../theme/tokens';
 import { Button } from './Button';
-import { ProgressRow } from './ProgressRow';
 import { RarityBadge } from './RarityBadge';
 import { TextField } from './TextField';
 
@@ -41,30 +40,6 @@ describe('RarityBadge', () => {
     await render(<RarityBadge rarity="mitico" muted />);
     expect(screen.getAllByText('MÍTICO')).toHaveLength(1);
     expect(screen.getByText('MÍTICO')).toHaveStyle({ color: themes.dark.colors.muted });
-  });
-});
-
-describe('ProgressRow', () => {
-  test('mostra "12 / 48"', async () => {
-    await render(
-      <ProgressRow title="Porsche" progress={{ captured: 12, total: 48, ratio: 0.25 }} onPress={() => undefined} />,
-    );
-    expect(screen.getByText('Porsche')).toBeTruthy();
-    expect(screen.getByText('12 / 48')).toBeTruthy();
-  });
-
-  test('mostra "—" para total 0', async () => {
-    await render(
-      <ProgressRow title="Sem carros" progress={{ captured: 0, total: 0, ratio: 0 }} onPress={() => undefined} />,
-    );
-    expect(screen.getByText('—')).toBeTruthy();
-  });
-
-  test('chama onPress ao tocar', async () => {
-    const onPress = jest.fn();
-    await render(<ProgressRow title="Ferrari" progress={{ captured: 1, total: 4, ratio: 0.25 }} onPress={onPress} />);
-    await fireEvent.press(screen.getByText('Ferrari'));
-    expect(onPress).toHaveBeenCalledTimes(1);
   });
 });
 

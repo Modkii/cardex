@@ -1,14 +1,10 @@
-import { useRouter } from 'expo-router';
 import { useMemo, useRef, useState } from 'react';
 import { View, useWindowDimensions, type NativeScrollEvent, type NativeSyntheticEvent } from 'react-native';
 
 import { CaptureSheet } from '@/capture/CaptureSheet';
-import { getBrands, getGenerationsForBrand, getGenerationsForCollection } from '@/catalog/catalog';
 import { AppText } from '@/components/AppText';
 import { Button } from '@/components/Button';
-import { ProgressRow } from '@/components/ProgressRow';
 import { Screen } from '@/components/Screen';
-import { Segmented } from '@/components/Segmented';
 import { LiveInkBackdrop, type LiveInkHandle } from '@/ink/LiveInkBackdrop';
 import { scrollVelocity, tapDropScale, type ScrollSample } from '@/ink/liveGestures';
 import { INK_PLATES } from '@/ink/plates';
@@ -20,23 +16,14 @@ import { useCardexData } from '@/state/useCardexData';
 import { themedStyles, useTheme } from '@/theme/theme';
 import { tokens } from '@/theme/tokens';
 
-type Tab = 'brands' | 'collections';
-
 /** A tinta do mostruário é o destaque da cena: um pouco mais visível que a opacidade padrão do tema. */
 const SHOWCASE_INK_BOOST = 0.15;
 
-const TABS: readonly { key: Tab; label: string }[] = [
-  { key: 'brands', label: 'Marcas' },
-  { key: 'collections', label: 'Coleções' },
-];
-
 export default function CardexScreen() {
-  const router = useRouter();
   const styles = useStyles();
   const theme = useTheme();
   const { width } = useWindowDimensions();
   const { catalog, captured, loading, error, reload } = useCardexData();
-  const [tab, setTab] = useState<Tab>('brands');
   const [capturing, setCapturing] = useState(false);
   const [sceneInView, setSceneInView] = useState(true);
   // A tinta só começa depois do primeiro quadro do carro (`DotScene` avisa).
@@ -104,34 +91,8 @@ export default function CardexScreen() {
           <Button label="Tentar de novo" variant="outline" onPress={() => void reload()} loading={loading} />
         </View>
       ) : null}
+      {/* Marcas e coleções ficam só na aba Coleção (o Gabriel pediu a tela inicial sem a lista). */}
       <ShowroomSection />
-      <Segmented options={TABS} value={tab} onChange={setTab} />
-
-      <View style={styles.list}>
-        {tab === 'brands'
-          ? getBrands(catalog).map((brand) => (
-              <ProgressRow
-                key={brand.id}
-                title={brand.name}
-                progress={progressFor(
-                  getGenerationsForBrand(catalog, brand.id).map((g) => g.id),
-                  captured,
-                )}
-                onPress={() => router.push({ pathname: '/brand/[id]', params: { id: brand.id } })}
-              />
-            ))
-          : catalog.collections.map((collection) => (
-              <ProgressRow
-                key={collection.id}
-                title={collection.name}
-                progress={progressFor(
-                  getGenerationsForCollection(catalog, collection.id).map((g) => g.id),
-                  captured,
-                )}
-                onPress={() => router.push({ pathname: '/collection/[id]', params: { id: collection.id } })}
-              />
-            ))}
-      </View>
     </Screen>
   );
 }
@@ -146,5 +107,4 @@ const useStyles = themedStyles((theme) => ({
     borderColor: theme.colors.hairline,
     backgroundColor: theme.colors.surface,
   },
-  list: { gap: tokens.space.sm },
 }));

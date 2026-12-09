@@ -51,11 +51,13 @@ beforeEach(() => {
 });
 
 describe('CardexScreen', () => {
-  test('com 1 captura de Porsche, a aba Marcas mostra "1 / 4"', async () => {
+  test('mostra o progresso geral, sem a lista de marcas e coleções (ela fica na aba Coleção)', async () => {
     await renderWithProviders(<CardexScreen />, { sightings: [makeSighting({ generationId: 'porsche-911-993' })] });
-    expect(await screen.findByText('1 / 4')).toBeTruthy();
-    expect(screen.getByText('Porsche')).toBeTruthy();
-    expect(screen.getAllByText('0 / 2')).toHaveLength(2); // Lamborghini e Ferrari, 2 versões cada
+    expect(await screen.findByText('1 / 8')).toBeTruthy();
+    expect(screen.queryByText('Marcas')).toBeNull();
+    expect(screen.queryByText('Coleções')).toBeNull();
+    expect(screen.queryByText('Porsche')).toBeNull();
+    expect(screen.queryByText('1 / 4')).toBeNull();
   });
 
   test('o cabeçalho fala em versões capturadas', async () => {
@@ -79,25 +81,11 @@ describe('CardexScreen', () => {
     expect(await screen.findByText('Não foi possível carregar suas capturas. Verifique a conexão.')).toBeTruthy();
     expect(screen.queryByText('Carregando…')).toBeNull();
     await fireEvent.press(screen.getByText('TENTAR DE NOVO'));
-    expect(await screen.findByText('1 / 4')).toBeTruthy();
+    expect(await screen.findByText('1 / 8')).toBeTruthy();
     expect(list).toHaveBeenCalledTimes(2);
     expect(screen.queryByText('Não foi possível carregar suas capturas. Verifique a conexão.')).toBeNull();
   });
 
-  test('tocar numa marca abre a tela da marca', async () => {
-    await renderWithProviders(<CardexScreen />);
-    await fireEvent.press(await screen.findByText('Porsche'));
-    expect(mockPush).toHaveBeenCalledWith({ pathname: '/brand/[id]', params: { id: 'porsche' } });
-  });
-
-  test('a aba Coleções lista as coleções com progresso e abre a coleção', async () => {
-    await renderWithProviders(<CardexScreen />, { sightings: [makeSighting({ generationId: 'porsche-911-993' })] });
-    await screen.findByText('Porsche');
-    await fireEvent.press(screen.getByText('Coleções'));
-    expect(await screen.findByText('Esportivos dos anos 90')).toBeTruthy();
-    await fireEvent.press(screen.getByText('Esportivos dos anos 90'));
-    await waitFor(() => expect(mockPush).toHaveBeenCalledWith({ pathname: '/collection/[id]', params: { id: 'anos-90' } }));
-  });
 });
 
 describe('cena de pontos na tela Cardex', () => {
@@ -229,11 +217,10 @@ describe('cena de pontos na tela Cardex', () => {
     await waitFor(() => expect(screen.queryByText('Importar da biblioteca')).toBeNull());
   });
 
-  test('a cena não tira o progresso nem a lista do lugar', async () => {
+  test('a cena não tira o progresso do lugar', async () => {
     await renderWithProviders(<CardexScreen />, { sightings: [makeSighting({ generationId: 'porsche-911-993' })] });
     expect(await screen.findByText('1 / 8')).toBeTruthy();
     expect(screen.getByText('CARDEX · VERSÕES CAPTURADAS')).toBeTruthy();
-    expect(screen.getByText('Porsche')).toBeTruthy();
   });
 });
 
@@ -288,12 +275,12 @@ describe('legenda da cena', () => {
 describe('showroom na tela Cardex', () => {
   const porscheAt = (index: number) => placeCard(emptyShowroom(), index, 'porsche-911-993');
 
-  test('no lugar dos badges: 15 espaços vazios e como usar', async () => {
+  test('no lugar dos badges: 15 espaços vazios, sem texto de explicação embaixo (o Gabriel pediu para tirar)', async () => {
     await renderWithProviders(<CardexScreen />);
     expect(await screen.findByText('SHOWROOM')).toBeTruthy();
     expect(screen.queryByText('BADGES')).toBeNull();
     await waitFor(() => expect(screen.getAllByLabelText(/^Espaço \d+ da showroom, vazio$/)).toHaveLength(15));
-    expect(screen.getByText(/Segure um card para trocar ou retirar/)).toBeTruthy();
+    expect(screen.queryByText(/Segure um card/)).toBeNull();
   });
 
   test('tocar num espaço vazio abre os seus cards; escolher um põe ele no espaço e guarda', async () => {

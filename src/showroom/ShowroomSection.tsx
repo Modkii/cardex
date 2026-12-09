@@ -92,9 +92,6 @@ export function ShowroomSection() {
           {showroom.error}
         </AppText>
       ) : null}
-      <AppText variant="caption" muted>
-        Toque num espaço vazio para expor um card. Segure um card para trocar ou retirar.
-      </AppText>
 
       <Sheet visible={panel !== null} title={title} onClose={() => setPanel(null)}>
         {panel?.mode === 'menu' ? (
