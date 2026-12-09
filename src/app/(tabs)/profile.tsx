@@ -16,6 +16,7 @@ import { photoSource } from '@/data/photoSource';
 import { useServices } from '@/data/services';
 import { formatDate } from '@/domain/format';
 import { InkBackdrop } from '@/ink/InkBackdrop';
+import { INK_PLATES } from '@/ink/plates';
 import { rarestSighting } from '@/progress/progress';
 import { authErrorMessage, useAuth } from '@/state/AuthContext';
 import { useCardexData } from '@/state/useCardexData';
@@ -99,7 +100,7 @@ export default function ProfileScreen() {
   const hasPhoto = photo.uri !== null;
 
   return (
-    <Screen eyebrow="Cardex" title="Perfil" scroll tabs backdrop={<InkBackdrop seed={7} />}>
+    <Screen eyebrow="Cardex" title="Perfil" scroll tabs backdrop={<InkBackdrop plate={INK_PLATES.perfil} />}>
       <View style={styles.account}>
         <View style={styles.accountText}>
           <AppText>{user?.email ?? ''}</AppText>

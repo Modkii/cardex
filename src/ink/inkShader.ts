@@ -12,7 +12,7 @@
 import { INK_FRACTION, MAX_DROPS, type InkParams, type InkState, type WaterDrop } from './inkDots';
 
 /** Simplex noise 3D (Ashima Arts / Stefan Gustavson, MIT), o mesmo do portfólio. */
-const NOISE = `
+export const NOISE_SKSL = `
 float3 mod289_3(float3 x) { return x - floor(x * (1.0 / 289.0)) * 289.0; }
 float4 mod289_4(float4 x) { return x - floor(x * (1.0 / 289.0)) * 289.0; }
 float4 permute(float4 x) { return mod289_4(((x * 34.0) + 1.0) * x); }
@@ -82,7 +82,7 @@ uniform float  u_seed;
 
 const float INK_FRACTION = ${INK_FRACTION};
 const float WATER = 1.0 - INK_FRACTION;
-${NOISE}
+${NOISE_SKSL}
 // Hash sem seno (Dave Hoskins): o clássico fract(sin(x) * 43758) perde
 // precisão em float32 e devolvia 0 exato numa grade regular de células.
 float hash12(float2 p) {
@@ -190,10 +190,6 @@ export interface InkUniformsInput {
   seed: number;
   /** Desliga o balanço quando false */
   animated: boolean;
-  /** Balanço em px e em 1/px (os valores do portfólio no fundo de tela). Sem isso, vale o dos cards: `params.sway` × raio, a 1/120. */
-  sway?: { amplitude: number; scale: number };
-  /** Meia largura da borda suave do ponto, em px do canvas. Padrão: 0,6. */
-  edge?: number;
 }
 
 export type InkUniforms = Record<string, number | number[]>;
@@ -230,9 +226,9 @@ export function buildInkUniforms(input: InkUniformsInput): InkUniforms {
     u_density: params.density,
     u_dotRadius: params.dotRadius,
     u_cell: params.cell,
-    u_sway: animated ? (input.sway?.amplitude ?? params.sway * radius) : 0,
-    u_swayScale: input.sway?.scale ?? 1 / 120,
-    u_edge: input.edge ?? 0.6,
+    u_sway: animated ? params.sway * radius : 0,
+    u_swayScale: 1 / 120,
+    u_edge: 0.6,
     u_colors: colorData,
     u_colorCount: Math.max(1, Math.min(colors.length, 4)),
     u_seed: seed,

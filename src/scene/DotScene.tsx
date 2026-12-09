@@ -47,6 +47,7 @@ import {
 
 import { AppText } from '@/components/AppText';
 import { InkField } from '@/ink/InkField';
+import { INK_PLATES } from '@/ink/plates';
 import { themedStyles, useTheme } from '@/theme/theme';
 import { tokens } from '@/theme/tokens';
 
@@ -298,12 +299,10 @@ function SceneCanvas({ vehicles, width, visible }: { vehicles: LoadedVehicle[]; 
       {/* O céu: a tinta do portfólio, que some no fundo antes de chegar ao chão. */}
       <View style={[styles.sky, { width: sky.width, height: sky.height }]} pointerEvents="none">
         <InkField
+          plate={INK_PLATES.ceu}
           width={sky.width}
           height={sky.height}
-          seed={SKY.seed}
           active={showing}
-          scale={sky.inkScale}
-          heroAt={SKY.heroAt}
           opacity={theme.inkOpacity + SKY_INK_BOOST}
         />
         <LinearGradient

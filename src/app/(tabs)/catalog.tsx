@@ -12,6 +12,7 @@ import { Segmented } from '@/components/Segmented';
 import { TextField } from '@/components/TextField';
 import type { Brand } from '@/domain/types';
 import { InkBackdrop } from '@/ink/InkBackdrop';
+import { INK_PLATES } from '@/ink/plates';
 import { progressFor } from '@/progress/progress';
 import { useCardexData } from '@/state/useCardexData';
 import { themedStyles } from '@/theme/theme';
@@ -53,7 +54,7 @@ export default function CatalogScreen() {
   );
 
   return (
-    <Screen eyebrow="Cardex" title="Coleção" scroll tabs backdrop={<InkBackdrop seed={23} />}>
+    <Screen eyebrow="Cardex" title="Coleção" scroll tabs backdrop={<InkBackdrop plate={INK_PLATES.colecao} />}>
       <Segmented options={SECTIONS} value={section} onChange={setSection} />
 
       {section === 'brands' ? <View style={styles.grid}>{brands.map(brandCard)}</View> : null}

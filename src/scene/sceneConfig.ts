@@ -23,12 +23,12 @@ export const PLACEMENT = { maxWidth: 350, maxHeight: 172, baseY: 236 } as const;
 
 /**
  * O céu: a faixa acima do chão, atrás do carro, onde fica a tinta do portfólio
- * (`InkField`). `inkScale` encolhe a corrente de gotas do portfólio para ela
- * caber inteira na faixa; de `fadeFrom` (fração da altura) para baixo a tinta
- * some no fundo, antes de encontrar os anéis do chão, e nos primeiros `topFade`
- * ela nasce do fundo, para o balanço não ser cortado pela borda de cima.
+ * (`InkField`, com a chapa `ceu`, feita para esta caixa). De `fadeFrom` (fração
+ * da altura) para baixo a tinta some no fundo, antes de encontrar os anéis do
+ * chão, e nos primeiros `topFade` ela nasce do fundo, para o balanço não ser
+ * cortado pela borda de cima.
  */
-export const SKY = { height: 176, inkScale: 0.36, heroAt: 0.48, fadeFrom: 0.58, topFade: 0.08, seed: 11 } as const;
+export const SKY = { height: 176, fadeFrom: 0.58, topFade: 0.08 } as const;
 
 /** O que o gerador grava para cada veículo em `src/scene/data/<id>.json`. */
 export interface SceneVehicleData {
@@ -40,10 +40,10 @@ export interface SceneVehicleData {
   silhouette: { png: string; x: number; y: number; width: number; height: number };
 }
 
-/** Tamanho do céu, e a escala da tinta dele, numa tela com esta largura. */
-export function skyLayout(screenWidth: number): { width: number; height: number; inkScale: number } {
+/** Tamanho do céu numa tela com esta largura. */
+export function skyLayout(screenWidth: number): { width: number; height: number } {
   const scale = screenWidth / SCENE_WIDTH;
-  return { width: screenWidth, height: SKY.height * scale, inkScale: SKY.inkScale * scale };
+  return { width: screenWidth, height: SKY.height * scale };
 }
 
 /** Tamanho da cena numa tela com esta largura. */
