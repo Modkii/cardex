@@ -11,12 +11,14 @@ export interface DeleteCaptureConfirmProps {
   deleting: boolean;
   /** O aviso da última tentativa que falhou. */
   message: string | null;
+  /** O erro técnico, embaixo do aviso (só no Expo Go). */
+  detail?: string | null;
   onCancel: () => void;
   onConfirm: () => void;
 }
 
 /** A confirmação antes de apagar uma captura: o aviso, "Cancelar" e "Deletar". */
-export function DeleteCaptureConfirm({ only, deleting, message, onCancel, onConfirm }: DeleteCaptureConfirmProps) {
+export function DeleteCaptureConfirm({ only, deleting, message, detail = null, onCancel, onConfirm }: DeleteCaptureConfirmProps) {
   const styles = useStyles();
   return (
     <View style={styles.root}>
@@ -36,6 +38,11 @@ export function DeleteCaptureConfirm({ only, deleting, message, onCancel, onConf
       {message ? (
         <View style={styles.notice} accessibilityRole="alert">
           <AppText variant="caption">{message}</AppText>
+          {detail ? (
+            <AppText variant="caption" muted>
+              {detail}
+            </AppText>
+          ) : null}
         </View>
       ) : null}
     </View>
@@ -47,6 +54,7 @@ const useStyles = themedStyles((theme) => ({
   actions: { flexDirection: 'row', gap: tokens.space.sm },
   action: { flex: 1 },
   notice: {
+    gap: tokens.space.xs,
     padding: tokens.space.md,
     borderRadius: tokens.radii.sm,
     borderWidth: tokens.border,

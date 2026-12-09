@@ -35,6 +35,7 @@ export default function CardScreen() {
   const [toDelete, setToDelete] = useState<Sighting | null>(null);
   const [deleting, setDeleting] = useState(false);
   const [deleteMessage, setDeleteMessage] = useState<string | null>(null);
+  const [deleteDetail, setDeleteDetail] = useState<string | null>(null);
   const ref = generationId ? getGenerationRef(catalog, generationId) : undefined;
 
   if (!ref) {
@@ -70,6 +71,7 @@ export default function CardScreen() {
   async function deleteCapture(sighting: Sighting) {
     setDeleting(true);
     setDeleteMessage(null);
+    setDeleteDetail(null);
     try {
       await remove(sighting.id);
       setToDelete(null);
@@ -80,6 +82,8 @@ export default function CardScreen() {
           ? 'O Supabase ainda não deixa apagar capturas: falta rodar o SQL de permissão no painel.'
           : 'Não foi possível deletar a foto. Verifique a conexão e tente de novo.',
       );
+      // No Expo Go, o erro técnico aparece embaixo do aviso: sem ele, uma recusa do banco parecia falta de rede.
+      if (__DEV__ && !(error instanceof DeleteRefusedError)) setDeleteDetail(error instanceof Error ? error.message : String(error));
     } finally {
       setDeleting(false);
     }
@@ -185,6 +189,7 @@ export default function CardScreen() {
           only={captures.length === 1}
           deleting={deleting}
           message={deleteMessage}
+          detail={deleteDetail}
           onCancel={closeDelete}
           onConfirm={() => {
             if (toDelete) void deleteCapture(toDelete);
@@ -198,6 +203,7 @@ export default function CardScreen() {
         only={captures.length === 1}
         deleting={deleting}
         deleteMessage={deleteMessage}
+        deleteDetail={deleteDetail}
         onClose={() => setViewing(null)}
         onDelete={(sighting) => void deleteCapture(sighting)}
       />

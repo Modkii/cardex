@@ -12,7 +12,10 @@ export interface SightingsGateway {
   insert(row: NewSightingRow): Promise<SightingRow>;
   /** A captura com esse id, ou `null` se o banco confirmar que ela não existe. */
   findById(id: string): Promise<SightingRow | null>;
-  /** Apaga a linha; true se o banco apagou uma. Sem a permissão de apagar, o RLS só não apaga nada (false), sem erro. */
+  /**
+   * Apaga a linha; true se o banco apagou uma. Sem o `grant delete` na tabela, lança `DeleteRefusedError`;
+   * com ele mas sem a política, o RLS só não apaga nada (false).
+   */
   deleteRow(id: string): Promise<boolean>;
   upload(path: string, bytes: ArrayBuffer): Promise<void>;
   remove(path: string): Promise<void>;

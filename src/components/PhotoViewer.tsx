@@ -24,13 +24,15 @@ export interface PhotoViewerProps {
   deleting: boolean;
   /** O aviso da última tentativa de apagar que falhou. */
   deleteMessage: string | null;
+  /** O erro técnico da última tentativa (só no Expo Go). */
+  deleteDetail?: string | null;
   onClose: () => void;
   /** Apagar confirmado. Quem chama fecha a foto se der certo. */
   onDelete: (sighting: Sighting) => void;
 }
 
 /** A foto de uma captura na tela inteira, com a data, "Fechar" e "Deletar foto". */
-export function PhotoViewer({ sighting, name, only, deleting, deleteMessage, onClose, onDelete }: PhotoViewerProps) {
+export function PhotoViewer({ sighting, name, only, deleting, deleteMessage, deleteDetail = null, onClose, onDelete }: PhotoViewerProps) {
   const styles = useStyles();
   const insets = useSafeAreaInsets();
   const [confirming, setConfirming] = useState(false);
@@ -67,6 +69,7 @@ export function PhotoViewer({ sighting, name, only, deleting, deleteMessage, onC
               only={only}
               deleting={deleting}
               message={deleteMessage}
+              detail={deleteDetail}
               onCancel={() => setConfirming(false)}
               onConfirm={() => onDelete(sighting)}
             />

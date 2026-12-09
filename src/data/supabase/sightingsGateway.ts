@@ -1,9 +1,13 @@
 import type { SupabaseClient } from '@supabase/supabase-js';
+import { DeleteRefusedError } from '../SightingsRepository';
 import { SIGHTING_COLUMNS, type NewSightingRow, type SightingRow } from './sightingRow';
 import type { SightingsGateway } from './SupabaseSightingsRepository';
 
 export const SIGHTINGS_TABLE = 'sightings';
 export const SIGHTINGS_BUCKET = 'sightings';
+
+/** Código do Postgres para "permissão negada": a tabela não concede a ação a quem está logado. */
+const INSUFFICIENT_PRIVILEGE = '42501';
 
 /** O supabase-js devolve `{ error }` em vez de lançar; aqui todo erro vira exceção. */
 function fail(action: string, error: { message?: string }): never {
@@ -41,6 +45,8 @@ export function createSightingsGateway(client: SupabaseClient): SightingsGateway
 
     async deleteRow(id) {
       const { data, error } = await table().delete().eq('id', id).select('id');
+      // Sem o `grant delete` (a migration sightings_delete_own não rodou), o banco recusa com erro em vez de não apagar nada.
+      if (error && (error as { code?: string }).code === INSUFFICIENT_PRIVILEGE) throw new DeleteRefusedError();
       if (error) fail('apagar a captura', error);
       return (data ?? []).length > 0;
     },

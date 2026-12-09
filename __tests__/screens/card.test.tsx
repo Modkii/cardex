@@ -201,6 +201,8 @@ describe('CardScreen · deletar foto', () => {
     await fireEvent.press(screen.getByText('DELETAR'));
     expect(await screen.findByText('Não foi possível deletar a foto. Verifique a conexão e tente de novo.')).toBeTruthy();
     expect(screen.getByText('Visto 1x')).toBeTruthy();
+    // No Expo Go, o erro técnico vem embaixo, para dar para saber o que houve sem o terminal.
+    expect(screen.getByText('sem rede')).toBeTruthy();
   });
 
   test('Supabase sem a permissão de apagar: avisa que falta rodar o SQL no painel', async () => {

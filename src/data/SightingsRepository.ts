@@ -15,7 +15,8 @@ export interface SightingsRepository {
 
 /**
  * O banco não deixou apagar a captura: no Supabase, falta a permissão de apagar
- * (a migration `sightings_delete_own`, que o Gabriel roda no painel).
+ * (a migration `sightings_delete_own`, que o Gabriel roda no painel). Sem o
+ * `grant`, o banco responde 42501; sem a política, ele não apaga nada.
  */
 export class DeleteRefusedError extends Error {
   constructor() {
