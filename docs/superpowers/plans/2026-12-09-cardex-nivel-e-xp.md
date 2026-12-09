@@ -302,7 +302,7 @@
 - [ ] **Passo 4: commit.** O plano e o `CLAUDE.md`; mensagem `docs: level and XP built; where we stopped`.
 - [ ] **Passo 5:** mostrar ao Gabriel os critérios de 12.6, com o resultado de cada um, e pedir a conferência no iPhone (`npx expo start` nesta pasta).
 
-## Estado (2026-12-09): as quatro tarefas de código estão no app; falta o Gabriel conferir no iPhone
+## Estado (2026-12-09): aprovado pelo Gabriel ("Aprovo"), depois da segunda rodada
 Commits: `08f921b` (regras, `src/progress/level.ts`), `d068f96` (textos, `src/progress/levelText.ts`), `7d8f6b6` (perfil: `useLevel`, `LevelAvatar`, `LevelPanel`), `c7b6ae2` (aviso no card, calculado em `register.tsx`) e `bb47bd4` (correção da revisão final: miolo opaco atrás da foto, para a tinta ficar só em volta quando não há foto). `npx jest` (908 testes, 12 pulados, como antes) e `npx tsc --noEmit` passam.
 
 **Segunda rodada (2026-12-09), depois de o Gabriel ver a primeira:** "deixe mais suminagashis na borda, tembem dificulte um pouco a suibda de nivel"; entre duas curvas, ele escolheu "Começo mais lento" (spec, 12.2, item 7). Commits: `ce7eadb` (spec), `406bf96` (chapas de anel `anelComum`…`anelMitico`, geradas com `npm run ink:build`, e o círculo de 136) e `b061872` (curva 2 × *n*² + 20 × *n*). `npx jest` (937 testes, 12 pulados) e `npx tsc --noEmit` passam. Isso foi feito sem plano novo, direto com TDD, por ser uma rodada de ajuste do que já estava no app.

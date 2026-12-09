@@ -387,3 +387,5 @@ A borda é a identidade do nível: quem olha o perfil vê de longe até onde a p
 3. Apagar uma captura baixa o XP na hora (e o nível e a borda, quando for o caso).
 4. Registrar uma captura do catálogo abre o card com o aviso de XP.
 5. O Gabriel conferiu no iPhone.
+
+**Aprovado em 2026-12-09.** Depois da segunda rodada (12.2, item 7), à pergunta "Depois de ver no iPhone, aprova o nível e XP?", o Gabriel respondeu "Aprovo".
