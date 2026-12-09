@@ -9,6 +9,13 @@ jest.mock('expo-router', () => ({
   useIsFocused: () => true,
 }));
 
+const mockRequestCamera = jest.fn(async () => ({ granted: true, status: 'granted', canAskAgain: true }));
+jest.mock('expo-camera', () => ({ useCameraPermissions: () => [null, mockRequestCamera] }));
+jest.mock('expo-image-picker', () => ({
+  launchImageLibraryAsync: jest.fn(async () => ({ canceled: true, assets: null })),
+  requestMediaLibraryPermissionsAsync: jest.fn(async () => ({ granted: true })),
+}));
+
 beforeEach(() => jest.clearAllMocks());
 
 describe('CardexScreen', () => {
@@ -82,11 +89,24 @@ describe('cena de pontos na tela Cardex', () => {
     expect(screen.getByText('1 / 2 · TOQUE')).toBeTruthy();
   });
 
-  test('a frase e o botão Capturar, que abre a aba de captura', async () => {
+  test('a frase saiu; CAPTURAR abre o painel com Importar da biblioteca e Câmera', async () => {
     await renderWithProviders(<CardexScreen />);
-    expect(await screen.findByText('Cada carro que você vê na rua vira um card.')).toBeTruthy();
+    await screen.findByText('KOENIGSEGG JESKO');
+    expect(screen.queryByText(/vira um card/)).toBeNull();
+    expect(screen.queryByText('Importar da biblioteca')).toBeNull();
     await fireEvent.press(screen.getByText('CAPTURAR'));
-    expect(mockPush).toHaveBeenCalledWith('/capture');
+    expect(screen.getByText('Importar da biblioteca')).toBeTruthy();
+    expect(screen.getByText('Câmera')).toBeTruthy();
+    expect(mockPush).not.toHaveBeenCalled();
+  });
+
+  test('Câmera no painel pede a permissão, abre a câmera e fecha o painel', async () => {
+    await renderWithProviders(<CardexScreen />);
+    await fireEvent.press(await screen.findByText('CAPTURAR'));
+    await fireEvent.press(screen.getByText('Câmera'));
+    await waitFor(() => expect(mockPush).toHaveBeenCalledWith('/camera'));
+    expect(mockRequestCamera).toHaveBeenCalled();
+    await waitFor(() => expect(screen.queryByText('Importar da biblioteca')).toBeNull());
   });
 
   test('a cena não tira o progresso nem a lista do lugar', async () => {
@@ -94,5 +114,17 @@ describe('cena de pontos na tela Cardex', () => {
     expect(await screen.findByText('1 / 8')).toBeTruthy();
     expect(screen.getByText('CARDEX · VERSÕES CAPTURADAS')).toBeTruthy();
     expect(screen.getByText('Porsche')).toBeTruthy();
+  });
+});
+
+describe('badges na tela Cardex', () => {
+  test('um espaço reservado por coleção com carros, sem nenhum badge conquistado', async () => {
+    await renderWithProviders(<CardexScreen />);
+    expect(await screen.findByText('BADGES')).toBeTruthy();
+    // O catálogo de teste tem 4 coleções; uma delas não tem carros e fica sem espaço.
+    expect(screen.getAllByTestId(/^badge-slot-/)).toHaveLength(3);
+    expect(screen.getByLabelText('Espaço reservado para o badge da coleção Esportivos dos anos 90')).toBeTruthy();
+    expect(screen.queryByTestId('badge-slot-vazia')).toBeNull();
+    expect(screen.queryByText(/conquistad/i)).toBeNull();
   });
 });

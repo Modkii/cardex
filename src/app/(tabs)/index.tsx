@@ -1,9 +1,11 @@
 import { useRouter } from 'expo-router';
 import { useMemo, useState } from 'react';
-import { Pressable, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
+import { Pressable, StyleSheet, View, useWindowDimensions } from 'react-native';
 
+import { CaptureSheet } from '@/capture/CaptureSheet';
 import { getBrands, getGenerationsForBrand, getGenerationsForCollection } from '@/catalog/catalog';
 import { AppText } from '@/components/AppText';
+import { BadgeSlots } from '@/components/BadgeSlots';
 import { Button } from '@/components/Button';
 import { ProgressRow } from '@/components/ProgressRow';
 import { Screen } from '@/components/Screen';
@@ -24,9 +26,15 @@ export default function CardexScreen() {
   const { width } = useWindowDimensions();
   const { catalog, captured, loading, error, reload } = useCardexData();
   const [tab, setTab] = useState<Tab>('brands');
+  const [capturing, setCapturing] = useState(false);
 
   const allIds = useMemo(() => catalog.models.flatMap((m) => m.generations.map((g) => g.id)), [catalog]);
   const overall = progressFor(allIds, captured);
+  // Coleção sem carros não tem como ser completada, então não tem badge.
+  const badgeCollections = useMemo(
+    () => catalog.collections.filter((c) => getGenerationsForCollection(catalog, c.id).length > 0),
+    [catalog],
+  );
   // Sem nada carregado, "0 / N" seria mentira: ou ainda está carregando, ou a carga falhou.
   const nothingLoaded = captured.size === 0;
   const title = nothingLoaded && loading ? 'Carregando…' : nothingLoaded && error ? '—' : formatProgress(overall);
@@ -42,11 +50,9 @@ export default function CardexScreen() {
           {/* Cena de pontos: um toque troca o veículo (spec, seção 10). */}
           <DotScene width={width} />
           <View style={styles.hero}>
-            <AppText variant="title" weight="regular" muted style={styles.headline}>
-              Cada <Text style={styles.headlineWord}>carro</Text> que você vê na rua vira um card.
-            </AppText>
-            <Button label="Capturar" onPress={() => router.push('/capture')} />
+            <Button label="Capturar" size="large" onPress={() => setCapturing(true)} />
           </View>
+          <CaptureSheet visible={capturing} onClose={() => setCapturing(false)} />
         </>
       }
     >
@@ -56,6 +62,15 @@ export default function CardexScreen() {
           <Button label="Tentar de novo" variant="outline" onPress={() => void reload()} loading={loading} />
         </View>
       ) : null}
+      <View style={styles.badges}>
+        <AppText variant="label" uppercase muted>
+          Badges
+        </AppText>
+        <BadgeSlots collections={badgeCollections} />
+        <AppText variant="caption" muted>
+          Os badges de coleção completa vão aparecer aqui.
+        </AppText>
+      </View>
       <View style={styles.tabs} accessibilityRole="tablist">
         {TABS.map(([key, label]) => {
           const active = tab === key;
@@ -105,18 +120,8 @@ export default function CardexScreen() {
 }
 
 const styles = StyleSheet.create({
-  hero: {
-    flexDirection: 'row',
-    alignItems: 'flex-start',
-    gap: tokens.space.md,
-    paddingHorizontal: tokens.space.lg,
-    paddingVertical: tokens.space.xl,
-    borderBottomWidth: tokens.border,
-    borderBottomColor: tokens.colors.grid,
-  },
-  // A frase da referência: mono, cinza, com uma palavra em branco.
-  headline: { flex: 1, fontSize: 22, lineHeight: 28, letterSpacing: -0.6 },
-  headlineWord: { color: tokens.colors.text },
+  hero: { paddingHorizontal: tokens.space.lg, paddingTop: tokens.space.xl, paddingBottom: tokens.space.sm },
+  badges: { gap: tokens.space.md, paddingHorizontal: tokens.space.lg },
   loadError: {
     gap: tokens.space.sm,
     padding: tokens.space.lg,

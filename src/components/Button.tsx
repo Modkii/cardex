@@ -8,9 +8,11 @@ export interface ButtonProps {
   disabled?: boolean;
   loading?: boolean;
   variant?: 'solid' | 'outline';
+  /** Grande: o botão principal de uma tela (ex.: CAPTURAR na tela Cardex). */
+  size?: 'regular' | 'large';
 }
 
-export function Button({ label, onPress, disabled = false, loading = false, variant = 'solid' }: ButtonProps) {
+export function Button({ label, onPress, disabled = false, loading = false, variant = 'solid', size = 'regular' }: ButtonProps) {
   const inactive = disabled || loading;
   const solid = variant === 'solid';
   const foreground = solid ? tokens.colors.bg : tokens.colors.text;
@@ -23,12 +25,13 @@ export function Button({ label, onPress, disabled = false, loading = false, vari
       onPress={onPress}
       style={({ pressed }) => [
         styles.base,
+        size === 'large' && styles.large,
         solid ? styles.solid : styles.outline,
         pressed && (solid ? styles.solidPressed : styles.outlinePressed),
         inactive && styles.inactive,
       ]}
     >
-      <AppText variant="label" uppercase style={{ color: foreground }}>
+      <AppText variant={size === 'large' ? 'lead' : 'label'} uppercase style={[{ color: foreground }, size === 'large' && styles.largeLabel]}>
         {label}
       </AppText>
       {loading ? <ActivityIndicator size="small" color={foreground} /> : null}
@@ -49,6 +52,8 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     gap: tokens.space.sm,
   },
+  large: { minHeight: 64 },
+  largeLabel: { letterSpacing: 2.4 },
   solid: { backgroundColor: tokens.colors.text },
   outline: { backgroundColor: tokens.colors.bg },
   solidPressed: { backgroundColor: tokens.colors.muted, borderColor: tokens.colors.muted },

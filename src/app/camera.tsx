@@ -9,7 +9,7 @@ import { Button } from '@/components/Button';
 import { Screen } from '@/components/Screen';
 import { tokens } from '@/theme/tokens';
 
-import { CAMERA_DENIED } from './(tabs)/capture';
+import { CAMERA_DENIED } from '@/capture/useCapture';
 
 export default function CameraScreen() {
   const router = useRouter();

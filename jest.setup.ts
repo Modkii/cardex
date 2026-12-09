@@ -41,6 +41,9 @@ jest.mock('@shopify/react-native-skia', () => {
   };
 });
 
+// Sem SafeAreaProvider nos testes: o mock oficial devolve margens zeradas.
+jest.mock('react-native-safe-area-context', () => require('react-native-safe-area-context/jest/mock').default);
+
 // expo-image é nativo; nos testes vira a Image do React Native.
 jest.mock('expo-image', () => {
   const { Image } = require('react-native') as typeof import('react-native');
