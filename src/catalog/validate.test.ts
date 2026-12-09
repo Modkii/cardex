@@ -1,5 +1,5 @@
 import type { Catalog, Rarity } from '../domain/types';
-import { MAX_FACT_LENGTH, validateCatalog } from './validate';
+import { findCatalogProblems, MAX_FACT_LENGTH, validateCatalog } from './validate';
 
 function validCatalog(): Catalog {
   return {
@@ -163,4 +163,27 @@ test('cada erro diz onde está o problema', () => {
   const catalog = validCatalog();
   g993(catalog).years = 'x';
   expect(validateCatalog(catalog)).toEqual(['Versão "porsche-911-993": anos "x" fora do formato 1994–1998']);
+});
+
+test('cada problema diz de quem é, para a importação achar a linha do CSV', () => {
+  const catalog = validCatalog();
+  catalog.brands[0]!.country = 'Alemanha';
+  g993(catalog).years = 'x';
+  catalog.models[1]!.name = '';
+  catalog.collections[1]!.generationIds = ['porsche-959'];
+  expect(findCatalogProblems(catalog)).toEqual([
+    { kind: 'brand', id: 'porsche', message: 'Marca "porsche": país "Alemanha" precisa ser a sigla de 2 letras maiúsculas (ex.: DE)' },
+    { kind: 'generation', id: 'porsche-911-993', message: 'Versão "porsche-911-993": anos "x" fora do formato 1994–1998' },
+    { kind: 'model', id: 'porsche-918-spyder', message: 'Modelo "porsche-918-spyder": sem nome' },
+    { kind: 'collection', id: 'atuais', message: 'Coleção "atuais": versão "porsche-959" não existe' },
+  ]);
+  expect(validateCatalog(catalog)).toEqual(findCatalogProblems(catalog).map((problem) => problem.message));
+});
+
+test('ID fora do formato diz de quem é', () => {
+  const catalog = validCatalog();
+  g993(catalog).id = 'porsche-911-';
+  expect(findCatalogProblems(catalog)).toEqual([
+    { kind: 'generation', id: 'porsche-911-', message: 'ID inválido: "porsche-911-" (versão)' },
+  ]);
 });

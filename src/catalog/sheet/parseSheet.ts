@@ -7,6 +7,8 @@ import { isValidYears } from '../validate';
 export interface SheetResult<T> {
   value: T;
   errors: string[];
+  /** Linha de cada ID lido (na aba de uma marca, o ID da versão), para citar nos erros que a validação acha depois. */
+  lines: Map<string, number>;
 }
 
 /** "Huracán" → "huracan"; "917/30" → "917-30". */
@@ -62,12 +64,15 @@ export function parseRarity(text: string): Rarity | null {
   return RARITY_BY_TEXT.get(normalizeText(text)) ?? null;
 }
 
-/** Posição da coluna cujo cabeçalho começa com um dos prefixos (já sem acento e em minúsculas); -1 se não há. */
-function findColumn(header: string[], ...prefixes: string[]): number {
-  return header.findIndex((cell) => {
-    const name = normalizeText(cell);
-    return prefixes.some((prefix) => name.startsWith(prefix));
-  });
+/**
+ * Posição da coluna com um desses nomes (já sem acento e em minúsculas); -1 se não há.
+ * O nome exato vence; sem ele, vale a primeira coluna que começa com um deles ("Potência (cv)").
+ * Assim uma coluna a mais chamada "ID antigo" não toma o lugar da coluna "ID".
+ */
+function findColumn(header: string[], ...names: string[]): number {
+  const cells = header.map(normalizeText);
+  const exact = cells.findIndex((cell) => names.includes(cell));
+  return exact >= 0 ? exact : cells.findIndex((cell) => names.some((name) => cell.startsWith(name)));
 }
 
 function cellAt(row: string[], index: number): string {
@@ -103,7 +108,7 @@ export function parseBrandTab(brand: Brand, rows: string[][]): SheetResult<CarMo
   ];
   const missing = required.filter((column) => column.index < 0);
   if (missing.length > 0) {
-    return { value: [], errors: missing.map((column) => `${brand.name}: falta a coluna "${column.label}"`) };
+    return { value: [], errors: missing.map((column) => `${brand.name}: falta a coluna "${column.label}"`), lines: new Map() };
   }
 
   const tagsColumn = findColumn(header, 'etiqueta', 'tag');
@@ -177,41 +182,45 @@ export function parseBrandTab(brand: Brand, rows: string[][]): SheetResult<CarMo
     model.generations.push(generation);
   });
 
-  return { value: models, errors };
+  return { value: models, errors, lines: lineById };
 }
 
 /** Aba "Marcas": ID, Nome, País. ID vazio vem do nome. */
 export function parseBrandsTab(rows: string[][]): SheetResult<Brand[]> {
   const header = rows[0] ?? [];
   const nameColumn = findColumn(header, 'nome');
-  if (nameColumn < 0) return { value: [], errors: ['Marcas: falta a coluna "Nome"'] };
+  if (nameColumn < 0) return { value: [], errors: ['Marcas: falta a coluna "Nome"'], lines: new Map() };
   const idColumn = findColumn(header, 'id');
   const countryColumn = findColumn(header, 'pais');
 
   const errors: string[] = [];
   const brands: Brand[] = [];
+  const lines = new Map<string, number>();
   forEachRow(rows, (row, line) => {
     const name = cellAt(row, nameColumn);
     if (name === '') {
       errors.push(`Marcas, linha ${line}: falta "Nome"`);
       return;
     }
-    brands.push({ id: cellAt(row, idColumn) || slugify(name), name, country: cellAt(row, countryColumn).toUpperCase() });
+    const id = cellAt(row, idColumn) || slugify(name);
+    brands.push({ id, name, country: cellAt(row, countryColumn).toUpperCase() });
+    lines.set(id, line);
   });
-  return { value: brands, errors };
+  return { value: brands, errors, lines };
 }
 
 /** Aba "Coleções": ID, Nome, Etiqueta, Versões (IDs). ID vazio vem do nome. */
 export function parseCollectionsTab(rows: string[][]): SheetResult<Collection[]> {
   const header = rows[0] ?? [];
   const nameColumn = findColumn(header, 'nome');
-  if (nameColumn < 0) return { value: [], errors: ['Coleções: falta a coluna "Nome"'] };
+  if (nameColumn < 0) return { value: [], errors: ['Coleções: falta a coluna "Nome"'], lines: new Map() };
   const idColumn = findColumn(header, 'id');
   const tagColumn = findColumn(header, 'etiqueta', 'tag');
   const versionsColumn = findColumn(header, 'versoes', 'versao');
 
   const errors: string[] = [];
   const collections: Collection[] = [];
+  const lines = new Map<string, number>();
   forEachRow(rows, (row, line) => {
     const name = cellAt(row, nameColumn);
     if (name === '') {
@@ -224,6 +233,7 @@ export function parseCollectionsTab(rows: string[][]): SheetResult<Collection[]>
     const generationIds = cellAt(row, versionsColumn).split(/[\s,;]+/).filter(Boolean);
     if (generationIds.length > 0) collection.generationIds = generationIds;
     collections.push(collection);
+    lines.set(collection.id, line);
   });
-  return { value: collections, errors };
+  return { value: collections, errors, lines };
 }

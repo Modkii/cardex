@@ -11,7 +11,8 @@ require.extensions['.ts'] = (module, filename) => {
   module._compile(outputText, filename);
 };
 
-const { runImport } = require('./catalog/runImport.ts');
+const { runImportCli } = require('./catalog/runImport.ts');
 
 // Sem argumento, importa a pasta `catalogo/` do projeto. Outra pasta: npm run catalog:import -- <pasta>
-process.exit(runImport(process.argv[2] ?? 'catalogo'));
+// Com --remover (npm run catalog:import:remove), aceita que versões saiam do catálogo.
+process.exit(runImportCli(process.argv.slice(2)));

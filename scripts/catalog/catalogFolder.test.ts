@@ -6,8 +6,8 @@ import { readTabs } from './runImport';
 
 // A pasta catalogo/ é a fonte do catálogo: quem edita um CSV precisa rodar `npm run catalog:import`.
 describe('pasta catalogo/', () => {
-  const tabs = readTabs(join(__dirname, '..', '..', 'catalogo'));
-  const plan = planImport({ tabs, existing: { brandFiles, collectionsFile } });
+  const { tabs, fileNames } = readTabs(join(__dirname, '..', '..', 'catalogo'));
+  const plan = planImport({ tabs, fileNames, existing: { brandFiles, collectionsFile } });
 
   test('tem a lista de marcas, as coleções e um arquivo para cada marca', () => {
     expect(tabs.has('marcas')).toBe(true);

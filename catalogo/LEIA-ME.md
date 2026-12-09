@@ -33,7 +33,10 @@ O ID liga as suas capturas ao card. **Não mude o ID de uma versão que já exis
 
 Numa linha nova, pode deixar o ID em branco. Ele é montado a partir dos nomes (`lamborghini-huracan-evo`). Se depois você quiser renomear essa versão, escreva antes o ID antigo na coluna.
 
-Quando um ID some, o comando avisa: `Versões removidas (as capturas delas deixam de contar)`.
+Se uma versão sumir (a linha foi apagada, ou o nome mudou e o ID estava em branco), o comando para, não muda nada e diz qual é: `Porsche: a versão "porsche-911-993" (911 993) sairia do catálogo`.
+
+- Se você só mudou o nome, escreva esse ID na coluna ID da linha e rode de novo.
+- Se quer mesmo tirar o carro do catálogo, rode `npm run catalog:import:remove`.
 
 ## Guia de raridade
 
@@ -72,6 +75,12 @@ Cada década tem a sua coleção, pela etiqueta automática. Se entrar um carro 
    ```
 
 3. Se houver erro, o comando diz o arquivo e a linha (`Porsche, linha 12: raridade "Rara X" não existe`) e **não muda nada** no app. Corrija e rode de novo.
+
+## Cuidados com os arquivos
+
+- Não mude o nome dos arquivos. O nome do arquivo é o nome da marca em `Marcas.csv`. Com outro nome (`Porsche revisado.csv`) ou com dois arquivos da mesma marca, o comando para e avisa.
+- Salve sempre como CSV. Se houver um `.xlsx` na pasta, o comando para e avisa.
+- Toda marca de `Marcas.csv` precisa do arquivo dela, e todo arquivo precisa da marca em `Marcas.csv`.
 
 ## Cuidados com o Excel
 

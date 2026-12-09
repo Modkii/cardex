@@ -200,6 +200,31 @@ describe('parseBrandTab', () => {
     expect(result.value[0]!.generations[0]).toMatchObject({ id: 'lamborghini-huracan-evo', name: 'EVO RWD' });
   });
 
+  // Uma coluna "ID antigo" antes da "ID" ganhava dela, e as versões trocavam de ID sem aviso.
+  test.each([['ID antigo'], ['Identificador'], ['IDs das capturas']])('Review Focus 1: a coluna "%s" não toma o lugar da coluna ID', (other) => {
+    const header = ['Modelo', 'Versão', 'Anos', 'Raridade', other, 'ID'];
+    const row = ['Huracán', 'LP610-4', '2014–2019', 'Raro', '', 'lamborghini-huracan-lp610'];
+    const result = parseBrandTab(lamborghini, [header, row]);
+    expect(result.errors).toEqual([]);
+    expect(result.value[0]!.generations[0]!.id).toBe('lamborghini-huracan-lp610');
+  });
+
+  test('coluna a mais com nome parecido não toma o lugar da coluna Anos', () => {
+    const header = ['Modelo', 'Versão', 'Anos no Brasil', 'Anos', 'Raridade'];
+    const result = parseBrandTab(lamborghini, [header, ['Huracán', 'EVO', '', '2019–2023', 'Raro']]);
+    expect(result.errors).toEqual([]);
+    expect(result.value[0]!.generations[0]!.years).toBe('2019–2023');
+  });
+
+  test('guarda a linha de cada versão, para os erros achados depois', () => {
+    const result = parseBrandTab(lamborghini, [HEADER, EVO, EMPTY, STO, LP400]);
+    expect([...result.lines]).toEqual([
+      ['lamborghini-huracan-evo', 2],
+      ['lamborghini-huracan-sto', 4],
+      ['lamborghini-countach-lp400', 5],
+    ]);
+  });
+
   test('versão com o mesmo nome do modelo usa o ID do modelo', () => {
     const porsche: Brand = { id: 'porsche', name: 'Porsche', country: 'DE' };
     const row = ['918 Spyder', '918 Spyder', '2013–2015', 'Exótico'];
@@ -231,7 +256,7 @@ describe('parseBrandTab', () => {
   });
 
   test('aba só com o cabeçalho não tem modelos nem erros', () => {
-    expect(parseBrandTab(lamborghini, [HEADER])).toEqual({ value: [], errors: [] });
+    expect(parseBrandTab(lamborghini, [HEADER])).toMatchObject({ value: [], errors: [] });
   });
 
   test('raridade que não existe cita a aba e a linha', () => {
@@ -273,6 +298,10 @@ describe('parseBrandsTab', () => {
         { id: 'bmw-m', name: 'BMW M', country: 'DE' },
       ],
       errors: [],
+      lines: new Map([
+        ['aston-martin', 2],
+        ['bmw-m', 4],
+      ]),
     });
   });
 
@@ -281,7 +310,7 @@ describe('parseBrandsTab', () => {
   });
 
   test('sem a coluna Nome', () => {
-    expect(parseBrandsTab([['ID', 'País']])).toEqual({ value: [], errors: ['Marcas: falta a coluna "Nome"'] });
+    expect(parseBrandsTab([['ID', 'País']])).toMatchObject({ value: [], errors: ['Marcas: falta a coluna "Nome"'] });
   });
 });
 

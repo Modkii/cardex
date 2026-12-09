@@ -48,33 +48,69 @@ function readTab(path: string): string[][] {
   return rows.map((row: unknown) => (Array.isArray(row) ? row.map(cellText) : []));
 }
 
-/** Lê os arquivos .csv e .json de uma pasta, um por aba, pela `tabKey` do nome. Lança erro se algum não puder ser lido. */
-export function readTabs(dir: string): Map<string, string[][]> {
+/** O que a pasta do catálogo tem: as linhas de cada arquivo e o nome dele, pela `tabKey` do nome. */
+export interface TabsFolder {
+  tabs: Map<string, string[][]>;
+  fileNames: Map<string, string>;
+}
+
+const SPREADSHEET = /\.(xlsx|xlsm|xlsb|xls|ods)$/i;
+
+/**
+ * Lê os arquivos .csv e .json de uma pasta, um por aba. Lança erro se algum não puder ser lido,
+ * se dois valerem pela mesma aba ou se houver uma planilha do Excel: nos dois últimos casos a
+ * importação leria um arquivo e deixaria o outro, com as edições, de fora, sem ninguém notar.
+ */
+export function readTabs(dir: string): TabsFolder {
   const tabs = new Map<string, string[][]>();
+  const fileNames = new Map<string, string>();
   for (const file of readdirSync(dir).sort()) {
+    // Trava que o Excel cria enquanto o arquivo está aberto.
+    if (file.startsWith('~$')) continue;
+    if (SPREADSHEET.test(file)) {
+      throw new Error(
+        `"${file}" é uma planilha do Excel, e a importação só lê .csv. Salve como "CSV UTF-8 (delimitado por vírgulas)" e tire "${file}" da pasta.`,
+      );
+    }
     if (!/\.(csv|json)$/i.test(file)) continue;
+    const key = tabKey(tabNameFromFile(file));
+    const twin = fileNames.get(key);
+    if (twin !== undefined) {
+      throw new Error(`"${twin}" e "${file}" valem pelo mesmo arquivo na importação. Deixe só um deles na pasta.`);
+    }
+    fileNames.set(key, file);
     try {
-      tabs.set(tabKey(tabNameFromFile(file)), readTab(join(dir, file)));
+      tabs.set(key, readTab(join(dir, file)));
     } catch (error) {
       throw new Error(`Não consegui ler "${file}": ${error instanceof Error ? error.message : String(error)}`);
     }
   }
-  return tabs;
+  return { tabs, fileNames };
+}
+
+export interface ImportOptions {
+  /** Deixa versões saírem do catálogo. Sem isso, a importação para e diz quais sairiam. */
+  allowRemovals?: boolean;
 }
 
 /**
  * Importa a pasta do catálogo (um .csv por aba; também aceita .json) para `dataDir`.
- * Com qualquer erro, mostra a aba e a linha e não grava nada. Devolve o código de saída.
+ * Com qualquer erro, mostra o arquivo e a linha e não grava nada. Devolve o código de saída.
  */
-export function runImport(dir: string, dataDir = 'src/catalog/data', log: (line: string) => void = console.log): number {
+export function runImport(
+  dir: string,
+  dataDir = 'src/catalog/data',
+  log: (line: string) => void = console.log,
+  options: ImportOptions = {},
+): number {
   if (!existsSync(dir) || !statSync(dir).isDirectory()) {
     log(`Pasta não encontrada: ${dir}`);
     return 1;
   }
 
-  let tabs: Map<string, string[][]>;
+  let folder: TabsFolder;
   try {
-    tabs = readTabs(dir);
+    folder = readTabs(dir);
   } catch (error) {
     log(error instanceof Error ? error.message : String(error));
     return 1;
@@ -94,7 +130,7 @@ export function runImport(dir: string, dataDir = 'src/catalog/data', log: (line:
       : { collections: [] },
   };
 
-  const plan = planImport({ tabs, existing });
+  const plan = planImport({ ...folder, existing, allowRemovals: options.allowRemovals });
   if (plan.errors.length > 0) {
     log('Não importei nada. Corrija na planilha e rode de novo:');
     for (const error of plan.errors) log(`  - ${error}`);
@@ -122,8 +158,18 @@ export function runImport(dir: string, dataDir = 'src/catalog/data', log: (line:
   if (plan.removedIds.length > 0) {
     log(`Versões removidas (as capturas delas deixam de contar): ${plan.removedIds.join(', ')}`);
   }
-  if (plan.ignoredTabs.length > 0) {
-    log(`Abas ignoradas (não batem com nenhuma marca da aba "Marcas"): ${plan.ignoredTabs.join(', ')}`);
-  }
   return 0;
+}
+
+const REMOVE_FLAG = '--remover';
+
+/** A linha de comando: `[pasta] [--remover]`. Sem pasta, importa `catalogo/`. */
+export function runImportCli(args: string[], dataDir?: string, log: (line: string) => void = console.log): number {
+  const unknown = args.find((arg) => arg.startsWith('--') && arg !== REMOVE_FLAG);
+  if (unknown !== undefined) {
+    log(`Opção desconhecida: ${unknown}`);
+    return 1;
+  }
+  const dir = args.find((arg) => !arg.startsWith('--')) ?? 'catalogo';
+  return runImport(dir, dataDir, log, { allowRemovals: args.includes(REMOVE_FLAG) });
 }
