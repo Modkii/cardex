@@ -6,6 +6,114 @@
   },
   "models": [
     {
+      "id": "chevrolet-classic-six",
+      "brandId": "chevrolet",
+      "name": "Classic Six",
+      "generations": [
+        {
+          "id": "chevrolet-classic-six",
+          "name": "Classic Six",
+          "years": "1911–1914",
+          "rarity": "epico",
+          "tags": [
+            "anos-10"
+          ],
+          "specs": {},
+          "fact": "Primeiro carro da Chevrolet, feito sob a supervisão do próprio Louis Chevrolet e bem mais caro que um Ford Modelo T."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-490",
+      "brandId": "chevrolet",
+      "name": "490",
+      "generations": [
+        {
+          "id": "chevrolet-490",
+          "name": "490",
+          "years": "1915–1922",
+          "rarity": "raro",
+          "tags": [
+            "anos-10"
+          ],
+          "specs": {},
+          "fact": "O nome vinha do preço de lançamento, 490 dólares, para brigar com o Ford Modelo T."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-suburban",
+      "brandId": "chevrolet",
+      "name": "Suburban",
+      "generations": [
+        {
+          "id": "chevrolet-suburban",
+          "name": "Suburban",
+          "years": "1935–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-30"
+          ],
+          "specs": {},
+          "fact": "É o nome de carro há mais tempo em uso contínuo no mundo, desde 1935."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-3100",
+      "brandId": "chevrolet",
+      "name": "3100",
+      "generations": [
+        {
+          "id": "chevrolet-3100",
+          "name": "3100",
+          "years": "1947–1955",
+          "rarity": "raro",
+          "tags": [
+            "anos-40"
+          ],
+          "specs": {},
+          "fact": "Foi a primeira picape nova da Chevrolet depois da Segunda Guerra Mundial."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-oldsmobile-88",
+      "brandId": "chevrolet",
+      "name": "Oldsmobile 88",
+      "generations": [
+        {
+          "id": "chevrolet-oldsmobile-88-88",
+          "name": "88",
+          "years": "1949–1999",
+          "rarity": "comum",
+          "tags": [
+            "anos-40"
+          ],
+          "specs": {},
+          "fact": "Com o V8 Rocket, de 1949, inspirou a música Rocket 88, de 1951, tida como uma das primeiras do rock."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-bel-air",
+      "brandId": "chevrolet",
+      "name": "Bel Air",
+      "generations": [
+        {
+          "id": "chevrolet-bel-air",
+          "name": "Bel Air",
+          "years": "1950–1975",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Foi na linha de 1955 que estreou o V8 small-block, base dos V8 da Chevrolet por décadas."
+        }
+      ]
+    },
+    {
       "id": "chevrolet-corvette",
       "brandId": "chevrolet",
       "name": "Corvette",
@@ -166,6 +274,186 @@
       ]
     },
     {
+      "id": "chevrolet-impala",
+      "brandId": "chevrolet",
+      "name": "Impala",
+      "generations": [
+        {
+          "id": "chevrolet-impala",
+          "name": "Impala",
+          "years": "1958–2020",
+          "rarity": "comum",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Em 1965, passou de 1 milhão de unidades vendidas num só ano nos EUA."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-el-camino",
+      "brandId": "chevrolet",
+      "name": "El Camino",
+      "generations": [
+        {
+          "id": "chevrolet-el-camino",
+          "name": "El Camino",
+          "years": "1959–1987",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Saiu de linha em 1960 e voltou em 1964, já sobre a base do Chevelle."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-c-10",
+      "brandId": "chevrolet",
+      "name": "C-10",
+      "generations": [
+        {
+          "id": "chevrolet-c-10",
+          "name": "C-10",
+          "years": "1960–1987",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "A geração de 1973 a 1987 ganhou dos fãs o apelido de squarebody, pelo desenho quadrado."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-corvair",
+      "brandId": "chevrolet",
+      "name": "Corvair",
+      "generations": [
+        {
+          "id": "chevrolet-corvair",
+          "name": "Corvair",
+          "years": "1960–1969",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Tinha motor traseiro refrigerado a ar e foi alvo do livro Unsafe at Any Speed, de Ralph Nader, em 1965."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-nova",
+      "brandId": "chevrolet",
+      "name": "Nova",
+      "generations": [
+        {
+          "id": "chevrolet-nova",
+          "name": "Nova",
+          "years": "1962–1988",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Começou como Chevy II, e Nova era o nome da versão de topo até virar o nome do carro em 1969."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-buick-riviera",
+      "brandId": "chevrolet",
+      "name": "Buick Riviera",
+      "generations": [
+        {
+          "id": "chevrolet-buick-riviera-riviera",
+          "name": "Riviera",
+          "years": "1963–1999",
+          "rarity": "comum",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "O desenho do primeiro, de 1963, nasceu de um Rolls-Royce que Bill Mitchell viu na neblina de Londres."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-veraneio",
+      "brandId": "chevrolet",
+      "name": "Veraneio",
+      "generations": [
+        {
+          "id": "chevrolet-veraneio",
+          "name": "Veraneio",
+          "years": "1964–1994",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Ficou famosa como viatura da Rota, a tropa da Polícia Militar de São Paulo."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-oldsmobile-442",
+      "brandId": "chevrolet",
+      "name": "Oldsmobile 442",
+      "generations": [
+        {
+          "id": "chevrolet-oldsmobile-442-442",
+          "name": "442",
+          "years": "1964–1991",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "O nome vinha de carburador de 4 corpos, câmbio de 4 marchas e escapamento duplo."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-caprice",
+      "brandId": "chevrolet",
+      "name": "Caprice",
+      "generations": [
+        {
+          "id": "chevrolet-caprice",
+          "name": "Caprice",
+          "years": "1965–1996",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Começou em 1965 como uma versão mais luxuosa do Impala e virou modelo próprio em 1966."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-oldsmobile-toronado",
+      "brandId": "chevrolet",
+      "name": "Oldsmobile Toronado",
+      "generations": [
+        {
+          "id": "chevrolet-oldsmobile-toronado-toronado",
+          "name": "Toronado",
+          "years": "1966–1992",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Foi o primeiro carro americano de tração dianteira desde o Cord dos anos 30."
+        }
+      ]
+    },
+    {
       "id": "chevrolet-camaro",
       "brandId": "chevrolet",
       "name": "Camaro",
@@ -257,10 +545,87 @@
       ]
     },
     {
+      "id": "chevrolet-opel-gt",
+      "brandId": "chevrolet",
+      "name": "Opel GT",
+      "generations": [
+        {
+          "id": "chevrolet-opel-gt-gt",
+          "name": "GT",
+          "years": "1968–1973",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 90
+          },
+          "fact": "Os faróis giravam para o lado, acionados por uma alavanca manual no console."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-holden-monaro",
+      "brandId": "chevrolet",
+      "name": "Holden Monaro",
+      "generations": [
+        {
+          "id": "chevrolet-holden-monaro-monaro",
+          "name": "Monaro",
+          "years": "1968–1977",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Um Monaro GTS 327 venceu a corrida de Bathurst em 1968, o ano de estreia do carro."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-blazer",
+      "brandId": "chevrolet",
+      "name": "Blazer",
+      "generations": [
+        {
+          "id": "chevrolet-blazer-k5",
+          "name": "K5",
+          "years": "1969–1994",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "O teto traseiro era removível, o que deixava o utilitário quase conversível."
+        },
+        {
+          "id": "chevrolet-blazer",
+          "name": "Blazer",
+          "years": "1983–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
       "id": "chevrolet-chevelle",
       "brandId": "chevrolet",
       "name": "Chevelle",
       "generations": [
+        {
+          "id": "chevrolet-chevelle",
+          "name": "Chevelle",
+          "years": "1964–1977",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Foi a base do El Camino de 1964 a 1977."
+        },
         {
           "id": "chevrolet-chevelle-ss-454-ls6",
           "name": "SS 454 LS6",
@@ -283,6 +648,17 @@
       "name": "Opala",
       "generations": [
         {
+          "id": "chevrolet-opala",
+          "name": "Opala",
+          "years": "1968–1992",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Primeiro carro de passeio da Chevrolet no Brasil: juntava a carroceria do Opel Rekord a motores Chevrolet americanos."
+        },
+        {
           "id": "chevrolet-opala-ss",
           "name": "SS",
           "years": "1971–1980",
@@ -292,6 +668,704 @@
           ],
           "specs": {},
           "fact": "A Stock Car brasileira nasceu em 1979 com um grid só de Opalas."
+        },
+        {
+          "id": "chevrolet-opala-opala-de-corrida",
+          "name": "Opala de corrida",
+          "years": "1979–1993",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Foi o carro da Stock Car brasileira por 15 temporadas, de 1979 a 1993, até ser trocado pelo Omega."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-monte-carlo",
+      "brandId": "chevrolet",
+      "name": "Monte Carlo",
+      "generations": [
+        {
+          "id": "chevrolet-monte-carlo",
+          "name": "Monte Carlo",
+          "years": "1970–2007",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "O primeiro, de 1970, usava a base do Chevelle com entre-eixos maior."
+        },
+        {
+          "id": "chevrolet-monte-carlo-monte-carlo-de-corrida",
+          "name": "Monte Carlo de corrida",
+          "years": "1971–2007",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Jeff Gordon ganhou os quatro títulos dele na NASCAR, em 1995, 1997, 1998 e 2001, com o Monte Carlo."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-opel-manta",
+      "brandId": "chevrolet",
+      "name": "Opel Manta",
+      "generations": [
+        {
+          "id": "chevrolet-opel-manta-manta",
+          "name": "Manta",
+          "years": "1970–1988",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Virou tema de piadas na Alemanha e de dois filmes em 1991, Manta, Manta e Manta: Der Film."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-vega",
+      "brandId": "chevrolet",
+      "name": "Vega",
+      "generations": [
+        {
+          "id": "chevrolet-vega",
+          "name": "Vega",
+          "years": "1971–1977",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Foi Carro do Ano da Motor Trend em 1971, mas ficou marcado pela ferrugem e por problemas no motor de alumínio."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-chevette",
+      "brandId": "chevrolet",
+      "name": "Chevette",
+      "generations": [
+        {
+          "id": "chevrolet-chevette",
+          "name": "Chevette",
+          "years": "1973–1993",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Lançado em 1973, foi o primeiro carro do projeto mundial T da GM a chegar às lojas, antes do Opel Kadett C."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-caravan",
+      "brandId": "chevrolet",
+      "name": "Caravan",
+      "generations": [
+        {
+          "id": "chevrolet-caravan",
+          "name": "Caravan",
+          "years": "1975–1992",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Perua do Opala, teve só duas portas laterais durante toda a produção."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-malibu",
+      "brandId": "chevrolet",
+      "name": "Malibu",
+      "generations": [
+        {
+          "id": "chevrolet-malibu",
+          "name": "Malibu",
+          "years": "1978–2024",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Antes de 1978, Malibu era o nome de uma versão do Chevelle."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-marajo",
+      "brandId": "chevrolet",
+      "name": "Marajó",
+      "generations": [
+        {
+          "id": "chevrolet-marajo",
+          "name": "Marajó",
+          "years": "1980–1989",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Perua do Chevette, ganhou o nome de uma ilha do Pará."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-monza",
+      "brandId": "chevrolet",
+      "name": "Monza",
+      "generations": [
+        {
+          "id": "chevrolet-monza",
+          "name": "Monza",
+          "years": "1982–1996",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Foi o carro mais vendido do Brasil por três anos seguidos, de 1984 a 1986."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-s10",
+      "brandId": "chevrolet",
+      "name": "S10",
+      "generations": [
+        {
+          "id": "chevrolet-s10",
+          "name": "S10",
+          "years": "1982–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Em 1995, foi a primeira picape média fabricada no Brasil."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-cavalier",
+      "brandId": "chevrolet",
+      "name": "Cavalier",
+      "generations": [
+        {
+          "id": "chevrolet-cavalier",
+          "name": "Cavalier",
+          "years": "1982–2005",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Também foi vendido no Japão com emblema da Toyota, como Toyota Cavalier."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-buick-grand-national",
+      "brandId": "chevrolet",
+      "name": "Buick Grand National",
+      "generations": [
+        {
+          "id": "chevrolet-buick-grand-national-grand-national",
+          "name": "Grand National",
+          "years": "1982–1987",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 248
+          },
+          "fact": "De 1984 a 1987, só saiu na cor preta e com um V6 3.8 turbo."
+        },
+        {
+          "id": "chevrolet-buick-grand-national-gnx",
+          "name": "GNX",
+          "years": "1987",
+          "rarity": "exotico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 280,
+            "unitsProduced": 547
+          },
+          "fact": "Feito com a ASC/McLaren para despedir o Grand National, em 1987."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-chevy-500",
+      "brandId": "chevrolet",
+      "name": "Chevy 500",
+      "generations": [
+        {
+          "id": "chevrolet-chevy-500",
+          "name": "Chevy 500",
+          "years": "1983–1995",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-d-20",
+      "brandId": "chevrolet",
+      "name": "D-20",
+      "generations": [
+        {
+          "id": "chevrolet-d-20",
+          "name": "D-20",
+          "years": "1985–1997",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Foi a picape grande da Chevrolet no Brasil até a chegada da Silverado, em 1997."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-kadett",
+      "brandId": "chevrolet",
+      "name": "Kadett",
+      "generations": [
+        {
+          "id": "chevrolet-kadett",
+          "name": "Kadett",
+          "years": "1989–1998",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Era o Opel Kadett E, eleito Carro do Ano na Europa em 1985."
+        },
+        {
+          "id": "chevrolet-kadett-gsi",
+          "name": "GSi",
+          "years": "1989–1995",
+          "rarity": "epico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 121
+          },
+          "fact": "No conversível, peças feitas no Brasil iam para a Bertone, na Itália, onde a carroceria era montada."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-ipanema",
+      "brandId": "chevrolet",
+      "name": "Ipanema",
+      "generations": [
+        {
+          "id": "chevrolet-ipanema",
+          "name": "Ipanema",
+          "years": "1989–1998",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Perua do Kadett, com o nome da praia carioca."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-calibra",
+      "brandId": "chevrolet",
+      "name": "Calibra",
+      "generations": [
+        {
+          "id": "chevrolet-calibra",
+          "name": "Calibra",
+          "years": "1989–1997",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Quando foi lançado, era o carro de série mais aerodinâmico do mundo, com Cx de 0,26."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-gmc-syclone",
+      "brandId": "chevrolet",
+      "name": "GMC Syclone",
+      "generations": [
+        {
+          "id": "chevrolet-gmc-syclone-syclone",
+          "name": "Syclone",
+          "years": "1991",
+          "rarity": "lendario",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 284,
+            "unitsProduced": 2998
+          },
+          "fact": "Num teste da Car and Driver em 1991, acelerou de 0 a 96 km/h mais rápido que uma Ferrari 348ts."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-omega",
+      "brandId": "chevrolet",
+      "name": "Omega",
+      "generations": [
+        {
+          "id": "chevrolet-omega",
+          "name": "Omega",
+          "years": "1992–2012",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Substituiu o Opala em 1992 e chegou a usar o motor de seis cilindros 4.1 herdado dele."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-gmc-typhoon",
+      "brandId": "chevrolet",
+      "name": "GMC Typhoon",
+      "generations": [
+        {
+          "id": "chevrolet-gmc-typhoon-typhoon",
+          "name": "Typhoon",
+          "years": "1992–1993",
+          "rarity": "lendario",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 284,
+            "unitsProduced": 4697
+          },
+          "fact": "Usava o V6 4.3 turbo e a tração integral do Syclone num utilitário de duas portas."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-vectra",
+      "brandId": "chevrolet",
+      "name": "Vectra",
+      "generations": [
+        {
+          "id": "chevrolet-vectra",
+          "name": "Vectra",
+          "years": "1993–2011",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "A última geração brasileira não era o Vectra europeu: usava a base do Opel Astra."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-astra",
+      "brandId": "chevrolet",
+      "name": "Astra",
+      "generations": [
+        {
+          "id": "chevrolet-astra",
+          "name": "Astra",
+          "years": "1994–2011",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-corsa",
+      "brandId": "chevrolet",
+      "name": "Corsa",
+      "generations": [
+        {
+          "id": "chevrolet-corsa",
+          "name": "Corsa",
+          "years": "1994–2016",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Chegou em 1994 e trouxe a injeção eletrônica para os carros populares de 1 litro."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-tahoe",
+      "brandId": "chevrolet",
+      "name": "Tahoe",
+      "generations": [
+        {
+          "id": "chevrolet-tahoe",
+          "name": "Tahoe",
+          "years": "1995–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Em 1995, tomou o lugar do Blazer grande e ganhou, pela primeira vez, versão de quatro portas."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-silverado",
+      "brandId": "chevrolet",
+      "name": "Silverado",
+      "generations": [
+        {
+          "id": "chevrolet-silverado",
+          "name": "Silverado",
+          "years": "1997–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-celta",
+      "brandId": "chevrolet",
+      "name": "Celta",
+      "generations": [
+        {
+          "id": "chevrolet-celta",
+          "name": "Celta",
+          "years": "2000–2015",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Foi o primeiro carro do Brasil vendido pela internet, no lançamento, em 2000."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-tracker",
+      "brandId": "chevrolet",
+      "name": "Tracker",
+      "generations": [
+        {
+          "id": "chevrolet-tracker",
+          "name": "Tracker",
+          "years": "2001–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-zafira",
+      "brandId": "chevrolet",
+      "name": "Zafira",
+      "generations": [
+        {
+          "id": "chevrolet-zafira",
+          "name": "Zafira",
+          "years": "2001–2012",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Os dois bancos da terceira fileira sumiam no assoalho, num sistema que a Opel chamava de Flex7."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-trailblazer",
+      "brandId": "chevrolet",
+      "name": "Trailblazer",
+      "generations": [
+        {
+          "id": "chevrolet-trailblazer",
+          "name": "Trailblazer",
+          "years": "2002–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-meriva",
+      "brandId": "chevrolet",
+      "name": "Meriva",
+      "generations": [
+        {
+          "id": "chevrolet-meriva",
+          "name": "Meriva",
+          "years": "2002–2012",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Lançada primeiro no Brasil, em 2002, chegou à Europa um ano depois como Opel Meriva."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-montana",
+      "brandId": "chevrolet",
+      "name": "Montana",
+      "generations": [
+        {
+          "id": "chevrolet-montana",
+          "name": "Montana",
+          "years": "2003–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-ssr",
+      "brandId": "chevrolet",
+      "name": "SSR",
+      "generations": [
+        {
+          "id": "chevrolet-ssr",
+          "name": "SSR",
+          "years": "2003–2006",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Picape conversível com teto rígido retrátil, inspirada nas picapes Chevrolet do fim dos anos 40."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-prisma",
+      "brandId": "chevrolet",
+      "name": "Prisma",
+      "generations": [
+        {
+          "id": "chevrolet-prisma",
+          "name": "Prisma",
+          "years": "2006–2019",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-agile",
+      "brandId": "chevrolet",
+      "name": "Agile",
+      "generations": [
+        {
+          "id": "chevrolet-agile",
+          "name": "Agile",
+          "years": "2009–2014",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Desenhado no Brasil, era feito na Argentina, em Rosário."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-cruze",
+      "brandId": "chevrolet",
+      "name": "Cruze",
+      "generations": [
+        {
+          "id": "chevrolet-cruze",
+          "name": "Cruze",
+          "years": "2009–2023",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-cobalt",
+      "brandId": "chevrolet",
+      "name": "Cobalt",
+      "generations": [
+        {
+          "id": "chevrolet-cobalt",
+          "name": "Cobalt",
+          "years": "2011–2019",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-volt",
+      "brandId": "chevrolet",
+      "name": "Volt",
+      "generations": [
+        {
+          "id": "chevrolet-volt",
+          "name": "Volt",
+          "years": "2011–2019",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Foi Carro do Ano da Motor Trend em 2011 e, com o irmão Opel Ampera, Carro do Ano na Europa em 2012."
         }
       ]
     },
@@ -311,6 +1385,80 @@
           ],
           "specs": {},
           "fact": "Venceu as 24 Horas de Daytona de 2014 com o brasileiro Christian Fittipaldi no trio."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-onix",
+      "brandId": "chevrolet",
+      "name": "Onix",
+      "generations": [
+        {
+          "id": "chevrolet-onix",
+          "name": "Onix",
+          "years": "2012–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Foi o carro mais vendido do Brasil por seis anos seguidos, de 2015 a 2020."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-spin",
+      "brandId": "chevrolet",
+      "name": "Spin",
+      "generations": [
+        {
+          "id": "chevrolet-spin",
+          "name": "Spin",
+          "years": "2012–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Minivan de até sete lugares, chegou para substituir a Zafira e a Meriva."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-ss",
+      "brandId": "chevrolet",
+      "name": "SS",
+      "generations": [
+        {
+          "id": "chevrolet-ss",
+          "name": "SS",
+          "years": "2014–2017",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 421
+          },
+          "fact": "Saiu de linha em 2017, quando a Holden fechou a fábrica e a Austrália deixou de fabricar carros."
+        }
+      ]
+    },
+    {
+      "id": "chevrolet-bolt",
+      "brandId": "chevrolet",
+      "name": "Bolt",
+      "generations": [
+        {
+          "id": "chevrolet-bolt",
+          "name": "Bolt",
+          "years": "2017–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Foi eleito Carro do Ano da Motor Trend em 2017."
         }
       ]
     }
