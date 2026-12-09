@@ -11,13 +11,28 @@ export interface SceneVehicle {
   classLabel: string;
 }
 
-/** O ciclo que o Gabriel escolheu: cada toque leva ao próximo, e o último volta ao primeiro. */
+/**
+ * O ciclo que o Gabriel escolheu: cada toque leva ao próximo, e o último volta
+ * ao primeiro. Depois do Jesko e do Bronco vêm os doze que ele mandou em
+ * 2026-12-09, na ordem da lista dele. O Focus RS, de um pedido anterior, ainda
+ * não tem imagem e fica de fora até ganhar uma.
+ */
 export const SCENE_CYCLE: readonly SceneVehicle[] = [
   { id: 'jesko', name: 'Koenigsegg Jesko', classLabel: 'Hipercarro' },
   { id: 'bronco', name: 'Ford Bronco', classLabel: 'Off-road' },
   { id: 'vantage', name: 'Aston Martin Vantage', classLabel: 'Esportivo' },
-  { id: 'focus-rs', name: 'Ford Focus RS', classLabel: 'Hatch' },
+  { id: 'wrx-sti', name: 'Subaru WRX STI', classLabel: 'Sedã' },
+  { id: 'gt-r', name: 'Nissan GT-R', classLabel: 'Esportivo' },
   { id: 'gt-63-s', name: 'Mercedes-AMG GT 63 S', classLabel: 'Sedã' },
+  { id: 'cayenne', name: 'Porsche Cayenne', classLabel: 'SUV' },
+  { id: 'gt3-rs', name: 'Porsche 911 GT3 RS', classLabel: 'Pista' },
+  { id: 'divo', name: 'Bugatti Divo', classLabel: 'Hipercarro' },
+  { id: 'huayra', name: 'Pagani Huayra', classLabel: 'Hipercarro' },
+  { id: 'revuelto', name: 'Lamborghini Revuelto', classLabel: 'Supercarro' },
+  { id: 'laferrari', name: 'Ferrari LaFerrari', classLabel: 'Hipercarro' },
+  { id: 'p1', name: 'McLaren P1', classLabel: 'Hipercarro' },
+  { id: 'wraith', name: 'Rolls-Royce Wraith', classLabel: 'Grã-turismo' },
+  { id: 'focus-rs', name: 'Ford Focus RS', classLabel: 'Hatch' },
 ];
 
 /** Um veículo pronto para desenhar: os pontos já em unidades da cena. */

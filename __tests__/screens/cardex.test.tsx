@@ -2,8 +2,10 @@ import { act, fireEvent, screen, waitFor } from '@testing-library/react-native';
 import CardexScreen from '../../src/app/(tabs)/index';
 import type { LiveInkBackdropProps } from '../../src/ink/LiveInkBackdrop';
 import { INK_PLATES } from '../../src/ink/plates';
+import { SCENE_DATA } from '../../src/scene/data';
 import { sceneLayout } from '../../src/scene/sceneConfig';
 import { AUTO_ADVANCE_MS } from '../../src/scene/useAutoAdvance';
+import { loadVehicles } from '../../src/scene/vehicles';
 import { makeSighting, renderWithProviders } from '../../src/test/providers';
 
 const mockPush = jest.fn();
@@ -36,6 +38,10 @@ jest.mock('../../src/ink/LiveInkBackdrop', () => {
   };
 });
 const lastInk = () => mockInk[mockInk.length - 1];
+
+/** O ciclo do mostruário como a cena carrega (os veículos com pontos gerados) e o nome como o rótulo mostra. */
+const CYCLE = loadVehicles(SCENE_DATA);
+const shownName = (index: number) => CYCLE[index].name.toUpperCase();
 
 beforeEach(() => {
   jest.clearAllMocks();
@@ -97,7 +103,7 @@ describe('cena de pontos na tela Cardex', () => {
     await renderWithProviders(<CardexScreen />);
     expect(await screen.findByText('KOENIGSEGG JESKO')).toBeTruthy();
     expect(screen.getByText('HIPERCARRO')).toBeTruthy();
-    expect(screen.getByText('1 / 2')).toBeTruthy();
+    expect(screen.getByText(`1 / ${CYCLE.length}`)).toBeTruthy();
     // A palavra "toque" saiu do rótulo; o toque continua valendo (teste abaixo).
     expect(screen.queryByText(/toque/i)).toBeNull();
     expect(screen.getByLabelText('Koenigsegg Jesko, Hipercarro. Trocar de veículo.')).toBeTruthy();
@@ -108,11 +114,35 @@ describe('cena de pontos na tela Cardex', () => {
     await fireEvent.press(await screen.findByLabelText(/Trocar de veículo/));
     expect(screen.getByText('FORD BRONCO')).toBeTruthy();
     expect(screen.getByText('OFF-ROAD')).toBeTruthy();
-    expect(screen.getByText('2 / 2')).toBeTruthy();
+    expect(screen.getByText(`2 / ${CYCLE.length}`)).toBeTruthy();
     expect(screen.queryByText('KOENIGSEGG JESKO')).toBeNull();
+    for (let i = 2; i < CYCLE.length; i++) {
+      await fireEvent.press(screen.getByLabelText(/Trocar de veículo/));
+      expect(screen.getByText(shownName(i))).toBeTruthy();
+    }
+    expect(screen.getByText(`${CYCLE.length} / ${CYCLE.length}`)).toBeTruthy();
     await fireEvent.press(screen.getByLabelText(/Trocar de veículo/));
     expect(screen.getByText('KOENIGSEGG JESKO')).toBeTruthy();
-    expect(screen.getByText('1 / 2')).toBeTruthy();
+    expect(screen.getByText(`1 / ${CYCLE.length}`)).toBeTruthy();
+  });
+
+  test('os doze carros de 2026-12-09 estão no ciclo, depois do Jesko e do Bronco', () => {
+    expect(CYCLE.map((v) => v.id)).toEqual([
+      'jesko',
+      'bronco',
+      'vantage',
+      'wrx-sti',
+      'gt-r',
+      'gt-63-s',
+      'cayenne',
+      'gt3-rs',
+      'divo',
+      'huayra',
+      'revuelto',
+      'laferrari',
+      'p1',
+      'wraith',
+    ]);
   });
 
   describe('troca automática', () => {
@@ -132,7 +162,7 @@ describe('cena de pontos na tela Cardex', () => {
       await wait(50);
       expect(screen.getByText('FORD BRONCO')).toBeTruthy();
       await wait(AUTO_ADVANCE_MS);
-      expect(screen.getByText('KOENIGSEGG JESKO')).toBeTruthy();
+      expect(screen.getByText(shownName(2))).toBeTruthy();
     });
 
     test('o toque continua trocando e recomeça a contagem', async () => {
@@ -145,7 +175,7 @@ describe('cena de pontos na tela Cardex', () => {
       await wait(200);
       expect(screen.getByText('FORD BRONCO')).toBeTruthy();
       await wait(AUTO_ADVANCE_MS);
-      expect(screen.getByText('KOENIGSEGG JESKO')).toBeTruthy();
+      expect(screen.getByText(shownName(2))).toBeTruthy();
     });
 
     test('com a cena fora da vista (página rolada), nada troca; de volta ao topo, volta a trocar', async () => {
@@ -169,7 +199,7 @@ describe('cena de pontos na tela Cardex', () => {
       await fireEvent.press(screen.getByLabelText(/Trocar de veículo/));
       expect(screen.getByText('FORD BRONCO')).toBeTruthy();
       await wait(AUTO_ADVANCE_MS);
-      expect(screen.getByText('KOENIGSEGG JESKO')).toBeTruthy();
+      expect(screen.getByText(shownName(2))).toBeTruthy();
     });
 
     test('com o painel de captura aberto, nada troca por trás dele', async () => {

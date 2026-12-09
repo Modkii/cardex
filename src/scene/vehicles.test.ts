@@ -8,13 +8,23 @@ function fakeData(id: string, first: [number, number, number] = [200, 400, 85], 
 }
 
 describe('ciclo da cena', () => {
-  test('os cinco veículos, na ordem que o Gabriel pediu', () => {
+  test('os veículos, na ordem que o Gabriel pediu: os dois primeiros, os doze de 2026-12-09 e o Focus RS, ainda sem imagem', () => {
     expect(SCENE_CYCLE.map((v) => [v.id, v.name, v.classLabel])).toEqual([
       ['jesko', 'Koenigsegg Jesko', 'Hipercarro'],
       ['bronco', 'Ford Bronco', 'Off-road'],
       ['vantage', 'Aston Martin Vantage', 'Esportivo'],
-      ['focus-rs', 'Ford Focus RS', 'Hatch'],
+      ['wrx-sti', 'Subaru WRX STI', 'Sedã'],
+      ['gt-r', 'Nissan GT-R', 'Esportivo'],
       ['gt-63-s', 'Mercedes-AMG GT 63 S', 'Sedã'],
+      ['cayenne', 'Porsche Cayenne', 'SUV'],
+      ['gt3-rs', 'Porsche 911 GT3 RS', 'Pista'],
+      ['divo', 'Bugatti Divo', 'Hipercarro'],
+      ['huayra', 'Pagani Huayra', 'Hipercarro'],
+      ['revuelto', 'Lamborghini Revuelto', 'Supercarro'],
+      ['laferrari', 'Ferrari LaFerrari', 'Hipercarro'],
+      ['p1', 'McLaren P1', 'Hipercarro'],
+      ['wraith', 'Rolls-Royce Wraith', 'Grã-turismo'],
+      ['focus-rs', 'Ford Focus RS', 'Hatch'],
     ]);
   });
 

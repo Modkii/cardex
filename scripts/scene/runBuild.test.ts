@@ -2,8 +2,17 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 
+import { SCENE_CYCLE } from '../../src/scene/vehicles';
+
 import { encodePng, type RgbaImage } from './png';
 import { runSceneBuild } from './runBuild';
+
+/** Os nomes do ciclo, na ordem e separados por vírgula, como as mensagens os mostram. */
+function cycleIds(skip: string[] = []): string {
+  return SCENE_CYCLE.map((v) => v.id)
+    .filter((id) => !skip.includes(id))
+    .join(', ');
+}
 
 function carPng(): Buffer {
   const width = 60;
@@ -43,7 +52,7 @@ describe('runSceneBuild', () => {
     expect(index).toContain("from './jesko.json'");
     expect(index).not.toContain('bronco');
     expect(log.join('\n')).toMatch(/jesko: 120 pontos/);
-    expect(log.join('\n')).toMatch(/Sem imagem ainda: bronco, vantage, focus-rs, gt-63-s/);
+    expect(log.join('\n')).toContain(`Sem imagem ainda: ${cycleIds(['jesko'])}`);
   });
 
   test('o index segue a ordem do ciclo, não a dos arquivos', () => {
@@ -72,7 +81,7 @@ describe('runSceneBuild', () => {
     fs.writeFileSync(path.join(sources, 'jesko.png'), carPng());
     expect(run()).toBe(1);
     expect(log.join('\n')).toMatch(/fusca\.png/);
-    expect(log.join('\n')).toMatch(/jesko, bronco, vantage, focus-rs, gt-63-s/);
+    expect(log.join('\n')).toContain(cycleIds());
     expect(outFiles()).toEqual([]);
   });
 
