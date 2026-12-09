@@ -39,6 +39,12 @@ export function createSightingsGateway(client: SupabaseClient): SightingsGateway
       return (data ?? null) as unknown as SightingRow | null;
     },
 
+    async deleteRow(id) {
+      const { data, error } = await table().delete().eq('id', id).select('id');
+      if (error) fail('apagar a captura', error);
+      return (data ?? []).length > 0;
+    },
+
     async upload(path, bytes) {
       const { error } = await bucket().upload(path, bytes, { contentType: 'image/jpeg', upsert: false });
       if (error) fail('enviar a foto', error);

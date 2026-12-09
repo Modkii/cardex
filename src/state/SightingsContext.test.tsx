@@ -52,7 +52,7 @@ function makeWrapper(currentUser: typeof user | null, sightings: SightingsReposi
 
 describe('SightingsProvider', () => {
   test('carrega as capturas do usuário logado', async () => {
-    const repo: SightingsRepository = { list: jest.fn(async () => [saved]), add: jest.fn() };
+    const repo: SightingsRepository = { list: jest.fn(async () => [saved]), add: jest.fn(), remove: jest.fn(async () => undefined) };
     const { result } = await renderHook(() => useSightings(), { wrapper: makeWrapper(user, repo) });
     await waitFor(() => expect(result.current.loading).toBe(false));
     expect(repo.list).toHaveBeenCalledWith('u1');
@@ -61,7 +61,7 @@ describe('SightingsProvider', () => {
 
   test('add grava no repositório com o id do usuário e coloca a captura no topo', async () => {
     const created: Sighting = { ...saved, id: 's2', generationId: 'ferrari-f40-f40', source: 'gallery' };
-    const repo: SightingsRepository = { list: jest.fn(async () => [saved]), add: jest.fn(async () => created) };
+    const repo: SightingsRepository = { list: jest.fn(async () => [saved]), add: jest.fn(async () => created), remove: jest.fn(async () => undefined) };
     const { result } = await renderHook(() => useSightings(), { wrapper: makeWrapper(user, repo) });
     await waitFor(() => expect(result.current.loading).toBe(false));
     let returned: Sighting | undefined;
@@ -73,9 +73,34 @@ describe('SightingsProvider', () => {
     expect(result.current.sightings.map((s) => s.id)).toEqual(['s2', 's1']);
   });
 
+  test('remove apaga no repositório com o id do usuário e tira a captura da lista', async () => {
+    const remove = jest.fn(async () => undefined);
+    const repo: SightingsRepository = { list: jest.fn(async () => [saved]), add: jest.fn(), remove };
+    const { result } = await renderHook(() => useSightings(), { wrapper: makeWrapper(user, repo) });
+    await waitFor(() => expect(result.current.loading).toBe(false));
+    await act(async () => {
+      await result.current.remove(saved.id);
+    });
+    expect(remove).toHaveBeenCalledWith('u1', saved.id);
+    expect(result.current.sightings).toEqual([]);
+  });
+
+  test('remove que falha deixa a captura na lista e repassa o erro', async () => {
+    const remove = jest.fn(async () => {
+      throw new Error('sem rede');
+    });
+    const repo: SightingsRepository = { list: jest.fn(async () => [saved]), add: jest.fn(), remove };
+    const { result } = await renderHook(() => useSightings(), { wrapper: makeWrapper(user, repo) });
+    await waitFor(() => expect(result.current.loading).toBe(false));
+    await act(async () => {
+      await expect(result.current.remove(saved.id)).rejects.toThrow('sem rede');
+    });
+    expect(result.current.sightings).toEqual([saved]);
+  });
+
   test('reload lê o repositório de novo', async () => {
     const list = jest.fn(async () => [saved]);
-    const repo: SightingsRepository = { list, add: jest.fn() };
+    const repo: SightingsRepository = { list, add: jest.fn(), remove: jest.fn(async () => undefined) };
     const { result } = await renderHook(() => useSightings(), { wrapper: makeWrapper(user, repo) });
     await waitFor(() => expect(result.current.loading).toBe(false));
     list.mockResolvedValueOnce([]);
@@ -84,7 +109,7 @@ describe('SightingsProvider', () => {
   });
 
   test('falha ao carregar liga error, desliga loading e deixa a lista vazia', async () => {
-    const repo: SightingsRepository = { list: jest.fn(async () => { throw new Error('sem rede'); }), add: jest.fn() };
+    const repo: SightingsRepository = { list: jest.fn(async () => { throw new Error('sem rede'); }), add: jest.fn(), remove: jest.fn(async () => undefined) };
     const { result } = await renderHook(() => useSightings(), { wrapper: makeWrapper(user, repo) });
     await waitFor(() => expect(result.current.loading).toBe(false));
     expect(result.current.error).toBe(true);
@@ -93,7 +118,7 @@ describe('SightingsProvider', () => {
 
   test('reload depois de uma falha limpa o erro e traz as capturas', async () => {
     const list = jest.fn(async (): Promise<Sighting[]> => { throw new Error('sem rede'); });
-    const repo: SightingsRepository = { list, add: jest.fn() };
+    const repo: SightingsRepository = { list, add: jest.fn(), remove: jest.fn(async () => undefined) };
     const { result } = await renderHook(() => useSightings(), { wrapper: makeWrapper(user, repo) });
     await waitFor(() => expect(result.current.error).toBe(true));
     list.mockResolvedValueOnce([saved]);
@@ -105,7 +130,7 @@ describe('SightingsProvider', () => {
 
   test('reload que falha avisa o erro sem apagar as capturas que já estavam na tela', async () => {
     const list = jest.fn(async (): Promise<Sighting[]> => [saved]);
-    const repo: SightingsRepository = { list, add: jest.fn() };
+    const repo: SightingsRepository = { list, add: jest.fn(), remove: jest.fn(async () => undefined) };
     const { result } = await renderHook(() => useSightings(), { wrapper: makeWrapper(user, repo) });
     await waitFor(() => expect(result.current.loading).toBe(false));
     expect(result.current.error).toBe(false);
@@ -116,7 +141,7 @@ describe('SightingsProvider', () => {
   });
 
   test('sem usuário a lista é vazia e add recusa', async () => {
-    const repo: SightingsRepository = { list: jest.fn(async () => [saved]), add: jest.fn() };
+    const repo: SightingsRepository = { list: jest.fn(async () => [saved]), add: jest.fn(), remove: jest.fn(async () => undefined) };
     const { result } = await renderHook(() => useSightings(), { wrapper: makeWrapper(null, repo) });
     await waitFor(() => expect(result.current.loading).toBe(false));
     expect(repo.list).not.toHaveBeenCalled();

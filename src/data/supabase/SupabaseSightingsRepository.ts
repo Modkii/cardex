@@ -2,7 +2,7 @@ import * as Crypto from 'expo-crypto';
 import { File } from 'expo-file-system';
 import type { NewSighting, Sighting } from '../../domain/types';
 import { preparePhoto } from '../photo';
-import type { SightingsRepository } from '../SightingsRepository';
+import { DeleteRefusedError, type SightingsRepository } from '../SightingsRepository';
 import { photoPathFor, rowToSighting, type NewSightingRow, type SightingRow } from './sightingRow';
 
 /** O que o repositório precisa do Supabase. O adaptador real está em `sightingsGateway.ts`; nos testes entra um fake. */
@@ -12,6 +12,8 @@ export interface SightingsGateway {
   insert(row: NewSightingRow): Promise<SightingRow>;
   /** A captura com esse id, ou `null` se o banco confirmar que ela não existe. */
   findById(id: string): Promise<SightingRow | null>;
+  /** Apaga a linha; true se o banco apagou uma. Sem a permissão de apagar, o RLS só não apaga nada (false), sem erro. */
+  deleteRow(id: string): Promise<boolean>;
   upload(path: string, bytes: ArrayBuffer): Promise<void>;
   remove(path: string): Promise<void>;
   /** Caminho → URL assinada. Caminho sem arquivo fica de fora do mapa. */
@@ -108,5 +110,13 @@ export class SupabaseSightingsRepository implements SightingsRepository {
     }
     // A foto preparada ainda está no aparelho: mostrar ela evita baixar o que acabou de subir.
     return rowToSighting(row, prepared.uri);
+  }
+
+  async remove(userId: string, id: string): Promise<void> {
+    // Linha primeiro: uma foto sem linha só ocupa espaço; uma linha sem foto apareceria quebrada.
+    const deleted = await this.gateway.deleteRow(id);
+    // Nada apagado: ou ela já não existia (apagada em outro aparelho), ou o banco recusou.
+    if (!deleted && (await this.gateway.findById(id)) !== null) throw new DeleteRefusedError();
+    await this.gateway.remove(photoPathFor(userId, id)).catch(() => undefined);
   }
 }

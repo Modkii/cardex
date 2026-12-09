@@ -63,7 +63,7 @@ export async function renderWithProviders(
     updateName: jest.fn(async (name: string) => ({ ...(user ?? testUser), name })),
     ...auth,
   };
-  const repository: SightingsRepository = { list: jest.fn(async () => sightings), add: jest.fn(), ...repositoryOverrides };
+  const repository: SightingsRepository = { list: jest.fn(async () => sightings), add: jest.fn(), remove: jest.fn(async () => undefined), ...repositoryOverrides };
   const services: Services = {
     auth: authService,
     sightings: repository,

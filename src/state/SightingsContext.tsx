@@ -10,6 +10,8 @@ export interface SightingsContextValue {
   /** true quando a última carga falhou (sem rede, por exemplo). */
   error: boolean;
   add(input: NewSighting): Promise<Sighting>;
+  /** Apaga a captura e a foto dela. Se falhar, a captura continua na lista e o erro sobe. */
+  remove(id: string): Promise<void>;
   /** Lê de novo. Se falhar, liga `error` e mantém o que já estava na tela. */
   reload(): Promise<void>;
 }
@@ -74,7 +76,19 @@ export function SightingsProvider({ children }: { children: ReactNode }): ReactE
     [repository, userId],
   );
 
-  const value = useMemo(() => ({ sightings, loading, error, add, reload }), [sightings, loading, error, add, reload]);
+  const remove = useCallback(
+    async (id: string) => {
+      if (userId === null) throw new Error('Faça login para apagar uma captura.');
+      await repository.remove(userId, id);
+      setSightings((current) => current.filter((s) => s.id !== id));
+    },
+    [repository, userId],
+  );
+
+  const value = useMemo(
+    () => ({ sightings, loading, error, add, remove, reload }),
+    [sightings, loading, error, add, remove, reload],
+  );
   return <SightingsContext.Provider value={value}>{children}</SightingsContext.Provider>;
 }
 

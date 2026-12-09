@@ -66,6 +66,35 @@ describe('LocalSightingsRepository', () => {
     expect((await repo.list('u2')).map((s) => s.customName)).toEqual(['Fusca']);
   });
 
+  test('remove tira a captura e apaga a foto dela; as outras ficam', async () => {
+    const deletePhoto = jest.fn();
+    const repo = new LocalSightingsRepository({ storePhoto, documentUri, now: ticking(), deletePhoto });
+    const first = await repo.add('u1', input('porsche-911-993'));
+    const second = await repo.add('u1', input('porsche-911-996'));
+    await repo.remove('u1', first.id);
+    expect((await repo.list('u1')).map((s) => s.id)).toEqual([second.id]);
+    expect(deletePhoto).toHaveBeenCalledWith(`file:///doc/sightings/${first.id}.jpg`);
+  });
+
+  test('remove de captura que não existe não muda nada nem apaga foto', async () => {
+    const deletePhoto = jest.fn();
+    const repo = new LocalSightingsRepository({ storePhoto, documentUri, now: ticking(), deletePhoto });
+    const kept = await repo.add('u1', input('porsche-911-993'));
+    await repo.remove('u1', 'nao-existe');
+    expect((await repo.list('u1')).map((s) => s.id)).toEqual([kept.id]);
+    expect(deletePhoto).not.toHaveBeenCalled();
+  });
+
+  test('foto que não dá para apagar não impede apagar a captura', async () => {
+    const deletePhoto = jest.fn(() => {
+      throw new Error('arquivo sumiu');
+    });
+    const repo = new LocalSightingsRepository({ storePhoto, documentUri, now: ticking(), deletePhoto });
+    const gone = await repo.add('u1', input('porsche-911-993'));
+    await repo.remove('u1', gone.id);
+    expect(await repo.list('u1')).toEqual([]);
+  });
+
   test('usuário sem capturas → []', async () => {
     expect(await new LocalSightingsRepository({ storePhoto, documentUri }).list('ninguem')).toEqual([]);
   });

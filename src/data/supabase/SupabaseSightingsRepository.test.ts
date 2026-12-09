@@ -1,4 +1,5 @@
 import type { NewSighting } from '../../domain/types';
+import { DeleteRefusedError } from '../SightingsRepository';
 import type { NewSightingRow, SightingRow } from './sightingRow';
 import {
   LIST_TIMEOUT_MS,
@@ -44,7 +45,14 @@ function makeGateway(rows: SightingRow[] = []) {
       calls.push('insert');
       return { ...row, created_at: '2026-12-06T10:00:05.5+00:00' };
     }),
-    findById: jest.fn<Promise<SightingRow | null>, [string]>(async () => null),
+    findById: jest.fn<Promise<SightingRow | null>, [string]>(async (id) => rows.find((r) => r.id === id) ?? null),
+    deleteRow: jest.fn<Promise<boolean>, [string]>(async (id) => {
+      calls.push('deleteRow');
+      const at = rows.findIndex((r) => r.id === id);
+      if (at < 0) return false;
+      rows.splice(at, 1);
+      return true;
+    }),
     upload: jest.fn<Promise<void>, [string, ArrayBuffer]>(async (path, bytes) => {
       calls.push('upload');
       files.set(path, bytes);
@@ -68,6 +76,48 @@ function makeRepository(gateway: SightingsGateway, pageSize?: number) {
   const repository = new SupabaseSightingsRepository(gateway, { preparePhoto, readPhoto, newId: () => 'id-1', pageSize });
   return { repository, preparePhoto, readPhoto };
 }
+
+describe('SupabaseSightingsRepository.remove', () => {
+  test('apaga a linha e depois a foto da pasta do usuário', async () => {
+    const rows = [makeRow(1), makeRow(2)];
+    const { gateway, calls } = makeGateway(rows);
+    const { repository } = makeRepository(gateway);
+    await repository.remove('u1', 's1');
+    expect(calls).toEqual(['deleteRow', 'remove']);
+    expect(gateway.remove).toHaveBeenCalledWith('u1/s1.jpg');
+    expect(rows.map((r) => r.id)).toEqual(['s2']);
+  });
+
+  test('se o banco não apaga e a captura continua lá (falta a permissão), avisa e a foto fica', async () => {
+    const { gateway } = makeGateway([makeRow(1)]);
+    gateway.deleteRow.mockResolvedValueOnce(false);
+    const { repository } = makeRepository(gateway);
+    await expect(repository.remove('u1', 's1')).rejects.toBeInstanceOf(DeleteRefusedError);
+    expect(gateway.remove).not.toHaveBeenCalled();
+  });
+
+  test('captura que já não existe (apagada em outro aparelho): a foto sai e não dá erro', async () => {
+    const { gateway } = makeGateway([]);
+    const { repository } = makeRepository(gateway);
+    await expect(repository.remove('u1', 's9')).resolves.toBeUndefined();
+    expect(gateway.remove).toHaveBeenCalledWith('u1/s9.jpg');
+  });
+
+  test('sem rede ao apagar a linha: o erro sobe e a foto fica', async () => {
+    const { gateway } = makeGateway([makeRow(1)]);
+    gateway.deleteRow.mockRejectedValueOnce(new Error('sem rede'));
+    const { repository } = makeRepository(gateway);
+    await expect(repository.remove('u1', 's1')).rejects.toThrow('sem rede');
+    expect(gateway.remove).not.toHaveBeenCalled();
+  });
+
+  test('se apagar a foto falha, a captura continua apagada (sobra só o arquivo)', async () => {
+    const { gateway } = makeGateway([makeRow(1)]);
+    gateway.remove.mockRejectedValueOnce(new Error('sem rede'));
+    const { repository } = makeRepository(gateway);
+    await expect(repository.remove('u1', 's1')).resolves.toBeUndefined();
+  });
+});
 
 describe('SupabaseSightingsRepository.add', () => {
   test('prepara a foto, envia para a pasta do usuário e grava a linha', async () => {

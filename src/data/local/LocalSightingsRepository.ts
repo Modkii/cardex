@@ -58,6 +58,13 @@ export interface LocalSightingsDeps {
   documentUri?: () => string;
   now?: () => Date;
   newId?: () => string;
+  /** Apaga a foto de uma captura, pela URI já resolvida. */
+  deletePhoto?: (uri: string) => void;
+}
+
+function deletePhotoFile(uri: string): void {
+  const file = new File(uri);
+  if (file.exists) file.delete();
 }
 
 /** Capturas guardadas no aparelho (AsyncStorage + arquivos). A Fase 2 troca por Supabase. */
@@ -66,12 +73,14 @@ export class LocalSightingsRepository implements SightingsRepository {
   private readonly documentUri: () => string;
   private readonly now: () => Date;
   private readonly newId: () => string;
+  private readonly deletePhoto: (uri: string) => void;
 
   constructor(deps: LocalSightingsDeps = {}) {
     this.storePhoto = deps.storePhoto ?? storePhotoLocally;
     this.documentUri = deps.documentUri ?? (() => Paths.document.uri);
     this.now = deps.now ?? (() => new Date());
     this.newId = deps.newId ?? (() => Crypto.randomUUID());
+    this.deletePhoto = deps.deletePhoto ?? deletePhotoFile;
   }
 
   async list(userId: string): Promise<Sighting[]> {
@@ -100,6 +109,19 @@ export class LocalSightingsRepository implements SightingsRepository {
     const current = (await this.readStored(userId)).map((s) => ({ ...s, photoUri: toStoredPath(s.photoUri) }));
     await AsyncStorage.setItem(keyFor(userId), JSON.stringify([record, ...current]));
     return { ...record, photoUri: resolvePhotoUri(photoPath, this.documentUri()) };
+  }
+
+  async remove(userId: string, id: string): Promise<void> {
+    const stored = await this.readStored(userId);
+    const gone = stored.find((s) => s.id === id);
+    if (gone === undefined) return;
+    const kept = stored.filter((s) => s.id !== id).map((s) => ({ ...s, photoUri: toStoredPath(s.photoUri) }));
+    await AsyncStorage.setItem(keyFor(userId), JSON.stringify(kept));
+    try {
+      this.deletePhoto(resolvePhotoUri(gone.photoUri, this.documentUri()));
+    } catch {
+      // A captura já saiu; uma foto que sobrar só ocupa espaço.
+    }
   }
 
   /** Registros como estão no disco (photoUri ainda não resolvida). */

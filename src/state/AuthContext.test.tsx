@@ -8,7 +8,7 @@ import { AuthProvider, authErrorMessage, useAuth } from './AuthContext';
 import { noProfilePhoto } from '../data/ProfilePhotoStore';
 
 const user = { id: 'u1', email: 'gabriel@example.com' };
-const sightings: SightingsRepository = { list: jest.fn(async () => []), add: jest.fn() };
+const sightings: SightingsRepository = { list: jest.fn(async () => []), add: jest.fn(), remove: jest.fn(async () => undefined) };
 
 function makeWrapper(auth: AuthService) {
   const services: Services = { auth, sightings, catalog: testCatalog, storage: 'local', profilePhoto: noProfilePhoto };

@@ -8,7 +8,7 @@ import { AuthProvider } from '../../src/state/AuthContext';
 import { noProfilePhoto } from '../../src/data/ProfilePhotoStore';
 
 const user = { id: 'u1', email: 'gabriel@example.com' };
-const sightings: SightingsRepository = { list: jest.fn(async () => []), add: jest.fn() };
+const sightings: SightingsRepository = { list: jest.fn(async () => []), add: jest.fn(), remove: jest.fn(async () => undefined) };
 
 function makeAuth(overrides: Partial<AuthService> = {}): AuthService {
   return {

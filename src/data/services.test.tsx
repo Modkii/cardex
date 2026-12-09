@@ -20,7 +20,7 @@ const fakeAuth: AuthService = {
   signOut: jest.fn(),
   updateName: jest.fn(),
 };
-const fakeSightings: SightingsRepository = { list: jest.fn(async () => []), add: jest.fn() };
+const fakeSightings: SightingsRepository = { list: jest.fn(async () => []), add: jest.fn(), remove: jest.fn(async () => undefined) };
 
 test('useServices fora do ServicesProvider lança erro', async () => {
   const silence = jest.spyOn(console, 'error').mockImplementation(() => undefined);
