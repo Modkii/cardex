@@ -305,15 +305,18 @@
 ## Estado (2026-12-09): as quatro tarefas de código estão no app; falta o Gabriel conferir no iPhone
 Commits: `08f921b` (regras, `src/progress/level.ts`), `d068f96` (textos, `src/progress/levelText.ts`), `7d8f6b6` (perfil: `useLevel`, `LevelAvatar`, `LevelPanel`), `c7b6ae2` (aviso no card, calculado em `register.tsx`) e `bb47bd4` (correção da revisão final: miolo opaco atrás da foto, para a tinta ficar só em volta quando não há foto). `npx jest` (908 testes, 12 pulados, como antes) e `npx tsc --noEmit` passam.
 
+**Segunda rodada (2026-12-09), depois de o Gabriel ver a primeira:** "deixe mais suminagashis na borda, tembem dificulte um pouco a suibda de nivel"; entre duas curvas, ele escolheu "Começo mais lento" (spec, 12.2, item 7). Commits: `ce7eadb` (spec), `406bf96` (chapas de anel `anelComum`…`anelMitico`, geradas com `npm run ink:build`, e o círculo de 136) e `b061872` (curva 2 × *n*² + 20 × *n*). `npx jest` (937 testes, 12 pulados) e `npx tsc --noEmit` passam. Isso foi feito sem plano novo, direto com TDD, por ser uma rodada de ajuste do que já estava no app.
+
 O que um próximo trabalho precisa saber:
-- **A borda nunca foi vista num iPhone.** O tamanho do círculo é `RING_SIZE` (112, com a foto de 72 no meio) em `src/components/LevelAvatar.tsx`. A tinta é a chapa `quadro…` da raridade, encolhida para uns 65%; de 10% a 26% dos pontos caem nos cantos cortados pelo círculo. Se ficar pouca tinta à vista, o caminho é uma chapa própria de anel (spec, 12.3, B).
+- **A borda nova nunca foi vista num iPhone.** O círculo tem `RING_BOX` (136, com a foto de 72 no meio) em `src/ink/ringInk.ts`; a chapa de anel é feita para esse tamanho, então mudar o círculo pede `npm run ink:build -- anelComum anelRaro anelEpico anelLendario anelExotico anelMitico` (1,5 min). A composição é `scripts/ink/ringChain.ts` (3 gotas perto do centro, 6 numa roda de 330 px, a principal no meio) e os pedidos estão em `ringSpec` (`scripts/ink/plateSpecs.ts`): mais pontos por área que o quadro da raridade, o ponto do card e um gesto só. A Mítica usa a semente 8, não a do card: com a do card, ela mostrava menos tinta que a Exótica. Os testes de `src/ink/plates.test.ts` prendem o que o Gabriel pediu: cada borda com mais de 1,3 vez a tinta à vista da primeira, mais tinta quanto mais rara, e as quatro cores da Mítica no anel. A conferência visual foi numa imagem desenhada no computador, com os pontos das chapas recortados no círculo.
+- **A curva** é `xpForLevel` em `src/progress/level.ts` (2 × *n*² + 20 × *n*). Um Lendário sozinho leva ao nível 3; a borda Mítica, no 51, fica a uns 373 carros de rua.
 - **O XP muda quando a raridade muda no CSV.** Ele é calculado das capturas a cada vez (`levelSummary` sobre `useCardexData().captured`); nada fica guardado.
 - **O aviso do card** vai como parâmetro `notice` da rota (linhas separadas por quebra de linha), calculado antes de salvar. Sem as capturas carregadas, não há aviso. Apagar qualquer captura no card esconde o aviso.
 - **O texto do que falta** mostra o progresso também na próxima faixa ("Borda Exótica: nível 41 e 0 de 2 Exóticas"); o exemplo do spec foi ajustado para isso.
 - **Amigos, no futuro:** o nível de um amigo sai das capturas dele pela mesma regra, desde que os IDs passem por `withCurrentGenerationIds` antes (um conjunto com o ID antigo e o novo da mesma versão contaria duas vezes).
 
 Pequenos pontos da revisão final que ficaram para depois:
-- o cabeçalho do perfil cresce 40 pontos se o perfil abre antes de as capturas carregarem (o avatar de 72 vira o círculo de 112);
+- o cabeçalho do perfil cresce 64 pontos se o perfil abre antes de as capturas carregarem (o avatar de 72 vira o círculo de 136; eram 40 com o círculo de 112);
 - depois de uma primeira carga que falhou, uma captura nova faz o nível aparecer só com ela (a mesma regra do "Total de capturas", que já era assim);
 - não há teste para o "ainda carregando" da tela de registro (só para a carga que falhou);
 - o VoiceOver não anuncia o aviso do card sozinho (como os outros avisos do app);
