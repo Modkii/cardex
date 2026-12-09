@@ -13,7 +13,8 @@
  * silhueta do carro na cor do fundo, que esconde a tinta que passa atrás dele,
  * e os pontos, um Atlas (um sprite de ponto e uma transformação por ponto).
  * Durante a troca, um worklet recalcula a posição dos pontos (`morph.ts`) e
- * regrava as transformações no lugar.
+ * regrava as transformações no lugar. Na troca, alguns pontos a mais se soltam
+ * do carro, vão um pouco para fora e somem (`sparks.ts`), num segundo Atlas.
  */
 import {
   Atlas,
@@ -41,6 +42,7 @@ import { tokens } from '@/theme/tokens';
 import { SCENE_DATA } from './data';
 import { MORPH_SECONDS, morphStep, planMorph, silhouetteOpacity } from './morph';
 import { DOT_COUNT, DOT_RADIUS, sceneLayout } from './sceneConfig';
+import { SPARK_COUNT, SPARK_STRIDE, planSparks, sparkStep } from './sparks';
 import { autoAdvanceEnabled, useAppActive, useAutoAdvance } from './useAutoAdvance';
 import { loadVehicles, nextIndex, positionLabel, type LoadedVehicle } from './vehicles';
 
@@ -68,6 +70,9 @@ interface DotResources {
   /** O mesmo retângulo do sprite, uma vez por ponto. */
   sprites: SkRect[];
   transforms: SkRSXform[];
+  /** O mesmo para os pontos soltos da troca; começam com tamanho 0 (invisíveis). */
+  sparkSprites: SkRect[];
+  sparkTransforms: SkRSXform[];
   /** Escala do sprite para um ponto de tamanho 1, e o meio do sprite. */
   unit: number;
   half: number;
@@ -99,7 +104,10 @@ function createDotResources(dots: Float32Array, pixelsPerUnit: number, color: st
     const k = dots[i * 3 + 2] * unit;
     transforms.push(Skia.RSXform(k, 0, dots[i * 3] - k * half, dots[i * 3 + 1] - k * half));
   }
-  return { sprite, sprites, transforms, unit, half };
+  const sparkSprites: SkRect[] = new Array<SkRect>(SPARK_COUNT).fill(rect);
+  const sparkTransforms: SkRSXform[] = [];
+  for (let k = 0; k < SPARK_COUNT; k++) sparkTransforms.push(Skia.RSXform(0, 0, 0, 0));
+  return { sprite, sprites, transforms, sparkSprites, sparkTransforms, unit, half };
 }
 
 function decodeSilhouette(png: string): SkImage | null {
@@ -172,6 +180,9 @@ function SceneCanvas({ vehicles, width, visible, onDrop, onShown }: SceneCanvasP
     ctrl: new Float32Array(DOT_COUNT * 2),
     delay: new Float32Array(DOT_COUNT),
     transforms: resources?.transforms ?? [],
+    sparkPlan: new Float32Array(SPARK_COUNT * SPARK_STRIDE),
+    sparkLive: new Float32Array(SPARK_COUNT * 3),
+    sparkTransforms: resources?.sparkTransforms ?? [],
   }));
   const layouts = useSharedValue(buffers.layouts);
   const from = useSharedValue(buffers.from);
@@ -179,6 +190,9 @@ function SceneCanvas({ vehicles, width, visible, onDrop, onShown }: SceneCanvasP
   const ctrl = useSharedValue(buffers.ctrl);
   const delay = useSharedValue(buffers.delay);
   const transforms = useSharedValue<SkRSXform[]>(buffers.transforms);
+  const sparkPlan = useSharedValue(buffers.sparkPlan);
+  const sparkLive = useSharedValue(buffers.sparkLive);
+  const sparkTransforms = useSharedValue<SkRSXform[]>(buffers.sparkTransforms);
   const request = useSharedValue<MorphRequest>({ id: 0, index: 0, x: 0, y: 0, phases: [0, 0, 0, 0] });
   const handled = useSharedValue(0);
   const target = useSharedValue(0);
@@ -200,6 +214,7 @@ function SceneCanvas({ vehicles, width, visible, onDrop, onShown }: SceneCanvasP
       for (let i = 0; i < DOT_COUNT * 3; i++) start[i] = live[i];
       target.value = pending.index;
       planMorph(start, layouts.value[pending.index], DOT_COUNT, pending.x, pending.y, pending.phases, ctrl.value, delay.value);
+      if (!reducedMotion) planSparks(start, delay.value, DOT_COUNT, pending.phases, sparkPlan.value);
       morphElapsed.value = 0;
     } else if (morphElapsed.value >= 0) {
       morphElapsed.value += step;
@@ -216,6 +231,17 @@ function SceneCanvas({ vehicles, width, visible, onDrop, onShown }: SceneCanvasP
         forms[i].set(k, 0, live[i * 3] - k * half, live[i * 3 + 1] - k * half);
       }
       notifyChange(transforms);
+      // Os pontos soltos: aparecem quando o ponto do carro sai e somem antes do fim da troca.
+      if (!reducedMotion) {
+        sparkStep(morphElapsed.value, sparkPlan.value, sparkLive.value);
+        const spark = sparkLive.value;
+        const sparkForms = sparkTransforms.value;
+        for (let k = 0; k < sparkForms.length; k++) {
+          const size = spark[k * 3 + 2] * unit;
+          sparkForms[k].set(size, 0, spark[k * 3] - size * half, spark[k * 3 + 1] - size * half);
+        }
+        notifyChange(sparkTransforms);
+      }
       progress.value = p;
       if (p >= 1) morphElapsed.value = -1;
     }
@@ -318,6 +344,14 @@ function SceneCanvas({ vehicles, width, visible, onDrop, onShown }: SceneCanvasP
           ) : null}
           {resources !== null ? (
             <Atlas image={resources.sprite} sprites={resources.sprites} transforms={transforms} sampling={ATLAS_SAMPLING} />
+          ) : null}
+          {resources !== null ? (
+            <Atlas
+              image={resources.sprite}
+              sprites={resources.sparkSprites}
+              transforms={sparkTransforms}
+              sampling={ATLAS_SAMPLING}
+            />
           ) : null}
         </Group>
       </Canvas>
