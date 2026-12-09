@@ -29,7 +29,7 @@
 
 ---
 
-### Tarefa 1: regras do nível
+### Task 1: regras do nível
 
 **Arquivos:**
 - Criar: `src/progress/level.ts`
@@ -132,7 +132,7 @@
 
 - [ ] **Passo 5: commit.** `src/progress/level.ts` e `src/progress/level.test.ts`, mensagem `feat(level): XP by rarity, level curve and level borders (spec 12)`.
 
-### Tarefa 2: textos do nível
+### Task 2: textos do nível
 
 **Arquivos:**
 - Criar: `src/progress/levelText.ts`
@@ -181,7 +181,7 @@
 
 - [ ] **Passo 5: commit.** `src/progress/levelText.ts` e o teste, mensagem `feat(level): level texts in pt-BR`.
 
-### Tarefa 3: nível e borda no perfil
+### Task 3: nível e borda no perfil
 
 **Arquivos:**
 - Criar: `src/state/useLevel.ts`, `src/components/LevelAvatar.tsx`, `src/components/LevelPanel.tsx`
@@ -261,7 +261,7 @@
 
 - [ ] **Passo 5: commit.** Os três arquivos novos, `profile.tsx` e o teste; mensagem `feat(profile): level, XP bar and the level border around the photo`.
 
-### Tarefa 4: aviso de XP no card depois de registrar
+### Task 4: aviso de XP no card depois de registrar
 
 **Arquivos:**
 - Modificar: `src/app/register.tsx` (calcula o aviso antes de `add` e manda no `router.replace`), `src/app/card/[generationId].tsx` (mostra o aviso no alto e esconde depois de apagar uma captura)
@@ -291,7 +291,7 @@
 
 - [ ] **Passo 5: commit.** `register.tsx`, `card/[generationId].tsx` e os dois testes; mensagem `feat(card): XP notice after registering a capture`.
 
-### Tarefa 5: conferência e registro do estado
+### Task 5: conferência e registro do estado
 
 **Arquivos:**
 - Modificar: este plano (seção "Estado" no fim), `CLAUDE.md` ("Onde paramos" e "Próximo")
