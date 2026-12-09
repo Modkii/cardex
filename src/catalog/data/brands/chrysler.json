@@ -1,0 +1,130 @@
+{
+  "brand": {
+    "id": "chrysler",
+    "name": "Chrysler",
+    "country": "US"
+  },
+  "models": [
+    {
+      "id": "chrysler-300",
+      "brandId": "chrysler",
+      "name": "300",
+      "generations": [
+        {
+          "id": "chrysler-300-serie-de-letras",
+          "name": "Série de letras",
+          "years": "1955–1965",
+          "rarity": "epico",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {
+            "hp": 304
+          },
+          "fact": "O primeiro, o C-300 de 1955, tinha 300 hp, era o carro de série americano mais potente do ano e dominou a NASCAR naquela temporada."
+        },
+        {
+          "id": "chrysler-300-300c-srt8",
+          "name": "300C SRT8",
+          "years": "2005–2014",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 431
+          },
+          "fact": "Sedã de luxo com o V8 Hemi 6.1 da divisão SRT; na Europa, também foi vendido como perua."
+        }
+      ]
+    },
+    {
+      "id": "chrysler-plymouth-road-runner",
+      "brandId": "chrysler",
+      "name": "Plymouth Road Runner",
+      "generations": [
+        {
+          "id": "chrysler-plymouth-road-runner-road-runner",
+          "name": "Road Runner",
+          "years": "1968–1970",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "A Plymouth licenciou o Papa-Léguas da Warner Bros. por US$ 50 mil, e a buzina imitava o bip-bip do desenho."
+        },
+        {
+          "id": "chrysler-plymouth-road-runner-superbird",
+          "name": "Superbird",
+          "years": "1970",
+          "rarity": "lendario",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Feito para trazer Richard Petty de volta à Plymouth, durou um ano só: em 1971, a NASCAR limitou os carros aerodinâmicos."
+        }
+      ]
+    },
+    {
+      "id": "chrysler-plymouth-barracuda",
+      "brandId": "chrysler",
+      "name": "Plymouth Barracuda",
+      "generations": [
+        {
+          "id": "chrysler-plymouth-barracuda-3-geracao-cuda",
+          "name": "3ª geração (Cuda)",
+          "years": "1970–1974",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Em 1971, só 11 Hemi Cuda saíram conversíveis, e eles estão entre os muscle cars mais valiosos do mundo."
+        }
+      ]
+    },
+    {
+      "id": "chrysler-prowler",
+      "brandId": "chrysler",
+      "name": "Prowler",
+      "generations": [
+        {
+          "id": "chrysler-prowler",
+          "name": "Prowler",
+          "years": "1997–2002",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 257,
+            "unitsProduced": 11702
+          },
+          "fact": "Hot rod de fábrica com muito alumínio na estrutura; podia vir com um reboque no mesmo formato da traseira do carro."
+        }
+      ]
+    },
+    {
+      "id": "chrysler-crossfire",
+      "brandId": "chrysler",
+      "name": "Crossfire",
+      "generations": [
+        {
+          "id": "chrysler-crossfire",
+          "name": "Crossfire",
+          "years": "2004–2008",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 335
+          },
+          "fact": "Por baixo é um Mercedes SLK e era montado pela Karmann, na Alemanha; o SRT-6 usava o V6 com compressor do SLK 32 AMG."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "brand": {
+    "id": "tesla",
+    "name": "Tesla",
+    "country": "US"
+  },
+  "models": [
+    {
+      "id": "tesla-roadster",
+      "brandId": "tesla",
+      "name": "Roadster",
+      "generations": [
+        {
+          "id": "tesla-roadster",
+          "name": "Roadster",
+          "years": "2008–2012",
+          "rarity": "epico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Primeiro Tesla, com chassi derivado do Lotus Elise; o carro de Elon Musk foi lançado ao espaço por um foguete da SpaceX em 2018."
+        }
+      ]
+    },
+    {
+      "id": "tesla-model-s",
+      "brandId": "tesla",
+      "name": "Model S",
+      "generations": [
+        {
+          "id": "tesla-model-s",
+          "name": "Model S",
+          "years": "2012–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 1034
+          },
+          "fact": "O Plaid, de 2021, tem três motores e 1.020 hp; a Tesla anuncia 0 a 60 mph em 1,99 s."
+        }
+      ]
+    },
+    {
+      "id": "tesla-cybertruck",
+      "brandId": "tesla",
+      "name": "Cybertruck",
+      "generations": [
+        {
+          "id": "tesla-cybertruck",
+          "name": "Cybertruck",
+          "years": "2023–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 857
+          },
+          "fact": "A carroceria é de aço inoxidável sem pintura, e as chapas são retas porque esse aço não aceita estampagem comum."
+        }
+      ]
+    }
+  ]
+}

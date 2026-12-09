@@ -1,0 +1,60 @@
+{
+  "brand": {
+    "id": "ram",
+    "name": "RAM",
+    "country": "US"
+  },
+  "models": [
+    {
+      "id": "ram-power-wagon",
+      "brandId": "ram",
+      "name": "Power Wagon",
+      "generations": [
+        {
+          "id": "ram-power-wagon",
+          "name": "Power Wagon",
+          "years": "1946–1968",
+          "rarity": "raro",
+          "tags": [
+            "anos-40"
+          ],
+          "specs": {},
+          "fact": "Primeira picape 4x4 de série dos Estados Unidos, derivada dos caminhões militares da Segunda Guerra."
+        }
+      ]
+    },
+    {
+      "id": "ram-ram",
+      "brandId": "ram",
+      "name": "Ram",
+      "generations": [
+        {
+          "id": "ram-ram-srt-10",
+          "name": "SRT-10",
+          "years": "2004–2006",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 507
+          },
+          "fact": "Picape com o V10 de 8,3 litros do Viper; entrou no Guinness como a picape de série mais rápida do mundo."
+        },
+        {
+          "id": "ram-ram-1500-trx",
+          "name": "1500 TRX",
+          "years": "2021–2024",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 712
+          },
+          "fact": "Usa o V8 com compressor do Hellcat e suspensão feita para saltos; foi lançado como a picape de série mais potente do mundo."
+        }
+      ]
+    }
+  ]
+}

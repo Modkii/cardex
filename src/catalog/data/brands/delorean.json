@@ -1,0 +1,42 @@
+{
+  "brand": {
+    "id": "delorean",
+    "name": "DeLorean",
+    "country": "US"
+  },
+  "models": [
+    {
+      "id": "delorean-dmc-12",
+      "brandId": "delorean",
+      "name": "DMC-12",
+      "generations": [
+        {
+          "id": "delorean-dmc-12",
+          "name": "DMC-12",
+          "years": "1981–1983",
+          "rarity": "epico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 132
+          },
+          "fact": "Feito na Irlanda do Norte, tem carroceria de aço inoxidável sem pintura e portas asa de gaivota; ficou famoso em De Volta para o Futuro."
+        },
+        {
+          "id": "delorean-dmc-12-banhado-a-ouro",
+          "name": "Banhado a ouro",
+          "years": "1981",
+          "rarity": "mitico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "unitsProduced": 3
+          },
+          "fact": "A American Express ofereceu 100 deles, banhados a ouro 24 quilates, aos clientes do cartão, mas só dois foram vendidos."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "brand": {
+    "id": "cadillac",
+    "name": "Cadillac",
+    "country": "US"
+  },
+  "models": [
+    {
+      "id": "cadillac-le-monstre",
+      "brandId": "cadillac",
+      "name": "Le Monstre",
+      "generations": [
+        {
+          "id": "cadillac-le-monstre",
+          "name": "Le Monstre",
+          "years": "1950",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-50"
+          ],
+          "specs": {
+            "unitsProduced": 1
+          },
+          "fact": "Briggs Cunningham levou dois Cadillac a Le Mans em 1950: este, com carroceria aerodinâmica, chegou em 11º, e um cupê quase de série, em 10º."
+        }
+      ]
+    },
+    {
+      "id": "cadillac-eldorado",
+      "brandId": "cadillac",
+      "name": "Eldorado",
+      "generations": [
+        {
+          "id": "cadillac-eldorado-eldorado-1959",
+          "name": "Eldorado (1959)",
+          "years": "1959",
+          "rarity": "lendario",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "As barbatanas traseiras do Cadillac 1959 são as mais altas já usadas num carro de série."
+        }
+      ]
+    },
+    {
+      "id": "cadillac-escalade",
+      "brandId": "cadillac",
+      "name": "Escalade",
+      "generations": [
+        {
+          "id": "cadillac-escalade",
+          "name": "Escalade",
+          "years": "1999–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 691
+          },
+          "fact": "Lançado como resposta ao Lincoln Navigator; o Escalade-V, de 2023, tem um V8 com compressor de 691 cv."
+        }
+      ]
+    },
+    {
+      "id": "cadillac-cts-v",
+      "brandId": "cadillac",
+      "name": "CTS-V",
+      "generations": [
+        {
+          "id": "cadillac-cts-v",
+          "name": "CTS-V",
+          "years": "2004–2019",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 649,
+            "topSpeedKmh": 322
+          },
+          "fact": "A segunda geração fez 7min59s32 em Nürburgring em 2008, recorde de sedã de série na época."
+        }
+      ]
+    },
+    {
+      "id": "cadillac-ct5",
+      "brandId": "cadillac",
+      "name": "CT5",
+      "generations": [
+        {
+          "id": "cadillac-ct5-ct5-v-blackwing",
+          "name": "CT5-V Blackwing",
+          "years": "2022–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 677
+          },
+          "fact": "Tem um V8 6.2 com compressor de 677 cv e, de série, câmbio manual de seis marchas."
+        }
+      ]
+    },
+    {
+      "id": "cadillac-v-series-r",
+      "brandId": "cadillac",
+      "name": "V-Series.R",
+      "generations": [
+        {
+          "id": "cadillac-v-series-r",
+          "name": "V-Series.R",
+          "years": "2023–hoje",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Protótipo com V8 aspirado que levou a Cadillac de volta a Le Mans; chegou em 3º na geral em 2023."
+        }
+      ]
+    },
+    {
+      "id": "cadillac-celestiq",
+      "brandId": "cadillac",
+      "name": "Celestiq",
+      "generations": [
+        {
+          "id": "cadillac-celestiq",
+          "name": "Celestiq",
+          "years": "2024–hoje",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 608
+          },
+          "fact": "Feito à mão e sob encomenda, tem mais de 100 peças impressas em 3D."
+        }
+      ]
+    }
+  ]
+}

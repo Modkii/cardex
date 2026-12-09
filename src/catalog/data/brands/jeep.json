@@ -1,0 +1,104 @@
+{
+  "brand": {
+    "id": "jeep",
+    "name": "Jeep",
+    "country": "US"
+  },
+  "models": [
+    {
+      "id": "jeep-willys-mb",
+      "brandId": "jeep",
+      "name": "Willys MB",
+      "generations": [
+        {
+          "id": "jeep-willys-mb",
+          "name": "Willys MB",
+          "years": "1941–1945",
+          "rarity": "raro",
+          "tags": [
+            "anos-40"
+          ],
+          "specs": {},
+          "fact": "Jipe da Segunda Guerra Mundial; também foi feito pela Ford, como GPW, e deu origem à marca Jeep."
+        }
+      ]
+    },
+    {
+      "id": "jeep-cj",
+      "brandId": "jeep",
+      "name": "CJ",
+      "generations": [
+        {
+          "id": "jeep-cj",
+          "name": "CJ",
+          "years": "1945–1986",
+          "rarity": "raro",
+          "tags": [
+            "anos-40"
+          ],
+          "specs": {},
+          "fact": "CJ quer dizer Civilian Jeep: foi a versão civil do jipe da guerra, feita em várias séries, do CJ-2A ao CJ-8."
+        }
+      ]
+    },
+    {
+      "id": "jeep-cherokee",
+      "brandId": "jeep",
+      "name": "Cherokee",
+      "generations": [
+        {
+          "id": "jeep-cherokee-xj",
+          "name": "XJ",
+          "years": "1984–2001",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Tinha carroceria monobloco, sem chassi separado, novidade num utilitário 4x4 daquela época."
+        }
+      ]
+    },
+    {
+      "id": "jeep-wrangler",
+      "brandId": "jeep",
+      "name": "Wrangler",
+      "generations": [
+        {
+          "id": "jeep-wrangler",
+          "name": "Wrangler",
+          "years": "1987–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 477
+          },
+          "fact": "O Rubicon 392, de 2021, foi o primeiro Wrangler com V8 de fábrica, um Hemi 6.4; o último Jeep da família com V8 tinha sido o CJ de 1981."
+        }
+      ]
+    },
+    {
+      "id": "jeep-grand-cherokee",
+      "brandId": "jeep",
+      "name": "Grand Cherokee",
+      "generations": [
+        {
+          "id": "jeep-grand-cherokee-trackhawk",
+          "name": "Trackhawk",
+          "years": "2018–2021",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 717,
+            "topSpeedKmh": 290
+          },
+          "fact": "Usa o V8 6.2 com compressor do Hellcat e tração integral; foi o SUV de série mais potente do mundo no lançamento."
+        }
+      ]
+    }
+  ]
+}

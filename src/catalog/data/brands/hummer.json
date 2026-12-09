@@ -1,0 +1,63 @@
+{
+  "brand": {
+    "id": "hummer",
+    "name": "Hummer",
+    "country": "US"
+  },
+  "models": [
+    {
+      "id": "hummer-h1",
+      "brandId": "hummer",
+      "name": "H1",
+      "generations": [
+        {
+          "id": "hummer-h1",
+          "name": "H1",
+          "years": "1992–2006",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Versão civil do Humvee militar; Arnold Schwarzenegger foi um dos que convenceram a AM General a vendê-lo ao público."
+        }
+      ]
+    },
+    {
+      "id": "hummer-h2",
+      "brandId": "hummer",
+      "name": "H2",
+      "generations": [
+        {
+          "id": "hummer-h2",
+          "name": "H2",
+          "years": "2003–2009",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Usava a base dos utilitários grandes da GM, como o Chevrolet Tahoe, e era montado pela AM General."
+        }
+      ]
+    },
+    {
+      "id": "hummer-hummer-ev",
+      "brandId": "hummer",
+      "name": "Hummer EV",
+      "generations": [
+        {
+          "id": "hummer-hummer-ev",
+          "name": "Hummer EV",
+          "years": "2021–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Tem o modo CrabWalk, que esterça as quatro rodas para o carro andar na diagonal."
+        }
+      ]
+    }
+  ]
+}

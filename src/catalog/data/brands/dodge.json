@@ -1,0 +1,291 @@
+{
+  "brand": {
+    "id": "dodge",
+    "name": "Dodge",
+    "country": "US"
+  },
+  "models": [
+    {
+      "id": "dodge-charger",
+      "brandId": "dodge",
+      "name": "Charger",
+      "generations": [
+        {
+          "id": "dodge-charger-2-geracao",
+          "name": "2ª geração",
+          "years": "1968–1970",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Um Charger R/T 1968 preto persegue o Mustang de Steve McQueen no filme Bullitt; o General Lee, de Os Gatões, é um Charger 1969."
+        },
+        {
+          "id": "dodge-charger-daytona",
+          "name": "Daytona",
+          "years": "1969",
+          "rarity": "exotico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "unitsProduced": 503
+          },
+          "fact": "Feito para a NASCAR, onde Buddy Baker foi o primeiro a passar de 200 mph numa pista fechada, em 1970; o de rua existia para homologar o carro."
+        },
+        {
+          "id": "dodge-charger-r-t-brasil",
+          "name": "R/T (Brasil)",
+          "years": "1971–1980",
+          "rarity": "epico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Feito pela Chrysler do Brasil sobre a carroceria do Dart cupê, com o V8 318, de 5,2 litros."
+        },
+        {
+          "id": "dodge-charger-seda",
+          "name": "Sedã",
+          "years": "2006–2023",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 717,
+            "topSpeedKmh": 328
+          },
+          "fact": "O SRT Hellcat, de 2015, era anunciado como o sedã de série mais potente e mais rápido do mundo, com 717 cv e 328 km/h."
+        },
+        {
+          "id": "dodge-charger-daytona-2024",
+          "name": "Daytona (2024)",
+          "years": "2024–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 679
+          },
+          "fact": "Primeiro muscle car elétrico da Dodge; o escapamento Fratzonic gera um ronco artificial de até 126 decibéis."
+        }
+      ]
+    },
+    {
+      "id": "dodge-coronet",
+      "brandId": "dodge",
+      "name": "Coronet",
+      "generations": [
+        {
+          "id": "dodge-coronet-super-bee",
+          "name": "Super Bee",
+          "years": "1968–1970",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Resposta da Dodge ao Plymouth Road Runner, um muscle car barato; o nome vem da plataforma B da Chrysler."
+        }
+      ]
+    },
+    {
+      "id": "dodge-challenger",
+      "brandId": "dodge",
+      "name": "Challenger",
+      "generations": [
+        {
+          "id": "dodge-challenger-1-geracao",
+          "name": "1ª geração",
+          "years": "1970–1974",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Um Challenger R/T branco é o carro do filme Vanishing Point, de 1971."
+        },
+        {
+          "id": "dodge-challenger-3-geracao",
+          "name": "3ª geração",
+          "years": "2008–2023",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 717,
+            "topSpeedKmh": 320
+          },
+          "fact": "O SRT Hellcat vinha com duas chaves: a preta limitava o motor a 500 hp, e a vermelha liberava toda a potência."
+        },
+        {
+          "id": "dodge-challenger-srt-demon",
+          "name": "SRT Demon",
+          "years": "2018–2023",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 852,
+            "unitsProduced": 6600
+          },
+          "fact": "Fazia o quarto de milha em 9,65 s, tão rápido que a NHRA o proibiu de correr sem gaiola de proteção."
+        }
+      ]
+    },
+    {
+      "id": "dodge-omni",
+      "brandId": "dodge",
+      "name": "Omni",
+      "generations": [
+        {
+          "id": "dodge-omni-glh",
+          "name": "GLH",
+          "years": "1984–1986",
+          "rarity": "epico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "GLH quer dizer Goes Like Hell, algo como anda como o diabo: nome dado por Carroll Shelby a este hatch compacto."
+        }
+      ]
+    },
+    {
+      "id": "dodge-stealth",
+      "brandId": "dodge",
+      "name": "Stealth",
+      "generations": [
+        {
+          "id": "dodge-stealth",
+          "name": "Stealth",
+          "years": "1991–1996",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 304
+          },
+          "fact": "Seria o carro-madrinha das 500 Milhas de Indianápolis de 1991, mas, por ser feito no Japão, foi trocado por um protótipo do Viper."
+        }
+      ]
+    },
+    {
+      "id": "dodge-viper",
+      "brandId": "dodge",
+      "name": "Viper",
+      "generations": [
+        {
+          "id": "dodge-viper-rt-10",
+          "name": "RT/10",
+          "years": "1992–2002",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 406
+          },
+          "fact": "Os primeiros não tinham maçanetas externas nem vidros laterais; o V10 de 8 litros teve ajuda da Lamborghini, então da Chrysler."
+        },
+        {
+          "id": "dodge-viper-gts",
+          "name": "GTS",
+          "years": "1996–2002",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 456
+          },
+          "fact": "O teto com duas bolhas deixava espaço para o capacete; estreou como carro-madrinha das 500 Milhas de Indianápolis de 1996."
+        },
+        {
+          "id": "dodge-viper-gts-r",
+          "name": "GTS-R",
+          "years": "1996–2014",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Venceu as 24 Horas de Daytona de 2000 na geral e, com a Oreca, a classe GTS em Le Mans em 1998, 1999 e 2000."
+        },
+        {
+          "id": "dodge-viper-srt-10",
+          "name": "SRT-10",
+          "years": "2003–2010",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 507
+          },
+          "fact": "Primeiro Viper com o nome SRT; o V10 cresceu para 8,3 litros e, em 2008, para 8,4 litros e 600 hp."
+        },
+        {
+          "id": "dodge-viper-vx",
+          "name": "VX",
+          "years": "2013–2017",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 649
+          },
+          "fact": "Nos dois primeiros anos foi vendido como SRT Viper, sem o nome Dodge; com ele, a produção do Viper acabou em 2017."
+        }
+      ]
+    },
+    {
+      "id": "dodge-neon",
+      "brandId": "dodge",
+      "name": "Neon",
+      "generations": [
+        {
+          "id": "dodge-neon-srt-4",
+          "name": "SRT-4",
+          "years": "2003–2005",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 233
+          },
+          "fact": "Sedã compacto com motor 2.4 turbo; a potência subiu de 218 para 233 cv em 2004."
+        }
+      ]
+    },
+    {
+      "id": "dodge-durango",
+      "brandId": "dodge",
+      "name": "Durango",
+      "generations": [
+        {
+          "id": "dodge-durango-srt-hellcat",
+          "name": "SRT Hellcat",
+          "years": "2021–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 720
+          },
+          "fact": "Com 720 cv, foi anunciado em 2021 como o SUV mais potente do mundo."
+        }
+      ]
+    }
+  ]
+}

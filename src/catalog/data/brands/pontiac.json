@@ -1,0 +1,162 @@
+{
+  "brand": {
+    "id": "pontiac",
+    "name": "Pontiac",
+    "country": "US"
+  },
+  "models": [
+    {
+      "id": "pontiac-gto",
+      "brandId": "pontiac",
+      "name": "GTO",
+      "generations": [
+        {
+          "id": "pontiac-gto-1-geracao",
+          "name": "1ª geração",
+          "years": "1964–1967",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Começou como pacote opcional do Tempest LeMans, ideia de John DeLorean, e é tido como o primeiro muscle car."
+        },
+        {
+          "id": "pontiac-gto-2-geracao",
+          "name": "2ª geração",
+          "years": "1968–1972",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "A versão The Judge, de 1969, tirou o nome do bordão Here come de Judge, do programa de humor Laugh-In."
+        },
+        {
+          "id": "pontiac-gto-gto-2004",
+          "name": "GTO (2004)",
+          "years": "2004–2006",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 406
+          },
+          "fact": "Era um Holden Monaro feito na Austrália, adaptado para o volante do lado esquerdo."
+        }
+      ]
+    },
+    {
+      "id": "pontiac-firebird",
+      "brandId": "pontiac",
+      "name": "Firebird",
+      "generations": [
+        {
+          "id": "pontiac-firebird-1-geracao",
+          "name": "1ª geração",
+          "years": "1967–1969",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Irmão do Chevrolet Camaro, chegou às lojas meses depois dele; o primeiro Trans Am, de 1969, teve 697 unidades, todas brancas com faixas azuis."
+        },
+        {
+          "id": "pontiac-firebird-trans-am-2-geracao",
+          "name": "Trans Am (2ª geração)",
+          "years": "1970–1981",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "O Trans Am preto e dourado de Burt Reynolds no filme Agarra-me se Puderes, de 1977, fez as vendas do modelo dispararem."
+        },
+        {
+          "id": "pontiac-firebird-trans-am-3-geracao",
+          "name": "Trans Am (3ª geração)",
+          "years": "1982–1992",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Um Trans Am 1982 virou KITT, o carro que falava na série A Super Máquina."
+        },
+        {
+          "id": "pontiac-firebird-trans-am-4-geracao",
+          "name": "Trans Am (4ª geração)",
+          "years": "1993–2002",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Foi a última geração do Firebird; a GM encerrou o modelo em 2002, junto com o Camaro daquela época."
+        }
+      ]
+    },
+    {
+      "id": "pontiac-fiero",
+      "brandId": "pontiac",
+      "name": "Fiero",
+      "generations": [
+        {
+          "id": "pontiac-fiero",
+          "name": "Fiero",
+          "years": "1984–1988",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 142
+          },
+          "fact": "Primeiro carro de grande série americano com motor central; a carroceria era de painéis de plástico sobre uma estrutura de aço."
+        }
+      ]
+    },
+    {
+      "id": "pontiac-solstice",
+      "brandId": "pontiac",
+      "name": "Solstice",
+      "generations": [
+        {
+          "id": "pontiac-solstice",
+          "name": "Solstice",
+          "years": "2006–2009",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 264
+          },
+          "fact": "Divide a plataforma Kappa com o Saturn Sky e o Opel GT."
+        }
+      ]
+    },
+    {
+      "id": "pontiac-g8",
+      "brandId": "pontiac",
+      "name": "G8",
+      "generations": [
+        {
+          "id": "pontiac-g8-gxp",
+          "name": "GXP",
+          "years": "2009",
+          "rarity": "epico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 421
+          },
+          "fact": "Era um Holden Commodore feito na Austrália, com o V8 6.2 do Corvette; saiu de linha com o fim da Pontiac."
+        }
+      ]
+    }
+  ]
+}
