@@ -1,0 +1,117 @@
+{
+  "brand": {
+    "id": "ruf",
+    "name": "RUF",
+    "country": "DE"
+  },
+  "models": [
+    {
+      "id": "ruf-btr",
+      "brandId": "ruf",
+      "name": "BTR",
+      "generations": [
+        {
+          "id": "ruf-btr",
+          "name": "BTR",
+          "years": "1983–1989",
+          "rarity": "mitico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 375,
+            "topSpeedKmh": 305
+          }
+        }
+      ]
+    },
+    {
+      "id": "ruf-ctr",
+      "brandId": "ruf",
+      "name": "CTR",
+      "generations": [
+        {
+          "id": "ruf-ctr-yellowbird",
+          "name": "Yellowbird",
+          "years": "1987–1989",
+          "rarity": "mitico",
+          "tags": [
+            "hipercarro",
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 469,
+            "topSpeedKmh": 342,
+            "unitsProduced": 29
+          },
+          "fact": "Em 1987 passou de 339 km/h no teste da revista Road & Track; o apelido Yellowbird veio da equipe da revista, pelo amarelo contra o céu nublado."
+        },
+        {
+          "id": "ruf-ctr-ctr2",
+          "name": "CTR2",
+          "years": "1995–1997",
+          "rarity": "mitico",
+          "tags": [
+            "hipercarro",
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 520,
+            "topSpeedKmh": 350,
+            "unitsProduced": 28
+          }
+        },
+        {
+          "id": "ruf-ctr-ctr3",
+          "name": "CTR3",
+          "years": "2007–2012",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 691,
+            "topSpeedKmh": 375
+          },
+          "fact": "Apresentado no circuito do Bahrein em 2007, nos 20 anos do Yellowbird; foi o primeiro CTR com motor central."
+        },
+        {
+          "id": "ruf-ctr-anniversary",
+          "name": "Anniversary",
+          "years": "2017",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 710,
+            "topSpeedKmh": 360
+          },
+          "fact": "Apresentado no Salão de Genebra de 2017, 30 anos depois do Yellowbird, com o desenho inspirado nele."
+        }
+      ]
+    },
+    {
+      "id": "ruf-scr",
+      "brandId": "ruf",
+      "name": "SCR",
+      "generations": [
+        {
+          "id": "ruf-scr",
+          "name": "SCR",
+          "years": "2018",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 510
+          },
+          "fact": "Divide a estrutura própria da RUF com o CTR Anniversary, mas tem motor aspirado, sem turbo."
+        }
+      ]
+    }
+  ]
+}

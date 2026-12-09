@@ -1,0 +1,74 @@
+{
+  "brand": {
+    "id": "apollo",
+    "name": "Apollo",
+    "country": "DE"
+  },
+  "models": [
+    {
+      "id": "apollo-gumpert-apollo",
+      "brandId": "apollo",
+      "name": "Gumpert Apollo",
+      "generations": [
+        {
+          "id": "apollo-gumpert-apollo",
+          "name": "Gumpert Apollo",
+          "years": "2005–2012",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 650,
+            "unitsProduced": 44
+          },
+          "fact": "Em 2008, no Top Gear, a versão Sport fez a volta mais rápida da pista do programa, 1:17,1, recorde que durou dois anos."
+        }
+      ]
+    },
+    {
+      "id": "apollo-intensa-emozione",
+      "brandId": "apollo",
+      "name": "Intensa Emozione",
+      "generations": [
+        {
+          "id": "apollo-intensa-emozione",
+          "name": "Intensa Emozione",
+          "years": "2019",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 780,
+            "unitsProduced": 10
+          },
+          "fact": "IE quer dizer Intensa Emozione, emoção intensa em italiano; o V12 aspirado de 6,3 litros deriva do motor F140 da Ferrari."
+        }
+      ]
+    },
+    {
+      "id": "apollo-evo",
+      "brandId": "apollo",
+      "name": "EVO",
+      "generations": [
+        {
+          "id": "apollo-evo",
+          "name": "EVO",
+          "years": "2021",
+          "rarity": "mitico",
+          "tags": [
+            "hipercarro",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 780
+          },
+          "fact": "Mostrado em Xangai em 2021, tem carroceria vazada e uma pintura que muda do vermelho ao laranja conforme a luz."
+        }
+      ]
+    }
+  ]
+}

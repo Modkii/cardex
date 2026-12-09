@@ -1,0 +1,109 @@
+{
+  "brand": {
+    "id": "brabus",
+    "name": "Brabus",
+    "country": "DE"
+  },
+  "models": [
+    {
+      "id": "brabus-e-v12",
+      "brandId": "brabus",
+      "name": "E V12",
+      "generations": [
+        {
+          "id": "brabus-e-v12",
+          "name": "E V12",
+          "years": "1996",
+          "rarity": "mitico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 582,
+            "topSpeedKmh": 330
+          },
+          "fact": "Em 1996 entrou no Guinness como o sedã mais rápido do mundo; era limitado a 330 km/h porque não havia pneus para mais com aquele peso."
+        }
+      ]
+    },
+    {
+      "id": "brabus-rocket",
+      "brandId": "brabus",
+      "name": "Rocket",
+      "generations": [
+        {
+          "id": "brabus-rocket",
+          "name": "Rocket",
+          "years": "2006",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 730,
+            "topSpeedKmh": 365
+          },
+          "fact": "Chegou a 365 km/h no circuito de Nardò, na Itália, e virou o sedã de rua mais rápido do mundo; os carros dos clientes eram limitados a 350 km/h."
+        }
+      ]
+    },
+    {
+      "id": "brabus-bullit",
+      "brandId": "brabus",
+      "name": "Bullit",
+      "generations": [
+        {
+          "id": "brabus-bullit",
+          "name": "Bullit",
+          "years": "2008",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 730
+          },
+          "fact": "Um Classe C com o V12 biturbo de 6,3 litros da Brabus; a marca dizia que passava de 360 km/h."
+        }
+      ]
+    },
+    {
+      "id": "brabus-800-widestar",
+      "brandId": "brabus",
+      "name": "800 Widestar",
+      "generations": [
+        {
+          "id": "brabus-800-widestar",
+          "name": "800 Widestar",
+          "years": "2019–hoje",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 800,
+            "zeroTo100": 4.1
+          }
+        }
+      ]
+    },
+    {
+      "id": "brabus-4x4",
+      "brandId": "brabus",
+      "name": "4x4²",
+      "generations": [
+        {
+          "id": "brabus-4x4",
+          "name": "4x4²",
+          "years": "2015–hoje",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Feito sobre o G 500 4x4², que tem eixos de portal e fica bem mais alto que uma Classe G comum."
+        }
+      ]
+    }
+  ]
+}

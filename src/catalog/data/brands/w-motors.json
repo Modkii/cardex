@@ -1,0 +1,53 @@
+{
+  "brand": {
+    "id": "w-motors",
+    "name": "W Motors",
+    "country": "AE"
+  },
+  "models": [
+    {
+      "id": "w-motors-lykan-hypersport",
+      "brandId": "w-motors",
+      "name": "Lykan HyperSport",
+      "generations": [
+        {
+          "id": "w-motors-lykan-hypersport",
+          "name": "Lykan HyperSport",
+          "years": "2013–2018",
+          "rarity": "mitico",
+          "tags": [
+            "hipercarro",
+            "anos-2010"
+          ],
+          "specs": {
+            "unitsProduced": 7
+          },
+          "fact": "Em Velozes e Furiosos 7, de 2015, salta de um prédio das Etihad Towers para outro, em Abu Dhabi."
+        }
+      ]
+    },
+    {
+      "id": "w-motors-fenyr-supersport",
+      "brandId": "w-motors",
+      "name": "Fenyr SuperSport",
+      "generations": [
+        {
+          "id": "w-motors-fenyr-supersport",
+          "name": "Fenyr SuperSport",
+          "years": "2019–hoje",
+          "rarity": "lendario",
+          "tags": [
+            "hipercarro",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 810,
+            "zeroTo100": 2.7,
+            "topSpeedKmh": 400
+          },
+          "fact": "O nome vem de Fenrir, o lobo gigante da mitologia nórdica."
+        }
+      ]
+    }
+  ]
+}

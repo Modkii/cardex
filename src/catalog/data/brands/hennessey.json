@@ -1,0 +1,66 @@
+{
+  "brand": {
+    "id": "hennessey",
+    "name": "Hennessey",
+    "country": "US"
+  },
+  "models": [
+    {
+      "id": "hennessey-venom-gt",
+      "brandId": "hennessey",
+      "name": "Venom GT",
+      "generations": [
+        {
+          "id": "hennessey-venom-gt",
+          "name": "Venom GT",
+          "years": "2010–2014",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 1261,
+            "topSpeedKmh": 435
+          },
+          "fact": "Em 2014 chegou a 435 km/h na pista de pouso dos ônibus espaciais da NASA, na Flórida, mas só num sentido e sem valer como recorde."
+        }
+      ]
+    },
+    {
+      "id": "hennessey-venom-f5",
+      "brandId": "hennessey",
+      "name": "Venom F5",
+      "generations": [
+        {
+          "id": "hennessey-venom-f5",
+          "name": "Venom F5",
+          "years": "2020–hoje",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 1842
+          },
+          "fact": "O nome vem do F5, o tornado mais forte da escala Fujita, com ventos de 420 a 512 km/h."
+        },
+        {
+          "id": "hennessey-venom-f5-revolution",
+          "name": "Revolution",
+          "years": "2023–hoje",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 1842
+          },
+          "fact": "Versão de pista do F5, com um aerofólio de fibra de carbono da largura do carro; são 24 cupês e 12 roadsters."
+        }
+      ]
+    }
+  ]
+}

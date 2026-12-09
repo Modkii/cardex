@@ -1,0 +1,66 @@
+{
+  "brand": {
+    "id": "rimac",
+    "name": "Rimac",
+    "country": "HR"
+  },
+  "models": [
+    {
+      "id": "rimac-concept-one",
+      "brandId": "rimac",
+      "name": "Concept One",
+      "generations": [
+        {
+          "id": "rimac-concept-one",
+          "name": "Concept One",
+          "years": "2013–2014",
+          "rarity": "mitico",
+          "tags": [
+            "hipercarro",
+            "anos-2010"
+          ],
+          "specs": {
+            "unitsProduced": 8
+          },
+          "fact": "Richard Hammond destruiu um numa subida de montanha na Suíça em 2017, gravando o programa The Grand Tour; o carro pegou fogo."
+        }
+      ]
+    },
+    {
+      "id": "rimac-nevera",
+      "brandId": "rimac",
+      "name": "Nevera",
+      "generations": [
+        {
+          "id": "rimac-nevera",
+          "name": "Nevera",
+          "years": "2021–hoje",
+          "rarity": "lendario",
+          "tags": [
+            "hipercarro",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 1914,
+            "topSpeedKmh": 412
+          },
+          "fact": "O nome vem de uma tempestade forte e rápida que se forma no mar Adriático, na costa da Croácia."
+        },
+        {
+          "id": "rimac-nevera-r",
+          "name": "R",
+          "years": "2024–hoje",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 2107
+          },
+          "fact": "Versão mais focada em pista, com aerofólio traseiro fixo; bateu 24 recordes de desempenho, entre eles o de ir de 0 a 400 km/h e voltar a parar."
+        }
+      ]
+    }
+  ]
+}

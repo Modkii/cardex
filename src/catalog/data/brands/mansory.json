@@ -1,0 +1,121 @@
+{
+  "brand": {
+    "id": "mansory",
+    "name": "Mansory",
+    "country": "DE"
+  },
+  "models": [
+    {
+      "id": "mansory-carbonado",
+      "brandId": "mansory",
+      "name": "Carbonado",
+      "generations": [
+        {
+          "id": "mansory-carbonado",
+          "name": "Carbonado",
+          "years": "2012–2023",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Ganhou carroceria de fibra de carbono feita pela Mansory; a primeira série, de 2012, teve só 6 carros."
+        }
+      ]
+    },
+    {
+      "id": "mansory-stallone",
+      "brandId": "mansory",
+      "name": "Stallone",
+      "generations": [
+        {
+          "id": "mansory-stallone",
+          "name": "Stallone",
+          "years": "2013–2018",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 775
+          }
+        }
+      ]
+    },
+    {
+      "id": "mansory-4xx-siracusa",
+      "brandId": "mansory",
+      "name": "4XX Siracusa",
+      "generations": [
+        {
+          "id": "mansory-4xx-siracusa",
+          "name": "4XX Siracusa",
+          "years": "2016–2017",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 790
+          },
+          "fact": "É a segunda geração do Siracusa; a primeira foi feita sobre a Ferrari 458."
+        }
+      ]
+    },
+    {
+      "id": "mansory-vivere",
+      "brandId": "mansory",
+      "name": "Vivere",
+      "generations": [
+        {
+          "id": "mansory-vivere",
+          "name": "Vivere",
+          "years": "2014",
+          "rarity": "mitico",
+          "tags": [
+            "hipercarro",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Segundo a Mansory, o nome vem do desenho em V da carroceria."
+        }
+      ]
+    },
+    {
+      "id": "mansory-gronos",
+      "brandId": "mansory",
+      "name": "Gronos",
+      "generations": [
+        {
+          "id": "mansory-gronos",
+          "name": "Gronos",
+          "years": "2017–hoje",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Estreou no Salão de Genebra de 2017 sobre o G 500 4x4², numa versão apelidada Black Desert."
+        }
+      ]
+    },
+    {
+      "id": "mansory-venatus",
+      "brandId": "mansory",
+      "name": "Venatus",
+      "generations": [
+        {
+          "id": "mansory-venatus",
+          "name": "Venatus",
+          "years": "2019–hoje",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "A edição de lançamento do Venatus S teve 9 unidades, com 900 cv."
+        }
+      ]
+    }
+  ]
+}
