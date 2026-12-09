@@ -11,101 +11,34 @@
       "name": "Zonda",
       "generations": [
         {
-          "id": "pagani-zonda-c12",
-          "name": "C12",
-          "years": "1999–2002",
-          "rarity": "mitico",
+          "id": "pagani-zonda-f",
+          "name": "Zonda",
+          "years": "1999–2010",
+          "rarity": "exotico",
           "tags": [
             "hipercarro",
             "anos-90"
           ],
           "specs": {
-            "hp": 394,
-            "unitsProduced": 5
-          },
-          "fact": "Juan Manuel Fangio, amigo de Horacio Pagani, apadrinhou o projeto e indicou os motores Mercedes."
-        },
-        {
-          "id": "pagani-zonda-c12-s",
-          "name": "C12 S",
-          "years": "2000–2002",
-          "rarity": "exotico",
-          "tags": [
-            "hipercarro",
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 550,
-            "unitsProduced": 15
-          }
-        },
-        {
-          "id": "pagani-zonda-s-7-3",
-          "name": "S 7.3",
-          "years": "2002–2005",
-          "rarity": "exotico",
-          "tags": [
-            "hipercarro",
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 555,
-            "zeroTo100": 3.7,
-            "topSpeedKmh": 335
-          }
-        },
-        {
-          "id": "pagani-zonda-f",
-          "name": "F",
-          "years": "2005–2006",
-          "rarity": "exotico",
-          "tags": [
-            "hipercarro",
-            "anos-2000"
-          ],
-          "specs": {
             "hp": 602,
             "zeroTo100": 3.6,
-            "topSpeedKmh": 345,
-            "unitsProduced": 25
+            "topSpeedKmh": 345
           },
-          "fact": "O F homenageia Fangio."
-        },
-        {
-          "id": "pagani-zonda-f-roadster",
-          "name": "F Roadster",
-          "years": "2006–2009",
-          "rarity": "exotico",
-          "tags": [
-            "hipercarro",
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 650,
-            "unitsProduced": 25
-          }
-        },
-        {
-          "id": "pagani-zonda-cinque",
-          "name": "Cinque",
-          "years": "2009",
-          "rarity": "mitico",
-          "tags": [
-            "hipercarro",
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 678,
-            "zeroTo100": 3.4,
-            "topSpeedKmh": 350,
-            "unitsProduced": 5
-          },
-          "fact": "Cinque é cinco em italiano: foram 5 cupês e, depois, 5 roadsters."
+          "fact": "Juan Manuel Fangio, amigo de Horacio Pagani, apadrinhou o projeto e indicou os motores Mercedes. O F do Zonda F homenageia Fangio.",
+          "formerIds": [
+            "pagani-zonda-c12",
+            "pagani-zonda-c12-s",
+            "pagani-zonda-s-7-3",
+            "pagani-zonda-f-roadster",
+            "pagani-zonda-cinque",
+            "pagani-zonda-cinque-roadster",
+            "pagani-zonda-tricolore"
+          ]
         },
         {
           "id": "pagani-zonda-r",
           "name": "R",
-          "years": "2009–2010",
+          "years": "2009–2013",
           "rarity": "exotico",
           "tags": [
             "pista",
@@ -113,54 +46,12 @@
           ],
           "specs": {
             "hp": 750,
-            "unitsProduced": 15
+            "unitsProduced": 20
           },
-          "fact": "Só de pista; fez 6min47s5 em Nürburgring em 2010."
-        },
-        {
-          "id": "pagani-zonda-cinque-roadster",
-          "name": "Cinque Roadster",
-          "years": "2009–2010",
-          "rarity": "mitico",
-          "tags": [
-            "hipercarro",
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 678,
-            "zeroTo100": 3.4,
-            "topSpeedKmh": 350,
-            "unitsProduced": 5
-          }
-        },
-        {
-          "id": "pagani-zonda-tricolore",
-          "name": "Tricolore",
-          "years": "2010",
-          "rarity": "mitico",
-          "tags": [
-            "hipercarro",
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 670,
-            "unitsProduced": 3
-          },
-          "fact": "Homenagem à esquadrilha acrobática italiana Frecce Tricolori."
-        },
-        {
-          "id": "pagani-zonda-revolucion",
-          "name": "Revolución",
-          "years": "2013",
-          "rarity": "mitico",
-          "tags": [
-            "pista",
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 800,
-            "unitsProduced": 5
-          }
+          "fact": "Só de pista; fez 6min47s5 em Nürburgring em 2010.",
+          "formerIds": [
+            "pagani-zonda-revolucion"
+          ]
         },
         {
           "id": "pagani-zonda-hp-barchetta",
@@ -187,7 +78,7 @@
         {
           "id": "pagani-huayra",
           "name": "Huayra",
-          "years": "2011–2018",
+          "years": "2011–2022",
           "rarity": "lendario",
           "tags": [
             "hipercarro",
@@ -195,66 +86,15 @@
           ],
           "specs": {
             "hp": 730,
-            "unitsProduced": 100
+            "unitsProduced": 265
           },
-          "fact": "Leva o nome de Huayra-tata, deus do vento dos Andes; tem quatro abas móveis de aerodinâmica ativa."
-        },
-        {
-          "id": "pagani-huayra-bc",
-          "name": "BC",
-          "years": "2016–2019",
-          "rarity": "exotico",
-          "tags": [
-            "hipercarro",
-            "anos-2010"
-          ],
-          "specs": {
-            "unitsProduced": 20
-          },
-          "fact": "BC são as iniciais de Benny Caiola, primeiro cliente e amigo de Horacio Pagani."
-        },
-        {
-          "id": "pagani-huayra-roadster",
-          "name": "Roadster",
-          "years": "2017–2019",
-          "rarity": "lendario",
-          "tags": [
-            "hipercarro",
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 764,
-            "unitsProduced": 100
-          },
-          "fact": "Raro caso de conversível mais leve que o cupê de origem."
-        },
-        {
-          "id": "pagani-huayra-roadster-bc",
-          "name": "Roadster BC",
-          "years": "2019–2022",
-          "rarity": "exotico",
-          "tags": [
-            "hipercarro",
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 802,
-            "unitsProduced": 40
-          }
-        },
-        {
-          "id": "pagani-huayra-imola",
-          "name": "Imola",
-          "years": "2020",
-          "rarity": "mitico",
-          "tags": [
-            "hipercarro",
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 827,
-            "unitsProduced": 5
-          }
+          "fact": "Leva o nome de Huayra-tata, deus do vento dos Andes; tem quatro abas móveis de aerodinâmica ativa.",
+          "formerIds": [
+            "pagani-huayra-bc",
+            "pagani-huayra-roadster",
+            "pagani-huayra-roadster-bc",
+            "pagani-huayra-imola"
+          ]
         },
         {
           "id": "pagani-huayra-r",
@@ -297,21 +137,6 @@
           "id": "pagani-utopia",
           "name": "Utopia",
           "years": "2023–hoje",
-          "rarity": "exotico",
-          "tags": [
-            "hipercarro",
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 864,
-            "unitsProduced": 99
-          },
-          "fact": "Pode vir com câmbio manual de sete marchas, raridade entre os hipercarros."
-        },
-        {
-          "id": "pagani-utopia-roadster",
-          "name": "Roadster",
-          "years": "2024–hoje",
           "rarity": "lendario",
           "tags": [
             "hipercarro",
@@ -319,8 +144,12 @@
           ],
           "specs": {
             "hp": 864,
-            "unitsProduced": 130
-          }
+            "unitsProduced": 229
+          },
+          "fact": "Pode vir com câmbio manual de sete marchas, raridade entre os hipercarros.",
+          "formerIds": [
+            "pagani-utopia-roadster"
+          ]
         }
       ]
     }

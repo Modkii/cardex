@@ -66,7 +66,7 @@
       "generations": [
         {
           "id": "bugatti-eb110-gt",
-          "name": "GT",
+          "name": "EB110",
           "years": "1991–1995",
           "rarity": "mitico",
           "tags": [
@@ -78,23 +78,10 @@
             "zeroTo100": 3.46,
             "topSpeedKmh": 342
           },
-          "fact": "V12 3.5 com quatro turbos e tração integral; lançado em 1991, nos 110 anos de nascimento de Ettore Bugatti."
-        },
-        {
-          "id": "bugatti-eb110-super-sport",
-          "name": "Super Sport",
-          "years": "1992–1995",
-          "rarity": "mitico",
-          "tags": [
-            "hipercarro",
-            "anos-90"
-          ],
-          "specs": {
-            "hp": 611,
-            "zeroTo100": 3.26,
-            "topSpeedKmh": 351
-          },
-          "fact": "Michael Schumacher comprou uma EB110 Super Sport amarela em 1994."
+          "fact": "V12 3.5 com quatro turbos e tração integral; lançado em 1991, nos 110 anos de nascimento de Ettore Bugatti. Michael Schumacher comprou uma Super Sport amarela em 1994.",
+          "formerIds": [
+            "bugatti-eb110-super-sport"
+          ]
         }
       ]
     },
@@ -105,8 +92,8 @@
       "generations": [
         {
           "id": "bugatti-veyron-veyron-16-4",
-          "name": "Veyron 16.4",
-          "years": "2005–2011",
+          "name": "Veyron",
+          "years": "2005–2015",
           "rarity": "lendario",
           "tags": [
             "hipercarro",
@@ -116,59 +103,14 @@
             "hp": 1001,
             "zeroTo100": 2.5,
             "topSpeedKmh": 407,
-            "unitsProduced": 252
+            "unitsProduced": 450
           },
-          "fact": "Primeiro carro de série a passar de 1.000 cv e de 400 km/h."
-        },
-        {
-          "id": "bugatti-veyron-grand-sport",
-          "name": "Grand Sport",
-          "years": "2009–2015",
-          "rarity": "exotico",
-          "tags": [
-            "hipercarro",
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 1001,
-            "zeroTo100": 2.7,
-            "topSpeedKmh": 407,
-            "unitsProduced": 58
-          }
-        },
-        {
-          "id": "bugatti-veyron-super-sport",
-          "name": "Super Sport",
-          "years": "2010–2011",
-          "rarity": "exotico",
-          "tags": [
-            "hipercarro",
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 1200,
-            "zeroTo100": 2.5,
-            "topSpeedKmh": 415,
-            "unitsProduced": 48
-          },
-          "fact": "Chegou a 431 km/h em 2010, recorde de carro de série na época; os de rua são limitados a 415 km/h."
-        },
-        {
-          "id": "bugatti-veyron-grand-sport-vitesse",
-          "name": "Grand Sport Vitesse",
-          "years": "2012–2015",
-          "rarity": "exotico",
-          "tags": [
-            "hipercarro",
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 1200,
-            "zeroTo100": 2.6,
-            "topSpeedKmh": 410,
-            "unitsProduced": 92
-          },
-          "fact": "Com 408,84 km/h em 2013, foi o conversível mais rápido do mundo."
+          "fact": "Primeiro carro de série a passar de 1.000 cv e de 400 km/h. O Super Sport chegou a 431 km/h em 2010, recorde de carro de série na época.",
+          "formerIds": [
+            "bugatti-veyron-grand-sport",
+            "bugatti-veyron-super-sport",
+            "bugatti-veyron-grand-sport-vitesse"
+          ]
         }
       ]
     },
@@ -191,68 +133,13 @@
             "zeroTo100": 2.4,
             "topSpeedKmh": 420
           },
-          "fact": "Foram 500 Chiron ao todo, somando as versões; a velocidade máxima é limitada a 420 km/h."
-        },
-        {
-          "id": "bugatti-chiron-sport",
-          "name": "Sport",
-          "years": "2018–2022",
-          "rarity": "exotico",
-          "tags": [
-            "hipercarro",
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 1500,
-            "zeroTo100": 2.4,
-            "topSpeedKmh": 420
-          }
-        },
-        {
-          "id": "bugatti-chiron-super-sport-300",
-          "name": "Super Sport 300+",
-          "years": "2019–2022",
-          "rarity": "exotico",
-          "tags": [
-            "hipercarro",
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 1600,
-            "unitsProduced": 30
-          },
-          "fact": "O protótipo chegou a 490,484 km/h em 2019, primeiro carro de um fabricante a passar das 300 milhas por hora."
-        },
-        {
-          "id": "bugatti-chiron-pur-sport",
-          "name": "Pur Sport",
-          "years": "2020–2022",
-          "rarity": "exotico",
-          "tags": [
-            "hipercarro",
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 1500,
-            "zeroTo100": 2.3,
-            "topSpeedKmh": 350,
-            "unitsProduced": 60
-          }
-        },
-        {
-          "id": "bugatti-chiron-super-sport",
-          "name": "Super Sport",
-          "years": "2021–2022",
-          "rarity": "exotico",
-          "tags": [
-            "hipercarro",
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 1600,
-            "zeroTo100": 2.4,
-            "topSpeedKmh": 440
-          }
+          "fact": "Foram 500 Chiron, somando as versões. Um protótipo do Super Sport 300+ chegou a 490,484 km/h em 2019, o primeiro carro de um fabricante a passar das 300 mph.",
+          "formerIds": [
+            "bugatti-chiron-sport",
+            "bugatti-chiron-super-sport-300",
+            "bugatti-chiron-pur-sport",
+            "bugatti-chiron-super-sport"
+          ]
         }
       ]
     },

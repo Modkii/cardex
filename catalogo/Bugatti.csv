@@ -1,21 +1,13 @@
-﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações
-Type 35;Type 35;1924–1930;Mítico;pista;;;;;Um dos carros de corrida mais vitoriosos da história, com mais de mil vitórias nos anos 1920.;bugatti-type-35;
-Type 57;SC Atlantic;1936–1938;Mítico;;200;;;4;"Só quatro foram feitos; um deles, La Voiture Noire, sumiu na Segunda Guerra e nunca foi achado.";bugatti-type-57-sc-atlantic;
-Type 57;G Tank;1936–1937;Mítico;pista;;;;3;Venceu as 24 Horas de Le Mans de 1937.;bugatti-type-57-g-tank;
-EB110;GT;1991–1995;Mítico;hipercarro;560;3,46;342;;"V12 3.5 com quatro turbos e tração integral; lançado em 1991, nos 110 anos de nascimento de Ettore Bugatti.";bugatti-eb110-gt;Cerca de 95 unidades.
-EB110;Super Sport;1992–1995;Mítico;hipercarro;611;3,26;351;;Michael Schumacher comprou uma EB110 Super Sport amarela em 1994.;bugatti-eb110-super-sport;Cerca de 30 unidades.
-Veyron;Veyron 16.4;2005–2011;Lendário;hipercarro;1001;2,5;407;252;Primeiro carro de série a passar de 1.000 cv e de 400 km/h.;bugatti-veyron-veyron-16-4;Ao todo foram 450 Veyron: 300 cupês e 150 conversíveis.
-Veyron;Grand Sport;2009–2015;Exótico;hipercarro;1001;2,7;407;58;;bugatti-veyron-grand-sport;
-Veyron;Super Sport;2010–2011;Exótico;hipercarro;1200;2,5;415;48;"Chegou a 431 km/h em 2010, recorde de carro de série na época; os de rua são limitados a 415 km/h.";bugatti-veyron-super-sport;
-Veyron;Grand Sport Vitesse;2012–2015;Exótico;hipercarro;1200;2,6;410;92;Com 408,84 km/h em 2013, foi o conversível mais rápido do mundo.;bugatti-veyron-grand-sport-vitesse;
-Chiron;Chiron;2016–2022;Lendário;hipercarro;1500;2,4;420;;"Foram 500 Chiron ao todo, somando as versões; a velocidade máxima é limitada a 420 km/h.";bugatti-chiron;
-Chiron;Sport;2018–2022;Exótico;hipercarro;1500;2,4;420;;;bugatti-chiron-sport;"Não tenho as unidades; a raridade é palpite."
-Chiron;Super Sport 300+;2019–2022;Exótico;hipercarro;1600;;;30;O protótipo chegou a 490,484 km/h em 2019, primeiro carro de um fabricante a passar das 300 milhas por hora.;bugatti-chiron-super-sport-300;
-Chiron;Pur Sport;2020–2022;Exótico;hipercarro;1500;2,3;350;60;;bugatti-chiron-pur-sport;
-Chiron;Super Sport;2021–2022;Exótico;hipercarro;1600;2,4;440;;;bugatti-chiron-super-sport;"Não tenho as unidades; a raridade é palpite."
-Divo;Divo;2019–2021;Exótico;hipercarro;1500;2,4;380;40;Leva o nome de Albert Divo, que venceu a Targa Florio duas vezes pela Bugatti nos anos 1920.;bugatti-divo;
-La Voiture Noire;La Voiture Noire;2019;Mítico;hipercarro;1500;;;1;"Exemplar único, vendido por 11 milhões de euros antes dos impostos; era o carro novo mais caro do mundo.";bugatti-la-voiture-noire;
-Centodieci;Centodieci;2022;Exótico;hipercarro;1600;2,4;380;10;Homenagem à EB110: centodieci é 110 em italiano.;bugatti-centodieci;
-Bolide;Bolide;2024–2025;Exótico;pista;1600;;;40;;bugatti-bolide;Só de pista.
-W16 Mistral;W16 Mistral;2024–2025;Exótico;hipercarro;1600;;;99;"Último Bugatti de rua com o motor W16; em 2024 chegou a 453,91 km/h, recorde para conversíveis.";bugatti-w16-mistral;
-Tourbillon;Tourbillon;2026–hoje;Lendário;hipercarro;1800;2;445;250;Troca o W16 por um V16 aspirado feito com a Cosworth, ajudado por três motores elétricos.;bugatti-tourbillon;"Entregas previstas a partir de 2026; confira."
+﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações;IDs antigos
+Type 35;Type 35;1924–1930;Mítico;pista;;;;;Um dos carros de corrida mais vitoriosos da história, com mais de mil vitórias nos anos 1920.;bugatti-type-35;;
+Type 57;SC Atlantic;1936–1938;Mítico;;200;;;4;"Só quatro foram feitos; um deles, La Voiture Noire, sumiu na Segunda Guerra e nunca foi achado.";bugatti-type-57-sc-atlantic;;
+Type 57;G Tank;1936–1937;Mítico;pista;;;;3;Venceu as 24 Horas de Le Mans de 1937.;bugatti-type-57-g-tank;;
+EB110;EB110;1991–1995;Mítico;hipercarro;560;3,46;342;;"V12 3.5 com quatro turbos e tração integral; lançado em 1991, nos 110 anos de nascimento de Ettore Bugatti. Michael Schumacher comprou uma Super Sport amarela em 1994.";bugatti-eb110-gt;Junta GT (cerca de 95) e Super Sport (cerca de 30). Ficha do GT.;bugatti-eb110-super-sport
+Veyron;Veyron;2005–2015;Lendário;hipercarro;1001;2,5;407;450;Primeiro carro de série a passar de 1.000 cv e de 400 km/h. O Super Sport chegou a 431 km/h em 2010, recorde de carro de série na época.;bugatti-veyron-veyron-16-4;Junta Veyron 16.4, Grand Sport, Super Sport e Grand Sport Vitesse: 300 cupês e 150 conversíveis. Ficha do 16.4.;bugatti-veyron-grand-sport, bugatti-veyron-super-sport, bugatti-veyron-grand-sport-vitesse
+Chiron;Chiron;2016–2022;Lendário;hipercarro;1500;2,4;420;;Foram 500 Chiron, somando as versões. Um protótipo do Super Sport 300+ chegou a 490,484 km/h em 2019, o primeiro carro de um fabricante a passar das 300 mph.;bugatti-chiron;Junta Chiron, Sport, Super Sport 300+, Pur Sport e Super Sport. Ao todo, 500 unidades.;bugatti-chiron-sport, bugatti-chiron-super-sport-300, bugatti-chiron-pur-sport, bugatti-chiron-super-sport
+Divo;Divo;2019–2021;Exótico;hipercarro;1500;2,4;380;40;Leva o nome de Albert Divo, que venceu a Targa Florio duas vezes pela Bugatti nos anos 1920.;bugatti-divo;;
+La Voiture Noire;La Voiture Noire;2019;Mítico;hipercarro;1500;;;1;"Exemplar único, vendido por 11 milhões de euros antes dos impostos; era o carro novo mais caro do mundo.";bugatti-la-voiture-noire;;
+Centodieci;Centodieci;2022;Exótico;hipercarro;1600;2,4;380;10;Homenagem à EB110: centodieci é 110 em italiano.;bugatti-centodieci;;
+Bolide;Bolide;2024–2025;Exótico;pista;1600;;;40;;bugatti-bolide;Só de pista.;
+W16 Mistral;W16 Mistral;2024–2025;Exótico;hipercarro;1600;;;99;"Último Bugatti de rua com o motor W16; em 2024 chegou a 453,91 km/h, recorde para conversíveis.";bugatti-w16-mistral;;
+Tourbillon;Tourbillon;2026–hoje;Lendário;hipercarro;1800;2;445;250;Troca o W16 por um V16 aspirado feito com a Cosworth, ajudado por três motores elétricos.;bugatti-tourbillon;"Entregas previstas a partir de 2026; confira.";

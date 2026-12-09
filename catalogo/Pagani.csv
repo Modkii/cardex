@@ -1,21 +1,8 @@
-﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações
-Zonda;C12;1999–2002;Mítico;hipercarro;394;;;5;Juan Manuel Fangio, amigo de Horacio Pagani, apadrinhou o projeto e indicou os motores Mercedes.;pagani-zonda-c12;
-Zonda;C12 S;2000–2002;Exótico;hipercarro;550;;;15;;pagani-zonda-c12-s;
-Zonda;S 7.3;2002–2005;Exótico;hipercarro;555;3,7;335;;;pagani-zonda-s-7-3;"Não tenho as unidades; a raridade é palpite."
-Zonda;F;2005–2006;Exótico;hipercarro;602;3,6;345;25;O F homenageia Fangio.;pagani-zonda-f;
-Zonda;F Roadster;2006–2009;Exótico;hipercarro;650;;;25;;pagani-zonda-f-roadster;
-Zonda;Cinque;2009;Mítico;hipercarro;678;3,4;350;5;Cinque é cinco em italiano: foram 5 cupês e, depois, 5 roadsters.;pagani-zonda-cinque;
-Zonda;R;2009–2010;Exótico;pista;750;;;15;"Só de pista; fez 6min47s5 em Nürburgring em 2010.";pagani-zonda-r;
-Zonda;Cinque Roadster;2009–2010;Mítico;hipercarro;678;3,4;350;5;;pagani-zonda-cinque-roadster;
-Zonda;Tricolore;2010;Mítico;hipercarro;670;;;3;Homenagem à esquadrilha acrobática italiana Frecce Tricolori.;pagani-zonda-tricolore;
-Zonda;Revolución;2013;Mítico;pista;800;;;5;;pagani-zonda-revolucion;Só de pista.
-Zonda;HP Barchetta;2017;Mítico;hipercarro;800;;;3;"Três unidades; uma ficou com o próprio Horacio Pagani.";pagani-zonda-hp-barchetta;
-Huayra;Huayra;2011–2018;Lendário;hipercarro;730;;;100;"Leva o nome de Huayra-tata, deus do vento dos Andes; tem quatro abas móveis de aerodinâmica ativa.";pagani-huayra;
-Huayra;BC;2016–2019;Exótico;hipercarro;;;;20;BC são as iniciais de Benny Caiola, primeiro cliente e amigo de Horacio Pagani.;pagani-huayra-bc;
-Huayra;Roadster;2017–2019;Lendário;hipercarro;764;;;100;Raro caso de conversível mais leve que o cupê de origem.;pagani-huayra-roadster;
-Huayra;Roadster BC;2019–2022;Exótico;hipercarro;802;;;40;;pagani-huayra-roadster-bc;
-Huayra;Imola;2020;Mítico;hipercarro;827;;;5;;pagani-huayra-imola;
-Huayra;R;2021–2022;Exótico;pista;850;;;30;Só de pista, com um V12 aspirado que gira a 9.000 rpm.;pagani-huayra-r;
-Huayra;Codalunga;2022;Mítico;hipercarro;840;;;5;Cauda longa inspirada nos carros de Le Mans dos anos 60.;pagani-huayra-codalunga;
-Utopia;Utopia;2023–hoje;Exótico;hipercarro;864;;;99;Pode vir com câmbio manual de sete marchas, raridade entre os hipercarros.;pagani-utopia;
-Utopia;Roadster;2024–hoje;Lendário;hipercarro;864;;;130;;pagani-utopia-roadster;
+﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações;IDs antigos
+Zonda;Zonda;1999–2010;Exótico;hipercarro;602;3,6;345;;Juan Manuel Fangio, amigo de Horacio Pagani, apadrinhou o projeto e indicou os motores Mercedes. O F do Zonda F homenageia Fangio.;pagani-zonda-f;Junta C12, C12 S, S 7.3, F, F Roadster, Cinque (5 cupês e 5 roadsters) e Tricolore (3). Ficha do F.;pagani-zonda-c12, pagani-zonda-c12-s, pagani-zonda-s-7-3, pagani-zonda-f-roadster, pagani-zonda-cinque, pagani-zonda-cinque-roadster, pagani-zonda-tricolore
+Zonda;R;2009–2013;Exótico;pista;750;;;20;"Só de pista; fez 6min47s5 em Nürburgring em 2010.";pagani-zonda-r;Junta R e Revolución (5 unidades, 800 cv), os dois só de pista.;pagani-zonda-revolucion
+Zonda;HP Barchetta;2017;Mítico;hipercarro;800;;;3;"Três unidades; uma ficou com o próprio Horacio Pagani.";pagani-zonda-hp-barchetta;;
+Huayra;Huayra;2011–2022;Lendário;hipercarro;730;;;265;"Leva o nome de Huayra-tata, deus do vento dos Andes; tem quatro abas móveis de aerodinâmica ativa.";pagani-huayra;Junta Huayra, BC, Roadster, Roadster BC e Imola. Ficha do cupê de 2011.;pagani-huayra-bc, pagani-huayra-roadster, pagani-huayra-roadster-bc, pagani-huayra-imola
+Huayra;R;2021–2022;Exótico;pista;850;;;30;Só de pista, com um V12 aspirado que gira a 9.000 rpm.;pagani-huayra-r;;
+Huayra;Codalunga;2022;Mítico;hipercarro;840;;;5;Cauda longa inspirada nos carros de Le Mans dos anos 60.;pagani-huayra-codalunga;;
+Utopia;Utopia;2023–hoje;Lendário;hipercarro;864;;;229;Pode vir com câmbio manual de sete marchas, raridade entre os hipercarros.;pagani-utopia;Junta cupê (99) e Roadster (130). Raridade do Roadster, o mais numeroso.;pagani-utopia-roadster

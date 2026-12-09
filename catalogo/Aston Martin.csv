@@ -1,58 +1,31 @@
-﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações
-DBR1;DBR1;1956–1959;Mítico;pista;;;;5;Venceu as 24 Horas de Le Mans e o Mundial de Carros Esporte em 1959.;aston-martin-dbr1;
-DB4;DB4;1958–1963;Lendário;;240;;;;;aston-martin-db4;Cerca de 1.100 unidades.
-DB4;GT;1959–1963;Mítico;;;;;75;;aston-martin-db4-gt;
-DB4;GT Zagato;1960–1963;Mítico;;;;;19;"Só 19 foram feitos na época; décadas depois, a fábrica fez séries de continuação.";aston-martin-db4-gt-zagato;
-DB5;DB5;1963–1965;Lendário;;286;;;;É o carro de James Bond desde 007 contra Goldfinger, de 1964.;aston-martin-db5;Cerca de 1.060 unidades, somando as carrocerias.
-DB6;DB6;1965–1970;Lendário;;286;;;;A traseira cortada, com um pequeno spoiler, deixou o carro mais estável em alta velocidade.;aston-martin-db6;Cerca de 1.780 unidades.
-DBS (1967);DBS (1967);1967–1972;Lendário;;;;;;É o carro de James Bond em 007 a Serviço Secreto de Sua Majestade, de 1969.;aston-martin-dbs-1967;"Não tenho as unidades; a raridade é palpite."
-V8 Vantage (1977);V8 Vantage (1977);1977–1989;Exótico;;;;;;"Chamado de primeiro supercarro britânico; aparece em 007 Marcado para a Morte, de 1987.";aston-martin-v8-vantage-1977;Cerca de 530 unidades, sem certeza.
-DB7;DB7;1994–1999;Lendário;;340;;;;Salvou a Aston Martin: com cerca de 7 mil unidades, vendeu mais que todos os DB anteriores somados.;aston-martin-db7;Seis cilindros com compressor.
-DB7;Vantage;1999–2003;Épico;;420;5;298;;Estreou o V12 que equiparia os Aston Martin por mais de vinte anos.;aston-martin-db7-vantage;
-DB7;Zagato;2002–2003;Exótico;;441;;;99;;aston-martin-db7-zagato;
-V12 Vanquish;V12 Vanquish;2001–2005;Épico;;466;5;306;1492;É o carro de James Bond em 007 Um Novo Dia para Morrer, de 2002.;aston-martin-v12-vanquish;
-V12 Vanquish;S;2004–2007;Épico;;528;4,8;321;1086;;aston-martin-v12-vanquish-s;
-DB9;DB9;2004–2016;Raro;;456;4,9;300;;Primeiro modelo feito na fábrica de Gaydon.;aston-martin-db9;"Total da linha DB9: cerca de 16.500. Ficha de 2004; as últimas tinham 547 cv."
-DB9;Volante;2005–2016;Raro;;456;;;;;aston-martin-db9-volante;
-DB9;DBR9;2005–2008;Mítico;pista;;;;;Venceu a classe GT1 em Le Mans em 2007 e 2008.;aston-martin-db9-dbr9;
-Vantage (2005);V8 Vantage;2005–2017;Raro;;385;5;280;;;aston-martin-vantage-2005-v8-vantage;"Ficha do 4.3; a partir de 2008, 4.7 com 426 cv."
-Vantage (2005);V8 Vantage Roadster;2007–2017;Raro;;385;;;;;aston-martin-vantage-2005-v8-vantage-roadster;
-Vantage (2005);V12 Vantage;2009–2013;Épico;;517;4,2;305;;O V12 do DBS no menor carro da marca, só com câmbio manual.;aston-martin-vantage-2005-v12-vantage;Cerca de 1.200 unidades.
-Vantage (2005);V8 Vantage S;2011–2017;Épico;;436;;305;;;aston-martin-vantage-2005-v8-vantage-s;
-Vantage (2005);V12 Zagato;2012–2013;Exótico;;517;;;;;aston-martin-vantage-2005-v12-zagato;Cerca de 60 unidades, sem certeza.
-Vantage (2005);GTE;2012–2017;Mítico;pista;;;;;Venceu a classe GTE Pro em Le Mans em 2017, com o brasileiro Daniel Serra no trio.;aston-martin-vantage-2005-gte;
-Vantage (2005);V12 Vantage S;2013–2018;Épico;;573;3,9;330;;;aston-martin-vantage-2005-v12-vantage-s;
-Vantage (2005);GT12;2015;Lendário;;600;;;100;;aston-martin-vantage-2005-gt12;
-Vantage (2005);GT8;2016–2017;Lendário;;446;;;150;;aston-martin-vantage-2005-gt8;
-DBS V12;DBS V12;2007–2012;Épico;;517;4,3;307;;Estreou com James Bond em 007 Cassino Royale, de 2006, antes de chegar às lojas.;aston-martin-dbs-v12;
-One-77;One-77;2009–2012;Exótico;hipercarro;760;3,7;354;77;"Foram 77 unidades; o V12 7.3 era o motor aspirado de rua mais potente do mundo na época.";aston-martin-one-77;
-Vanquish;Vanquish;2012–2018;Épico;;573;4,1;295;;Carroceria toda de fibra de carbono.;aston-martin-vanquish;
-Vanquish;Zagato;2016–2018;Exótico;;603;3,5;323;99;;aston-martin-vanquish-zagato;"99 cupês; houve também Volante, Speedster e Shooting Brake."
-Vanquish;S;2016–2018;Épico;;603;3,5;323;;;aston-martin-vanquish-s;
-Vanquish;Vanquish (2024);2024–hoje;Épico;;835;3,3;345;;"V12 biturbo de 835 cv; a produção é limitada a menos de mil carros por ano.";aston-martin-vanquish-vanquish-2024;
-Vulcan;Vulcan;2015–2016;Exótico;pista;831;;;24;"Só de pista, com um V12 7.0 aspirado; foram 24 unidades.";aston-martin-vulcan;
-DB10;DB10;2015;Exótico;;;;;10;Feito só para o filme 007 contra Spectre: foram 10 unidades.;aston-martin-db10;
-DB11;V12;2016–2018;Raro;;608;3,9;322;;Primeiro Aston Martin da era dos motores turbo.;aston-martin-db11-v12;
-DB11;V8;2017–2023;Raro;;510;4;300;;Usa o V8 biturbo fornecido pela Mercedes-AMG.;aston-martin-db11-v8;
-DB11;Volante;2018–2023;Épico;;510;4,1;300;;;aston-martin-db11-volante;
-DB11;AMR;2018–2023;Épico;;639;3,7;334;;;aston-martin-db11-amr;
-Vantage;Vantage;2018–2023;Raro;;510;3,6;314;;;aston-martin-vantage;
-Vantage;GTE;2018–2023;Mítico;pista;;;;;Venceu a classe GTE Pro em Le Mans em 2020.;aston-martin-vantage-gte;
-Vantage;AMR;2019–2020;Lendário;;510;4;314;200;Série de 200 unidades com câmbio manual de sete marchas.;aston-martin-vantage-amr;
-Vantage;F1 Edition;2021–2023;Épico;;535;3,6;314;;Derivado do safety car da Fórmula 1.;aston-martin-vantage-f1-edition;
-Vantage;V12 Vantage;2022;Lendário;;700;3,5;322;333;;aston-martin-vantage-v12-vantage;
-Vantage;Vantage (2024);2024–hoje;Raro;;665;3,5;325;;;aston-martin-vantage-vantage-2024;
-Vantage;GT3;2024–hoje;Mítico;pista;;;;;Venceu as 24 Horas de Spa de 2024.;aston-martin-vantage-gt3;
-DBS Superleggera;DBS Superleggera;2018–2023;Épico;;725;3,4;340;;;aston-martin-dbs-superleggera;
-DBS Superleggera;Volante;2019–2023;Épico;;725;3,6;340;;;aston-martin-dbs-superleggera-volante;
-DBS Superleggera;770 Ultimate;2023;Lendário;;770;3,4;340;300;Despedida do DBS: 300 cupês e 199 Volantes.;aston-martin-dbs-superleggera-770-ultimate;
-Valkyrie;Valkyrie;2021–2024;Lendário;hipercarro;1155;;;150;"Projetado com Adrian Newey, da Red Bull; o V12 Cosworth aspirado gira a 11.100 rpm.";aston-martin-valkyrie;
-Valkyrie;AMR Pro;2022–2023;Exótico;pista;1014;;;40;;aston-martin-valkyrie-amr-pro;Só de pista.
-Valkyrie;Spider;2022–2024;Exótico;hipercarro;1155;;;85;;aston-martin-valkyrie-spider;
-Valkyrie;AMR-LMH;2025–hoje;Mítico;pista;;;;;"Corre na classe principal do Mundial de Endurance e da IMSA; é derivado do Valkyrie de rua.";aston-martin-valkyrie-amr-lmh;
-V12 Speedster;V12 Speedster;2021;Exótico;;700;;;88;;aston-martin-v12-speedster;
-Valour;Valour;2023–2024;Lendário;;715;;;110;"V12 biturbo com câmbio manual; foram 110, pelos 110 anos da marca.";aston-martin-valour;
-DB12;DB12;2023–hoje;Raro;;680;3,6;325;;;aston-martin-db12;
-DB12;Volante;2023–hoje;Épico;;680;3,7;325;;;aston-martin-db12-volante;
-Valiant;Valiant;2024–2025;Exótico;;745;;;38;Nasceu de um pedido de Fernando Alonso por um Valour mais leve e voltado para a pista.;aston-martin-valiant;
-Valhalla;Valhalla;2025–hoje;Lendário;hipercarro;1079;2,5;350;999;Primeiro Aston Martin de série com motor central e o primeiro híbrido plug-in da marca.;aston-martin-valhalla;
+﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações;IDs antigos
+DBR1;DBR1;1956–1959;Mítico;pista;;;;5;Venceu as 24 Horas de Le Mans e o Mundial de Carros Esporte em 1959.;aston-martin-dbr1;;
+DB4;DB4;1958–1963;Lendário;;240;;;;;aston-martin-db4;Junta DB4 (cerca de 1.100) e DB4 GT (75).;aston-martin-db4-gt
+DB4;GT Zagato;1960–1963;Mítico;;;;;19;"Só 19 foram feitos na época; décadas depois, a fábrica fez séries de continuação.";aston-martin-db4-gt-zagato;;
+DB5;DB5;1963–1965;Lendário;;286;;;;É o carro de James Bond desde 007 contra Goldfinger, de 1964.;aston-martin-db5;Cerca de 1.060 unidades, somando as carrocerias.;
+DB6;DB6;1965–1970;Lendário;;286;;;;A traseira cortada, com um pequeno spoiler, deixou o carro mais estável em alta velocidade.;aston-martin-db6;Cerca de 1.780 unidades.;
+DBS (1967);DBS (1967);1967–1972;Lendário;;;;;;É o carro de James Bond em 007 a Serviço Secreto de Sua Majestade, de 1969.;aston-martin-dbs-1967;"Não tenho as unidades; a raridade é palpite.";
+V8 Vantage (1977);V8 Vantage (1977);1977–1989;Exótico;;;;;;"Chamado de primeiro supercarro britânico; aparece em 007 Marcado para a Morte, de 1987.";aston-martin-v8-vantage-1977;Cerca de 530 unidades, sem certeza.;
+DB7;DB7;1994–2003;Épico;;420;5;298;;Salvou a Aston Martin: com cerca de 7 mil unidades, vendeu mais que todos os DB anteriores somados. O Vantage estreou o V12 que equiparia a marca por mais de vinte anos.;aston-martin-db7;Junta DB7 (seis cilindros com compressor), DB7 Vantage (V12) e DB7 Zagato (99 unidades). Ficha e raridade do Vantage.;aston-martin-db7-vantage, aston-martin-db7-zagato
+V12 Vanquish;V12 Vanquish;2001–2007;Épico;;466;5;306;2578;É o carro de James Bond em 007 Um Novo Dia para Morrer, de 2002.;aston-martin-v12-vanquish;Junta V12 Vanquish e Vanquish S.;aston-martin-v12-vanquish-s
+DB9;DB9;2004–2016;Raro;;456;4,9;300;;Primeiro modelo feito na fábrica de Gaydon.;aston-martin-db9;"Junta cupê e Volante. Total da linha DB9: cerca de 16.500. Ficha de 2004; as últimas tinham 547 cv.";aston-martin-db9-volante
+DB9;DBR9;2005–2008;Mítico;pista;;;;;Venceu a classe GT1 em Le Mans em 2007 e 2008.;aston-martin-db9-dbr9;;
+Vantage (2005);Vantage (2005);2005–2018;Raro;;385;5;280;;O V12 Vantage pôs o V12 do DBS no menor carro da marca, só com câmbio manual.;aston-martin-vantage-2005-v8-vantage;"Junta V8 Vantage, V8 Vantage S, V12 Vantage, V12 Vantage S, GT8, GT12 e V12 Zagato, cupês e roadsters. Ficha do V8 4.3; a partir de 2008, 4.7 com 426 cv.";aston-martin-vantage-2005-v8-vantage-roadster, aston-martin-vantage-2005-v12-vantage, aston-martin-vantage-2005-v8-vantage-s, aston-martin-vantage-2005-v12-zagato, aston-martin-vantage-2005-v12-vantage-s, aston-martin-vantage-2005-gt12, aston-martin-vantage-2005-gt8
+Vantage (2005);GTE;2012–2017;Mítico;pista;;;;;Venceu a classe GTE Pro em Le Mans em 2017, com o brasileiro Daniel Serra no trio.;aston-martin-vantage-2005-gte;;
+DBS V12;DBS V12;2007–2012;Épico;;517;4,3;307;;Estreou com James Bond em 007 Cassino Royale, de 2006, antes de chegar às lojas.;aston-martin-dbs-v12;;
+One-77;One-77;2009–2012;Exótico;hipercarro;760;3,7;354;77;"Foram 77 unidades; o V12 7.3 era o motor aspirado de rua mais potente do mundo na época.";aston-martin-one-77;;
+Vanquish;Vanquish (2012);2012–2018;Épico;;573;4,1;295;;Carroceria toda de fibra de carbono.;aston-martin-vanquish;"Junta Vanquish, Vanquish S e Vanquish Zagato (99 cupês; houve também Volante, Speedster e Shooting Brake).";aston-martin-vanquish-zagato, aston-martin-vanquish-s
+Vanquish;Vanquish (2024);2024–hoje;Épico;;835;3,3;345;;"V12 biturbo de 835 cv; a produção é limitada a menos de mil carros por ano.";aston-martin-vanquish-vanquish-2024;;
+Vulcan;Vulcan;2015–2016;Exótico;pista;831;;;24;"Só de pista, com um V12 7.0 aspirado; foram 24 unidades.";aston-martin-vulcan;;
+DB10;DB10;2015;Exótico;;;;;10;Feito só para o filme 007 contra Spectre: foram 10 unidades.;aston-martin-db10;;
+DB11;DB11;2016–2023;Raro;;510;4;300;;Primeiro Aston Martin da era dos motores turbo. O V8 biturbo é fornecido pela Mercedes-AMG.;aston-martin-db11-v8;Junta DB11 V12, V8, Volante e AMR. Ficha do V8.;aston-martin-db11-v12, aston-martin-db11-volante, aston-martin-db11-amr
+Vantage;Vantage;2018–hoje;Raro;;510;3,6;314;;A versão F1 Edition deriva do safety car da Fórmula 1.;aston-martin-vantage;Junta Vantage, AMR (200, câmbio manual), F1 Edition, V12 Vantage (333) e a reestilização de 2024 (665 cv). Ficha de 2018.;aston-martin-vantage-amr, aston-martin-vantage-f1-edition, aston-martin-vantage-v12-vantage, aston-martin-vantage-vantage-2024
+Vantage;Vantage de corrida;2018–hoje;Mítico;pista;;;;;Venceu a classe GTE Pro em Le Mans em 2020 e, já como GT3, as 24 Horas de Spa de 2024.;aston-martin-vantage-gte;Junta GTE e GT3.;aston-martin-vantage-gt3
+DBS Superleggera;DBS Superleggera;2018–2023;Épico;;725;3,4;340;;A despedida, o 770 Ultimate, teve 300 cupês e 199 Volantes.;aston-martin-dbs-superleggera;Junta cupê, Volante e 770 Ultimate.;aston-martin-dbs-superleggera-volante, aston-martin-dbs-superleggera-770-ultimate
+Valkyrie;Valkyrie;2021–2024;Lendário;hipercarro;1155;;;235;"Projetado com Adrian Newey, da Red Bull; o V12 Cosworth aspirado gira a 11.100 rpm.";aston-martin-valkyrie;Junta cupê e Spider.;aston-martin-valkyrie-spider
+Valkyrie;Valkyrie de corrida;2022–hoje;Mítico;pista;;;;;"Corre na classe principal do Mundial de Endurance e da IMSA; é derivado do Valkyrie de rua.";aston-martin-valkyrie-amr-lmh;Junta o AMR-LMH, de corrida, e o AMR Pro, só de pista (40 unidades, 1.014 cv).;aston-martin-valkyrie-amr-pro
+V12 Speedster;V12 Speedster;2021;Exótico;;700;;;88;;aston-martin-v12-speedster;;
+Valour;Valour;2023–2024;Lendário;;715;;;110;"V12 biturbo com câmbio manual; foram 110, pelos 110 anos da marca.";aston-martin-valour;;
+DB12;DB12;2023–hoje;Raro;;680;3,6;325;;;aston-martin-db12;Junta cupê e Volante.;aston-martin-db12-volante
+Valiant;Valiant;2024–2025;Exótico;;745;;;38;Nasceu de um pedido de Fernando Alonso por um Valour mais leve e voltado para a pista.;aston-martin-valiant;;
+Valhalla;Valhalla;2025–hoje;Lendário;hipercarro;1079;2,5;350;999;Primeiro Aston Martin de série com motor central e o primeiro híbrido plug-in da marca.;aston-martin-valhalla;;

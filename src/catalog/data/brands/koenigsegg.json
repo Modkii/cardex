@@ -68,36 +68,11 @@
             "zeroTo100": 3.2,
             "topSpeedKmh": 395
           },
-          "fact": "Primeiro Koenigsegg com motor próprio e homologado para os Estados Unidos."
-        },
-        {
-          "id": "koenigsegg-ccx-ccxr",
-          "name": "CCXR",
-          "years": "2007–2010",
-          "rarity": "exotico",
-          "tags": [
-            "hipercarro",
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 1018
-          },
-          "fact": "Rende 1.018 cv com etanol E85."
-        },
-        {
-          "id": "koenigsegg-ccx-ccxr-trevita",
-          "name": "CCXR Trevita",
-          "years": "2009",
-          "rarity": "mitico",
-          "tags": [
-            "hipercarro",
-            "anos-2000"
-          ],
-          "specs": {
-            "hp": 1018,
-            "unitsProduced": 2
-          },
-          "fact": "Só duas existem; a fibra de carbono tem um acabamento branco que brilha como diamante."
+          "fact": "Primeiro Koenigsegg com motor próprio e homologado para os Estados Unidos. O CCXR rende 1.018 cv com etanol E85.",
+          "formerIds": [
+            "koenigsegg-ccx-ccxr",
+            "koenigsegg-ccx-ccxr-trevita"
+          ]
         }
       ]
     },
@@ -109,7 +84,7 @@
         {
           "id": "koenigsegg-agera",
           "name": "Agera",
-          "years": "2010–2013",
+          "years": "2010–2018",
           "rarity": "exotico",
           "tags": [
             "hipercarro",
@@ -117,36 +92,13 @@
           ],
           "specs": {
             "hp": 960
-          }
-        },
-        {
-          "id": "koenigsegg-agera-r",
-          "name": "R",
-          "years": "2011–2014",
-          "rarity": "exotico",
-          "tags": [
-            "hipercarro",
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 1140,
-            "zeroTo100": 2.8,
-            "unitsProduced": 18
-          }
-        },
-        {
-          "id": "koenigsegg-agera-s",
-          "name": "S",
-          "years": "2012–2014",
-          "rarity": "mitico",
-          "tags": [
-            "hipercarro",
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 1030,
-            "unitsProduced": 5
-          }
+          },
+          "fact": "Em 2017, o Agera RS fez média de 447 km/h numa estrada de Nevada, recorde de carro de série.",
+          "formerIds": [
+            "koenigsegg-agera-r",
+            "koenigsegg-agera-s",
+            "koenigsegg-agera-rs"
+          ]
         },
         {
           "id": "koenigsegg-agera-one-1",
@@ -162,21 +114,6 @@
             "unitsProduced": 6
           },
           "fact": "O nome vem da relação de 1 cv por quilo: 1.360 cv para 1.360 kg."
-        },
-        {
-          "id": "koenigsegg-agera-rs",
-          "name": "RS",
-          "years": "2015–2018",
-          "rarity": "exotico",
-          "tags": [
-            "hipercarro",
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 1176,
-            "unitsProduced": 25
-          },
-          "fact": "Em 2017 fez média de 447 km/h numa estrada de Nevada, recorde de carro de série."
         }
       ]
     },
@@ -220,21 +157,10 @@
           "specs": {
             "hp": 1600
           },
-          "fact": "Leva o nome de Jesko von Koenigsegg, pai do fundador."
-        },
-        {
-          "id": "koenigsegg-jesko-absolut",
-          "name": "Absolut",
-          "years": "2021–hoje",
-          "rarity": "exotico",
-          "tags": [
-            "hipercarro",
-            "anos-2020"
-          ],
-          "specs": {
-            "hp": 1600
-          },
-          "fact": "Versão de baixo arrasto, feita para ser o Koenigsegg mais rápido de todos."
+          "fact": "Leva o nome de Jesko von Koenigsegg, pai do fundador. O Absolut, de baixo arrasto, foi feito para ser o Koenigsegg mais rápido de todos.",
+          "formerIds": [
+            "koenigsegg-jesko-absolut"
+          ]
         }
       ]
     },

@@ -1,45 +1,24 @@
-﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações
-M6GT;M6GT;1969–1970;Mítico;;;;;3;"Projeto de carro de rua de Bruce McLaren, que usava um no dia a dia; parou com a morte dele em 1970.";mclaren-m6gt;
-F1;F1;1992–1998;Mítico;hipercarro;627;3,2;386;64;O motorista senta no meio, com um passageiro de cada lado. Com 386 km/h, foi o carro de série mais rápido do mundo.;mclaren-f1;"64 de rua; ao todo foram 106 F1."
-F1;GTR;1995–1996;Mítico;pista;600;;;18;Venceu as 24 Horas de Le Mans de 1995 na estreia, à frente dos protótipos.;mclaren-f1-gtr;
-F1;LM;1995;Mítico;hipercarro;680;;;5;Cinco unidades, uma para cada F1 GTR que terminou Le Mans em 1995.;mclaren-f1-lm;
-F1;GT;1997;Mítico;hipercarro;627;;;3;Versão de rua de cauda longa, feita para homologar o GTR de 1997.;mclaren-f1-gt;
-F1;GTR Longtail;1997;Mítico;pista;600;;;10;;mclaren-f1-gtr-longtail;
-12C;MP4-12C;2011–2014;Épico;;600;3,3;330;;Primeiro carro de série da McLaren Automotive, com chassi monobloco de fibra de carbono.;mclaren-12c-mp4-12c;
-12C;12C GT3;2011–2014;Mítico;pista;;;;;;mclaren-12c-12c-gt3;
-12C;12C Spider;2012–2014;Épico;;625;3,1;329;;;mclaren-12c-12c-spider;
-P1;P1;2013–2015;Lendário;hipercarro;916;2,8;350;375;Formou com a LaFerrari e o Porsche 918 Spyder a trindade dos hipercarros híbridos.;mclaren-p1;
-P1;GTR;2015–2016;Exótico;pista;1000;;;58;;mclaren-p1-gtr;Só de pista.
-P1;LM;2016–2017;Mítico;hipercarro;1000;;;5;"Conversão da Lanzante que tornou o P1 GTR emplacável; fez 6min43s2 em Nürburgring em 2017.";mclaren-p1-lm;
-650S;650S;2014–2017;Épico;;650;3;333;;;mclaren-650s;
-650S;Spider;2014–2017;Épico;;650;3;329;;;mclaren-650s-spider;
-650S;GT3;2014–2018;Mítico;pista;;;;;;mclaren-650s-gt3;
-650S;675LT;2015–2017;Lendário;;675;2,9;330;500;LT é Longtail, homenagem ao F1 GTR de cauda longa de 1997.;mclaren-650s-675lt;
-650S;675LT Spider;2016–2017;Lendário;;675;2,9;326;500;;mclaren-650s-675lt-spider;
-Sports Series;570S;2015–2021;Raro;;570;3,2;328;;;mclaren-sports-series-570s;"Raridade é palpite; não tenho o total de produção."
-Sports Series;540C;2015–2021;Épico;;540;3,5;320;;;mclaren-sports-series-540c;
-Sports Series;570GT;2016–2021;Épico;;570;3,4;328;;;mclaren-sports-series-570gt;
-Sports Series;570S GT4;2016–2021;Mítico;pista;;;;;;mclaren-sports-series-570s-gt4;
-Sports Series;570S Spider;2017–2021;Épico;;570;3,2;328;;;mclaren-sports-series-570s-spider;
-Sports Series;600LT;2018–2020;Épico;;600;2,9;328;;Os escapamentos saem por cima, logo atrás da cabine.;mclaren-sports-series-600lt;
-Sports Series;600LT Spider;2019–2020;Épico;;600;2,9;324;;;mclaren-sports-series-600lt-spider;
-Sports Series;620R;2020;Lendário;;620;2,9;322;;Versão de rua do 570S GT4 de corrida.;mclaren-sports-series-620r;Unidades: 225 ou 350, conforme a fonte.
-720S;720S;2017–2023;Raro;;720;2,9;341;;As portas levam parte do teto ao abrir.;mclaren-720s;"Raridade é palpite; não tenho o total de produção."
-720S;Spider;2019–2023;Épico;;720;2,9;341;;;mclaren-720s-spider;
-720S;GT3;2019–2023;Mítico;pista;;;;;;mclaren-720s-gt3;
-720S;765LT;2020–2021;Lendário;;765;2,8;330;765;;mclaren-720s-765lt;
-720S;765LT Spider;2021–2022;Lendário;;765;2,8;330;765;;mclaren-720s-765lt-spider;
-Senna;Senna;2018–2019;Lendário;hipercarro;800;2,8;335;500;Leva o nome de Ayrton Senna, tricampeão de Fórmula 1 pela McLaren.;mclaren-senna;
-Senna;GTR;2019–2020;Exótico;pista;825;;;75;;mclaren-senna-gtr;Só de pista.
-Senna;LM;2020;Exótico;hipercarro;825;;;;;mclaren-senna-lm;Cerca de 20 unidades, sem certeza.
-GT;GT;2019–2023;Épico;;620;3,2;326;;;mclaren-gt;
-GT;GTS;2024–hoje;Épico;;635;3,2;326;;;mclaren-gt-gts;
-Speedtail;Speedtail;2020–2021;Lendário;hipercarro;1070;;403;106;Três lugares com o motorista no meio, como no F1. Foram 106, o total de F1 produzidos.;mclaren-speedtail;
-Elva;Elva;2020–2021;Lendário;;815;;;149;"Roadster sem teto e sem vidros laterais; o para-brisa era opcional.";mclaren-elva;
-Sabre;Sabre;2020–2021;Exótico;;835;;;15;Feito pela divisão MSO só para os Estados Unidos.;mclaren-sabre;
-Artura;Artura;2021–hoje;Raro;;680;3;330;;Primeiro McLaren híbrido plug-in de produção normal, com um V6 no lugar do V8.;mclaren-artura;Raridade é palpite.
-Artura;Spider;2024–hoje;Épico;;700;3;330;;;mclaren-artura-spider;
-Solus GT;Solus GT;2023;Exótico;pista;840;;;25;"Nasceu como carro virtual do jogo Gran Turismo Sport; tem um só lugar e motor V10.";mclaren-solus-gt;Só de pista.
-750S;750S;2023–hoje;Épico;;750;2,8;332;;;mclaren-750s;
-750S;Spider;2023–hoje;Épico;;750;2,8;332;;;mclaren-750s-spider;
-W1;W1;2025–hoje;Lendário;hipercarro;1275;2,7;350;399;Sucessor do F1 e do P1 na linhagem dos hipercarros da McLaren.;mclaren-w1;
+﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações;IDs antigos
+M6GT;M6GT;1969–1970;Mítico;;;;;3;"Projeto de carro de rua de Bruce McLaren, que usava um no dia a dia; parou com a morte dele em 1970.";mclaren-m6gt;;
+F1;F1;1992–1998;Mítico;hipercarro;627;3,2;386;72;O motorista senta no meio, com um passageiro de cada lado. Com 386 km/h, foi o carro de série mais rápido do mundo.;mclaren-f1;Junta as versões de rua: F1 (64), F1 LM (5) e F1 GT (3, de cauda longa). Ao todo foram 106 F1, contando os de corrida.;mclaren-f1-lm, mclaren-f1-gt
+F1;GTR;1995–1997;Mítico;pista;600;;;28;Venceu as 24 Horas de Le Mans de 1995 na estreia, à frente dos protótipos.;mclaren-f1-gtr;Junta GTR e GTR Longtail.;mclaren-f1-gtr-longtail
+12C;12C;2011–2014;Épico;;600;3,3;330;;Primeiro carro de série da McLaren Automotive, com chassi monobloco de fibra de carbono.;mclaren-12c-mp4-12c;Junta MP4-12C e 12C Spider.;mclaren-12c-12c-spider
+12C;12C GT3;2011–2014;Mítico;pista;;;;;;mclaren-12c-12c-gt3;;
+P1;P1;2013–2017;Lendário;hipercarro;916;2,8;350;380;Formou com a LaFerrari e o Porsche 918 Spyder a trindade dos hipercarros híbridos. O P1 LM, da Lanzante, fez 6min43s2 em Nürburgring em 2017.;mclaren-p1;Junta P1 e P1 LM, a conversão emplacável do P1 GTR feita pela Lanzante.;mclaren-p1-lm
+P1;GTR;2015–2016;Exótico;pista;1000;;;58;;mclaren-p1-gtr;Só de pista.;
+650S;650S;2014–2017;Épico;;650;3;333;;No 675LT, LT é Longtail, homenagem ao F1 GTR de cauda longa de 1997.;mclaren-650s;Junta 650S, 650S Spider, 675LT e 675LT Spider (500 de cada LT).;mclaren-650s-spider, mclaren-650s-675lt, mclaren-650s-675lt-spider
+650S;GT3;2014–2018;Mítico;pista;;;;;;mclaren-650s-gt3;;
+Sports Series;570S;2015–2021;Raro;;570;3,2;328;;No 600LT, os escapamentos saem por cima, logo atrás da cabine.;mclaren-sports-series-570s;"Junta 570S, 540C, 570GT, 570S Spider, 600LT, 600LT Spider e 620R (versão de rua do 570S GT4). Raridade é palpite; não tenho o total de produção.";mclaren-sports-series-540c, mclaren-sports-series-570gt, mclaren-sports-series-570s-spider, mclaren-sports-series-600lt, mclaren-sports-series-600lt-spider, mclaren-sports-series-620r
+Sports Series;570S GT4;2016–2021;Mítico;pista;;;;;;mclaren-sports-series-570s-gt4;;
+720S;720S;2017–2023;Raro;;720;2,9;341;;As portas levam parte do teto ao abrir.;mclaren-720s;"Junta 720S, 720S Spider, 765LT e 765LT Spider. Raridade é palpite; não tenho o total de produção.";mclaren-720s-spider, mclaren-720s-765lt, mclaren-720s-765lt-spider
+720S;GT3;2019–2023;Mítico;pista;;;;;;mclaren-720s-gt3;;
+Senna;Senna;2018–2020;Lendário;hipercarro;800;2,8;335;;Leva o nome de Ayrton Senna, tricampeão de Fórmula 1 pela McLaren.;mclaren-senna;Junta Senna (500) e Senna LM (cerca de 20, sem certeza).;mclaren-senna-lm
+Senna;GTR;2019–2020;Exótico;pista;825;;;75;;mclaren-senna-gtr;Só de pista.;
+GT;GT;2019–hoje;Épico;;620;3,2;326;;;mclaren-gt;Junta GT e GTS (2024).;mclaren-gt-gts
+Speedtail;Speedtail;2020–2021;Lendário;hipercarro;1070;;403;106;Três lugares com o motorista no meio, como no F1. Foram 106, o total de F1 produzidos.;mclaren-speedtail;;
+Elva;Elva;2020–2021;Lendário;;815;;;149;"Roadster sem teto e sem vidros laterais; o para-brisa era opcional.";mclaren-elva;;
+Sabre;Sabre;2020–2021;Exótico;;835;;;15;Feito pela divisão MSO só para os Estados Unidos.;mclaren-sabre;;
+Artura;Artura;2021–hoje;Raro;;680;3;330;;Primeiro McLaren híbrido plug-in de produção normal, com um V6 no lugar do V8.;mclaren-artura;Junta cupê e Spider. Raridade é palpite.;mclaren-artura-spider
+Solus GT;Solus GT;2023;Exótico;pista;840;;;25;"Nasceu como carro virtual do jogo Gran Turismo Sport; tem um só lugar e motor V10.";mclaren-solus-gt;Só de pista.;
+750S;750S;2023–hoje;Épico;;750;2,8;332;;;mclaren-750s;Junta cupê e Spider.;mclaren-750s-spider
+W1;W1;2025–hoje;Lendário;hipercarro;1275;2,7;350;399;Sucessor do F1 e do P1 na linhagem dos hipercarros da McLaren.;mclaren-w1;;

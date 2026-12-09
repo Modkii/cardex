@@ -1,17 +1,11 @@
-﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações
-CC8S;CC8S;2002–2003;Mítico;hipercarro;655;;;6;"Primeiro Koenigsegg de série; estreou as portas que giram para fora e para cima.";koenigsegg-cc8s;
-CCR;CCR;2004–2006;Exótico;hipercarro;806;;;14;Chegou a 387,87 km/h em Nardò em 2005 e tirou do McLaren F1 o recorde de carro de série mais rápido.;koenigsegg-ccr;
-CCX;CCX;2006–2010;Exótico;hipercarro;806;3,2;395;;Primeiro Koenigsegg com motor próprio e homologado para os Estados Unidos.;koenigsegg-ccx;Cerca de 30 unidades, sem certeza.
-CCX;CCXR;2007–2010;Exótico;hipercarro;1018;;;;Rende 1.018 cv com etanol E85.;koenigsegg-ccx-ccxr;Unidades: menos de 10, sem certeza. Se confirmar, seria Mítico.
-CCX;CCXR Trevita;2009;Mítico;hipercarro;1018;;;2;"Só duas existem; a fibra de carbono tem um acabamento branco que brilha como diamante.";koenigsegg-ccx-ccxr-trevita;
-Agera;Agera;2010–2013;Exótico;hipercarro;960;;;;;koenigsegg-agera;"Não tenho as unidades; a raridade é palpite."
-Agera;R;2011–2014;Exótico;hipercarro;1140;2,8;;18;;koenigsegg-agera-r;
-Agera;S;2012–2014;Mítico;hipercarro;1030;;;5;;koenigsegg-agera-s;
-Agera;One:1;2014–2015;Mítico;hipercarro;1360;;;6;O nome vem da relação de 1 cv por quilo: 1.360 cv para 1.360 kg.;koenigsegg-agera-one-1;Mais um protótipo.
-Agera;RS;2015–2018;Exótico;hipercarro;1176;;;25;Em 2017 fez média de 447 km/h numa estrada de Nevada, recorde de carro de série.;koenigsegg-agera-rs;
-Regera;Regera;2016–2022;Exótico;hipercarro;1500;2,8;;80;Híbrido sem caixa de câmbio: o V8 se liga direto ao eixo traseiro por um acoplamento hidráulico.;koenigsegg-regera;
-Jesko;Jesko;2021–hoje;Exótico;hipercarro;1600;;;;Leva o nome de Jesko von Koenigsegg, pai do fundador.;koenigsegg-jesko;Potência com E85. Jesko e Jesko Absolut somam 125 unidades.
-Jesko;Absolut;2021–hoje;Exótico;hipercarro;1600;;;;Versão de baixo arrasto, feita para ser o Koenigsegg mais rápido de todos.;koenigsegg-jesko-absolut;Jesko e Jesko Absolut somam 125 unidades.
-Gemera;Gemera;2024–hoje;Lendário;hipercarro;;;;300;Quatro lugares e apenas duas portas, enormes.;koenigsegg-gemera;"Tem quatro lugares; tire se quiser só os de dois lugares."
-CC850;CC850;2024–hoje;Exótico;hipercarro;1385;;;70;"Homenagem ao CC8S; o câmbio funciona como manual de seis marchas ou automático de nove.";koenigsegg-cc850;
-Sadair's Spear;Sadair's Spear;2025–hoje;Exótico;hipercarro;1625;;;30;;koenigsegg-sadair-s-spear;"Apresentado em 2025; confira a ficha."
+﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações;IDs antigos
+CC8S;CC8S;2002–2003;Mítico;hipercarro;655;;;6;"Primeiro Koenigsegg de série; estreou as portas que giram para fora e para cima.";koenigsegg-cc8s;;
+CCR;CCR;2004–2006;Exótico;hipercarro;806;;;14;Chegou a 387,87 km/h em Nardò em 2005 e tirou do McLaren F1 o recorde de carro de série mais rápido.;koenigsegg-ccr;;
+CCX;CCX;2006–2010;Exótico;hipercarro;806;3,2;395;;Primeiro Koenigsegg com motor próprio e homologado para os Estados Unidos. O CCXR rende 1.018 cv com etanol E85.;koenigsegg-ccx;Junta CCX (cerca de 30, sem certeza), CCXR (menos de 10, sem certeza) e CCXR Trevita (2, com fibra de carbono de acabamento branco).;koenigsegg-ccx-ccxr, koenigsegg-ccx-ccxr-trevita
+Agera;Agera;2010–2018;Exótico;hipercarro;960;;;;Em 2017, o Agera RS fez média de 447 km/h numa estrada de Nevada, recorde de carro de série.;koenigsegg-agera;"Junta Agera, R (18), S (5) e RS (25). Ficha do Agera de 2010; a raridade é palpite.";koenigsegg-agera-r, koenigsegg-agera-s, koenigsegg-agera-rs
+Agera;One:1;2014–2015;Mítico;hipercarro;1360;;;6;O nome vem da relação de 1 cv por quilo: 1.360 cv para 1.360 kg.;koenigsegg-agera-one-1;Mais um protótipo.;
+Regera;Regera;2016–2022;Exótico;hipercarro;1500;2,8;;80;Híbrido sem caixa de câmbio: o V8 se liga direto ao eixo traseiro por um acoplamento hidráulico.;koenigsegg-regera;;
+Jesko;Jesko;2021–hoje;Exótico;hipercarro;1600;;;;Leva o nome de Jesko von Koenigsegg, pai do fundador. O Absolut, de baixo arrasto, foi feito para ser o Koenigsegg mais rápido de todos.;koenigsegg-jesko;Junta Jesko e Jesko Absolut, que somam 125 unidades. Potência com E85.;koenigsegg-jesko-absolut
+Gemera;Gemera;2024–hoje;Lendário;hipercarro;;;;300;Quatro lugares e apenas duas portas, enormes.;koenigsegg-gemera;"Tem quatro lugares; tire se quiser só os de dois lugares.";
+CC850;CC850;2024–hoje;Exótico;hipercarro;1385;;;70;"Homenagem ao CC8S; o câmbio funciona como manual de seis marchas ou automático de nove.";koenigsegg-cc850;;
+Sadair's Spear;Sadair's Spear;2025–hoje;Exótico;hipercarro;1625;;;30;;koenigsegg-sadair-s-spear;"Apresentado em 2025; confira a ficha.";
