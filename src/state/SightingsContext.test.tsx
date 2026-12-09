@@ -8,6 +8,7 @@ import type { NewSighting, Sighting } from '../domain/types';
 import { AuthProvider } from './AuthContext';
 import { SightingsProvider, useSightings } from './SightingsContext';
 import { noProfilePhoto } from '../data/ProfilePhotoStore';
+import { noShowroom } from '../data/ShowroomStore';
 
 const user = { id: 'u1', email: 'gabriel@example.com' };
 const saved: Sighting = {
@@ -40,7 +41,7 @@ function makeWrapper(currentUser: typeof user | null, sightings: SightingsReposi
     signOut: jest.fn(),
     updateName: jest.fn(),
   };
-  const services: Services = { auth, sightings, catalog: testCatalog, storage: 'local', profilePhoto: noProfilePhoto };
+  const services: Services = { auth, sightings, catalog: testCatalog, storage: 'local', profilePhoto: noProfilePhoto, showroom: noShowroom };
   return ({ children }: { children: ReactNode }) => (
     <ServicesProvider services={services}>
       <AuthProvider>

@@ -5,13 +5,16 @@ import { testCatalog } from '../catalog/fixture';
 import type { AuthService } from './AuthService';
 import { LocalAuthService } from './local/LocalAuthService';
 import { LocalProfilePhotoStore } from './local/LocalProfilePhotoStore';
+import { LocalShowroomStore } from './local/LocalShowroomStore';
 import { LocalSightingsRepository } from './local/LocalSightingsRepository';
 import { createServices, ServicesProvider, useServices, type Services } from './services';
 import type { SightingsRepository } from './SightingsRepository';
 import { SupabaseAuthService } from './supabase/SupabaseAuthService';
 import { SupabaseProfilePhotoStore } from './supabase/SupabaseProfilePhotoStore';
+import { SupabaseShowroomStore } from './supabase/SupabaseShowroomStore';
 import { SupabaseSightingsRepository } from './supabase/SupabaseSightingsRepository';
 import { noProfilePhoto } from './ProfilePhotoStore';
+import { noShowroom } from './ShowroomStore';
 
 const fakeAuth: AuthService = {
   getCurrentUser: jest.fn(async () => null),
@@ -29,7 +32,7 @@ test('useServices fora do ServicesProvider lança erro', async () => {
 });
 
 test('ServicesProvider entrega os serviços injetados', async () => {
-  const services: Services = { auth: fakeAuth, sightings: fakeSightings, catalog: testCatalog, storage: 'local', profilePhoto: noProfilePhoto };
+  const services: Services = { auth: fakeAuth, sightings: fakeSightings, catalog: testCatalog, storage: 'local', profilePhoto: noProfilePhoto, showroom: noShowroom };
   const wrapper = ({ children }: { children: ReactNode }) => (
     <ServicesProvider services={services}>{children}</ServicesProvider>
   );
@@ -49,6 +52,7 @@ test('sem configuração do Supabase, createServices usa as implementações loc
   expect(services.auth).toBeInstanceOf(LocalAuthService);
   expect(services.sightings).toBeInstanceOf(LocalSightingsRepository);
   expect(services.profilePhoto).toBeInstanceOf(LocalProfilePhotoStore);
+  expect(services.showroom).toBeInstanceOf(LocalShowroomStore);
   expect(services.storage).toBe('local');
 });
 
@@ -57,6 +61,7 @@ test('com a configuração do Supabase, createServices usa a nuvem', () => {
   expect(services.auth).toBeInstanceOf(SupabaseAuthService);
   expect(services.sightings).toBeInstanceOf(SupabaseSightingsRepository);
   expect(services.profilePhoto).toBeInstanceOf(SupabaseProfilePhotoStore);
+  expect(services.showroom).toBeInstanceOf(SupabaseShowroomStore);
   expect(services.storage).toBe('cloud');
 });
 

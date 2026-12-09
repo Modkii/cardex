@@ -8,6 +8,7 @@ import type { NewSighting, Sighting } from '../../src/domain/types';
 import { AuthProvider } from '../../src/state/AuthContext';
 import { SightingsProvider } from '../../src/state/SightingsContext';
 import { noProfilePhoto } from '../../src/data/ProfilePhotoStore';
+import { noShowroom } from '../../src/data/ShowroomStore';
 
 const mockReplace = jest.fn();
 const mockDismissTo = jest.fn();
@@ -51,7 +52,7 @@ async function renderRegister(add: SightingsRepository['add']) {
     updateName: jest.fn(),
   };
   const sightings: SightingsRepository = { list: jest.fn(async () => []), add, remove: jest.fn(async () => undefined) };
-  const services: Services = { auth, sightings, catalog: testCatalog, storage: 'local', profilePhoto: noProfilePhoto };
+  const services: Services = { auth, sightings, catalog: testCatalog, storage: 'local', profilePhoto: noProfilePhoto, showroom: noShowroom };
   await render(
     <ServicesProvider services={services}>
       <AuthProvider>

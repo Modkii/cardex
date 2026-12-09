@@ -4,6 +4,7 @@ import { testCatalog } from '../catalog/fixture';
 import type { AuthService } from '../data/AuthService';
 import { noProfilePhoto, type ProfilePhotoStore } from '../data/ProfilePhotoStore';
 import { ServicesProvider, type Services } from '../data/services';
+import { noShowroom, type ShowroomStore } from '../data/ShowroomStore';
 import type { SightingsRepository } from '../data/SightingsRepository';
 import type { Sighting, User } from '../domain/types';
 import { AuthProvider } from '../state/AuthContext';
@@ -41,6 +42,8 @@ export interface ProvidersOptions {
   storage?: Services['storage'];
   /** Troca métodos da foto de perfil. Sem isso, o usuário não tem foto. */
   profilePhoto?: Partial<ProfilePhotoStore>;
+  /** Troca métodos da showroom. Sem isso, ela começa vazia e não guarda nada. */
+  showroom?: Partial<ShowroomStore>;
 }
 
 /** Renderiza uma tela com ServicesProvider (catálogo de teste) → AuthProvider → SightingsProvider. */
@@ -53,6 +56,7 @@ export async function renderWithProviders(
     repository: repositoryOverrides = {},
     storage = 'local',
     profilePhoto = {},
+    showroom = {},
   }: ProvidersOptions = {},
 ) {
   const authService: AuthService = {
@@ -68,6 +72,7 @@ export async function renderWithProviders(
     auth: authService,
     sightings: repository,
     profilePhoto: { ...noProfilePhoto, ...profilePhoto },
+    showroom: { ...noShowroom, ...showroom },
     catalog: testCatalog,
     storage,
   };
