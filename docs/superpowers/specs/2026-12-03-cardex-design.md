@@ -201,3 +201,46 @@ Montado em conjunto com o Gabriel: o Claude rascunha cada marca e o Gabriel revi
 
 ## 9. Identificação por IA: descartada **[decidido em 2026-12-04]**
 A antiga Fase 4 (foto enviada ao Claude Haiku por uma Edge Function do Supabase, com 3 sugestões) foi tirada do projeto. Motivo do Gabriel: o app é para spotters, e fotos de spotting nem sempre são nítidas (carro em movimento, de longe, à noite, parcialmente coberto), então a identificação erraria com frequência. O registro continua manual, pela busca no catálogo ou por "Não está na lista". Também deixa de existir qualquer dependência de chave de API ou créditos.
+
+## 10. Cena de pontos na tela Cardex **[decidido em 2026-12-08]**
+
+Não faz parte das três fases nem da revisão de UI/UX: é um pedido à parte do Gabriel para a primeira tela do app.
+
+### 10.1 Intenção
+Quando o app abre, o topo da tela Cardex mostra um veículo formado só por pontos brancos, do mesmo jeito que a tinta suminagashi do app e do portfólio é feita de pontos. Um toque na cena desfaz o veículo e os mesmos pontos formam outro, de outra classe. A referência do Gabriel é uma imagem de fundo quase preto com uma cena grande de pontos em cima, uma frase em fonte mono cinza com uma palavra branca, um botão branco e colunas de links embaixo.
+
+### 10.2 O que o Gabriel decidiu
+- É a tela Cardex do próprio app (`src/app/(tabs)/index.tsx`), não uma página web.
+- O ciclo, nesta ordem: Koenigsegg Jesko (hipercarro), Ford Bronco (off-road), Aston Martin Vantage (esportivo), Ford Focus RS (hatch), Mercedes-AMG GT 63 S (sedã), e volta ao Jesko. O app sempre abre no Jesko.
+- Cada veículo imita uma imagem que ele manda (carro recortado, visto de três quartos pela frente). Jesko e Bronco chegaram em 2026-12-08; os outros três esperam as imagens dele. Enquanto não chegam, o ciclo tem só os veículos prontos.
+- A tinta de fora do carro (os anéis no chão) fica em movimento o tempo todo, não só no toque.
+- A composição da maquete: cena no topo, rolando junto com a lista; embaixo, a frase "Cada **carro** que você vê na rua vira um card." (cinza, com "carro" em branco) e o botão branco "Capturar"; depois o que a tela já tinha (rótulo "Cardex · versões capturadas", progresso, abas Marcas e Coleções, lista). As colunas de links da referência são a lista de marcas e coleções que já existe.
+
+### 10.3 Abordagens consideradas
+- **A. Perfis desenhados à mão** (pontos de controle em milímetros, vista lateral). Foi o primeiro rascunho. Não depende de imagem de ninguém, mas cada carro é um desenho demorado e sai esquemático. Trocada quando o Gabriel mandou as imagens.
+- **B. Pontilhado a partir de uma imagem** (escolhida). Um gerador lê a imagem recortada e distribui um número fixo de pontos: mais juntos nas áreas claras e nas bordas, quase nenhum no vidro e nas sombras. O carro fica reconhecível em três quartos e um veículo novo custa só uma imagem.
+- **C. Modelo 3D ou serviço de IA.** Descartada: custo, licença duvidosa dos modelos e nada disso roda no Expo Go sem peso.
+
+### 10.4 Como fica (escolhas do Claude, o Gabriel não comentou)
+- **Gerador fora do app.** `npm run scene:build` lê `cena/fontes/<id>.png` e grava `src/scene/data/<id>.json` (os pontos, já na ordem da troca, e a silhueta do carro em PNG dentro do próprio JSON). Sem biblioteca nova: o leitor de PNG é escrito com o `zlib` do Node. O app só carrega o JSON; nada é calculado no celular.
+- **As imagens-fonte não entram no git** (`cena/fontes/` está no `.gitignore`): são renders de terceiros. No repositório ficam só os pontos e a silhueta derivados delas. Para gerar de novo é preciso ter a imagem na pasta.
+- **Pontilhado:** relaxamento de Lloyd ponderado (os pontos se afastam uns dos outros por igual na vizinhança e se juntam onde a densidade é maior). A densidade é o maior entre o tom (claro = denso), a borda interna (Sobel na luminância) e o contorno do recorte. Sorteio com semente fixa: a mesma imagem dá sempre os mesmos pontos.
+- **Todos os veículos têm o mesmo número de pontos** (5.000 por enquanto), para a troca ser ponto a ponto. Se o iPhone não aguentar, baixa-se o número no gerador.
+- **Troca:** os pontos são ordenados em faixas verticais (por x, depois por y dentro da faixa), então o ponto i de um carro vai para o ponto i do outro sem cruzar a cena toda. Cada ponto segue uma curva (Bézier com um desvio suave) e sai com um atraso proporcional à distância do toque; dura 1,6 s. Tocar de novo no meio da troca parte de onde os pontos estão.
+- **Chão:** anéis de suminagashi vistos em perspectiva, num shader SkSL novo (`src/scene/groundShader.ts`), com a mesma regra da tinta do app: cada gota nova no centro empurra os anéis antigos para fora conservando a área. Nasce uma gota a cada 5 s, o toque adianta uma, e a água balança. Algumas estrelas piscam no fundo. A silhueta do carro, em preto, esconde a tinta que passa por trás dele.
+- **Desenho:** um `Canvas` do Skia. Os pontos do carro são um `Atlas` (um sprite de ponto, 5.000 transformações atualizadas na thread de UI só durante a troca). Tudo é desenhado numa cena de 390 × 330 e escalado pela largura da tela.
+- **Rótulo na cena:** nome e classe do veículo à esquerda, "n / total · toque" à direita. A cena é um botão para leitores de tela ("Trocar de veículo").
+- **Botão "Capturar":** abre a aba Capturar. Não abre o card do veículo mostrado porque o Bronco não está no catálogo (SUVs ficaram de fora).
+- **Só preto e branco.** A cor continua aparecendo só na raridade.
+- **Parada:** a animação para quando a tela Cardex perde o foco. Se o Skia recusar o shader ou o sprite, a cena fica vazia e o resto da tela funciona.
+
+### 10.5 Riscos
+- **Desempenho no iPhone:** 5.000 sprites atualizados por quadro durante a troca só foram medidos na maquete em HTML. O teste de verdade é no Expo Go.
+- **Origem das imagens:** os pontos são derivados de imagens que o Gabriel mandou, de origem não conferida. Para uso pessoal não muda nada; se o app ou o repositório ficarem públicos, vale trocar por imagens próprias.
+
+### 10.6 Pronto quando
+1. Ao abrir o app, a tela Cardex mostra o Jesko formado por pontos, com a tinta do chão em movimento.
+2. Cada toque leva ao próximo veículo do ciclo com uma troca suave, e o rótulo acompanha.
+3. Marcas, coleções e progresso continuam funcionando, e "Capturar" abre a aba de captura.
+4. `npx jest` e `npx tsc --noEmit` passam.
+5. O Gabriel aprovou no iPhone (Jesko e Bronco primeiro; os outros três quando as imagens chegarem).
