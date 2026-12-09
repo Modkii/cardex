@@ -125,18 +125,48 @@ export function getCollectionsForGeneration(catalog: Catalog, generationId: stri
   );
 }
 
-/** Busca por marca, modelo ou geração: todos os termos precisam aparecer, sem acentos nem caixa. */
+/** Como uma versão casou com a busca: pelo nome (marca, modelo e versão) ou só pelos IDs. */
+export interface GenerationMatch {
+  by: 'name' | 'id';
+  /** O texto em que os termos foram achados, já sem acentos nem caixa. */
+  text: string;
+}
+
+/**
+ * Os IDs da versão (o atual e os das versões juntadas nela), com os hífens virando espaços.
+ * É por eles que quem procura "gt3 rs" acha o card do 992, que juntou o GT3 RS.
+ */
+function idText(generation: Generation): string {
+  return [generation.id, ...(generation.formerIds ?? [])].join(' ').replace(/-/g, ' ');
+}
+
+/** Se a versão casa com os termos (todos precisam aparecer), e por onde. */
+export function matchGeneration(ref: GenerationRef, terms: string[]): GenerationMatch | null {
+  const name = normalizeText(`${ref.brand.name} ${ref.model.name} ${ref.generation.name}`);
+  if (terms.every((term) => name.includes(term))) return { by: 'name', text: name };
+  const withIds = `${name} ${idText(ref.generation)}`;
+  if (terms.every((term) => withIds.includes(term))) return { by: 'id', text: withIds };
+  return null;
+}
+
+/**
+ * Busca por marca, modelo ou versão: todos os termos precisam aparecer, sem acentos nem caixa.
+ * Quem casa pelo nome vem antes de quem casa só pelos IDs (o da versão e os das versões juntadas nela).
+ */
 export function searchGenerations(catalog: Catalog, query: string): GenerationRef[] {
   const terms = normalizeText(query).split(/\s+/).filter(Boolean);
   if (terms.length === 0) return [];
 
-  const matches: GenerationRef[] = [];
+  const byName: GenerationRef[] = [];
+  const byId: GenerationRef[] = [];
   for (const ref of allGenerationRefs(catalog)) {
-    const haystack = normalizeText(`${ref.brand.name} ${ref.model.name} ${ref.generation.name}`);
-    if (terms.every((term) => haystack.includes(term))) {
-      matches.push(ref);
-      if (matches.length >= SEARCH_LIMIT) break;
+    const match = matchGeneration(ref, terms);
+    if (match?.by === 'name') {
+      byName.push(ref);
+      if (byName.length >= SEARCH_LIMIT) break;
+    } else if (match) {
+      byId.push(ref);
     }
   }
-  return matches;
+  return [...byName, ...byId].slice(0, SEARCH_LIMIT);
 }

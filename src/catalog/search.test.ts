@@ -1,5 +1,5 @@
 import type { Catalog, Generation } from '../domain/types';
-import { testCatalog } from './fixture';
+import { catalogWithFormerIds, testCatalog } from './fixture';
 import { generationTitle, searchCatalog } from './search';
 
 const gen = (id: string, name: string): Generation => ({ id, name, years: '2020–', rarity: 'comum', tags: [], specs: {} });
@@ -49,6 +49,12 @@ describe('searchCatalog', () => {
 
   test('termo no começo de uma palavra vem antes de pedaço de palavra ("rs" dentro de "Porsche")', () => {
     expect(ids(searchCatalog(gt3Catalog, 'gt3 rs'))).toEqual(['gt3-rs', 'gt3', 'gt3-touring']);
+  });
+
+  test('acha o carro pelos IDs das versões juntadas nele, depois dos que casam pelo nome', () => {
+    const merged = catalogWithFormerIds('porsche-911-993', ['porsche-911-992-gt3']);
+    expect(ids(searchCatalog(merged, '992'))).toEqual(['porsche-911-992', 'porsche-911-993']);
+    expect(ids(searchCatalog(merged, 'gt3'))).toEqual(['porsche-911-993']);
   });
 
   test('em empate vale a ordem do catálogo', () => {

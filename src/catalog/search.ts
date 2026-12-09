@@ -2,12 +2,13 @@
  * Busca da aba Coleção: marcas e carros de uma vez, por relevância.
  *
  * A regra de casar é a de `searchGenerations` (todos os termos precisam
- * aparecer, sem acento nem caixa). A diferença é a ordem: quem tem os termos
- * no começo de uma palavra vem antes de quem só os tem como pedaço de outra
- * ("rs" casa com "Porsche", mas quem procura "gt3 rs" quer o RS primeiro).
+ * aparecer, sem acento nem caixa, no nome ou nos IDs da versão). A ordem:
+ * quem casa pelo nome vem antes de quem casa só pelos IDs; depois, quem tem
+ * os termos no começo de uma palavra vem antes de quem só os tem como pedaço
+ * de outra ("rs" casa com "Porsche", mas quem procura "gt3 rs" quer o RS primeiro).
  */
 import type { Brand, Catalog, GenerationRef } from '../domain/types';
-import { SEARCH_LIMIT, allGenerationRefs, getBrands } from './catalog';
+import { SEARCH_LIMIT, allGenerationRefs, getBrands, matchGeneration } from './catalog';
 import { normalizeText } from './text';
 
 export interface CatalogSearchResult {
@@ -37,14 +38,14 @@ export function searchCatalog(catalog: Catalog, query: string, limit: number = S
     return terms.every((term) => name.includes(term));
   });
 
-  const scored: { ref: GenerationRef; hits: number; order: number }[] = [];
+  const scored: { ref: GenerationRef; byName: boolean; hits: number; order: number }[] = [];
   let order = 0;
   for (const ref of allGenerationRefs(catalog)) {
-    const text = normalizeText(`${ref.brand.name} ${ref.model.name} ${ref.generation.name}`);
-    if (terms.every((term) => text.includes(term))) scored.push({ ref, hits: wordStartHits(text, terms), order });
+    const match = matchGeneration(ref, terms);
+    if (match) scored.push({ ref, byName: match.by === 'name', hits: wordStartHits(match.text, terms), order });
     order += 1;
   }
-  scored.sort((a, b) => b.hits - a.hits || a.order - b.order);
+  scored.sort((a, b) => Number(b.byName) - Number(a.byName) || b.hits - a.hits || a.order - b.order);
 
   return {
     brands,

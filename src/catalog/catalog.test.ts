@@ -128,6 +128,27 @@ describe('busca', () => {
     ]);
   });
 
+  test('acha a versão pelo nome de uma versão juntada nela (IDs antigos)', () => {
+    const merged = catalogWithFormerIds('porsche-911-992', ['porsche-911-992-gt3-rs']);
+    expect(searchGenerations(merged, 'gt3 rs').map((r) => r.generation.id)).toEqual(['porsche-911-992']);
+  });
+
+  test('acha a versão pelo próprio ID, quando o nome dela não tem o termo', () => {
+    const renamed = JSON.parse(JSON.stringify(testCatalog)) as Catalog;
+    for (const model of renamed.models) {
+      for (const generation of model.generations) if (generation.id === 'porsche-911-992') generation.name = 'Atual';
+    }
+    expect(searchGenerations(renamed, '992').map((r) => r.generation.id)).toEqual(['porsche-911-992']);
+  });
+
+  test('quem casa pelo nome vem antes de quem casa só pelos IDs', () => {
+    const merged = catalogWithFormerIds('porsche-911-993', ['porsche-911-992-gt3']);
+    expect(searchGenerations(merged, '992').map((r) => r.generation.id)).toEqual([
+      'porsche-911-992',
+      'porsche-911-993',
+    ]);
+  });
+
   test('busca vazia retorna []', () => {
     expect(searchGenerations(testCatalog, '  ')).toEqual([]);
     expect(searchGenerations(testCatalog, '')).toEqual([]);
