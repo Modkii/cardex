@@ -119,3 +119,7 @@ O id não pode começar por número, porque vira nome de variável no arquivo ge
 - Fonte: [JetBrains Mono](https://www.jetbrains.com/lp/mono/).
 - A tinta suminagashi segue o motor de partículas do portfólio do autor.
 - Os nomes e logotipos das marcas pertencem aos seus donos e aparecem aqui só para identificar os carros, num projeto pessoal e sem fins comerciais.
+
+## Licença
+
+Todos os direitos reservados. O código está público para consulta, mas não pode ser copiado, modificado ou reutilizado sem autorização do autor. Veja [`LICENSE`](LICENSE).
