@@ -44,7 +44,7 @@ import { MORPH_SECONDS, morphStep, planMorph, silhouetteOpacity } from './morph'
 import { DOT_COUNT, DOT_RADIUS, sceneLayout } from './sceneConfig';
 import { SPARK_COUNT, SPARK_STRIDE, planSparks, sparkStep } from './sparks';
 import { autoAdvanceEnabled, useAppActive, useAutoAdvance } from './useAutoAdvance';
-import { loadVehicles, nextIndex, positionLabel, type LoadedVehicle } from './vehicles';
+import { loadVehicles, nextIndex, type LoadedVehicle } from './vehicles';
 
 /** O maior ponto tem tamanho 1,12; o sprite é desenhado com folga para ele. */
 const MAX_DOT_SIZE = 1.2;
@@ -364,9 +364,6 @@ function SceneCanvas({ vehicles, width, visible, onDrop, onShown }: SceneCanvasP
             {vehicle.classLabel}
           </AppText>
         </View>
-        <AppText variant="label" uppercase muted>
-          {positionLabel(index, vehicles.length)}
-        </AppText>
       </View>
     </Pressable>
   );

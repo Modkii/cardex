@@ -99,11 +99,10 @@ describe('CardexScreen', () => {
 });
 
 describe('cena de pontos na tela Cardex', () => {
-  test('ao abrir, mostra o Jesko, a classe dele e a posição no ciclo', async () => {
+  test('ao abrir, mostra o Jesko e a classe dele', async () => {
     await renderWithProviders(<CardexScreen />);
     expect(await screen.findByText('KOENIGSEGG JESKO')).toBeTruthy();
     expect(screen.getByText('HIPERCARRO')).toBeTruthy();
-    expect(screen.getByText(`1 / ${CYCLE.length}`)).toBeTruthy();
     // A palavra "toque" saiu do rótulo; o toque continua valendo (teste abaixo).
     expect(screen.queryByText(/toque/i)).toBeNull();
     expect(screen.getByLabelText('Koenigsegg Jesko, Hipercarro. Trocar de veículo.')).toBeTruthy();
@@ -114,16 +113,13 @@ describe('cena de pontos na tela Cardex', () => {
     await fireEvent.press(await screen.findByLabelText(/Trocar de veículo/));
     expect(screen.getByText('FORD BRONCO')).toBeTruthy();
     expect(screen.getByText('OFF-ROAD')).toBeTruthy();
-    expect(screen.getByText(`2 / ${CYCLE.length}`)).toBeTruthy();
     expect(screen.queryByText('KOENIGSEGG JESKO')).toBeNull();
     for (let i = 2; i < CYCLE.length; i++) {
       await fireEvent.press(screen.getByLabelText(/Trocar de veículo/));
       expect(screen.getByText(shownName(i))).toBeTruthy();
     }
-    expect(screen.getByText(`${CYCLE.length} / ${CYCLE.length}`)).toBeTruthy();
     await fireEvent.press(screen.getByLabelText(/Trocar de veículo/));
     expect(screen.getByText('KOENIGSEGG JESKO')).toBeTruthy();
-    expect(screen.getByText(`1 / ${CYCLE.length}`)).toBeTruthy();
   });
 
   test('os doze carros de 2026-12-09 estão no ciclo, depois do Jesko e do Bronco', () => {
@@ -276,6 +272,14 @@ describe('tinta do mostruário', () => {
     expect(mockScrollInk).toHaveBeenCalled();
     expect(lastInk()?.visible).toBe(false);
     expect(mockDrop).not.toHaveBeenCalled();
+  });
+});
+
+describe('legenda da cena', () => {
+  test('mostra o nome e a classe do veículo, sem o contador de posição (o Gabriel pediu para tirar)', async () => {
+    await renderWithProviders(<CardexScreen />);
+    expect(await screen.findByText('KOENIGSEGG JESKO')).toBeTruthy();
+    expect(screen.queryByText(`1 / ${CYCLE.length}`)).toBeNull();
   });
 });
 

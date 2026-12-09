@@ -1,5 +1,5 @@
 import { DOT_COUNT, type SceneVehicleData } from './sceneConfig';
-import { SCENE_CYCLE, loadVehicles, nextIndex, positionLabel } from './vehicles';
+import { SCENE_CYCLE, loadVehicles, nextIndex } from './vehicles';
 
 function fakeData(id: string, first: [number, number, number] = [200, 400, 85], count = DOT_COUNT): SceneVehicleData {
   const dots = new Array<number>(count * 3).fill(100);
@@ -33,12 +33,6 @@ describe('ciclo da cena', () => {
     expect(nextIndex(1, 2)).toBe(0);
     expect(nextIndex(4, 5)).toBe(0);
     expect(nextIndex(0, 1)).toBe(0);
-  });
-
-  test('positionLabel', () => {
-    // Só a posição: a palavra "toque" saiu do rótulo (o toque continua trocando de veículo).
-    expect(positionLabel(0, 2)).toBe('1 / 2');
-    expect(positionLabel(4, 5)).toBe('5 / 5');
   });
 });
 
