@@ -1,6 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { fireEvent, screen, waitFor } from '@testing-library/react-native';
-import { Pressable } from 'react-native';
+import { Pressable, StyleSheet } from 'react-native';
 import ProfileScreen from '../../src/app/(tabs)/profile';
 import { AuthError } from '../../src/data/AuthService';
 import { useSightings } from '../../src/state/SightingsContext';
@@ -192,6 +192,13 @@ describe('ProfileScreen · nível', () => {
     expect(button.props.accessibilityValue).toEqual({ text: 'Borda Comum' });
     expect(screen.getByTestId('level-ring')).toBeTruthy();
     expect(screen.getByText('G')).toBeTruthy();
+  });
+
+  test('sem foto, a tinta não aparece por dentro do círculo da foto: o miolo é opaco', async () => {
+    await renderWithProviders(<ProfileScreen />);
+    await screen.findByText('Nível 0');
+    const photo = StyleSheet.flatten(screen.getByTestId('level-photo').props.style);
+    expect(photo.backgroundColor).toBe(themes.dark.colors.bg);
   });
 
   test('carregando: o nível mostra — e não há borda', async () => {

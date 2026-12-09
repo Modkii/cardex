@@ -2,6 +2,7 @@ import { View } from 'react-native';
 
 import type { Rarity } from '../domain/types';
 import { Suminagashi } from '../ink/Suminagashi';
+import { themedStyles } from '../theme/theme';
 import { Avatar, AVATAR_SIZE } from './Avatar';
 
 /**
@@ -24,6 +25,7 @@ export interface LevelAvatarProps {
 
 /** A foto de perfil dentro da borda do nível: a tinta da raridade num círculo (spec, 12.4). */
 export function LevelAvatar({ uri, name, border, animated }: LevelAvatarProps) {
+  const styles = useStyles();
   if (border === null) return <Avatar uri={uri} name={name} />;
 
   return (
@@ -41,7 +43,20 @@ export function LevelAvatar({ uri, name, border, animated }: LevelAvatarProps) {
       <View style={{ position: 'absolute', left: 0, top: 0 }} pointerEvents="none">
         <Suminagashi rarity={border} width={RING_SIZE} height={RING_SIZE} animated={animated} seed={RING_SEED} />
       </View>
-      <Avatar uri={uri} name={name} size={AVATAR_SIZE} />
+      {/* O fundo do avatar é translúcido: sem um miolo opaco, a tinta apareceria por dentro da foto. */}
+      <View testID="level-photo" style={styles.photo}>
+        <Avatar uri={uri} name={name} size={AVATAR_SIZE} />
+      </View>
     </View>
   );
 }
+
+const useStyles = themedStyles((theme) => ({
+  photo: {
+    width: AVATAR_SIZE,
+    height: AVATAR_SIZE,
+    borderRadius: AVATAR_SIZE / 2,
+    overflow: 'hidden',
+    backgroundColor: theme.colors.bg,
+  },
+}));
