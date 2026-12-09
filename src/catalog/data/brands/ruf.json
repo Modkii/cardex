@@ -94,6 +94,47 @@
       ]
     },
     {
+      "id": "ruf-turbo-r",
+      "brandId": "ruf",
+      "name": "Turbo R",
+      "generations": [
+        {
+          "id": "ruf-turbo-r",
+          "name": "Turbo R",
+          "years": "1998–2016",
+          "rarity": "exotico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 496,
+            "topSpeedKmh": 329
+          }
+        }
+      ]
+    },
+    {
+      "id": "ruf-3400s",
+      "brandId": "ruf",
+      "name": "3400S",
+      "generations": [
+        {
+          "id": "ruf-3400s",
+          "name": "3400S",
+          "years": "1999–2002",
+          "rarity": "exotico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 310,
+            "topSpeedKmh": 278
+          },
+          "fact": "Ficou conhecido nos jogos Gran Turismo, que tinham carros da RUF porque não podiam usar a marca Porsche."
+        }
+      ]
+    },
+    {
       "id": "ruf-scr",
       "brandId": "ruf",
       "name": "SCR",

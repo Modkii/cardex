@@ -6,6 +6,122 @@
   },
   "models": [
     {
+      "id": "bmw-m-328",
+      "brandId": "bmw-m",
+      "name": "328",
+      "generations": [
+        {
+          "id": "bmw-m-328",
+          "name": "328",
+          "years": "1936–1940",
+          "rarity": "exotico",
+          "tags": [
+            "anos-30"
+          ],
+          "specs": {
+            "hp": 80,
+            "topSpeedKmh": 150,
+            "unitsProduced": 464
+          },
+          "fact": "Um 328 com carroceria especial de cupê venceu a Mille Miglia de 1940."
+        }
+      ]
+    },
+    {
+      "id": "bmw-m-isetta",
+      "brandId": "bmw-m",
+      "name": "Isetta",
+      "generations": [
+        {
+          "id": "bmw-m-isetta",
+          "name": "Isetta",
+          "years": "1955–1962",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {
+            "unitsProduced": 161728
+          },
+          "fact": "O carro-bolha tinha uma porta só, na frente, e a coluna de direção se movia junto quando ela abria."
+        }
+      ]
+    },
+    {
+      "id": "bmw-m-507",
+      "brandId": "bmw-m",
+      "name": "507",
+      "generations": [
+        {
+          "id": "bmw-m-507",
+          "name": "507",
+          "years": "1956–1959",
+          "rarity": "exotico",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {
+            "hp": 150,
+            "unitsProduced": 252
+          },
+          "fact": "Elvis Presley teve um, comprado quando servia o Exército dos EUA na Alemanha."
+        }
+      ]
+    },
+    {
+      "id": "bmw-m-2002",
+      "brandId": "bmw-m",
+      "name": "2002",
+      "generations": [
+        {
+          "id": "bmw-m-2002",
+          "name": "2002",
+          "years": "1966–1977",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Surgiu quando dois engenheiros da BMW, cada um no próprio carro, puseram o motor 2.0 no cupê 1600-2."
+        },
+        {
+          "id": "bmw-m-2002-turbo",
+          "name": "Turbo",
+          "years": "1973–1975",
+          "rarity": "lendario",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {
+            "hp": 170,
+            "topSpeedKmh": 211,
+            "unitsProduced": 1672
+          },
+          "fact": "Primeiro carro de série europeu com turbo; o nome vinha escrito ao contrário no defletor, para ser lido no retrovisor de quem ia à frente."
+        }
+      ]
+    },
+    {
+      "id": "bmw-m-3-0-cs",
+      "brandId": "bmw-m",
+      "name": "3.0 CS",
+      "generations": [
+        {
+          "id": "bmw-m-3-0-cs",
+          "name": "3.0 CS",
+          "years": "1968–1975",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 180
+          },
+          "fact": "Deu origem ao 3.0 CSL, versão mais leve feita para homologar o carro de corrida."
+        }
+      ]
+    },
+    {
       "id": "bmw-m-3-0-csl",
       "brandId": "bmw-m",
       "name": "3.0 CSL",
@@ -25,6 +141,18 @@
           "fact": "Primeiro projeto da BMW Motorsport; o kit aerodinâmico rendeu o apelido de Batmóvel."
         },
         {
+          "id": "bmw-m-3-0-csl-3-0-csl-de-corrida",
+          "name": "3.0 CSL de corrida",
+          "years": "1973–1979",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Venceu o Europeu de Turismo várias vezes nos anos 70; o pintado por Alexander Calder em 1975 foi o primeiro BMW Art Car."
+        },
+        {
           "id": "bmw-m-3-0-csl-3-0-csl-2022",
           "name": "3.0 CSL (2022)",
           "years": "2022–2023",
@@ -37,6 +165,102 @@
             "unitsProduced": 50
           },
           "fact": "Homenagem pelos 50 anos da BMW M: 50 unidades, todas com câmbio manual."
+        }
+      ]
+    },
+    {
+      "id": "bmw-m-serie-5",
+      "brandId": "bmw-m",
+      "name": "Série 5",
+      "generations": [
+        {
+          "id": "bmw-m-serie-5",
+          "name": "Série 5",
+          "years": "1972–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Estreou em 1972 e foi o primeiro BMW com nome de série; o Série 3 só veio em 1975."
+        }
+      ]
+    },
+    {
+      "id": "bmw-m-serie-3",
+      "brandId": "bmw-m",
+      "name": "Série 3",
+      "generations": [
+        {
+          "id": "bmw-m-serie-3",
+          "name": "Série 3",
+          "years": "1975–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "É o modelo mais vendido da história da BMW."
+        },
+        {
+          "id": "bmw-m-serie-3-e30",
+          "name": "E30",
+          "years": "1982–1994",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Teve a primeira versão com tração integral da BMW, o 325iX, de 1985."
+        }
+      ]
+    },
+    {
+      "id": "bmw-m-serie-6",
+      "brandId": "bmw-m",
+      "name": "Série 6",
+      "generations": [
+        {
+          "id": "bmw-m-serie-6-e24",
+          "name": "E24",
+          "years": "1976–1989",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {
+            "unitsProduced": 86216
+          },
+          "fact": "Pelo bico pontudo e inclinado para a frente, ganhou o apelido de tubarão."
+        },
+        {
+          "id": "bmw-m-serie-6",
+          "name": "Série 6",
+          "years": "2003–2018",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "O Gran Coupé, de 2012, foi o primeiro Série 6 de quatro portas."
+        }
+      ]
+    },
+    {
+      "id": "bmw-m-serie-7",
+      "brandId": "bmw-m",
+      "name": "Série 7",
+      "generations": [
+        {
+          "id": "bmw-m-serie-7",
+          "name": "Série 7",
+          "years": "1977–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "O E65, de 2001, estreou o iDrive, o botão giratório que comanda a tela central."
         }
       ]
     },
@@ -347,6 +571,77 @@
       ]
     },
     {
+      "id": "bmw-m-serie-8",
+      "brandId": "bmw-m",
+      "name": "Série 8",
+      "generations": [
+        {
+          "id": "bmw-m-serie-8-e31",
+          "name": "E31",
+          "years": "1989–1999",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "unitsProduced": 30621
+          },
+          "fact": "Tinha faróis escamoteáveis e, nas versões 850, motor V12."
+        },
+        {
+          "id": "bmw-m-serie-8-g15",
+          "name": "G15",
+          "years": "2018–2025",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "A BMW voltou a usar o nome Série 8 em 2018, quase 20 anos depois do fim do E31."
+        }
+      ]
+    },
+    {
+      "id": "bmw-m-z1",
+      "brandId": "bmw-m",
+      "name": "Z1",
+      "generations": [
+        {
+          "id": "bmw-m-z1",
+          "name": "Z1",
+          "years": "1989–1991",
+          "rarity": "epico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 170,
+            "topSpeedKmh": 225,
+            "unitsProduced": 8000
+          },
+          "fact": "As portas não abrem para fora: descem para dentro da carroceria."
+        }
+      ]
+    },
+    {
+      "id": "bmw-m-z3",
+      "brandId": "bmw-m",
+      "name": "Z3",
+      "generations": [
+        {
+          "id": "bmw-m-z3",
+          "name": "Z3",
+          "years": "1995–2002",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Era feito só nos EUA, em Spartanburg, e estreou no cinema em 007 contra GoldenEye, de 1995."
+        }
+      ]
+    },
+    {
       "id": "bmw-m-z3-m",
       "brandId": "bmw-m",
       "name": "Z3 M",
@@ -388,6 +683,125 @@
           ],
           "specs": {},
           "fact": "Venceu as 24 Horas de Le Mans de 1999, única vitória geral da BMW na prova."
+        }
+      ]
+    },
+    {
+      "id": "bmw-m-x5",
+      "brandId": "bmw-m",
+      "name": "X5",
+      "generations": [
+        {
+          "id": "bmw-m-x5",
+          "name": "X5",
+          "years": "1999–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "A BMW não o chamava de SUV, mas de SAV, veículo esportivo de atividades."
+        },
+        {
+          "id": "bmw-m-x5-x5-m",
+          "name": "X5 M",
+          "years": "2009–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "O X5 M e o X6 M, de 2009, foram os primeiros carros da BMW M com motor turbo e tração integral."
+        }
+      ]
+    },
+    {
+      "id": "bmw-m-z8",
+      "brandId": "bmw-m",
+      "name": "Z8",
+      "generations": [
+        {
+          "id": "bmw-m-z8",
+          "name": "Z8",
+          "years": "2000–2003",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 400,
+            "zeroTo100": 4.7,
+            "topSpeedKmh": 250,
+            "unitsProduced": 5703
+          },
+          "fact": "Usa o V8 do M5 E39 e foi o carro de James Bond em 007 O Mundo Não É o Bastante, de 1999."
+        }
+      ]
+    },
+    {
+      "id": "bmw-m-z4",
+      "brandId": "bmw-m",
+      "name": "Z4",
+      "generations": [
+        {
+          "id": "bmw-m-z4",
+          "name": "Z4",
+          "years": "2002–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "A 2ª geração, de 2009, trocou a capota de lona por um teto rígido que se recolhe."
+        }
+      ]
+    },
+    {
+      "id": "bmw-m-x3",
+      "brandId": "bmw-m",
+      "name": "X3",
+      "generations": [
+        {
+          "id": "bmw-m-x3",
+          "name": "X3",
+          "years": "2003–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "A 1ª geração era montada pela Magna Steyr, na Áustria, e não numa fábrica da BMW."
+        },
+        {
+          "id": "bmw-m-x3-x3-m",
+          "name": "X3 M",
+          "years": "2019–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 480
+          },
+          "fact": "Estreou o seis cilindros S58, que foi depois para o M3 e o M4."
+        }
+      ]
+    },
+    {
+      "id": "bmw-m-serie-1",
+      "brandId": "bmw-m",
+      "name": "Série 1",
+      "generations": [
+        {
+          "id": "bmw-m-serie-1",
+          "name": "Série 1",
+          "years": "2004–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Era o único hatch do seu tamanho com tração traseira; a 3ª geração, de 2019, passou para tração dianteira."
         }
       ]
     },
@@ -465,6 +879,52 @@
       ]
     },
     {
+      "id": "bmw-m-x6",
+      "brandId": "bmw-m",
+      "name": "X6",
+      "generations": [
+        {
+          "id": "bmw-m-x6",
+          "name": "X6",
+          "years": "2008–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Abriu, em 2008, a moda dos SUVs com cara de cupê."
+        },
+        {
+          "id": "bmw-m-x6-x6-m",
+          "name": "X6 M",
+          "years": "2009–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "bmw-m-x1",
+      "brandId": "bmw-m",
+      "name": "X1",
+      "generations": [
+        {
+          "id": "bmw-m-x1",
+          "name": "X1",
+          "years": "2009–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Também é feito no Brasil, na fábrica da BMW em Araquari (SC)."
+        }
+      ]
+    },
+    {
       "id": "bmw-m-1m",
       "brandId": "bmw-m",
       "name": "1M",
@@ -484,6 +944,42 @@
             "unitsProduced": 6309
           },
           "fact": "A previsão era fazer 2.700; a procura levou a mais de 6 mil."
+        }
+      ]
+    },
+    {
+      "id": "bmw-m-serie-4",
+      "brandId": "bmw-m",
+      "name": "Série 4",
+      "generations": [
+        {
+          "id": "bmw-m-serie-4",
+          "name": "Série 4",
+          "years": "2013–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Surgiu quando o cupê e o conversível do Série 3 ganharam nome próprio; a grade enorme da 2ª geração dividiu opiniões."
+        }
+      ]
+    },
+    {
+      "id": "bmw-m-i3",
+      "brandId": "bmw-m",
+      "name": "i3",
+      "generations": [
+        {
+          "id": "bmw-m-i3",
+          "name": "i3",
+          "years": "2013–2022",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "A cabine é de plástico reforçado com fibra de carbono; a versão REx tinha um motorzinho a gasolina, de scooter da BMW, para recarregar a bateria."
         }
       ]
     },
@@ -544,6 +1040,47 @@
       ]
     },
     {
+      "id": "bmw-m-serie-2",
+      "brandId": "bmw-m",
+      "name": "Série 2",
+      "generations": [
+        {
+          "id": "bmw-m-serie-2",
+          "name": "Série 2",
+          "years": "2014–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "O nome surgiu em 2014, quando o cupê e o conversível do Série 1 passaram a se chamar Série 2."
+        }
+      ]
+    },
+    {
+      "id": "bmw-m-i8",
+      "brandId": "bmw-m",
+      "name": "i8",
+      "generations": [
+        {
+          "id": "bmw-m-i8",
+          "name": "i8",
+          "years": "2014–2020",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 362,
+            "zeroTo100": 4.4,
+            "topSpeedKmh": 250,
+            "unitsProduced": 20465
+          },
+          "fact": "Híbrido plug-in de portas que abrem para cima; atrás dos bancos, um motor 1.5 de só três cilindros."
+        }
+      ]
+    },
+    {
       "id": "bmw-m-m2",
       "brandId": "bmw-m",
       "name": "M2",
@@ -599,6 +1136,63 @@
             "zeroTo100": 3.2,
             "topSpeedKmh": 305
           }
+        }
+      ]
+    },
+    {
+      "id": "bmw-m-x7",
+      "brandId": "bmw-m",
+      "name": "X7",
+      "generations": [
+        {
+          "id": "bmw-m-x7",
+          "name": "X7",
+          "years": "2019–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "É o maior SUV da BMW, com três fileiras de bancos."
+        }
+      ]
+    },
+    {
+      "id": "bmw-m-ix",
+      "brandId": "bmw-m",
+      "name": "iX",
+      "generations": [
+        {
+          "id": "bmw-m-ix",
+          "name": "iX",
+          "years": "2021–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "A grade enorme é fechada e esconde câmeras e sensores."
+        }
+      ]
+    },
+    {
+      "id": "bmw-m-xm",
+      "brandId": "bmw-m",
+      "name": "XM",
+      "generations": [
+        {
+          "id": "bmw-m-xm",
+          "name": "XM",
+          "years": "2022–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 653,
+            "zeroTo100": 4.3
+          },
+          "fact": "Primeiro carro exclusivo da BMW M desde o M1."
         }
       ]
     },

@@ -91,6 +91,60 @@
       ]
     },
     {
+      "id": "mini-moke",
+      "brandId": "mini",
+      "name": "Moke",
+      "generations": [
+        {
+          "id": "mini-moke",
+          "name": "Moke",
+          "years": "1964–1993",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Foi pensado como jipe leve para o exército, mas virou carro de praia."
+        }
+      ]
+    },
+    {
+      "id": "mini-clubman",
+      "brandId": "mini",
+      "name": "Clubman",
+      "generations": [
+        {
+          "id": "mini-clubman",
+          "name": "Clubman",
+          "years": "2007–2024",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "As portas traseiras abrem como as de um armário; a 1ª geração tinha ainda uma portinha lateral, de um lado só."
+        }
+      ]
+    },
+    {
+      "id": "mini-countryman",
+      "brandId": "mini",
+      "name": "Countryman",
+      "generations": [
+        {
+          "id": "mini-countryman",
+          "name": "Countryman",
+          "years": "2010–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Foi o primeiro Mini de quatro portas e o primeiro com tração integral, chamada ALL4."
+        }
+      ]
+    },
+    {
       "id": "mini-all4-racing-dakar",
       "brandId": "mini",
       "name": "All4 Racing (Dakar)",
@@ -106,6 +160,24 @@
           ],
           "specs": {},
           "fact": "Venceu o Rali Dakar quatro vezes seguidas, de 2012 a 2015, com a equipe alemã X-raid."
+        }
+      ]
+    },
+    {
+      "id": "mini-coupe",
+      "brandId": "mini",
+      "name": "Coupé",
+      "generations": [
+        {
+          "id": "mini-coupe",
+          "name": "Coupé",
+          "years": "2011–2015",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Primeiro Mini de dois lugares; o teto foi comparado a um boné virado para trás."
         }
       ]
     }

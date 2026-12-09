@@ -6,10 +6,81 @@
   },
   "models": [
     {
+      "id": "mercedes-amg-35-hp",
+      "brandId": "mercedes-amg",
+      "name": "35 HP",
+      "generations": [
+        {
+          "id": "mercedes-amg-35-hp",
+          "name": "35 HP",
+          "years": "1901–1902",
+          "rarity": "exotico",
+          "tags": [
+            "anos-1900"
+          ],
+          "specs": {
+            "hp": 35
+          },
+          "fact": "O nome Mercedes veio da filha de Emil Jellinek, revendedor que encomendou o carro à Daimler."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-ssk",
+      "brandId": "mercedes-amg",
+      "name": "SSK",
+      "generations": [
+        {
+          "id": "mercedes-amg-ssk",
+          "name": "SSK",
+          "years": "1928–1932",
+          "rarity": "mitico",
+          "tags": [
+            "anos-20"
+          ],
+          "specs": {},
+          "fact": "O K vem de kurz, curto em alemão, pelo chassi encurtado; foi projetado sob o comando de Ferdinand Porsche."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-540k",
+      "brandId": "mercedes-amg",
+      "name": "540K",
+      "generations": [
+        {
+          "id": "mercedes-amg-540k",
+          "name": "540K",
+          "years": "1936–1940",
+          "rarity": "exotico",
+          "tags": [
+            "anos-30"
+          ],
+          "specs": {
+            "hp": 180,
+            "unitsProduced": 419
+          },
+          "fact": "O K vem de Kompressor: o compressor só era ligado quando o pedal ia até o fundo."
+        }
+      ]
+    },
+    {
       "id": "mercedes-amg-300-sl",
       "brandId": "mercedes-amg",
       "name": "300 SL",
       "generations": [
+        {
+          "id": "mercedes-amg-300-sl-300-sl-de-corrida",
+          "name": "300 SL de corrida",
+          "years": "1952",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Venceu as 24 Horas de Le Mans e a Carrera Panamericana em 1952; no México, um urubu atravessou o para-brisa do carro que venceu."
+        },
         {
           "id": "mercedes-amg-300-sl-gullwing-w198",
           "name": "300 SL",
@@ -26,6 +97,24 @@
           "formerIds": [
             "mercedes-amg-300-sl-roadster"
           ]
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-ponton",
+      "brandId": "mercedes-amg",
+      "name": "Ponton",
+      "generations": [
+        {
+          "id": "mercedes-amg-ponton",
+          "name": "Ponton",
+          "years": "1953–1962",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Primeiro Mercedes com carroceria monobloco; o apelido vem da lateral lisa, com os para-lamas embutidos."
         }
       ]
     },
@@ -65,6 +154,131 @@
       ]
     },
     {
+      "id": "mercedes-amg-190-sl",
+      "brandId": "mercedes-amg",
+      "name": "190 SL",
+      "generations": [
+        {
+          "id": "mercedes-amg-190-sl",
+          "name": "190 SL",
+          "years": "1955–1963",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {
+            "hp": 105,
+            "unitsProduced": 25881
+          },
+          "fact": "Estreou ao lado do 300 SL em 1954, em Nova York, como a versão mais barata, de quatro cilindros."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-rabo-de-peixe",
+      "brandId": "mercedes-amg",
+      "name": "Rabo de Peixe",
+      "generations": [
+        {
+          "id": "mercedes-amg-rabo-de-peixe",
+          "name": "Rabo de Peixe",
+          "years": "1959–1968",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Foi o primeiro carro com zonas de deformação programada, ideia do engenheiro Béla Barényi."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-sl",
+      "brandId": "mercedes-amg",
+      "name": "SL",
+      "generations": [
+        {
+          "id": "mercedes-amg-sl-pagoda",
+          "name": "Pagoda",
+          "years": "1963–1971",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "unitsProduced": 48912
+          },
+          "fact": "O apelido vem do teto rígido côncavo, que lembra o telhado de um pagode."
+        },
+        {
+          "id": "mercedes-amg-sl-r107",
+          "name": "R107",
+          "years": "1971–1989",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Ficou 18 anos em produção, o SL feito por mais tempo."
+        },
+        {
+          "id": "mercedes-amg-sl",
+          "name": "SL",
+          "years": "1989–2020",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "O R129 tinha um santo antônio que subia sozinho em fração de segundo se o carro fosse capotar."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-600",
+      "brandId": "mercedes-amg",
+      "name": "600",
+      "generations": [
+        {
+          "id": "mercedes-amg-600",
+          "name": "600",
+          "years": "1963–1981",
+          "rarity": "lendario",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 250,
+            "unitsProduced": 2677
+          },
+          "fact": "Vidros, bancos e porta-malas funcionavam com um sistema hidráulico; foi o carro de muitos chefes de Estado."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-300-sel-6-3",
+      "brandId": "mercedes-amg",
+      "name": "300 SEL 6.3",
+      "generations": [
+        {
+          "id": "mercedes-amg-300-sel-6-3",
+          "name": "300 SEL 6.3",
+          "years": "1968–1972",
+          "rarity": "epico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 250,
+            "zeroTo100": 6.5,
+            "topSpeedKmh": 220,
+            "unitsProduced": 6526
+          },
+          "fact": "Pôs o V8 6.3 da limusine 600 num sedã comum e virou um dos sedãs mais rápidos do mundo."
+        }
+      ]
+    },
+    {
       "id": "mercedes-amg-300-sel-6-8-amg",
       "brandId": "mercedes-amg",
       "name": "300 SEL 6.8 AMG",
@@ -82,6 +296,139 @@
             "hp": 428
           },
           "fact": "A Porca Vermelha: um sedã de luxo que chegou em segundo nas 24 Horas de Spa de 1971 e deu fama à AMG."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-classe-s",
+      "brandId": "mercedes-amg",
+      "name": "Classe S",
+      "generations": [
+        {
+          "id": "mercedes-amg-classe-s",
+          "name": "Classe S",
+          "years": "1972–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "A W116, de 1972, foi a primeira a se chamar Classe S; em 1978, ela estreou o freio ABS da Bosch."
+        },
+        {
+          "id": "mercedes-amg-classe-s-w126",
+          "name": "W126",
+          "years": "1979–1991",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "É a Classe S que ficou mais tempo em produção: 12 anos."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-w123",
+      "brandId": "mercedes-amg",
+      "name": "W123",
+      "generations": [
+        {
+          "id": "mercedes-amg-w123",
+          "name": "W123",
+          "years": "1976–1986",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Foram feitos quase 2,7 milhões; virou táxi em boa parte do mundo e é famoso por durar muito."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-classe-g",
+      "brandId": "mercedes-amg",
+      "name": "Classe G",
+      "generations": [
+        {
+          "id": "mercedes-amg-classe-g",
+          "name": "Classe G",
+          "years": "1979–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Nasceu como veículo militar, feito com a Steyr-Daimler-Puch em Graz, na Áustria, onde é montado até hoje."
+        },
+        {
+          "id": "mercedes-amg-classe-g-g-63",
+          "name": "G 63",
+          "years": "2012–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Os escapamentos saem pela lateral, à frente das rodas traseiras."
+        },
+        {
+          "id": "mercedes-amg-classe-g-g-63-amg-6x6",
+          "name": "G 63 AMG 6x6",
+          "years": "2013–2015",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 544
+          },
+          "fact": "Nasceu de um veículo feito para o Exército da Austrália e tem seis rodas, todas com tração."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-classe-e",
+      "brandId": "mercedes-amg",
+      "name": "Classe E",
+      "generations": [
+        {
+          "id": "mercedes-amg-classe-e-w124",
+          "name": "W124",
+          "years": "1984–1997",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Só passou a se chamar Classe E na reestilização de 1993; antes era vendido como 230 E, 300 D e outros números."
+        },
+        {
+          "id": "mercedes-amg-classe-e-500-e",
+          "name": "500 E",
+          "years": "1990–1995",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 326,
+            "topSpeedKmh": 250,
+            "unitsProduced": 10479
+          },
+          "fact": "Era montado em parte pela Porsche, em Zuffenhausen, com o V8 do SL 500."
+        },
+        {
+          "id": "mercedes-amg-classe-e",
+          "name": "Classe E",
+          "years": "1995–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "A W210, de 1995, estreou os quatro faróis ovais que viraram marca da Classe E."
         }
       ]
     },
@@ -130,6 +477,33 @@
       "name": "190 E",
       "generations": [
         {
+          "id": "mercedes-amg-190-e",
+          "name": "190 E",
+          "years": "1982–1993",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "unitsProduced": 1879629
+          },
+          "fact": "Apelidado de Baby Benz, foi o primeiro Mercedes compacto e o antecessor da Classe C."
+        },
+        {
+          "id": "mercedes-amg-190-e-2-3-16",
+          "name": "2.3-16",
+          "years": "1984–1993",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 185,
+            "topSpeedKmh": 230
+          },
+          "fact": "Na inauguração do novo Nürburgring, em 1984, Ayrton Senna venceu uma corrida de astros, todos com este carro."
+        },
+        {
           "id": "mercedes-amg-190-e-2-5-16-evolution-ii",
           "name": "2.5-16 Evolution II",
           "years": "1990",
@@ -167,6 +541,59 @@
             "unitsProduced": 5200
           },
           "fact": "Primeiro carro desenvolvido em conjunto por Mercedes-Benz e AMG e vendido nas concessionárias da marca."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-classe-c",
+      "brandId": "mercedes-amg",
+      "name": "Classe C",
+      "generations": [
+        {
+          "id": "mercedes-amg-classe-c",
+          "name": "Classe C",
+          "years": "1993–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Substituiu o 190 E em 1993."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-sprinter",
+      "brandId": "mercedes-amg",
+      "name": "Sprinter",
+      "generations": [
+        {
+          "id": "mercedes-amg-sprinter",
+          "name": "Sprinter",
+          "years": "1995–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-slk",
+      "brandId": "mercedes-amg",
+      "name": "SLK",
+      "generations": [
+        {
+          "id": "mercedes-amg-slk",
+          "name": "SLK",
+          "years": "1996–2020",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Popularizou o teto rígido que se dobra e some dentro do porta-malas."
         }
       ]
     },
@@ -210,6 +637,60 @@
       ]
     },
     {
+      "id": "mercedes-amg-classe-a",
+      "brandId": "mercedes-amg",
+      "name": "Classe A",
+      "generations": [
+        {
+          "id": "mercedes-amg-classe-a",
+          "name": "Classe A",
+          "years": "1997–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "A 1ª geração tombou no teste do alce em 1997; a Mercedes então passou a pôr controle de estabilidade em todos."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-clk",
+      "brandId": "mercedes-amg",
+      "name": "CLK",
+      "generations": [
+        {
+          "id": "mercedes-amg-clk",
+          "name": "CLK",
+          "years": "1997–2010",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Usava a base da Classe C, mas com a cara da Classe E, de quatro faróis ovais."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-ml",
+      "brandId": "mercedes-amg",
+      "name": "ML",
+      "generations": [
+        {
+          "id": "mercedes-amg-ml",
+          "name": "ML",
+          "years": "1997–2015",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Primeiro Mercedes feito nos EUA, no Alabama; estreou no cinema em O Mundo Perdido: Jurassic Park, de 1997."
+        }
+      ]
+    },
+    {
       "id": "mercedes-amg-sl-73-amg",
       "brandId": "mercedes-amg",
       "name": "SL 73 AMG",
@@ -246,6 +727,34 @@
           ],
           "specs": {},
           "fact": "Ficou famoso por decolar três vezes em Le Mans, em 1999."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-maybach",
+      "brandId": "mercedes-amg",
+      "name": "Maybach",
+      "generations": [
+        {
+          "id": "mercedes-amg-maybach-57-e-62",
+          "name": "57 e 62",
+          "years": "2002–2012",
+          "rarity": "epico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "A Daimler reviveu com ele a marca Maybach, famosa pelos carros de luxo dos anos 1920 e 1930."
+        },
+        {
+          "id": "mercedes-amg-maybach-classe-s",
+          "name": "Classe S",
+          "years": "2015–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
         }
       ]
     },
@@ -335,6 +844,58 @@
       ]
     },
     {
+      "id": "mercedes-amg-cls",
+      "brandId": "mercedes-amg",
+      "name": "CLS",
+      "generations": [
+        {
+          "id": "mercedes-amg-cls",
+          "name": "CLS",
+          "years": "2004–2023",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Abriu, em 2004, a moda dos sedãs com linha de cupê, os cupês de quatro portas."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-classe-b",
+      "brandId": "mercedes-amg",
+      "name": "Classe B",
+      "generations": [
+        {
+          "id": "mercedes-amg-classe-b",
+          "name": "Classe B",
+          "years": "2005–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-gls",
+      "brandId": "mercedes-amg",
+      "name": "GLS",
+      "generations": [
+        {
+          "id": "mercedes-amg-gls",
+          "name": "GLS",
+          "years": "2006–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
       "id": "mercedes-amg-clk-63-amg-black-series",
       "brandId": "mercedes-amg",
       "name": "CLK 63 AMG Black Series",
@@ -401,6 +962,23 @@
       ]
     },
     {
+      "id": "mercedes-amg-glc",
+      "brandId": "mercedes-amg",
+      "name": "GLC",
+      "generations": [
+        {
+          "id": "mercedes-amg-glc",
+          "name": "GLC",
+          "years": "2008–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
       "id": "mercedes-amg-sls-amg",
       "brandId": "mercedes-amg",
       "name": "SLS AMG",
@@ -462,6 +1040,41 @@
       ]
     },
     {
+      "id": "mercedes-amg-cla",
+      "brandId": "mercedes-amg",
+      "name": "CLA",
+      "generations": [
+        {
+          "id": "mercedes-amg-cla",
+          "name": "CLA",
+          "years": "2013–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Na estreia, uma versão econômica tinha o menor coeficiente aerodinâmico entre os carros de série: 0,22."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-gla",
+      "brandId": "mercedes-amg",
+      "name": "GLA",
+      "generations": [
+        {
+          "id": "mercedes-amg-gla",
+          "name": "GLA",
+          "years": "2013–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
       "id": "mercedes-amg-amg-gt",
       "brandId": "mercedes-amg",
       "name": "AMG GT",
@@ -496,6 +1109,33 @@
           ],
           "specs": {},
           "fact": "Venceu as 24 Horas de Nürburgring de 2016, com quatro AMG GT3 nos quatro primeiros lugares."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-gle",
+      "brandId": "mercedes-amg",
+      "name": "GLE",
+      "generations": [
+        {
+          "id": "mercedes-amg-gle",
+          "name": "GLE",
+          "years": "2015–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        },
+        {
+          "id": "mercedes-amg-gle-gle-63",
+          "name": "GLE 63",
+          "years": "2015–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
         }
       ]
     },
@@ -539,6 +1179,24 @@
             "topSpeedKmh": 315
           },
           "fact": "Primeiro SL desenvolvido pela AMG."
+        }
+      ]
+    },
+    {
+      "id": "mercedes-amg-eqs",
+      "brandId": "mercedes-amg",
+      "name": "EQS",
+      "generations": [
+        {
+          "id": "mercedes-amg-eqs",
+          "name": "EQS",
+          "years": "2021–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "No lançamento, era o carro de série com o menor coeficiente aerodinâmico: 0,20."
         }
       ]
     },

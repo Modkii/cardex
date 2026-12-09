@@ -1,6 +1,19 @@
 ﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações;IDs antigos
+328;328;1936–1940;Exótico;;80;;150;464;Um 328 com carroceria especial de cupê venceu a Mille Miglia de 1940.;bmw-m-328;;
+Isetta;Isetta;1955–1962;Raro;;;;;161728;O carro-bolha tinha uma porta só, na frente, e a coluna de direção se movia junto quando ela abria.;bmw-m-isetta;Projeto da italiana Iso, feito pela BMW sob licença. No Brasil foi fabricado como Romi-Isetta, de 1956 a 1961.;
+507;507;1956–1959;Exótico;;150;;;252;Elvis Presley teve um, comprado quando servia o Exército dos EUA na Alemanha.;bmw-m-507;Desenho de Albrecht von Goertz.;
+2002;2002;1966–1977;Raro;;;;;;Surgiu quando dois engenheiros da BMW, cada um no próprio carro, puseram o motor 2.0 no cupê 1600-2.;bmw-m-2002;Junta toda a série 02 (1502, 1602, 1802, 2002, tii, Touring e conversível). O 2002 Turbo tem card próprio.;
+2002;Turbo;1973–1975;Lendário;;170;;211;1672;"Primeiro carro de série europeu com turbo; o nome vinha escrito ao contrário no defletor, para ser lido no retrovisor de quem ia à frente.";bmw-m-2002-turbo;;
+3.0 CS;3.0 CS;1968–1975;Raro;;180;;;;Deu origem ao 3.0 CSL, versão mais leve feita para homologar o carro de corrida.;bmw-m-3-0-cs;Junta 2800 CS, 3.0 CS e 3.0 CSi (E9). Ficha do 3.0 CS. Raridade é palpite.;
 3.0 CSL;3.0 CSL;1972–1975;Lendário;;206;;;1265;"Primeiro projeto da BMW Motorsport; o kit aerodinâmico rendeu o apelido de Batmóvel.";bmw-m-3-0-csl;;
+3.0 CSL;3.0 CSL de corrida;1973–1979;Mítico;pista;;;;;"Venceu o Europeu de Turismo várias vezes nos anos 70; o pintado por Alexander Calder em 1975 foi o primeiro BMW Art Car.";bmw-m-3-0-csl-3-0-csl-de-corrida;Junta todos os CSL de corrida.;
 3.0 CSL;3.0 CSL (2022);2022–2023;Exótico;;560;;;50;Homenagem pelos 50 anos da BMW M: 50 unidades, todas com câmbio manual.;bmw-m-3-0-csl-3-0-csl-2022;;
+Série 5;Série 5;1972–hoje;Comum;;;;;;"Estreou em 1972 e foi o primeiro BMW com nome de série; o Série 3 só veio em 1975.";bmw-m-serie-5;Junta todas as gerações, sedã e Touring, e o elétrico i5. O M5 tem cards próprios.;
+Série 3;Série 3;1975–hoje;Comum;;;;;;É o modelo mais vendido da história da BMW.;bmw-m-serie-3;Junta todas as gerações (E21, E36, E46, E90, F30, G20...), sedã, perua, cupê, conversível e Compact, menos o E30, que tem card próprio. O M3 tem cards próprios.;
+Série 3;E30;1982–1994;Raro;;;;;;Teve a primeira versão com tração integral da BMW, o 325iX, de 1985.;bmw-m-serie-3-e30;Junta sedã, cupê, conversível e Touring. O M3 E30 tem card próprio.;
+Série 6;E24;1976–1989;Raro;;;;;86216;Pelo bico pontudo e inclinado para a frente, ganhou o apelido de tubarão.;bmw-m-serie-6-e24;Junta 628, 630, 633 e 635 CSi. O M635CSi tem card próprio.;
+Série 6;Série 6;2003–2018;Comum;;;;;;O Gran Coupé, de 2012, foi o primeiro Série 6 de quatro portas.;bmw-m-serie-6;Junta E63 e F12 (cupê, conversível e Gran Coupé). O M6 tem cards próprios.;
+Série 7;Série 7;1977–hoje;Comum;;;;;;O E65, de 2001, estreou o iDrive, o botão giratório que comanda a tela central.;bmw-m-serie-7;Junta todas as gerações e o elétrico i7.;
 M1;M1;1978–1981;Exótico;;277;5,6;262;399;"Primeiro carro com a letra M no nome e único BMW de motor central até o i8; o desenho é de Giugiaro.";bmw-m-m1;"399 de rua; com os de corrida, cerca de 453.";
 M1;Procar;1979–1980;Mítico;pista;470;;;;Correu na Procar, preliminar da Fórmula 1 vencida por Niki Lauda em 1979 e Nelson Piquet em 1980.;bmw-m-m1-procar;;
 M635CSi;M635CSi (E24);1983–1989;Épico;;286;6,4;255;5855;Usa o seis cilindros do M1.;bmw-m-m635csi-m635csi-e24;;
@@ -17,17 +30,38 @@ M3;E46;2000–2006;Comum;;343;5,2;250;87149;"O CSL tinha teto de fibra de carbon
 M3;E92;2007–2013;Comum;;420;4,8;250;;Único M3 com motor V8.;bmw-m-m3-e92;Junta E92, GTS (de 135 a 150 unidades) e E90 CRT (67). Vale também para o sedã E90 e o conversível E93.;bmw-m-m3-e92-gts, bmw-m-m3-e90-crt
 M3;F80;2014–2018;Comum;;431;4,1;250;;"Com esta geração o cupê passou a se chamar M4; o M3 ficou só como sedã.";bmw-m-m3-f80;Junta F80 e F80 CS (1.200 unidades).;bmw-m-m3-f80-cs
 M3;G80;2020–hoje;Comum;;480;4,2;250;;O G81 Touring foi a primeira perua M3 de série.;bmw-m-m3-g80;"Junta sedã (G80), Touring (G81) e G80 CS. Ficha da versão manual; a Competition tem 510 cv.";bmw-m-m3-g81-touring, bmw-m-m3-g80-cs
+Série 8;E31;1989–1999;Comum;;;;;30621;Tinha faróis escamoteáveis e, nas versões 850, motor V12.;bmw-m-serie-8-e31;Junta 840Ci, 850i, 850Ci e 850CSi.;
+Série 8;G15;2018–2025;Raro;;;;;;A BMW voltou a usar o nome Série 8 em 2018, quase 20 anos depois do fim do E31.;bmw-m-serie-8-g15;Junta cupê, conversível e Gran Coupé. O M8 tem cards próprios. O fim em 2025 segue o card do M8, confira. Raridade é palpite.;
+Z1;Z1;1989–1991;Épico;;170;;225;8000;As portas não abrem para fora: descem para dentro da carroceria.;bmw-m-z1;Unidades: cerca de 8 mil.;
+Z3;Z3;1995–2002;Comum;;;;;;Era feito só nos EUA, em Spartanburg, e estreou no cinema em 007 contra GoldenEye, de 1995.;bmw-m-z3;Junta Roadster e Coupé, com motores de 4 e 6 cilindros. O Z3 M tem card próprio.;
 Z3 M;Z3 M;1997–2002;Raro;;321;5,4;250;21613;O formato do Coupé rendeu o apelido de sapato de palhaço.;bmw-m-z3-m-roadster;Junta Roadster (15.322 unidades) e Coupé (6.291).;bmw-m-z3-m-coupe
 V12 LMR;V12 LMR;1999–2000;Mítico;pista;;;;;Venceu as 24 Horas de Le Mans de 1999, única vitória geral da BMW na prova.;bmw-m-v12-lmr;;
+X5;X5;1999–hoje;Comum;;;;;;A BMW não o chamava de SUV, mas de SAV, veículo esportivo de atividades.;bmw-m-x5;Junta todas as gerações. O X5 M tem card próprio.;
+X5;X5 M;2009–hoje;Raro;;;;;;O X5 M e o X6 M, de 2009, foram os primeiros carros da BMW M com motor turbo e tração integral.;bmw-m-x5-x5-m;Junta as gerações. Raridade é palpite.;
+Z8;Z8;2000–2003;Raro;;400;4,7;250;5703;Usa o V8 do M5 E39 e foi o carro de James Bond em 007 O Mundo Não É o Bastante, de 1999.;bmw-m-z8;;
+Z4;Z4;2002–hoje;Comum;;;;;;A 2ª geração, de 2009, trocou a capota de lona por um teto rígido que se recolhe.;bmw-m-z4;Junta as três gerações, Roadster e Coupé. O Z4 M tem card próprio. Confira se a produção acabou em 2026.;
+X3;X3;2003–hoje;Comum;;;;;;A 1ª geração era montada pela Magna Steyr, na Áustria, e não numa fábrica da BMW.;bmw-m-x3;Junta todas as gerações e o elétrico iX3. O X3 M tem card próprio.;
+X3;X3 M;2019–hoje;Raro;;480;;;;Estreou o seis cilindros S58, que foi depois para o M3 e o M4.;bmw-m-x3-x3-m;Junta o X4 M, com a mesma mecânica. A Competition tem 510 cv. Raridade é palpite.;
+Série 1;Série 1;2004–hoje;Comum;;;;;;"Era o único hatch do seu tamanho com tração traseira; a 3ª geração, de 2019, passou para tração dianteira.";bmw-m-serie-1;Junta todas as gerações, hatch, cupê e conversível, e o M135i. O 1M tem card próprio.;
 M6;E63;2005–2010;Raro;;507;4,6;250;9087;;bmw-m-m6-e63;;
 M6;F13;2012–2018;Épico;;560;4,2;250;;;bmw-m-m6-f13;;
 M6;GT3;2016–2021;Mítico;pista;;;;;Venceu as 24 Horas de Spa em 2016 e 2018 e as 24 Horas de Nürburgring em 2020.;bmw-m-m6-gt3;;
 Z4 M;Z4 M;2006–2008;Raro;;343;5;250;9345;;bmw-m-z4-m-roadster;Junta Roadster (5.070 unidades) e Coupé (4.275).;bmw-m-z4-m-coupe
+X6;X6;2008–hoje;Comum;;;;;;Abriu, em 2008, a moda dos SUVs com cara de cupê.;bmw-m-x6;Junta todas as gerações. O X6 M tem card próprio.;
+X6;X6 M;2009–hoje;Raro;;;;;;;bmw-m-x6-x6-m;Junta as gerações. Raridade é palpite.;
+X1;X1;2009–hoje;Comum;;;;;;Também é feito no Brasil, na fábrica da BMW em Araquari (SC).;bmw-m-x1;Junta todas as gerações e o elétrico iX1.;
 1M;1M Coupé;2011–2012;Raro;;340;4,9;250;6309;"A previsão era fazer 2.700; a procura levou a mais de 6 mil.";bmw-m-1m-1m-coupe;;
+Série 4;Série 4;2013–hoje;Comum;;;;;;"Surgiu quando o cupê e o conversível do Série 3 ganharam nome próprio; a grade enorme da 2ª geração dividiu opiniões.";bmw-m-serie-4;Junta cupê, conversível, Gran Coupé e o elétrico i4. O M4 tem cards próprios.;
+i3;i3;2013–2022;Comum;;;;;;"A cabine é de plástico reforçado com fibra de carbono; a versão REx tinha um motorzinho a gasolina, de scooter da BMW, para recarregar a bateria.";bmw-m-i3;;
 M4;F82;2014–2020;Comum;;431;4,1;250;;O GTS usa injeção de água para resfriar o ar da admissão.;bmw-m-m4-f82;Junta F82, GTS (700 unidades) e CS (cerca de 3 mil, sem certeza).;bmw-m-m4-f82-gts, bmw-m-m4-f82-cs
 M4;G82;2020–hoje;Comum;;480;4,2;250;;;bmw-m-m4-g82;"Junta G82, CSL (1.000 unidades) e CS. Ficha da versão manual; a Competition tem 510 cv.";bmw-m-m4-g82-csl, bmw-m-m4-g82-cs
 M4;GT3;2022–hoje;Mítico;pista;;;;;Venceu as 24 Horas de Spa de 2023.;bmw-m-m4-gt3;;
+Série 2;Série 2;2014–hoje;Comum;;;;;;O nome surgiu em 2014, quando o cupê e o conversível do Série 1 passaram a se chamar Série 2.;bmw-m-serie-2;Junta cupê, conversível, Gran Coupé e Active Tourer. O M2 tem card próprio.;
+i8;i8;2014–2020;Comum;;362;4,4;250;20465;"Híbrido plug-in de portas que abrem para cima; atrás dos bancos, um motor 1.5 de só três cilindros.";bmw-m-i8;Junta cupê e Roadster. Ficha do cupê de 2014.;
 M2;M2;2015–hoje;Raro;;;;250;;O M2 Competition recebeu o seis cilindros biturbo do M3 e do M4.;bmw-m-m2-f87;"Junta as duas gerações: F87, Competition e CS (2.200 unidades) e G87 e G87 CS; de 370 a 530 cv.";bmw-m-m2-f87-competition, bmw-m-m2-f87-cs, bmw-m-m2-g87, bmw-m-m2-g87-cs
 M8;GTE;2018–2021;Mítico;pista;;;;;Venceu a classe GTLM nas 24 Horas de Daytona em 2019 e 2020.;bmw-m-m8-gte;;
 M8;F92 Competition;2019–2025;Épico;;625;3,2;305;;;bmw-m-m8-f92-competition;;
+X7;X7;2019–hoje;Comum;;;;;;É o maior SUV da BMW, com três fileiras de bancos.;bmw-m-x7;Raridade é palpite.;
+iX;iX;2021–hoje;Comum;;;;;;A grade enorme é fechada e esconde câmeras e sensores.;bmw-m-ix;;
+XM;XM;2022–hoje;Raro;;653;4,3;;;Primeiro carro exclusivo da BMW M desde o M1.;bmw-m-xm;Híbrido plug-in. O Label Red tem 748 cv. Raridade é palpite.;
 M Hybrid V8;M Hybrid V8;2023–hoje;Mítico;pista;;;;;"Protótipo LMDh; em 2024 levou a BMW de volta à classe principal de Le Mans.";bmw-m-m-hybrid-v8;;
