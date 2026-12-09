@@ -1,0 +1,27 @@
+// Gerado por `npm run logos:build` a partir das imagens de logos/fontes/. Não edite à mão.
+
+/** Logotipo de uma marca: branco, com o desenho na transparência (o app pinta com o cinza do tema). */
+export interface BrandLogo {
+  source: number;
+  /** Largura ÷ altura. */
+  aspect: number;
+}
+
+/** Logotipo de cada marca que tem um, pelo ID da marca (marca sem logotipo fica de fora). */
+export const BRAND_LOGOS: Readonly<Partial<Record<string, BrandLogo>>> = {
+  'aston-martin': { source: require('../../assets/logos/aston-martin.png'), aspect: 4.39 },
+  audi: { source: require('../../assets/logos/audi.png'), aspect: 2.81 },
+  'bmw-m': { source: require('../../assets/logos/bmw-m.png'), aspect: 1.00 },
+  bugatti: { source: require('../../assets/logos/bugatti.png'), aspect: 1.97 },
+  chevrolet: { source: require('../../assets/logos/chevrolet.png'), aspect: 2.25 },
+  ferrari: { source: require('../../assets/logos/ferrari.png'), aspect: 0.63 },
+  ford: { source: require('../../assets/logos/ford.png'), aspect: 2.67 },
+  koenigsegg: { source: require('../../assets/logos/koenigsegg.png'), aspect: 1.35 },
+  lamborghini: { source: require('../../assets/logos/lamborghini.png'), aspect: 0.87 },
+  mclaren: { source: require('../../assets/logos/mclaren.png'), aspect: 6.67 },
+  'mercedes-amg': { source: require('../../assets/logos/mercedes-amg.png'), aspect: 1.00 },
+  nissan: { source: require('../../assets/logos/nissan.png'), aspect: 1.20 },
+  pagani: { source: require('../../assets/logos/pagani.png'), aspect: 8.57 },
+  porsche: { source: require('../../assets/logos/porsche.png'), aspect: 0.78 },
+  toyota: { source: require('../../assets/logos/toyota.png'), aspect: 1.55 },
+};

@@ -45,3 +45,6 @@ example
 
 # imagens-fonte da cena de pontos (renders de terceiros; no git ficam só os pontos gerados)
 /cena/fontes/
+
+# logotipos originais das marcas (de terceiros; no git ficam só os cinza de assets/logos/)
+/logos/fontes/
