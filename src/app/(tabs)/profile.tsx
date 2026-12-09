@@ -1,13 +1,15 @@
 import { Image } from 'expo-image';
+import { useIsFocused } from 'expo-router';
 import * as ImagePicker from 'expo-image-picker';
 import { useState } from 'react';
 import { Linking, Pressable, View } from 'react-native';
 
 import { getGenerationRef } from '@/catalog/catalog';
 import { AppText } from '@/components/AppText';
-import { Avatar } from '@/components/Avatar';
 import { Button } from '@/components/Button';
 import { Divider } from '@/components/Divider';
+import { LevelAvatar } from '@/components/LevelAvatar';
+import { LevelPanel } from '@/components/LevelPanel';
 import { RarityBadge } from '@/components/RarityBadge';
 import { Screen } from '@/components/Screen';
 import { Segmented } from '@/components/Segmented';
@@ -16,9 +18,11 @@ import { TextField } from '@/components/TextField';
 import { MAX_NAME_LENGTH, displayName } from '@/data/AuthService';
 import { photoSource } from '@/data/photoSource';
 import { formatDate } from '@/domain/format';
+import { borderName } from '@/progress/levelText';
 import { rarestSighting } from '@/progress/progress';
 import { authErrorMessage, useAuth } from '@/state/AuthContext';
 import { useCardexData } from '@/state/useCardexData';
+import { useLevel } from '@/state/useLevel';
 import { useProfilePhoto } from '@/state/useProfilePhoto';
 import { themedStyles, useThemeControl, type ThemeName } from '@/theme/theme';
 import { tokens } from '@/theme/tokens';
@@ -37,6 +41,9 @@ export default function ProfileScreen() {
   const { catalog, sightings, captured, loading, error } = useCardexData();
   const photo = useProfilePhoto();
   const appearance = useThemeControl();
+  // Nível e borda saem das capturas (spec, seção 12); a tinta da borda só balança com o perfil à vista.
+  const level = useLevel();
+  const focused = useIsFocused();
   // O total é o mesmo número da tela inicial: versões capturadas. Foto repetida do mesmo carro e
   // captura fora do catálogo não somam (o Gabriel pediu os dois números iguais).
   // Sem nada carregado (carregando ou falhou), o total ainda não é conhecido.
@@ -153,11 +160,12 @@ export default function ProfileScreen() {
           accessibilityRole="button"
           accessibilityLabel={hasPhoto ? 'Alterar foto de perfil' : 'Adicionar foto de perfil'}
           accessibilityState={{ busy: photo.busy }}
+          accessibilityValue={level ? { text: `Borda ${borderName(level.border)}` } : undefined}
           onPress={() => setEditingPhoto(true)}
           hitSlop={8}
           style={({ pressed }) => [(pressed || photo.busy) && styles.dimmed]}
         >
-          <Avatar uri={photo.uri} name={displayName(user)} />
+          <LevelAvatar uri={photo.uri} name={displayName(user)} border={level?.border ?? null} animated={focused} />
         </Pressable>
       </View>
       {photo.error ? (
@@ -165,6 +173,10 @@ export default function ProfileScreen() {
           <AppText variant="caption">{photo.error}</AppText>
         </View>
       ) : null}
+
+      <Divider />
+
+      <LevelPanel summary={level} />
 
       <Divider />
 
