@@ -36,7 +36,7 @@ export function getGenerationsForBrand(catalog: Catalog, brandId: string): Gener
   return getModelsByBrand(catalog, brandId).flatMap((model) => model.generations);
 }
 
-function allGenerationRefs(catalog: Catalog): GenerationRef[] {
+export function allGenerationRefs(catalog: Catalog): GenerationRef[] {
   const brandsById = new Map(catalog.brands.map((brand) => [brand.id, brand]));
   const refs: GenerationRef[] = [];
   for (const model of catalog.models) {

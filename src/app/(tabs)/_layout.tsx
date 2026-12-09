@@ -28,7 +28,7 @@ export default function TabsLayout() {
       }}
     >
       <Tabs.Screen name="index" options={{ title: 'Cardex' }} />
-      <Tabs.Screen name="capture" options={{ title: 'Capturar' }} />
+      <Tabs.Screen name="catalog" options={{ title: 'Coleção' }} />
       <Tabs.Screen name="profile" options={{ title: 'Perfil' }} />
     </Tabs>
   );
