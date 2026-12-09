@@ -1,9 +1,11 @@
 import { Image } from 'expo-image';
 import { Pressable, StyleSheet, View } from 'react-native';
+
 import { photoSource } from '../data/photoSource';
 import { seedFromId } from '../domain/format';
 import type { Generation } from '../domain/types';
 import { Suminagashi } from '../ink/Suminagashi';
+import { themedStyles } from '../theme/theme';
 import { tokens } from '../theme/tokens';
 import { AppText } from './AppText';
 
@@ -30,6 +32,7 @@ export function GenerationTile({
   size = 160,
   showName = true,
 }: GenerationTileProps) {
+  const styles = useStyles();
   const photo = Math.round(size * 0.56);
 
   return (
@@ -74,23 +77,27 @@ export function GenerationTile({
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = themedStyles((theme) => ({
   tile: {
     alignItems: 'center',
     justifyContent: 'center',
-    backgroundColor: tokens.colors.bg,
     overflow: 'hidden',
-  },
-  pressed: { backgroundColor: tokens.colors.block },
-  photo: {
+    borderRadius: tokens.radii.lg,
     borderWidth: tokens.border,
-    borderColor: tokens.colors.line,
-    backgroundColor: tokens.colors.block,
+    borderColor: theme.colors.hairline,
+    backgroundColor: theme.colors.surface,
+  },
+  pressed: { backgroundColor: theme.colors.surfaceStrong },
+  photo: {
+    borderRadius: tokens.radii.sm,
+    borderWidth: tokens.border,
+    borderColor: theme.colors.hairline,
+    backgroundColor: theme.colors.block,
   },
   caption: {
     position: 'absolute',
-    left: tokens.space.sm,
-    right: tokens.space.sm,
-    bottom: tokens.space.sm,
+    left: tokens.space.md,
+    right: tokens.space.md,
+    bottom: tokens.space.md,
   },
-});
+}));

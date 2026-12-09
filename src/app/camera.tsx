@@ -1,18 +1,19 @@
 import { CameraView, useCameraPermissions } from 'expo-camera';
 import { useRouter } from 'expo-router';
 import { useRef, useState } from 'react';
-import { Linking, Pressable, StyleSheet, View } from 'react-native';
+import { Linking, Pressable, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
+import { CAMERA_DENIED } from '@/capture/useCapture';
 import { AppText } from '@/components/AppText';
 import { Button } from '@/components/Button';
 import { Screen } from '@/components/Screen';
+import { themedStyles } from '@/theme/theme';
 import { tokens } from '@/theme/tokens';
-
-import { CAMERA_DENIED } from '@/capture/useCapture';
 
 export default function CameraScreen() {
   const router = useRouter();
+  const styles = useStyles();
   const camera = useRef<CameraView>(null);
   const [permission] = useCameraPermissions();
   const [ready, setReady] = useState(false);
@@ -69,8 +70,8 @@ export default function CameraScreen() {
 
 const SHUTTER = 72;
 
-const styles = StyleSheet.create({
-  root: { flex: 1, backgroundColor: tokens.colors.bg },
+const useStyles = themedStyles((theme) => ({
+  root: { flex: 1, backgroundColor: theme.colors.bg },
   camera: { flex: 1 },
   bar: {
     flexDirection: 'row',
@@ -78,18 +79,22 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     paddingHorizontal: tokens.space.lg,
     paddingVertical: tokens.space.lg,
-    borderTopWidth: tokens.border,
-    borderTopColor: tokens.colors.line,
   },
   side: { width: 88 },
   shutter: {
     width: SHUTTER,
     height: SHUTTER,
+    borderRadius: SHUTTER / 2,
     borderWidth: tokens.border,
-    borderColor: tokens.colors.line,
+    borderColor: theme.colors.muted,
     alignItems: 'center',
     justifyContent: 'center',
   },
-  shutterPressed: { backgroundColor: tokens.colors.block },
-  shutterInner: { width: SHUTTER - 16, height: SHUTTER - 16, backgroundColor: tokens.colors.text },
-});
+  shutterPressed: { backgroundColor: theme.colors.surfaceStrong },
+  shutterInner: {
+    width: SHUTTER - 16,
+    height: SHUTTER - 16,
+    borderRadius: (SHUTTER - 16) / 2,
+    backgroundColor: theme.colors.text,
+  },
+}));

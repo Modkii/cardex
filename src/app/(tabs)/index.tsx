@@ -1,6 +1,6 @@
 import { useRouter } from 'expo-router';
 import { useMemo, useState } from 'react';
-import { Pressable, StyleSheet, View, useWindowDimensions } from 'react-native';
+import { View, useWindowDimensions } from 'react-native';
 
 import { CaptureSheet } from '@/capture/CaptureSheet';
 import { getBrands, getGenerationsForBrand, getGenerationsForCollection } from '@/catalog/catalog';
@@ -9,20 +9,23 @@ import { BadgeSlots } from '@/components/BadgeSlots';
 import { Button } from '@/components/Button';
 import { ProgressRow } from '@/components/ProgressRow';
 import { Screen } from '@/components/Screen';
+import { Segmented } from '@/components/Segmented';
 import { formatProgress, progressFor } from '@/progress/progress';
 import { DotScene } from '@/scene/DotScene';
 import { useCardexData } from '@/state/useCardexData';
+import { themedStyles } from '@/theme/theme';
 import { tokens } from '@/theme/tokens';
 
 type Tab = 'brands' | 'collections';
 
-const TABS: readonly [Tab, string][] = [
-  ['brands', 'Marcas'],
-  ['collections', 'Coleções'],
+const TABS: readonly { key: Tab; label: string }[] = [
+  { key: 'brands', label: 'Marcas' },
+  { key: 'collections', label: 'Coleções' },
 ];
 
 export default function CardexScreen() {
   const router = useRouter();
+  const styles = useStyles();
   const { width } = useWindowDimensions();
   const { catalog, captured, loading, error, reload } = useCardexData();
   const [tab, setTab] = useState<Tab>('brands');
@@ -44,7 +47,7 @@ export default function CardexScreen() {
       eyebrow="Cardex · versões capturadas"
       title={title}
       scroll
-      bleed
+      tabs
       top={
         <>
           {/* Cena de pontos: um toque troca o veículo (spec, seção 10). */}
@@ -71,26 +74,9 @@ export default function CardexScreen() {
           Os badges de coleção completa vão aparecer aqui.
         </AppText>
       </View>
-      <View style={styles.tabs} accessibilityRole="tablist">
-        {TABS.map(([key, label]) => {
-          const active = tab === key;
-          return (
-            <Pressable
-              key={key}
-              onPress={() => setTab(key)}
-              accessibilityRole="tab"
-              accessibilityState={{ selected: active }}
-              style={[styles.tab, active && styles.tabActive]}
-            >
-              <AppText variant="caption" weight="medium" muted={!active}>
-                {label}
-              </AppText>
-            </Pressable>
-          );
-        })}
-      </View>
+      <Segmented options={TABS} value={tab} onChange={setTab} />
 
-      <View>
+      <View style={styles.list}>
         {tab === 'brands'
           ? getBrands(catalog).map((brand) => (
               <ProgressRow
@@ -119,27 +105,16 @@ export default function CardexScreen() {
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = themedStyles((theme) => ({
   hero: { paddingHorizontal: tokens.space.lg, paddingTop: tokens.space.xl, paddingBottom: tokens.space.sm },
-  badges: { gap: tokens.space.md, paddingHorizontal: tokens.space.lg },
+  badges: { gap: tokens.space.md },
   loadError: {
-    gap: tokens.space.sm,
+    gap: tokens.space.md,
     padding: tokens.space.lg,
-    borderBottomWidth: tokens.border,
-    borderBottomColor: tokens.colors.grid,
+    borderRadius: tokens.radii.md,
+    borderWidth: tokens.border,
+    borderColor: theme.colors.hairline,
+    backgroundColor: theme.colors.surface,
   },
-  tabs: {
-    flexDirection: 'row',
-    borderBottomWidth: tokens.border,
-    borderBottomColor: tokens.colors.grid,
-  },
-  tab: {
-    flex: 1,
-    alignItems: 'center',
-    paddingVertical: tokens.space.md,
-    marginBottom: -tokens.border,
-    borderBottomWidth: 2,
-    borderBottomColor: 'transparent',
-  },
-  tabActive: { borderBottomColor: tokens.colors.line },
-});
+  list: { gap: tokens.space.sm },
+}));

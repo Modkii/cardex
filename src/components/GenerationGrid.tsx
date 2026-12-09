@@ -1,6 +1,7 @@
 import { useIsFocused } from 'expo-router';
 import { useCallback, useMemo, useRef, useState } from 'react';
 import { FlatList, StyleSheet, View, useWindowDimensions, type FlatListProps } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import type { CarModel, Generation } from '../domain/types';
 import { tokens } from '../theme/tokens';
 import { AppText } from './AppText';
@@ -24,6 +25,7 @@ type Row =
   | { key: string; type: 'pair'; model: CarModel; generations: Generation[] };
 
 const COLUMNS = 2;
+const GAP = tokens.space.md;
 
 type ViewableItemsInfo = Parameters<NonNullable<FlatListProps<Row>['onViewableItemsChanged']>>[0];
 
@@ -38,10 +40,11 @@ function toRows(groups: GenerationGroup[]): Row[] {
   return rows;
 }
 
-/** Grade por modelo, 2 colunas; a tinta só anima nas linhas visíveis (onViewableItemsChanged). */
+/** Grade por modelo, 2 quadros por linha com um vão entre eles; a tinta só anima nas linhas visíveis (onViewableItemsChanged). */
 export function GenerationGrid({ groups, captured, latestPhoto, onPressGeneration }: GenerationGridProps) {
   const { width } = useWindowDimensions();
-  const tile = Math.floor((width - tokens.border * (COLUMNS - 1)) / COLUMNS);
+  const insets = useSafeAreaInsets();
+  const tile = Math.max(0, Math.floor((width - tokens.space.lg * 2 - GAP * (COLUMNS - 1)) / COLUMNS));
   const rows = useMemo(() => toRows(groups), [groups]);
   const [visible, setVisible] = useState<Set<string>>(() => new Set());
   // Com outra tela por cima (card aberto), a grade continua montada: a tinta para.
@@ -67,18 +70,17 @@ export function GenerationGrid({ groups, captured, latestPhoto, onPressGeneratio
       }
       return (
         <View style={styles.pairRow} testID={`grid-row-${item.key}`}>
-          {item.generations.map((generation, index) => (
-            <View key={generation.id} style={[styles.cell, index === 0 && styles.cellDivider]}>
-              <GenerationTile
-                generation={generation}
-                captured={captured.has(generation.id)}
-                photoUri={latestPhoto.get(generation.id) ?? null}
-                animated={focused && visible.has(generation.id)}
-                onPress={() => onPressGeneration(generation.id)}
-                size={tile}
-                showName={generation.name !== item.model.name}
-              />
-            </View>
+          {item.generations.map((generation) => (
+            <GenerationTile
+              key={generation.id}
+              generation={generation}
+              captured={captured.has(generation.id)}
+              photoUri={latestPhoto.get(generation.id) ?? null}
+              animated={focused && visible.has(generation.id)}
+              onPress={() => onPressGeneration(generation.id)}
+              size={tile}
+              showName={generation.name !== item.model.name}
+            />
           ))}
         </View>
       );
@@ -93,22 +95,14 @@ export function GenerationGrid({ groups, captured, latestPhoto, onPressGeneratio
       renderItem={renderItem}
       onViewableItemsChanged={onViewableItemsChanged}
       viewabilityConfig={viewabilityConfig}
-      contentContainerStyle={styles.content}
+      contentContainerStyle={[styles.content, { paddingBottom: insets.bottom + tokens.space.xxl }]}
       testID="generation-grid"
     />
   );
 }
 
 const styles = StyleSheet.create({
-  content: { paddingBottom: tokens.space.xxl },
-  modelRow: {
-    paddingHorizontal: tokens.space.lg,
-    paddingTop: tokens.space.xl,
-    paddingBottom: tokens.space.sm,
-    borderBottomWidth: tokens.border,
-    borderBottomColor: tokens.colors.grid,
-  },
-  pairRow: { flexDirection: 'row', borderBottomWidth: tokens.border, borderBottomColor: tokens.colors.grid },
-  cell: {},
-  cellDivider: { borderRightWidth: tokens.border, borderRightColor: tokens.colors.grid },
+  content: { paddingHorizontal: tokens.space.lg },
+  modelRow: { paddingTop: tokens.space.xl, paddingBottom: tokens.space.md },
+  pairRow: { flexDirection: 'row', gap: GAP, paddingBottom: GAP },
 });

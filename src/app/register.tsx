@@ -1,7 +1,7 @@
 import { Image } from 'expo-image';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useRef, useState } from 'react';
-import { Pressable, StyleSheet, View } from 'react-native';
+import { Pressable, View } from 'react-native';
 
 import { AppText } from '@/components/AppText';
 import { Button } from '@/components/Button';
@@ -12,10 +12,12 @@ import { searchGenerations } from '@/catalog/catalog';
 import { useServices } from '@/data/services';
 import type { GenerationRef, Sighting } from '@/domain/types';
 import { useSightings } from '@/state/SightingsContext';
+import { themedStyles } from '@/theme/theme';
 import { tokens } from '@/theme/tokens';
 
 export default function RegisterScreen() {
   const router = useRouter();
+  const styles = useStyles();
   const params = useLocalSearchParams<{ photoUri?: string; source?: string }>();
   const photoUri = params.photoUri ?? '';
   const source: Sighting['source'] = params.source === 'camera' ? 'camera' : 'gallery';
@@ -126,22 +128,35 @@ export default function RegisterScreen() {
   );
 }
 
-const styles = StyleSheet.create({
-  photo: { height: 240, borderWidth: tokens.border, borderColor: tokens.colors.line, backgroundColor: tokens.colors.block },
-  results: { gap: 0 },
+const useStyles = themedStyles((theme) => ({
+  photo: {
+    height: 240,
+    borderRadius: tokens.radii.lg,
+    borderWidth: tokens.border,
+    borderColor: theme.colors.hairline,
+    backgroundColor: theme.colors.block,
+  },
+  results: { gap: tokens.space.sm },
   row: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
     gap: tokens.space.md,
     paddingVertical: tokens.space.md,
-    paddingHorizontal: tokens.space.sm,
+    paddingHorizontal: tokens.space.lg,
+    borderRadius: tokens.radii.md,
     borderWidth: tokens.border,
-    borderColor: tokens.colors.grid,
-    marginTop: -tokens.border,
+    borderColor: theme.colors.hairline,
+    backgroundColor: theme.colors.surface,
   },
-  rowSelected: { borderColor: tokens.colors.line, zIndex: 1 },
+  rowSelected: { borderColor: theme.colors.text, backgroundColor: theme.colors.surfaceStrong },
   rowText: { flex: 1 },
   toggle: { alignSelf: 'flex-start', paddingVertical: tokens.space.xs },
-  error: { borderWidth: tokens.border, borderColor: tokens.colors.line, padding: tokens.space.sm },
-});
+  error: {
+    padding: tokens.space.md,
+    borderRadius: tokens.radii.sm,
+    borderWidth: tokens.border,
+    borderColor: theme.colors.hairline,
+    backgroundColor: theme.colors.surface,
+  },
+}));

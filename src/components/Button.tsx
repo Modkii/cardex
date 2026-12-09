@@ -1,4 +1,6 @@
-import { ActivityIndicator, Pressable, StyleSheet } from 'react-native';
+import { ActivityIndicator, Pressable } from 'react-native';
+
+import { themedStyles, useTheme } from '../theme/theme';
 import { tokens } from '../theme/tokens';
 import { AppText } from './AppText';
 
@@ -13,9 +15,12 @@ export interface ButtonProps {
 }
 
 export function Button({ label, onPress, disabled = false, loading = false, variant = 'solid', size = 'regular' }: ButtonProps) {
+  const theme = useTheme();
+  const styles = useStyles();
   const inactive = disabled || loading;
   const solid = variant === 'solid';
-  const foreground = solid ? tokens.colors.bg : tokens.colors.text;
+  const large = size === 'large';
+  const foreground = solid ? theme.colors.onSolid : theme.colors.text;
 
   return (
     <Pressable
@@ -25,13 +30,13 @@ export function Button({ label, onPress, disabled = false, loading = false, vari
       onPress={onPress}
       style={({ pressed }) => [
         styles.base,
-        size === 'large' && styles.large,
+        large && styles.large,
         solid ? styles.solid : styles.outline,
         pressed && (solid ? styles.solidPressed : styles.outlinePressed),
         inactive && styles.inactive,
       ]}
     >
-      <AppText variant={size === 'large' ? 'lead' : 'label'} uppercase style={[{ color: foreground }, size === 'large' && styles.largeLabel]}>
+      <AppText variant={large ? 'lead' : 'label'} uppercase style={[{ color: foreground }, large && styles.largeLabel]}>
         {label}
       </AppText>
       {loading ? <ActivityIndicator size="small" color={foreground} /> : null}
@@ -39,24 +44,24 @@ export function Button({ label, onPress, disabled = false, loading = false, vari
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = themedStyles((theme) => ({
   base: {
     minHeight: 48,
     paddingHorizontal: tokens.space.lg,
     paddingVertical: tokens.space.md,
     borderWidth: tokens.border,
-    borderColor: tokens.colors.line,
-    borderRadius: tokens.radius,
+    borderRadius: tokens.radii.md,
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
     gap: tokens.space.sm,
   },
-  large: { minHeight: 64 },
+  large: { minHeight: 64, borderRadius: tokens.radii.lg },
   largeLabel: { letterSpacing: 2.4 },
-  solid: { backgroundColor: tokens.colors.text },
-  outline: { backgroundColor: tokens.colors.bg },
-  solidPressed: { backgroundColor: tokens.colors.muted, borderColor: tokens.colors.muted },
-  outlinePressed: { backgroundColor: tokens.colors.block },
+  solid: { backgroundColor: theme.colors.solid, borderColor: theme.colors.solid },
+  // Contorno: vidro claro com borda fina, no lugar da caixa de borda branca.
+  outline: { backgroundColor: theme.colors.surface, borderColor: theme.colors.hairline },
+  solidPressed: { backgroundColor: theme.colors.solidPressed, borderColor: theme.colors.solidPressed },
+  outlinePressed: { backgroundColor: theme.colors.surfaceStrong },
   inactive: { opacity: 0.5 },
-});
+}));

@@ -25,6 +25,7 @@ jest.mock('@shopify/react-native-skia', () => {
   return {
     Canvas: View,
     Fill: Noop,
+    Rect: Noop,
     Shader: Noop,
     Group: Noop,
     Image: Noop,
@@ -43,6 +44,12 @@ jest.mock('@shopify/react-native-skia', () => {
 
 // Sem SafeAreaProvider nos testes: o mock oficial devolve margens zeradas.
 jest.mock('react-native-safe-area-context', () => require('react-native-safe-area-context/jest/mock').default);
+
+// O desfoque é nativo; nos testes o vidro é uma View comum.
+jest.mock('expo-blur', () => {
+  const { View } = require('react-native') as typeof import('react-native');
+  return { BlurView: View };
+});
 
 // expo-image é nativo; nos testes vira a Image do React Native.
 jest.mock('expo-image', () => {

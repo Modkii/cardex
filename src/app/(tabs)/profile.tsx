@@ -14,6 +14,7 @@ import { Sheet, SheetAction } from '@/components/Sheet';
 import { photoSource } from '@/data/photoSource';
 import { useServices } from '@/data/services';
 import { formatDate } from '@/domain/format';
+import { InkBackdrop } from '@/ink/InkBackdrop';
 import { rarestSighting } from '@/progress/progress';
 import { authErrorMessage, useAuth } from '@/state/AuthContext';
 import { useCardexData } from '@/state/useCardexData';
@@ -91,7 +92,7 @@ export default function ProfileScreen() {
   const hasPhoto = photo.uri !== null;
 
   return (
-    <Screen eyebrow="Cardex" title="Perfil" scroll>
+    <Screen eyebrow="Cardex" title="Perfil" scroll tabs backdrop={<InkBackdrop seed={7} />}>
       <View style={styles.account}>
         <View style={styles.accountText}>
           <AppText>{user?.email ?? ''}</AppText>

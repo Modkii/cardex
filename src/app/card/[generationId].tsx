@@ -10,12 +10,14 @@ import { photoSource } from '@/data/photoSource';
 import { formatDate, formatSpecs, seedFromId } from '@/domain/format';
 import { Suminagashi } from '@/ink/Suminagashi';
 import { useCardexData } from '@/state/useCardexData';
+import { themedStyles } from '@/theme/theme';
 import { tokens } from '@/theme/tokens';
 
 const SOURCE_LABEL = { camera: 'Câmera', gallery: 'Galeria' } as const;
 
 export default function CardScreen() {
   const router = useRouter();
+  const styles = useStyles();
   const { generationId } = useLocalSearchParams<{ generationId: string }>();
   const { catalog, sightings } = useCardexData();
   const { width } = useWindowDimensions();
@@ -121,19 +123,26 @@ export default function CardScreen() {
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = themedStyles((theme) => ({
   hero: {
     alignSelf: 'center',
     alignItems: 'center',
     justifyContent: 'center',
+    borderRadius: tokens.radii.lg,
     borderWidth: tokens.border,
-    borderColor: tokens.colors.grid,
+    borderColor: theme.colors.hairline,
+    backgroundColor: theme.colors.surface,
     overflow: 'hidden',
   },
-  photo: { borderWidth: tokens.border, borderColor: tokens.colors.line, backgroundColor: tokens.colors.block },
+  photo: {
+    borderRadius: tokens.radii.md,
+    borderWidth: tokens.border,
+    borderColor: theme.colors.hairline,
+    backgroundColor: theme.colors.block,
+  },
   noPhoto: { alignItems: 'center', justifyContent: 'center' },
   meta: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: tokens.space.md },
-  table: { borderTopWidth: tokens.border, borderTopColor: tokens.colors.grid },
+  table: { borderTopWidth: tokens.border, borderTopColor: theme.colors.hairline },
   specRow: {
     flexDirection: 'row',
     justifyContent: 'space-between',
@@ -141,17 +150,22 @@ const styles = StyleSheet.create({
     gap: tokens.space.md,
     paddingVertical: tokens.space.sm,
     borderBottomWidth: tokens.border,
-    borderBottomColor: tokens.colors.grid,
+    borderBottomColor: theme.colors.hairline,
   },
   section: { gap: tokens.space.sm },
   capture: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: tokens.space.md,
-    paddingVertical: tokens.space.sm,
-    borderBottomWidth: tokens.border,
-    borderBottomColor: tokens.colors.grid,
+    paddingVertical: tokens.space.xs,
   },
-  thumb: { width: 56, height: 56, borderWidth: tokens.border, borderColor: tokens.colors.grid, backgroundColor: tokens.colors.block },
+  thumb: {
+    width: 56,
+    height: 56,
+    borderRadius: tokens.radii.sm,
+    borderWidth: tokens.border,
+    borderColor: theme.colors.hairline,
+    backgroundColor: theme.colors.block,
+  },
   captureText: { flex: 1, gap: 2 },
-});
+}));

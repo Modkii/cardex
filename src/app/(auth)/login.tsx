@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Pressable, StyleSheet, View } from 'react-native';
+import { Pressable, View } from 'react-native';
 
 import { AppText } from '@/components/AppText';
 import { Button } from '@/components/Button';
@@ -7,11 +7,13 @@ import { Screen } from '@/components/Screen';
 import { TextField } from '@/components/TextField';
 import { AuthError } from '@/data/AuthService';
 import { authErrorMessage, useAuth } from '@/state/AuthContext';
+import { themedStyles } from '@/theme/theme';
 import { tokens } from '@/theme/tokens';
 
 type Mode = 'signIn' | 'signUp';
 
 export default function LoginScreen() {
+  const styles = useStyles();
   const { signIn, signUp } = useAuth();
   const [mode, setMode] = useState<Mode>('signIn');
   const [email, setEmail] = useState('');
@@ -76,11 +78,13 @@ export default function LoginScreen() {
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = themedStyles((theme) => ({
   error: {
+    padding: tokens.space.md,
+    borderRadius: tokens.radii.sm,
     borderWidth: tokens.border,
-    borderColor: tokens.colors.line,
-    padding: tokens.space.sm,
+    borderColor: theme.colors.hairline,
+    backgroundColor: theme.colors.surface,
   },
   toggle: { alignSelf: 'flex-start', paddingVertical: tokens.space.xs },
-});
+}));

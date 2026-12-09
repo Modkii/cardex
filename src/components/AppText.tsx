@@ -1,4 +1,6 @@
 import { Text, type TextProps } from 'react-native';
+
+import { useTheme } from '../theme/theme';
 import { tokens, type FontWeight, type TypeVariant } from '../theme/tokens';
 
 export interface AppTextProps extends TextProps {
@@ -27,13 +29,14 @@ export function AppText({
   children,
   ...rest
 }: AppTextProps) {
+  const theme = useTheme();
   const content = uppercase && typeof children === 'string' ? children.toUpperCase() : children;
   return (
     <Text
       {...rest}
       style={[
         {
-          color: muted ? tokens.colors.muted : tokens.colors.text,
+          color: muted ? theme.colors.muted : theme.colors.text,
           fontFamily: tokens.font[weight ?? DEFAULT_WEIGHT[variant]],
           ...tokens.type[variant],
         },

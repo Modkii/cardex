@@ -1,5 +1,7 @@
-import { Pressable, StyleSheet, View } from 'react-native';
+import { Pressable, View } from 'react-native';
+
 import { formatProgress, type Progress } from '../progress/progress';
+import { themedStyles } from '../theme/theme';
 import { tokens } from '../theme/tokens';
 import { AppText } from './AppText';
 
@@ -9,8 +11,9 @@ export interface ProgressRowProps {
   onPress: () => void;
 }
 
-/** Linha da Cardex: nome, "capturados / total" e barra branca sobre a trilha cinza. */
+/** Linha da Cardex: nome, "capturados / total" e a barra de progresso, num cartão de vidro. */
 export function ProgressRow({ title, progress, onPress }: ProgressRowProps) {
+  const styles = useStyles();
   const percent = Math.round(progress.ratio * 100);
 
   return (
@@ -38,17 +41,18 @@ export function ProgressRow({ title, progress, onPress }: ProgressRowProps) {
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = themedStyles((theme) => ({
   row: {
-    paddingHorizontal: tokens.space.lg,
-    paddingVertical: tokens.space.lg,
+    padding: tokens.space.lg,
     gap: tokens.space.md,
-    borderBottomWidth: tokens.border,
-    borderBottomColor: tokens.colors.grid,
+    borderRadius: tokens.radii.md,
+    borderWidth: tokens.border,
+    borderColor: theme.colors.hairline,
+    backgroundColor: theme.colors.surface,
   },
-  pressed: { backgroundColor: tokens.colors.block },
+  pressed: { backgroundColor: theme.colors.surfaceStrong },
   line: { flexDirection: 'row', alignItems: 'baseline', gap: tokens.space.md },
   title: { flex: 1 },
-  track: { height: 2, backgroundColor: tokens.colors.block },
-  fill: { height: 2, backgroundColor: tokens.colors.text },
-});
+  track: { height: 2, borderRadius: 1, backgroundColor: theme.colors.hairline, overflow: 'hidden' },
+  fill: { height: 2, backgroundColor: theme.colors.text },
+}));

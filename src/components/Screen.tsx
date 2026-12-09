@@ -1,8 +1,11 @@
 import type { ReactNode } from 'react';
-import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import { Pressable, ScrollView, View, type ScrollViewProps } from 'react-native';
+import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
+
+import { themedStyles } from '../theme/theme';
 import { tokens } from '../theme/tokens';
 import { AppText } from './AppText';
+import { tabBarSpace } from './TabBar';
 
 export interface ScreenProps {
   /** Rótulo pequeno em caixa alta acima do título (ex.: "CARDEX"). */
@@ -16,10 +19,31 @@ export interface ScreenProps {
   onBack?: () => void;
   /** Conteúdo acima do cabeçalho, de borda a borda (ex.: a cena de pontos da tela Cardex). Rola junto quando `scroll`. */
   top?: ReactNode;
+  /** Tela de uma aba: reserva no fim o espaço da barra de abas flutuante. */
+  tabs?: boolean;
+  /** Fundo decorativo, atrás de tudo (ex.: a tinta). Não deve receber toques. */
+  backdrop?: ReactNode;
+  /** Avisa a rolagem (só com `scroll`), para quem pausa animações fora da vista. */
+  onScroll?: ScrollViewProps['onScroll'];
   children: ReactNode;
 }
 
-export function Screen({ eyebrow, title, scroll = false, bleed = false, onBack, top, children }: ScreenProps) {
+export function Screen({
+  eyebrow,
+  title,
+  scroll = false,
+  bleed = false,
+  onBack,
+  top,
+  tabs = false,
+  backdrop,
+  onScroll,
+  children,
+}: ScreenProps) {
+  const styles = useStyles();
+  const insets = useSafeAreaInsets();
+  const bottomSpace = tabs ? tabBarSpace(insets.bottom) : 0;
+
   const header =
     eyebrow || title || onBack ? (
       <View style={styles.header}>
@@ -42,37 +66,44 @@ export function Screen({ eyebrow, title, scroll = false, bleed = false, onBack, 
   const body = <View style={[styles.body, bleed && styles.bleed]}>{children}</View>;
 
   return (
-    <SafeAreaView style={styles.safe} edges={['top', 'left', 'right']}>
-      {scroll ? (
-        <ScrollView contentContainerStyle={styles.scroll} keyboardShouldPersistTaps="handled">
-          {top}
-          {header}
-          {body}
-        </ScrollView>
-      ) : (
-        <View style={styles.fill}>
-          {top}
-          {header}
-          {body}
-        </View>
-      )}
-    </SafeAreaView>
+    <View style={styles.root}>
+      {backdrop}
+      <SafeAreaView style={styles.fill} edges={['top', 'left', 'right']}>
+        {scroll ? (
+          <ScrollView
+            contentContainerStyle={[styles.scroll, { paddingBottom: bottomSpace }]}
+            keyboardShouldPersistTaps="handled"
+            onScroll={onScroll}
+            scrollEventThrottle={onScroll ? 64 : undefined}
+          >
+            {top}
+            {header}
+            {body}
+          </ScrollView>
+        ) : (
+          <View style={[styles.fill, { paddingBottom: bottomSpace }]}>
+            {top}
+            {header}
+            {body}
+          </View>
+        )}
+      </SafeAreaView>
+    </View>
   );
 }
 
-const styles = StyleSheet.create({
-  safe: { flex: 1, backgroundColor: tokens.colors.bg },
+const useStyles = themedStyles((theme) => ({
+  root: { flex: 1, backgroundColor: theme.colors.bg },
   fill: { flex: 1 },
   scroll: { flexGrow: 1 },
+  // Sem linha embaixo: o cabeçalho se separa do conteúdo só pelo espaço.
   header: {
     paddingHorizontal: tokens.space.lg,
     paddingTop: tokens.space.lg,
-    paddingBottom: tokens.space.md,
+    paddingBottom: tokens.space.xs,
     gap: tokens.space.xs,
-    borderBottomWidth: tokens.border,
-    borderBottomColor: tokens.colors.grid,
   },
   back: { alignSelf: 'flex-start', paddingBottom: tokens.space.sm },
   body: { flex: 1, padding: tokens.space.lg, gap: tokens.space.lg },
   bleed: { paddingHorizontal: 0 },
-});
+}));

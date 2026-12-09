@@ -3,13 +3,14 @@ import { Stack } from 'expo-router';
 import { AppText } from '@/components/AppText';
 import { Screen } from '@/components/Screen';
 import { useAuth } from '@/state/AuthContext';
-import { tokens } from '@/theme/tokens';
+import { useTheme } from '@/theme/theme';
 
 /**
  * Sem usuário só existe o login; com usuário, as abas. O router redireciona quando a guarda muda.
  * Fica fora de `src/app` porque lá todo arquivo vira rota.
  */
 export function RootNavigator() {
+  const theme = useTheme();
   const { user, loading } = useAuth();
   if (loading) {
     // Ler a sessão pode levar alguns segundos sem internet; tela preta pareceria app travado.
@@ -22,7 +23,7 @@ export function RootNavigator() {
   const signedIn = user !== null;
 
   return (
-    <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: tokens.colors.bg } }}>
+    <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: theme.colors.bg } }}>
       <Stack.Protected guard={signedIn}>
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="camera" />

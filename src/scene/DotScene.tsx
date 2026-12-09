@@ -42,6 +42,7 @@ import {
 } from 'react-native-reanimated';
 
 import { AppText } from '@/components/AppText';
+import { themedStyles, useTheme } from '@/theme/theme';
 import { tokens } from '@/theme/tokens';
 
 import { SCENE_DATA } from './data';
@@ -93,18 +94,18 @@ interface DotResources {
 }
 
 /**
- * O sprite do ponto (um círculo branco do tamanho do maior ponto em pixels do
- * aparelho, para não borrar) e as transformações iniciais, já no primeiro
- * veículo. Null se o Skia não der a superfície.
+ * O sprite do ponto (um círculo na cor do texto do tema, do tamanho do maior
+ * ponto em pixels do aparelho, para não borrar) e as transformações iniciais,
+ * já no primeiro veículo. Null se o Skia não der a superfície.
  */
-function createDotResources(dots: number[], pixelsPerUnit: number): DotResources | null {
+function createDotResources(dots: number[], pixelsPerUnit: number, color: string): DotResources | null {
   const radius = Math.max(2, DOT_RADIUS * MAX_DOT_SIZE * pixelsPerUnit);
   const size = Math.ceil(radius * 2) + 2;
   const surface = Skia.Surface.Make(size, size);
   if (surface === null) return null;
   const paint = Skia.Paint();
   paint.setAntiAlias(true);
-  paint.setColor(Skia.Color(tokens.colors.text));
+  paint.setColor(Skia.Color(color));
   surface.getCanvas().drawCircle(size / 2, size / 2, radius, paint);
   surface.flush();
   const sprite = surface.makeImageSnapshot();
@@ -140,11 +141,15 @@ interface MorphRequest {
 
 export function DotScene({ width }: { width: number }) {
   const vehicles = sceneVehicles();
+  const theme = useTheme();
   if (vehicles.length === 0 || width <= 0) return null;
-  return <SceneCanvas vehicles={vehicles} width={width} />;
+  // O sprite dos pontos é pintado uma vez, na cor do tema: trocar de tema monta a cena de novo.
+  return <SceneCanvas key={theme.name} vehicles={vehicles} width={width} />;
 }
 
 function SceneCanvas({ vehicles, width }: { vehicles: LoadedVehicle[]; width: number }) {
+  const theme = useTheme();
+  const styles = useStyles();
   const layout = sceneLayout(width);
   const focused = useIsFocused();
   const reducedMotion = useReducedMotion();
@@ -153,7 +158,7 @@ function SceneCanvas({ vehicles, width }: { vehicles: LoadedVehicle[]; width: nu
 
   // Criados uma vez: o sprite, as transformações e as silhuetas.
   const [pixelsPerUnit] = useState(() => layout.scale * PixelRatio.get());
-  const [resources] = useState(() => createDotResources(vehicles[0].dots, pixelsPerUnit));
+  const [resources] = useState(() => createDotResources(vehicles[0].dots, pixelsPerUnit, theme.colors.text));
   const [silhouettes] = useState(() => vehicles.map((vehicle) => decodeSilhouette(vehicle.silhouette.png)));
   const effect = groundEffect();
 
@@ -321,12 +326,8 @@ function SceneCanvas({ vehicles, width }: { vehicles: LoadedVehicle[]; width: nu
   );
 }
 
-const styles = StyleSheet.create({
-  scene: {
-    backgroundColor: tokens.colors.bg,
-    borderBottomWidth: tokens.border,
-    borderBottomColor: tokens.colors.grid,
-  },
+const useStyles = themedStyles((theme) => ({
+  scene: { backgroundColor: theme.colors.bg },
   label: {
     position: 'absolute',
     left: tokens.space.lg,
@@ -338,4 +339,4 @@ const styles = StyleSheet.create({
     gap: tokens.space.md,
   },
   name: { flexShrink: 1 },
-});
+}));

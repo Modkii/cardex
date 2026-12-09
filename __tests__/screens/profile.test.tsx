@@ -3,7 +3,10 @@ import ProfileScreen from '../../src/app/(tabs)/profile';
 import { AuthError } from '../../src/data/AuthService';
 import { makeSighting, renderWithProviders } from '../../src/test/providers';
 
-jest.mock('expo-router', () => ({ useRouter: () => ({ push: jest.fn(), replace: jest.fn(), back: jest.fn() }) }));
+jest.mock('expo-router', () => ({
+  useRouter: () => ({ push: jest.fn(), replace: jest.fn(), back: jest.fn() }),
+  useIsFocused: () => true,
+}));
 
 const mockLaunchLibrary = jest.fn();
 const mockRequestLibrary = jest.fn(async () => ({ granted: true }));

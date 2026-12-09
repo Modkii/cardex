@@ -1,21 +1,11 @@
 /**
- * Tokens do tema escuro. Mesma linguagem do portfólio: preto e branco, bordas retas de 1px,
- * grade sutil, tipografia mono forte. Nenhuma cor fora das raridades (ver domain/rarity.ts).
+ * Medidas e tipografia, iguais nos dois temas. As cores ficam em `theme.tsx`
+ * (escuro e claro) e chegam aos componentes por `useTheme` e `themedStyles`.
+ * Mesma linguagem do portfólio: preto e branco, tipografia mono forte e
+ * nenhuma cor fora das raridades (ver domain/rarity.ts).
  */
 export const tokens = {
-  colors: {
-    bg: '#000000',
-    text: '#FFFFFF',
-    muted: '#7A7A7A',
-    /** Borda principal (botões, cards, campos em foco). */
-    line: '#FFFFFF',
-    /** Grade sutil entre linhas e blocos, como as linhas do portfólio sobre o fundo escuro. */
-    grid: '#2A2A2A',
-    /** Bloco cinza: trilha da barra de progresso, silhuetas "???" e fundo pressionado. */
-    block: '#1D1D1D',
-  },
   border: 1,
-  radius: 0,
   /** Cantos da revisão de UI/UX (spec, seção 11): levemente arredondados, nunca "bolha". */
   radii: { sm: 8, md: 14, lg: 20, pill: 999 },
   space: { xs: 4, sm: 8, md: 12, lg: 16, xl: 24, xxl: 32 },

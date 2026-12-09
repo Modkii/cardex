@@ -1,5 +1,6 @@
 import { fireEvent, render, renderHook, screen, waitFor } from '@testing-library/react-native';
 import { useAppFonts } from '../theme/fonts';
+import { themes } from '../theme/theme';
 import { tokens } from '../theme/tokens';
 import { Button } from './Button';
 import { ProgressRow } from './ProgressRow';
@@ -7,14 +8,14 @@ import { RarityBadge } from './RarityBadge';
 import { TextField } from './TextField';
 
 describe('tokens', () => {
-  test('preto e branco, borda de 1px, sem cantos arredondados', () => {
-    expect(tokens.colors.bg).toBe('#000000');
-    expect(tokens.colors.text).toBe('#FFFFFF');
-    expect(tokens.colors.muted).toBe('#7A7A7A');
-    expect(tokens.colors.line).toBe('#FFFFFF');
+  test('borda de 1px, cantos levemente arredondados e a escala de espaços', () => {
     expect(tokens.border).toBe(1);
-    expect(tokens.radius).toBe(0);
+    expect(tokens.radii).toEqual({ sm: 8, md: 14, lg: 20, pill: 999 });
     expect(Object.values(tokens.space)).toEqual([4, 8, 12, 16, 24, 32]);
+  });
+
+  test('as cores não moram mais aqui: vêm do tema', () => {
+    expect('colors' in tokens).toBe(false);
   });
 });
 
@@ -39,7 +40,7 @@ describe('RarityBadge', () => {
   test('apagado: cinza e sem degradê, para gerações não capturadas', async () => {
     await render(<RarityBadge rarity="mitico" muted />);
     expect(screen.getAllByText('MÍTICO')).toHaveLength(1);
-    expect(screen.getByText('MÍTICO')).toHaveStyle({ color: tokens.colors.muted });
+    expect(screen.getByText('MÍTICO')).toHaveStyle({ color: themes.dark.colors.muted });
   });
 });
 

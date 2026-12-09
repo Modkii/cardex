@@ -1,31 +1,17 @@
 import { Tabs } from 'expo-router';
 
-import { tokens } from '@/theme/tokens';
+import { TabBar } from '@/components/TabBar';
+import { useTheme } from '@/theme/theme';
 
 export default function TabsLayout() {
+  const theme = useTheme();
+
   return (
     <Tabs
-      screenOptions={{
-        headerShown: false,
-        sceneStyle: { backgroundColor: tokens.colors.bg },
-        tabBarStyle: {
-          backgroundColor: tokens.colors.bg,
-          borderTopWidth: tokens.border,
-          borderTopColor: tokens.colors.line,
-          elevation: 0,
-          shadowOpacity: 0,
-        },
-        tabBarActiveTintColor: tokens.colors.text,
-        tabBarInactiveTintColor: tokens.colors.muted,
-        tabBarLabelPosition: 'beside-icon',
-        tabBarIconStyle: { display: 'none' },
-        tabBarLabelStyle: {
-          fontFamily: tokens.font.medium,
-          fontSize: tokens.type.label.fontSize,
-          letterSpacing: tokens.type.label.letterSpacing,
-          textTransform: 'uppercase',
-        },
-      }}
+      // A barra flutua sobre as telas; cada tela reserva o espaço dela (ver Screen `tabs`).
+      tabBar={(props) => <TabBar {...props} />}
+      // `fade`: uma aba some enquanto a outra aparece, em vez do corte seco.
+      screenOptions={{ headerShown: false, animation: 'fade', sceneStyle: { backgroundColor: theme.colors.bg } }}
     >
       <Tabs.Screen name="index" options={{ title: 'Cardex' }} />
       <Tabs.Screen name="catalog" options={{ title: 'Coleção' }} />
