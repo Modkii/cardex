@@ -34,11 +34,13 @@ const APPEARANCE: readonly { key: ThemeName; label: string }[] = [
 export default function ProfileScreen() {
   const styles = useStyles();
   const { user, signOut, updateName } = useAuth();
-  const { catalog, sightings, loading, error } = useCardexData();
+  const { catalog, sightings, captured, loading, error } = useCardexData();
   const photo = useProfilePhoto();
   const appearance = useThemeControl();
+  // O total é o mesmo número da tela inicial: versões capturadas. Foto repetida do mesmo carro e
+  // captura fora do catálogo não somam (o Gabriel pediu os dois números iguais).
   // Sem nada carregado (carregando ou falhou), o total ainda não é conhecido.
-  const totalUnknown = sightings.length === 0 && (loading || error);
+  const totalUnknown = captured.size === 0 && (loading || error);
   const [signOutError, setSignOutError] = useState<string | null>(null);
   const [editingPhoto, setEditingPhoto] = useState(false);
   const [picking, setPicking] = useState(false);
@@ -171,7 +173,7 @@ export default function ProfileScreen() {
           Total de capturas
         </AppText>
         <AppText variant="display" muted={totalUnknown}>
-          {totalUnknown ? '—' : String(sightings.length)}
+          {totalUnknown ? '—' : String(captured.size)}
         </AppText>
       </View>
 

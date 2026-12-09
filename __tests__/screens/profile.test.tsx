@@ -221,9 +221,22 @@ describe('ProfileScreen', () => {
     ];
     await renderWithProviders(<ProfileScreen />, { sightings });
     expect(await screen.findByText('gabriel@example.com')).toBeTruthy();
-    expect(screen.getByText('3')).toBeTruthy();
+    expect(screen.getByText('2')).toBeTruthy();
     expect(screen.getByText('Porsche · 911 · 993')).toBeTruthy();
     expect(screen.getByText('Fusca azul')).toBeTruthy();
+  });
+
+  test('o total é o mesmo número da tela inicial: versões capturadas, sem contar foto repetida nem captura fora do catálogo', async () => {
+    const sightings = [
+      makeSighting({ generationId: 'porsche-911-993' }),
+      makeSighting({ generationId: 'porsche-911-993' }),
+      makeSighting({ generationId: 'porsche-911-996' }),
+      makeSighting({ generationId: null, customName: 'Fusca azul' }),
+    ];
+    await renderWithProviders(<ProfileScreen />, { sightings });
+    await screen.findByText('gabriel@example.com');
+    expect(screen.getByText('2')).toBeTruthy();
+    expect(screen.queryByText('4')).toBeNull();
   });
 
   test('captura de geração que saiu do catálogo aparece na lista fora do catálogo', async () => {
@@ -232,7 +245,7 @@ describe('ProfileScreen', () => {
       makeSighting({ generationId: 'geracao-removida' }),
     ];
     await renderWithProviders(<ProfileScreen />, { sightings });
-    expect(await screen.findByText('2')).toBeTruthy();
+    expect(await screen.findByText('1')).toBeTruthy();
     expect(screen.getByText('Removido do catálogo')).toBeTruthy();
     expect(screen.queryByText('Nenhuma captura fora do catálogo.')).toBeNull();
   });
