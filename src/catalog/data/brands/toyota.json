@@ -327,44 +327,6 @@
       ]
     },
     {
-      "id": "toyota-lexus-lfa",
-      "brandId": "toyota",
-      "name": "Lexus LFA",
-      "generations": [
-        {
-          "id": "toyota-lexus-lfa-lfa",
-          "name": "LFA",
-          "years": "2010–2012",
-          "rarity": "lendario",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 560,
-            "zeroTo100": 3.7,
-            "topSpeedKmh": 325,
-            "unitsProduced": 500
-          },
-          "fact": "O V10 feito com a Yamaha sobe de giro tão rápido que o conta-giros teve de ser digital."
-        },
-        {
-          "id": "toyota-lexus-lfa-nurburgring-package",
-          "name": "Nürburgring Package",
-          "years": "2012",
-          "rarity": "exotico",
-          "tags": [
-            "anos-2010"
-          ],
-          "specs": {
-            "hp": 571,
-            "zeroTo100": 3.7,
-            "topSpeedKmh": 325
-          },
-          "fact": "Fez 7min14s64 em Nürburgring em 2011."
-        }
-      ]
-    },
-    {
       "id": "toyota-gt86",
       "brandId": "toyota",
       "name": "GT86",

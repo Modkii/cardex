@@ -1,0 +1,170 @@
+{
+  "brand": {
+    "id": "subaru",
+    "name": "Subaru",
+    "country": "JP"
+  },
+  "models": [
+    {
+      "id": "subaru-svx",
+      "brandId": "subaru",
+      "name": "SVX",
+      "generations": [
+        {
+          "id": "subaru-svx",
+          "name": "SVX",
+          "years": "1991–1996",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Desenhado por Giorgetto Giugiaro, tinha vidros laterais que abriam só em parte, uma janela dentro da outra."
+        }
+      ]
+    },
+    {
+      "id": "subaru-impreza",
+      "brandId": "subaru",
+      "name": "Impreza",
+      "generations": [
+        {
+          "id": "subaru-impreza-rali",
+          "name": "Rali",
+          "years": "1993–2008",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Com ele, Colin McRae em 1995, Richard Burns em 2001 e Petter Solberg em 2003 foram campeões mundiais de pilotos."
+        }
+      ]
+    },
+    {
+      "id": "subaru-impreza-wrx-sti",
+      "brandId": "subaru",
+      "name": "Impreza WRX STI",
+      "generations": [
+        {
+          "id": "subaru-impreza-wrx-sti-gc8",
+          "name": "GC8",
+          "years": "1994–2000",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Primeira versão de rua do Impreza preparada pela STI, a divisão de competição da Subaru."
+        },
+        {
+          "id": "subaru-impreza-wrx-sti-22b-sti",
+          "name": "22B STI",
+          "years": "1998",
+          "rarity": "lendario",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 280,
+            "unitsProduced": 400
+          },
+          "fact": "Comemora os três títulos seguidos de construtores da Subaru no Mundial de Rali, de 1995 a 1997, com carroceria alargada."
+        },
+        {
+          "id": "subaru-impreza-wrx-sti-gd",
+          "name": "GD",
+          "years": "2000–2007",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Os faróis redondos da primeira fase renderam o apelido de bugeye, olho de inseto em inglês."
+        },
+        {
+          "id": "subaru-impreza-wrx-sti-gr-gv",
+          "name": "GR/GV",
+          "years": "2007–2014",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Nesta geração o STI virou hatch; a versão sedã voltou em 2010."
+        }
+      ]
+    },
+    {
+      "id": "subaru-brz",
+      "brandId": "subaru",
+      "name": "BRZ",
+      "generations": [
+        {
+          "id": "subaru-brz-zc6",
+          "name": "ZC6",
+          "years": "2012–2020",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 200
+          },
+          "fact": "Feito com a Toyota, que vendia o irmão GT86; o motor boxer é da Subaru."
+        },
+        {
+          "id": "subaru-brz-zd8",
+          "name": "ZD8",
+          "years": "2021–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 235
+          },
+          "fact": "Trocou o boxer 2.0 por um 2.4, com mais torque em baixa."
+        }
+      ]
+    },
+    {
+      "id": "subaru-wrx-sti",
+      "brandId": "subaru",
+      "name": "WRX STI",
+      "generations": [
+        {
+          "id": "subaru-wrx-sti-va",
+          "name": "VA",
+          "years": "2014–2021",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Primeira geração em que o WRX deixou de usar o nome Impreza."
+        }
+      ]
+    },
+    {
+      "id": "subaru-wrx",
+      "brandId": "subaru",
+      "name": "WRX",
+      "generations": [
+        {
+          "id": "subaru-wrx-vb",
+          "name": "VB",
+          "years": "2021–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 275
+          }
+        }
+      ]
+    }
+  ]
+}

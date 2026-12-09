@@ -1,0 +1,106 @@
+{
+  "brand": {
+    "id": "acura",
+    "name": "Acura",
+    "country": "JP"
+  },
+  "models": [
+    {
+      "id": "acura-nsx-gt3",
+      "brandId": "acura",
+      "name": "NSX GT3",
+      "generations": [
+        {
+          "id": "acura-nsx-gt3",
+          "name": "NSX GT3",
+          "years": "2017–2023",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Fora da América do Norte, correu com o nome Honda NSX GT3."
+        }
+      ]
+    },
+    {
+      "id": "acura-arx-05",
+      "brandId": "acura",
+      "name": "ARX-05",
+      "generations": [
+        {
+          "id": "acura-arx-05",
+          "name": "ARX-05",
+          "years": "2018–2022",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Venceu as 24 Horas de Daytona em 2021 e 2022; Helio Castroneves estava nas duas equipes vencedoras."
+        }
+      ]
+    },
+    {
+      "id": "acura-tlx",
+      "brandId": "acura",
+      "name": "TLX",
+      "generations": [
+        {
+          "id": "acura-tlx-type-s",
+          "name": "Type S",
+          "years": "2021–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 360
+          },
+          "fact": "Marcou a volta do nome Type S na Acura, com V6 3.0 turbo e tração integral SH-AWD."
+        }
+      ]
+    },
+    {
+      "id": "acura-integra",
+      "brandId": "acura",
+      "name": "Integra",
+      "generations": [
+        {
+          "id": "acura-integra-type-s",
+          "name": "Type S",
+          "years": "2023–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 324
+          },
+          "fact": "Usa o motor turbo do Civic Type R e só é vendido com câmbio manual de seis marchas."
+        }
+      ]
+    },
+    {
+      "id": "acura-arx-06",
+      "brandId": "acura",
+      "name": "ARX-06",
+      "generations": [
+        {
+          "id": "acura-arx-06",
+          "name": "ARX-06",
+          "years": "2023–hoje",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Venceu as 24 Horas de Daytona de 2023, na estreia."
+        }
+      ]
+    }
+  ]
+}

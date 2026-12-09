@@ -1,0 +1,69 @@
+{
+  "brand": {
+    "id": "infiniti",
+    "name": "Infiniti",
+    "country": "JP"
+  },
+  "models": [
+    {
+      "id": "infiniti-g35",
+      "brandId": "infiniti",
+      "name": "G35",
+      "generations": [
+        {
+          "id": "infiniti-g35-cupe",
+          "name": "Cupê",
+          "years": "2003–2007",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 284
+          },
+          "fact": "Dividia a base com o Nissan 350Z, e no Japão era vendido como Nissan Skyline Coupé."
+        }
+      ]
+    },
+    {
+      "id": "infiniti-g37",
+      "brandId": "infiniti",
+      "name": "G37",
+      "generations": [
+        {
+          "id": "infiniti-g37-cupe",
+          "name": "Cupê",
+          "years": "2007–2013",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 335
+          },
+          "fact": "Estreou o motor V6 VQ37VHR, que depois foi para o Nissan 370Z."
+        }
+      ]
+    },
+    {
+      "id": "infiniti-q60",
+      "brandId": "infiniti",
+      "name": "Q60",
+      "generations": [
+        {
+          "id": "infiniti-q60-red-sport-400",
+          "name": "Red Sport 400",
+          "years": "2016–2022",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 405
+          },
+          "fact": "O V6 3.0 biturbo é o mesmo que a Nissan usou depois no Z, de 2022."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "brand": {
+    "id": "suzuki",
+    "name": "Suzuki",
+    "country": "JP"
+  },
+  "models": [
+    {
+      "id": "suzuki-swift",
+      "brandId": "suzuki",
+      "name": "Swift",
+      "generations": [
+        {
+          "id": "suzuki-swift-sport",
+          "name": "Sport",
+          "years": "2005–2024",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "O de 2017 foi o primeiro com turbo e pesa menos de uma tonelada."
+        }
+      ]
+    },
+    {
+      "id": "suzuki-alto",
+      "brandId": "suzuki",
+      "name": "Alto",
+      "generations": [
+        {
+          "id": "suzuki-alto-works",
+          "name": "Works",
+          "years": "1987–2000",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 64
+          },
+          "fact": "Foi o primeiro kei car com 64 cv, número que virou o limite combinado entre as fábricas japonesas."
+        }
+      ]
+    },
+    {
+      "id": "suzuki-cappuccino",
+      "brandId": "suzuki",
+      "name": "Cappuccino",
+      "generations": [
+        {
+          "id": "suzuki-cappuccino",
+          "name": "Cappuccino",
+          "years": "1991–1998",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 64
+          },
+          "fact": "Kei car de tração traseira com teto que se desmonta em três partes e cabe no porta-malas."
+        }
+      ]
+    },
+    {
+      "id": "suzuki-escudo",
+      "brandId": "suzuki",
+      "name": "Escudo",
+      "generations": [
+        {
+          "id": "suzuki-escudo-pikes-peak",
+          "name": "Pikes Peak",
+          "years": "1996–1998",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Carro de Nobuhiro Tajima, o Monster, na subida de montanha de Pikes Peak, nos Estados Unidos."
+        }
+      ]
+    }
+  ]
+}

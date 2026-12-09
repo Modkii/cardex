@@ -1,0 +1,182 @@
+{
+  "brand": {
+    "id": "mitsubishi",
+    "name": "Mitsubishi",
+    "country": "JP"
+  },
+  "models": [
+    {
+      "id": "mitsubishi-starion",
+      "brandId": "mitsubishi",
+      "name": "Starion",
+      "generations": [
+        {
+          "id": "mitsubishi-starion",
+          "name": "Starion",
+          "years": "1982–1989",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Nos Estados Unidos, também foi vendido como Dodge, Plymouth e Chrysler Conquest."
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi-pajero",
+      "brandId": "mitsubishi",
+      "name": "Pajero",
+      "generations": [
+        {
+          "id": "mitsubishi-pajero-dakar",
+          "name": "Dakar",
+          "years": "1983–2007",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "A Mitsubishi venceu o Rali Dakar 12 vezes com o Pajero, recorde entre as marcas."
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi-galant",
+      "brandId": "mitsubishi",
+      "name": "Galant",
+      "generations": [
+        {
+          "id": "mitsubishi-galant-vr-4",
+          "name": "VR-4",
+          "years": "1987–1992",
+          "rarity": "epico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Antes do Lancer Evolution, foi o carro de rali da Mitsubishi e venceu etapas do Mundial."
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi-eclipse",
+      "brandId": "mitsubishi",
+      "name": "Eclipse",
+      "generations": [
+        {
+          "id": "mitsubishi-eclipse-1-geracao",
+          "name": "1ª geração",
+          "years": "1989–1994",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Feito nos Estados Unidos pela Diamond-Star Motors, sociedade da Mitsubishi com a Chrysler."
+        },
+        {
+          "id": "mitsubishi-eclipse-2-geracao",
+          "name": "2ª geração",
+          "years": "1995–1999",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Um Eclipse verde foi o primeiro carro de Brian O'Conner em Velozes e Furiosos, de 2001."
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi-3000gt",
+      "brandId": "mitsubishi",
+      "name": "3000GT",
+      "generations": [
+        {
+          "id": "mitsubishi-3000gt-vr-4",
+          "name": "VR-4",
+          "years": "1990–2000",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 280
+          },
+          "fact": "Tinha tração integral, esterçamento nas quatro rodas e aerofólio ativo, que mudava de ângulo com a velocidade."
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi-lancer-evolution",
+      "brandId": "mitsubishi",
+      "name": "Lancer Evolution",
+      "generations": [
+        {
+          "id": "mitsubishi-lancer-evolution-i-a-iii",
+          "name": "I a III",
+          "years": "1992–1996",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Feito para homologar o Lancer no rali, com o motor turbo e a tração integral do Galant VR-4."
+        },
+        {
+          "id": "mitsubishi-lancer-evolution-rali",
+          "name": "Rali",
+          "years": "1993–2005",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Deu a Tommi Mäkinen quatro títulos seguidos do Mundial de Rali, de 1996 a 1999, e à Mitsubishi o de construtores em 1998."
+        },
+        {
+          "id": "mitsubishi-lancer-evolution-iv-a-vi",
+          "name": "IV a VI",
+          "years": "1996–2001",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 280
+          },
+          "fact": "Estreou o AYC, sistema que divide a força entre as rodas traseiras para ajudar nas curvas."
+        },
+        {
+          "id": "mitsubishi-lancer-evolution-vii-a-ix",
+          "name": "VII a IX",
+          "years": "2001–2007",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 280
+          },
+          "fact": "Estreou o diferencial central eletrônico ACD, e foi a partir do VIII que o Evolution chegou aos Estados Unidos."
+        },
+        {
+          "id": "mitsubishi-lancer-evolution-x",
+          "name": "X",
+          "years": "2007–2016",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 280
+          },
+          "fact": "Último Lancer Evolution, com motor de bloco de alumínio e opção de câmbio de dupla embreagem."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "brand": {
+    "id": "lexus",
+    "name": "Lexus",
+    "country": "JP"
+  },
+  "models": [
+    {
+      "id": "lexus-sc",
+      "brandId": "lexus",
+      "name": "SC",
+      "generations": [
+        {
+          "id": "lexus-sc-sc-300-e-sc-400",
+          "name": "SC 300 e SC 400",
+          "years": "1991–2000",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Desenhado no estúdio da Toyota na Califórnia, o Calty. O SC 300 usava o seis cilindros 2JZ do Supra, sem turbo."
+        }
+      ]
+    },
+    {
+      "id": "lexus-is-f",
+      "brandId": "lexus",
+      "name": "IS F",
+      "generations": [
+        {
+          "id": "lexus-is-f",
+          "name": "IS F",
+          "years": "2007–2014",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 423
+          },
+          "fact": "Primeiro modelo da linha F da Lexus, com V8 5.0 e saídas de escape empilhadas."
+        }
+      ]
+    },
+    {
+      "id": "lexus-lfa",
+      "brandId": "lexus",
+      "name": "LFA",
+      "generations": [
+        {
+          "id": "lexus-lfa",
+          "name": "LFA",
+          "years": "2010–2012",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 560,
+            "zeroTo100": 3.7,
+            "topSpeedKmh": 325,
+            "unitsProduced": 500
+          },
+          "fact": "O V10 feito com a Yamaha sobe de giro tão rápido que o conta-giros teve de ser digital.",
+          "formerIds": [
+            "toyota-lexus-lfa-lfa",
+            "toyota-lexus-lfa-nurburgring-package"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lexus-rc-f",
+      "brandId": "lexus",
+      "name": "RC F",
+      "generations": [
+        {
+          "id": "lexus-rc-f",
+          "name": "RC F",
+          "years": "2014–2025",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 477
+          },
+          "fact": "Usa uma versão revista do V8 5.0 aspirado do IS F."
+        },
+        {
+          "id": "lexus-rc-f-corrida",
+          "name": "Corrida",
+          "years": "2014–hoje",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Campeão da classe GT500 do Super GT em 2016, com Heikki Kovalainen e Kohei Hirate."
+        }
+      ]
+    },
+    {
+      "id": "lexus-lc-500",
+      "brandId": "lexus",
+      "name": "LC 500",
+      "generations": [
+        {
+          "id": "lexus-lc-500",
+          "name": "LC 500",
+          "years": "2017–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 477
+          },
+          "fact": "Chegou às lojas muito parecido com o conceito LF-LC, mostrado em 2012."
+        }
+      ]
+    }
+  ]
+}

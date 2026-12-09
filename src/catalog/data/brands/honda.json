@@ -1,0 +1,296 @@
+{
+  "brand": {
+    "id": "honda",
+    "name": "Honda",
+    "country": "JP"
+  },
+  "models": [
+    {
+      "id": "honda-s800",
+      "brandId": "honda",
+      "name": "S800",
+      "generations": [
+        {
+          "id": "honda-s800",
+          "name": "S800",
+          "years": "1963–1970",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 70,
+            "topSpeedKmh": 160
+          },
+          "fact": "A família começou com o S500, primeiro carro de passeio da Honda; os primeiros tinham transmissão final por corrente, como uma moto."
+        }
+      ]
+    },
+    {
+      "id": "honda-prelude",
+      "brandId": "honda",
+      "name": "Prelude",
+      "generations": [
+        {
+          "id": "honda-prelude",
+          "name": "Prelude",
+          "years": "1978–2001",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "A terceira geração, de 1987, foi um dos primeiros carros de série com esterçamento nas quatro rodas."
+        }
+      ]
+    },
+    {
+      "id": "honda-cr-x",
+      "brandId": "honda",
+      "name": "CR-X",
+      "generations": [
+        {
+          "id": "honda-cr-x",
+          "name": "CR-X",
+          "years": "1983–1991",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "No Japão, a versão SiR ganhou em 1989 o motor 1.6 com VTEC, de 160 cv."
+        }
+      ]
+    },
+    {
+      "id": "honda-nsx",
+      "brandId": "honda",
+      "name": "NSX",
+      "generations": [
+        {
+          "id": "honda-nsx-1-geracao",
+          "name": "1ª geração",
+          "years": "1990–2005",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 280
+          },
+          "fact": "Primeiro carro de série com monobloco todo de alumínio; Ayrton Senna ajudou no acerto do chassi."
+        },
+        {
+          "id": "honda-nsx-gt500",
+          "name": "GT500",
+          "years": "1997–2009",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Correu na classe GT500 do campeonato japonês de GT de 1997 a 2009."
+        },
+        {
+          "id": "honda-nsx-2-geracao",
+          "name": "2ª geração",
+          "years": "2016–2022",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 581,
+            "topSpeedKmh": 307
+          },
+          "fact": "Híbrido com três motores elétricos, dois deles no eixo dianteiro, montado nos Estados Unidos, em Ohio."
+        }
+      ]
+    },
+    {
+      "id": "honda-beat",
+      "brandId": "honda",
+      "name": "Beat",
+      "generations": [
+        {
+          "id": "honda-beat",
+          "name": "Beat",
+          "years": "1991–1996",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 64
+          },
+          "fact": "Kei car conversível de motor central; foi o último carro aprovado por Soichiro Honda, que morreu em 1991."
+        }
+      ]
+    },
+    {
+      "id": "honda-integra-type-r",
+      "brandId": "honda",
+      "name": "Integra Type R",
+      "generations": [
+        {
+          "id": "honda-integra-type-r-dc2",
+          "name": "DC2",
+          "years": "1995–2001",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 200
+          },
+          "fact": "Os dutos de admissão do motor 1.8 eram polidos à mão."
+        },
+        {
+          "id": "honda-integra-type-r-dc5",
+          "name": "DC5",
+          "years": "2001–2006",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 220
+          },
+          "fact": "Nos Estados Unidos, este carro virou o Acura RSX, que nunca teve a versão Type R."
+        }
+      ]
+    },
+    {
+      "id": "honda-civic-type-r",
+      "brandId": "honda",
+      "name": "Civic Type R",
+      "generations": [
+        {
+          "id": "honda-civic-type-r-ek9",
+          "name": "EK9",
+          "years": "1997–2000",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 185
+          },
+          "fact": "Primeiro Civic Type R, vendido só no Japão; o motor 1.6 tinha mais de 115 cv por litro."
+        },
+        {
+          "id": "honda-civic-type-r-ep3",
+          "name": "EP3",
+          "years": "2001–2005",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 200
+          },
+          "fact": "Feito em Swindon, na Inglaterra, e exportado até para o Japão."
+        },
+        {
+          "id": "honda-civic-type-r-fd2-e-fn2",
+          "name": "FD2 e FN2",
+          "years": "2007–2011",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Nesta geração houve dois Type R: o sedã FD2, do Japão, e o hatch FN2, feito na Inglaterra para a Europa."
+        },
+        {
+          "id": "honda-civic-type-r-fk2",
+          "name": "FK2",
+          "years": "2015–2017",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 310,
+            "zeroTo100": 5.7,
+            "topSpeedKmh": 270
+          },
+          "fact": "Primeiro Civic Type R com turbo; fez 7min50s63 em Nürburgring em 2015."
+        },
+        {
+          "id": "honda-civic-type-r-fk8",
+          "name": "FK8",
+          "years": "2017–2021",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 320,
+            "zeroTo100": 5.8,
+            "topSpeedKmh": 272
+          },
+          "fact": "Fez 7min43s80 em Nürburgring em 2017, recorde de carro de tração dianteira na época."
+        },
+        {
+          "id": "honda-civic-type-r-fl5",
+          "name": "FL5",
+          "years": "2022–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 329,
+            "zeroTo100": 5.4,
+            "topSpeedKmh": 275
+          },
+          "fact": "Trocou as asas e entradas de ar do FK8 por um visual mais discreto."
+        }
+      ]
+    },
+    {
+      "id": "honda-s2000",
+      "brandId": "honda",
+      "name": "S2000",
+      "generations": [
+        {
+          "id": "honda-s2000",
+          "name": "S2000",
+          "years": "1999–2009",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 240,
+            "zeroTo100": 6.2,
+            "topSpeedKmh": 240
+          },
+          "fact": "O motor 2.0 girava até 9 mil rpm; na versão japonesa, tinha 125 cv por litro, recorde para um aspirado de série."
+        }
+      ]
+    },
+    {
+      "id": "honda-s660",
+      "brandId": "honda",
+      "name": "S660",
+      "generations": [
+        {
+          "id": "honda-s660",
+          "name": "S660",
+          "years": "2015–2022",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 64
+          },
+          "fact": "Herdeiro do Beat, também conversível, de motor central e com motor de kei car."
+        }
+      ]
+    }
+  ]
+}
