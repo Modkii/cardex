@@ -10,10 +10,19 @@ import { SightingsProvider } from '../../src/state/SightingsContext';
 import { noProfilePhoto } from '../../src/data/ProfilePhotoStore';
 
 const mockReplace = jest.fn();
+const mockDismissTo = jest.fn();
+const mockSetParams = jest.fn();
 let mockParams: Record<string, string> = { photoUri: 'file:///pic.jpg', source: 'gallery' };
 jest.mock('expo-router', () => ({
-  useRouter: () => ({ replace: mockReplace, push: jest.fn(), back: jest.fn() }),
+  useRouter: () => ({ replace: mockReplace, push: jest.fn(), back: jest.fn(), dismissTo: mockDismissTo, setParams: mockSetParams }),
   useLocalSearchParams: () => mockParams,
+}));
+
+const mockLaunchLibrary = jest.fn();
+const mockRequestLibrary = jest.fn(async () => ({ granted: true }));
+jest.mock('expo-image-picker', () => ({
+  launchImageLibraryAsync: (...args: unknown[]) => mockLaunchLibrary(...args),
+  requestMediaLibraryPermissionsAsync: () => mockRequestLibrary(),
 }));
 
 const user = { id: 'u1', email: 'gabriel@example.com' };
@@ -58,6 +67,50 @@ async function renderRegister(add: SightingsRepository['add']) {
 beforeEach(() => {
   jest.clearAllMocks();
   mockParams = { photoUri: 'file:///pic.jpg', source: 'gallery' };
+  mockRequestLibrary.mockResolvedValue({ granted: true });
+});
+
+describe('RegisterScreen · trocar a foto ou sair', () => {
+  test('foto da câmera: "Retirar a foto" volta para a câmera', async () => {
+    mockParams = { photoUri: 'file:///pic.jpg', source: 'camera' };
+    const add = jest.fn();
+    await renderRegister(add);
+    await fireEvent.press(screen.getByText('RETIRAR A FOTO'));
+    expect(mockReplace).toHaveBeenCalledWith('/camera');
+    expect(add).not.toHaveBeenCalled();
+  });
+
+  test('foto da galeria: "Trocar a foto" abre a galeria e troca a foto da tela', async () => {
+    mockLaunchLibrary.mockResolvedValue({ canceled: false, assets: [{ uri: 'file:///outra.jpg' }] });
+    await renderRegister(jest.fn());
+    expect(screen.queryByText('RETIRAR A FOTO')).toBeNull();
+    await fireEvent.press(screen.getByText('TROCAR A FOTO'));
+    await waitFor(() => expect(mockSetParams).toHaveBeenCalledWith({ photoUri: 'file:///outra.jpg' }));
+  });
+
+  test('fechar a galeria sem escolher deixa a foto como estava', async () => {
+    mockLaunchLibrary.mockResolvedValue({ canceled: true, assets: null });
+    await renderRegister(jest.fn());
+    await fireEvent.press(screen.getByText('TROCAR A FOTO'));
+    await waitFor(() => expect(mockLaunchLibrary).toHaveBeenCalled());
+    expect(mockSetParams).not.toHaveBeenCalled();
+  });
+
+  test('galeria negada: avisa e não abre a galeria', async () => {
+    mockRequestLibrary.mockResolvedValue({ granted: false });
+    await renderRegister(jest.fn());
+    await fireEvent.press(screen.getByText('TROCAR A FOTO'));
+    expect(await screen.findByText('Permita o acesso à galeria nos Ajustes para escolher fotos de carros.')).toBeTruthy();
+    expect(mockLaunchLibrary).not.toHaveBeenCalled();
+  });
+
+  test('"Voltar ao menu" sai sem salvar e volta para a tela Cardex', async () => {
+    const add = jest.fn();
+    await renderRegister(add);
+    await fireEvent.press(screen.getByText('VOLTAR AO MENU'));
+    expect(mockDismissTo).toHaveBeenCalledWith('/');
+    expect(add).not.toHaveBeenCalled();
+  });
 });
 
 describe('RegisterScreen', () => {

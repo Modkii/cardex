@@ -1,4 +1,5 @@
 import { Image } from 'expo-image';
+import * as ImagePicker from 'expo-image-picker';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useRef, useState } from 'react';
 import { Pressable, View } from 'react-native';
@@ -8,6 +9,7 @@ import { Button } from '@/components/Button';
 import { RarityBadge } from '@/components/RarityBadge';
 import { Screen } from '@/components/Screen';
 import { TextField } from '@/components/TextField';
+import { GALLERY_DENIED } from '@/capture/useCapture';
 import { searchGenerations } from '@/catalog/catalog';
 import { useServices } from '@/data/services';
 import type { GenerationRef, Sighting } from '@/domain/types';
@@ -31,6 +33,8 @@ export default function RegisterScreen() {
   const [error, setError] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
   const savingRef = useRef(false);
+  const [picking, setPicking] = useState(false);
+  const [photoMessage, setPhotoMessage] = useState<string | null>(null);
 
   const results = query.trim() ? searchGenerations(catalog, query) : [];
   const canSubmit = custom || selected !== null;
@@ -39,6 +43,40 @@ export default function RegisterScreen() {
   function changeQuery(text: string) {
     setQuery(text);
     setSelected(null);
+  }
+
+  /**
+   * Outra foto: da câmera, volta para a câmera (que traz de volta para cá); da
+   * galeria, abre a galeria de novo e troca a foto aqui mesmo. O carro
+   * escolhido continua escolhido.
+   */
+  async function retake() {
+    if (source === 'camera') {
+      router.replace('/camera');
+      return;
+    }
+    if (picking) return;
+    setPicking(true);
+    setPhotoMessage(null);
+    try {
+      const permission = await ImagePicker.requestMediaLibraryPermissionsAsync();
+      if (!permission.granted) {
+        setPhotoMessage(GALLERY_DENIED);
+        return;
+      }
+      const result = await ImagePicker.launchImageLibraryAsync({ mediaTypes: ['images'], quality: 1 });
+      const asset = result.canceled ? undefined : result.assets[0];
+      if (asset) router.setParams({ photoUri: asset.uri });
+    } catch {
+      setPhotoMessage('Não foi possível abrir a galeria. Tente de novo.');
+    } finally {
+      setPicking(false);
+    }
+  }
+
+  /** Sai sem salvar nada e volta para a tela Cardex. */
+  function leave() {
+    router.dismissTo('/');
   }
 
   async function save() {
@@ -75,6 +113,26 @@ export default function RegisterScreen() {
   return (
     <Screen eyebrow="Nova captura" title={custom ? 'Fora do catálogo' : 'Qual carro é esse?'} scroll>
       {photoUri ? <Image source={{ uri: photoUri }} style={styles.photo} contentFit="cover" accessibilityLabel="Foto do carro" /> : null}
+
+      <View style={styles.photoActions}>
+        <View style={styles.photoAction}>
+          <Button
+            label={source === 'camera' ? 'Retirar a foto' : 'Trocar a foto'}
+            variant="outline"
+            onPress={() => void retake()}
+            disabled={picking || saving}
+            loading={picking}
+          />
+        </View>
+        <View style={styles.photoAction}>
+          <Button label="Voltar ao menu" variant="outline" onPress={leave} disabled={saving} />
+        </View>
+      </View>
+      {photoMessage ? (
+        <View style={styles.error} accessibilityRole="alert">
+          <AppText variant="caption">{photoMessage}</AppText>
+        </View>
+      ) : null}
 
       {custom ? (
         <>
@@ -136,6 +194,8 @@ const useStyles = themedStyles((theme) => ({
     borderColor: theme.colors.hairline,
     backgroundColor: theme.colors.block,
   },
+  photoActions: { flexDirection: 'row', gap: tokens.space.sm },
+  photoAction: { flex: 1 },
   results: { gap: tokens.space.sm },
   row: {
     flexDirection: 'row',
