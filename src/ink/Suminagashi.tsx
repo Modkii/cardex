@@ -7,7 +7,7 @@
  * gotas d'água e depois mantém o balanço. Com `animated=false` desenha o
  * estado final, parado.
  */
-import { Canvas, Fill, Shader, Skia, type SkRuntimeEffect } from '@shopify/react-native-skia';
+import { Canvas, Fill, Shader } from '@shopify/react-native-skia';
 import { useEffect, useMemo } from 'react';
 import { useDerivedValue, useFrameCallback, useSharedValue } from 'react-native-reanimated';
 
@@ -15,7 +15,8 @@ import { rarityMeta } from '@/domain/rarity';
 import type { Rarity } from '@/domain/types';
 
 import { inkParams, inkState, waterDrops } from './inkDots';
-import { INK_SKSL, buildInkUniforms } from './inkShader';
+import { inkEffect } from './inkEffect';
+import { buildInkUniforms } from './inkShader';
 
 export interface SuminagashiProps {
   rarity: Rarity;
@@ -23,17 +24,6 @@ export interface SuminagashiProps {
   height: number;
   animated: boolean;
   seed?: number;
-}
-
-let effectCache: SkRuntimeEffect | null | undefined;
-
-/** Compila o shader uma vez por sessão; null se o aparelho recusar. */
-function inkEffect(): SkRuntimeEffect | null {
-  if (effectCache === undefined) {
-    effectCache = Skia.RuntimeEffect.Make(INK_SKSL);
-    if (effectCache === null) console.warn('Suminagashi: o shader da tinta não compilou neste aparelho.');
-  }
-  return effectCache;
 }
 
 export function Suminagashi({ rarity, width, height, animated, seed = 1 }: SuminagashiProps) {

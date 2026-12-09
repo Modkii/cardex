@@ -75,6 +75,7 @@ uniform float  u_dotRadius;   // px
 uniform float  u_cell;        // espaçamento da grade (px)
 uniform float  u_sway;        // amplitude do balanço (px); 0 desliga
 uniform float  u_swayScale;   // escala espacial do balanço (1/px)
+uniform float  u_edge;        // meia largura da borda suave do ponto (px)
 uniform float4 u_colors[4];   // cores por anel (alternam quando há mais de uma)
 uniform float  u_colorCount;
 uniform float  u_seed;
@@ -160,7 +161,7 @@ half4 main(float2 p) {
         }
         float2 screen = u_center + c * u_radius;
         float dist = length(q - screen);
-        float cov = 1.0 - smoothstep(u_dotRadius - 0.6, u_dotRadius + 0.6, dist);
+        float cov = 1.0 - smoothstep(u_dotRadius - u_edge, u_dotRadius + u_edge, dist);
         if (cov > best) {
           best = cov;
           float ci = mod(floor(a * u_rings), u_colorCount);
@@ -189,6 +190,10 @@ export interface InkUniformsInput {
   seed: number;
   /** Desliga o balanço quando false */
   animated: boolean;
+  /** Balanço em px e em 1/px (os valores do portfólio no fundo de tela). Sem isso, vale o dos cards: `params.sway` × raio, a 1/120. */
+  sway?: { amplitude: number; scale: number };
+  /** Meia largura da borda suave do ponto, em px do canvas. Padrão: 0,6. */
+  edge?: number;
 }
 
 export type InkUniforms = Record<string, number | number[]>;
@@ -225,8 +230,9 @@ export function buildInkUniforms(input: InkUniformsInput): InkUniforms {
     u_density: params.density,
     u_dotRadius: params.dotRadius,
     u_cell: params.cell,
-    u_sway: animated ? params.sway * radius : 0,
-    u_swayScale: 1 / 120,
+    u_sway: animated ? (input.sway?.amplitude ?? params.sway * radius) : 0,
+    u_swayScale: input.sway?.scale ?? 1 / 120,
+    u_edge: input.edge ?? 0.6,
     u_colors: colorData,
     u_colorCount: Math.max(1, Math.min(colors.length, 4)),
     u_seed: seed,

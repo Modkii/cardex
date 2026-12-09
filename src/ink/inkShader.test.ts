@@ -57,6 +57,22 @@ describe('buildInkUniforms', () => {
     expect(u.u_time).toBe(0);
   });
 
+  test('por padrão o balanço e a borda do ponto são os dos cards', () => {
+    const u = buildInkUniforms(base);
+    expect(u.u_sway).toBeCloseTo(params.sway * 180);
+    expect(u.u_swayScale).toBeCloseTo(1 / 120);
+    expect(u.u_edge).toBe(0.6);
+  });
+
+  test('o fundo passa o balanço do portfólio em px e a borda do ponto na escala do canvas', () => {
+    const u = buildInkUniforms({ ...base, sway: { amplitude: 18, scale: 1 / 700 }, edge: 0.3 });
+    expect(u.u_sway).toBe(18);
+    expect(u.u_swayScale).toBeCloseTo(1 / 700);
+    expect(u.u_edge).toBe(0.3);
+    // Parado, o balanço some mesmo quando vem em px.
+    expect(buildInkUniforms({ ...base, sway: { amplitude: 18, scale: 1 / 700 }, animated: false }).u_sway).toBe(0);
+  });
+
   test('o shader declara todo uniform que montamos', () => {
     for (const name of Object.keys(buildInkUniforms(base))) {
       expect(INK_SKSL).toMatch(new RegExp(`uniform\\s+\\w+\\s+${name}\\b`));
