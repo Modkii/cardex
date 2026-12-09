@@ -6,6 +6,9 @@
  *
  * São pontos a mais, desenhados por cima dos 5.000 do carro. Como em `morph.ts`,
  * tudo roda na thread de UI e escreve em arrays já alocados.
+ *
+ * Sem valor padrão nos parâmetros: na thread de UI, o padrão é lido antes de as
+ * constantes do módulo existirem, e o worklet quebra (`worklets.test.ts`).
  */
 import { MORPH_SECONDS, type DotArray } from './morph';
 
@@ -45,7 +48,6 @@ export function planSparks(
   count: number,
   phases: readonly number[],
   sparks: DotArray,
-  sparkCount: number = SPARK_COUNT,
 ): void {
   'worklet';
   let cx = 0;
@@ -73,8 +75,8 @@ export function planSparks(
   // Os pontos do carro estão em faixas da esquerda para a direita: o primeiro candidato de cada
   // ponto solto vem espalhado pela ordem, para os soltos cobrirem o carro todo; os outros, sorteados.
   const offset = phases[0] / (Math.PI * 2);
-  for (let k = 0; k < sparkCount; k++) {
-    let i = Math.floor((((k + offset) / sparkCount) % 1) * count) % count;
+  for (let k = 0; k < SPARK_COUNT; k++) {
+    let i = Math.floor((((k + offset) / SPARK_COUNT) % 1) * count) % count;
     let edge = Math.max(Math.abs(from[i * 3] - midX) / halfWidth, Math.abs(from[i * 3 + 1] - midY) / halfHeight);
     for (let c = 1; c < CANDIDATES; c++) {
       const j = Math.floor(hash(k * CANDIDATES + c, phases[0]) * count) % count;
@@ -103,9 +105,9 @@ export function planSparks(
  * Posição e tamanho de cada ponto solto `elapsed` segundos depois do começo da
  * troca, em `out` (trios). Fora da vida dele, o tamanho é 0 (não aparece).
  */
-export function sparkStep(elapsed: number, sparks: DotArray, out: DotArray, sparkCount: number = SPARK_COUNT): void {
+export function sparkStep(elapsed: number, sparks: DotArray, out: DotArray): void {
   'worklet';
-  for (let k = 0; k < sparkCount; k++) {
+  for (let k = 0; k < SPARK_COUNT; k++) {
     const s = k * SPARK_STRIDE;
     const t = (elapsed - sparks[s + 5]) / sparks[s + 6];
     const o = k * 3;
