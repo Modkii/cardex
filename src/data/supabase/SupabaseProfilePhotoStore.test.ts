@@ -1,8 +1,14 @@
 import { SupabaseProfilePhotoStore, type ProfilePhotoGateway } from './SupabaseProfilePhotoStore';
 
-function makeStore(existing: string[] = []) {
+function makeStore(existing: string[] = [], savedPath: string | null = null) {
   const files = new Set(existing);
+  // O caminho da foto guardado nos dados do usuário no Supabase.
+  const profile = { avatarPath: savedPath };
   const gateway: jest.Mocked<ProfilePhotoGateway> = {
+    readAvatarPath: jest.fn(async () => profile.avatarPath),
+    saveAvatarPath: jest.fn(async (path: string | null) => {
+      profile.avatarPath = path;
+    }),
     list: jest.fn(async (folder: string, prefix: string) =>
       [...files].filter((path) => path.startsWith(`${folder}/${prefix}`)).map((path) => path.slice(folder.length + 1)),
     ),
@@ -20,10 +26,34 @@ function makeStore(existing: string[] = []) {
     readPhoto: jest.fn(async () => new ArrayBuffer(4)),
     now: () => new Date(clock++),
   });
-  return { store, gateway, files };
+  return { store, gateway, files, profile };
 }
 
 describe('SupabaseProfilePhotoStore', () => {
+  test('get assina a foto cujo caminho está guardado no Supabase, sem listar a pasta', async () => {
+    const { store, gateway } = makeStore(['u1/avatar-0000000002000.jpg'], 'u1/avatar-0000000002000.jpg');
+    expect(await store.get('u1')).toBe('https://x.supabase.co/sign/u1/avatar-0000000002000.jpg?token=t');
+    expect(gateway.list).not.toHaveBeenCalled();
+  });
+
+  test('um caminho guardado que aponta para a pasta de outra pessoa é ignorado', async () => {
+    const { store, gateway } = makeStore([], 'u2/avatar-0000000001000.jpg');
+    expect(await store.get('u1')).toBeNull();
+    expect(gateway.signUrl).not.toHaveBeenCalled();
+  });
+
+  test('foto enviada antes de o caminho ir para o Supabase: acha pela pasta e guarda o caminho', async () => {
+    const { store, profile } = makeStore(['u1/avatar-0000000001000.jpg']);
+    expect(await store.get('u1')).toBe('https://x.supabase.co/sign/u1/avatar-0000000001000.jpg?token=t');
+    expect(profile.avatarPath).toBe('u1/avatar-0000000001000.jpg');
+  });
+
+  test('se a leitura falha, get falha (a tela avisa em vez de mostrar o avatar padrão calada)', async () => {
+    const { store, gateway } = makeStore();
+    gateway.readAvatarPath.mockRejectedValueOnce(new Error('sem rede'));
+    await expect(store.get('u1')).rejects.toThrow('sem rede');
+  });
+
   test('sem arquivo de avatar devolve null', async () => {
     const { store, gateway } = makeStore(['u1/abc.jpg']);
     expect(await store.get('u1')).toBeNull();
@@ -44,6 +74,22 @@ describe('SupabaseProfilePhotoStore', () => {
     expect(uri).toBe('file:///tmp/pick.jpg.small');
   });
 
+  test('set guarda o caminho da foto nova nos dados do usuário no Supabase', async () => {
+    const { store, profile } = makeStore();
+    await store.set('u1', 'file:///tmp/pick.jpg');
+    expect(profile.avatarPath).toBe('u1/avatar-0000000005000.jpg');
+    // Reabrir o app acha a mesma foto.
+    expect(await store.get('u1')).toBe('https://x.supabase.co/sign/u1/avatar-0000000005000.jpg?token=t');
+  });
+
+  test('se o caminho não pode ser guardado, a foto enviada é apagada e a anterior continua valendo', async () => {
+    const { store, gateway, files, profile } = makeStore(['u1/avatar-0000000001000.jpg'], 'u1/avatar-0000000001000.jpg');
+    gateway.saveAvatarPath.mockRejectedValueOnce(new Error('sem rede'));
+    await expect(store.set('u1', 'file:///tmp/pick.jpg')).rejects.toThrow('sem rede');
+    expect([...files]).toEqual(['u1/avatar-0000000001000.jpg']);
+    expect(profile.avatarPath).toBe('u1/avatar-0000000001000.jpg');
+  });
+
   test('set apaga os avatares antigos depois de enviar o novo', async () => {
     const { store, gateway, files } = makeStore(['u1/avatar-0000000001000.jpg', 'u1/captura.jpg']);
     await store.set('u1', 'file:///tmp/pick.jpg');
@@ -57,6 +103,13 @@ describe('SupabaseProfilePhotoStore', () => {
     await expect(store.set('u1', 'file:///tmp/pick.jpg')).rejects.toThrow('sem rede');
     expect(gateway.remove).not.toHaveBeenCalled();
     expect([...files]).toEqual(['u1/avatar-0000000001000.jpg']);
+  });
+
+  test('remove tira o caminho dos dados do usuário', async () => {
+    const { store, profile } = makeStore(['u1/avatar-0000000001000.jpg'], 'u1/avatar-0000000001000.jpg');
+    await store.remove('u1');
+    expect(profile.avatarPath).toBeNull();
+    expect(await store.get('u1')).toBeNull();
   });
 
   test('remove apaga todos os avatares do usuário e só eles', async () => {

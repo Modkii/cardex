@@ -5,19 +5,20 @@ import { useAuth } from './AuthContext';
 
 export const PHOTO_SAVE_FAILED = 'Não foi possível salvar a foto de perfil. Tente de novo.';
 export const PHOTO_REMOVE_FAILED = 'Não foi possível remover a foto de perfil. Tente de novo.';
+export const PHOTO_LOAD_FAILED = 'Não foi possível carregar a foto de perfil.';
 
 export interface ProfilePhoto {
   /** URI para exibir a foto, ou null (avatar padrão). */
   uri: string | null;
   /** true enquanto a foto está sendo guardada ou apagada. */
   busy: boolean;
-  /** Aviso da última troca ou remoção que falhou, ou null. */
+  /** Aviso da leitura, troca ou remoção que falhou por último, ou null. */
   error: string | null;
   save: (sourceUri: string) => Promise<void>;
   remove: () => Promise<void>;
 }
 
-/** Foto de perfil do usuário logado. Uma falha nunca derruba o perfil: fica o que já estava na tela. */
+/** Foto de perfil do usuário logado. Uma falha nunca derruba o perfil: fica o que já estava na tela, com um aviso. */
 export function useProfilePhoto(): ProfilePhoto {
   const { profilePhoto } = useServices();
   const { user } = useAuth();
@@ -38,8 +39,10 @@ export function useProfilePhoto(): ProfilePhoto {
       (found) => {
         if (active && changes.current === startedAt) setUri(found);
       },
-      // Sem conseguir ler, o perfil abre com o avatar padrão.
-      () => undefined,
+      // Sem conseguir ler, o perfil abre com o avatar padrão, mas avisa: calado, parecia que a foto tinha sumido.
+      () => {
+        if (active && changes.current === startedAt) setError(PHOTO_LOAD_FAILED);
+      },
     );
     return () => {
       active = false;
