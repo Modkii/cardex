@@ -24,7 +24,8 @@ App pessoal tipo "Pokédex de carros" para car spotting: fotografar um carro esp
 
 **Não-objetivos (por enquanto)**
 - Publicar na App Store ou na Play Store.
-- Amigos, ranking social ou troca de cartas. **[decidido]**
+- Ranking social ou troca de cartas. **[decidido]**
+- Amigos, por enquanto. Era um não-objetivo decidido, mas em 2026-12-09 o Gabriel pediu amigos: mandar pedido de amizade ou seguir uma conta e ver os cards dela. Ele aceitou começar só pelo nível (seção 12), e os amigos viram um passo posterior, com seção e plano próprios. Eles exigem uma tabela pública de perfis (hoje o nome e a foto ficam nos dados da conta, que outra pessoa não lê), regras novas no banco e no armazenamento das fotos, que hoje só o dono lê, e telas novas. **[decidido em 2026-12-09]**
 - Carros que não sejam esportivos. **[decidido]**
 - Antitrapaça (foto da galeria é permitida para testes). **[decidido]**
 - Identificação automática do carro pela foto (IA). O registro é sempre manual, pela busca no catálogo. **[decidido em 2026-12-04]**
@@ -56,7 +57,7 @@ App pessoal tipo "Pokédex de carros" para car spotting: fotografar um carro esp
 | **1. App** | Design (visual do portfólio), telas de login e cadastro, câmera e galeria, registro **manual**, card com raridade e suminagashi, Cardex por marca e coleção com progresso, perfil. Os dados ficam **no próprio aparelho**, por trás de interfaces que a Fase 2 substitui. Usa um **catálogo de teste** pequeno. | App completo funcionando offline |
 | **2. Supabase** | Login real (e-mail e senha) e coleção (tabela `sightings` e fotos no Storage), **ainda sem o catálogo real de carros**. Troca as implementações locais pelas do Supabase, sem mudar as telas. | Dados na nuvem |
 | **3. Catálogo** | Feito em conjunto: JSON dos carros esportivos (≈10–15 marcas, modelos, gerações, raridade, ficha, coleções). A IA faz o rascunho e o Gabriel revisa. | Catálogo real em `src/catalog/data/` |
-| **Depois** | **Revisão de UI/UX**: o Gabriel quer fazer várias mudanças na interface e na experiência depois que o app estiver funcionando (pedido de 2026-12-06; ordem a combinar). Conquistas, XP, desafios semanais, compartilhar card como imagem, comparar dois carros, mapa (só para fotos tiradas pelo app), animação de revelação, **tema claro** (fundo branco, tinta cinza). **[decidido]** | Versão completa |
+| **Depois** | **Revisão de UI/UX**: o Gabriel quer fazer várias mudanças na interface e na experiência depois que o app estiver funcionando (pedido de 2026-12-06; ordem a combinar). Conquistas, XP, desafios semanais, compartilhar card como imagem, comparar dois carros, mapa (só para fotos tiradas pelo app), animação de revelação, **tema claro** (fundo branco, tinta cinza). **[decidido]** A revisão de UI/UX e o tema claro estão na seção 11; o **nível e XP**, na seção 12 (2026-12-09). Os **amigos** (pedido de 2026-12-09) vêm depois do nível, num passo próprio. | Versão completa |
 
 ---
 
@@ -330,4 +331,58 @@ Esta seção **substitui** a regra antiga de "bordas retas, sem cantos arredonda
 2. A câmera e a galeria continuam levando ao registro da captura; as capturas antigas continuam aparecendo.
 3. O tema claro e o escuro valem para todas as telas e a escolha sobrevive a fechar o app.
 4. A tinta do mostruário abre e marmoriza ao vivo atrás do carro, só depois de o carro aparecer, responde ao toque na cena e à rolagem, e assenta sem parecer parada (continua balançando); a troca de carro solta alguns pontos que somem logo; as abas não têm tinta de fundo; deslizar para os lados troca de aba, com a página seguindo o dedo e a pílula da barra deslizando junto.
+5. O Gabriel conferiu no iPhone.
+
+## 12. Nível e XP **[decidido em 2026-12-09]**
+
+### 12.1 Intenção
+O pedido do Gabriel, nas palavras dele: "tambem quero aplicar um sistema de nivel, aonde cada raridade de veiculo ira dar uma quantia de xp. os niveis terao marcos, por exemplo 0 a 10 usa o suminagashi de comum e quando estiver com o nivel mais raro o suminagashi da categoria mais rara, como uma borda do nivel." No mesmo pedido vieram os amigos ("mandar pedidos de amizade ou seguir uma outra conta, aonde podera ver os cards dela"), com a saída: "se a do amigo for muito complicado por agora pode começar somente pelo nivel". Os amigos ficam para um passo posterior (seção 2).
+
+A borda é a identidade do nível: quem olha o perfil vê de longe até onde a pessoa chegou, "quase como league of legends, aonde voce ganha bordas por nivel". E as bordas mais raras dizem também que a pessoa pegou carros daquela raridade, e não só acumulou fotos.
+
+### 12.2 O que o Gabriel decidiu
+1. **Cada raridade dá uma quantia de XP; o XP dá o nível; a cada faixa de nível, uma borda** com a tinta suminagashi de uma raridade, da Comum até a Mítica. As faixas são as dele, de 10 em 10: 0 a 10 Comum, 11 a 20 Rara, 21 a 30 Épica, 31 a 40 Lendária, 41 a 50 Exótica e, do 51 em diante, Mítica.
+2. **A borda mostra o nível e troca sozinha**, "sem a opçao de escolha": não há tela para escolher outra borda.
+3. **As bordas raras pedem carros da raridade delas.** "ainda precisa de um numero de xp para avançar de nivel, coloque ter um veiculo daquela raridade como um requisito, enquanto nao pegar nao ira liberar a borda. digamos que o usuario esta nivel 51, mas nao conseguiu algum carro da raridade da borda anterior a liberada na 40, ele continua na borda do 30, Mas se ele conseguir a borda do 50 ele libera a borda 50." Depois, sobre quantos carros: "precisa de 4 epicos para se obter a borda epica,e vai dimindo até para a ultima borda so precisar 1 daquela raridade". Os números da Rara, da Lendária e da Exótica seguem essa escada (escolha do Claude, mostrada a ele, que seguiu adiante sem objeção):
+
+   | Borda | A partir do nível | Versões diferentes da raridade |
+   |---|---|---|
+   | Comum | 0 | nenhuma |
+   | Rara | 11 | 5 Raras |
+   | Épica | 21 | 4 Épicas |
+   | Lendária | 31 | 3 Lendárias |
+   | Exótica | 41 | 2 Exóticas |
+   | Mítica | 51 | 1 Mítica |
+
+   A borda é a mais alta em que a pessoa cumpre as duas condições, o nível e os carros. Uma borda pode ser pulada: no exemplo dele, no nível 51 sem os Exóticos e com um Mítico, a borda é a Mítica.
+4. **Ritmo médio:** entre três ritmos, ele escolheu "Uns 300" carros diferentes até o nível 51, numa mistura comum de rua.
+5. **Onde o nível aparece:** "Perfil e aviso". No perfil, a borda, o nível, a barra de XP e o que falta; e um aviso no card que abre logo depois de registrar. A tela inicial fica de fora: ela foi ajustada para caber sem rolar (11.2, item 20).
+6. **Como construir:** ele respondeu "Pode seguir" às duas escolhas de 12.3.
+
+### 12.3 Abordagens consideradas
+- **De onde vem o XP.** (A) Calcular na hora, a partir das capturas que o app já carrega (`useCardexData().captured`, com os IDs de hoje): nada novo no Supabase, apagar uma captura baixa o XP na hora, e o nível de um amigo, no futuro, sai das capturas dele pela mesma conta. **Escolhida.** Consequência: mudar a raridade de um carro no CSV muda o XP de quem tem esse carro, para cima ou para baixo, e o catálogo inteiro ainda é rascunho (seção 8). (B) Guardar o XP no Supabase e somar a cada captura: o número pode se desencontrar das capturas (apagar, juntar versões, raridade nova no CSV) e precisaria de SQL novo. Descartada.
+- **Desenho da borda.** (A) A tinta dos cards da raridade (`Suminagashi`, a mesma chapa em pontos que já balança nos quadros), recortada num círculo em volta da foto de perfil: nada novo para gerar. **Escolhida.** (B) Uma chapa nova, feita para anel, pelo motor do portfólio (`npm run ink:build`): pode ficar mais "anel", mas leva mais tempo e uma rodada de ajuste no iPhone. Fica para depois, se a (A) não ficar boa. (C) Só um traço colorido: não é suminagashi. Descartada.
+
+### 12.4 Como fica (escolhas do Claude, o Gabriel não comentou)
+- **XP por versão, pela raridade:** Comum 10, Rara 20, Épica 40, Lendária 80, Exótica 160, Mítica 320. Cada raridade vale o dobro da anterior. A primeira proposta (10, 25, 60, 150, 400 e 1.000) fazia um Mítico valer 100 Comuns; com a borda presa aos carros, a raridade já pesa na borda e não precisa pesar tanto no XP. Mostrado ao Gabriel, que seguiu adiante sem objeção.
+- **Curva:** o XP acumulado para chegar ao nível *n* é 2 × *n*². O nível começa em 0 e não tem máximo; do 51 em diante a borda continua Mítica e o número segue. Marcos: nível 1 com 2 XP, 11 com 242, 21 com 882, 31 com 1.922, 41 com 3.362 e 51 com 5.202. Com o catálogo inteiro (1.643 versões), 119.060 XP, o nível 243. Numa mistura de rua (65% Comum, 25% Rara, 7% Épica, 3% Lendária, uns 16,7 XP por carro), dá uns 14 carros diferentes até o 11, 52 até o 21, 113 até o 31, 198 até o 41 e 300 até o 51. O primeiro carro já leva ao nível 2.
+- **O que conta:** cada versão do catálogo conta uma vez, a mesma regra do "Total de capturas" do perfil (11.2, item 25). Foto repetida do mesmo carro, captura fora do catálogo e captura de versão que saiu do catálogo não dão XP nem contam para a borda. Uma captura de versão juntada em outra conta como a versão que ficou, com a raridade dela. Apagar a última captura de uma versão tira o XP dela e pode baixar o nível e a borda na hora.
+- **Só a raridade exata conta para a borda:** um Mítico não conta como Exótico. É o "ter um veículo daquela raridade" do pedido.
+- **A borda Comum não pede carro**, para quem acabou de criar a conta já ter uma borda.
+- **A borda no perfil:** a tinta do card da raridade da borda (`Suminagashi`, chapa do tamanho de quadro) num círculo atrás da foto de perfil, com a foto (`Avatar`) no miolo. A tinta dos cards foi feita em volta de uma foto no meio do quadro (a foto ocupa 56% do lado), então a foto fica no miolo e a tinta aparece em volta; o tamanho exato do círculo fica com o builder, para conferir no iPhone. A tinta balança, como nos cards visíveis, e para com "reduzir movimento". No modo claro ela mantém a cor da raridade, como os cards (só a tinta de fundo fica cinza). Na Mítica, as quatro cores. Tocar na foto continua abrindo o painel da foto de perfil. O VoiceOver lê a foto como "Foto de perfil, borda Épica" (ou o equivalente).
+- **O bloco do nível no perfil**, entre a conta e o "Total de capturas": "Nível 12" em destaque e o nome da borda ("Borda Épica"); uma barra com o XP dentro do nível (no nível 12, que vai de 288 a 338 XP: "30 de 50 XP" e "faltam 20 para o nível 13"); e o que falta para as bordas acima da atual: cada uma cuja faixa o nível já alcançou, com os carros que faltam ("Borda Lendária: 1 de 3 Lendárias"), e a próxima pela faixa, com o nível e os carros ("Borda Exótica: nível 41 e 2 Exóticas"). Com a borda Mítica, nada falta e a linha some. A barra é na cor do texto do tema, sem cor de raridade (a cor aparece só na tinta). Sem nada carregado (carregando ou com erro), o nível mostra "—", como o total.
+- **O aviso no card**, logo depois de registrar uma captura do catálogo: no alto do card que abre, "+40 XP · Nível 12", ou "+40 XP · Subiu para o nível 12" quando o nível sobe; se a borda mudou, uma segunda linha, "Nova borda: Épica". Se a versão já estava na Cardex, "Já estava na sua Cardex: sem XP novo". O aviso fica no card até sair dele; abrir o mesmo card depois não o mostra. Captura fora do catálogo continua indo para o perfil, sem aviso. A conta é feita na tela de registro, antes de salvar (as capturas de antes mais a versão escolhida), e vai para o card junto com a navegação; assim o aviso não depende de a lista de capturas já ter atualizado. Se as capturas ainda não tinham carregado na tela de registro (ou a carga falhou), não há aviso: a conta sobre uma lista vazia anunciaria nível e borda errados. Se a captura recém-feita for apagada no próprio card, o aviso some.
+- **Onde fica a regra:** um módulo puro, `src/progress/level.ts`, com TDD: XP de uma versão, XP total, nível e progresso dentro dele, a borda e o que falta para as próximas, e o ganho de uma captura nova. As telas leem tudo por um gancho sobre `useCardexData`; nada passa pelo `ServicesProvider` além do que já passa.
+- **Amigos, no futuro:** como o XP sai das capturas, o nível e a borda de um amigo saem das capturas dele pela mesma regra. Nada do nível precisa ir para o banco agora.
+
+### 12.5 Riscos
+- **A borda não foi vista num iPhone.** A tinta dos cards foi composta para um quadrado; recortada num círculo, pode ficar pouca tinta à vista ou cortada nos cantos. Se não ficar boa, o caminho é a chapa própria de anel (12.3, B).
+- **O XP muda quando o catálogo muda.** O catálogo inteiro é rascunho (seção 8): a revisão do Gabriel vai mexer em raridades e, com elas, no XP, no nível e na borda de quem já tem os carros.
+- **A tinta do card aberto às vezes some** (11.4, tinta dos cards), sem causa achada. A borda usa a chapa menor, a dos quadros da grade, que não mostrou o problema.
+
+### 12.6 Pronto quando
+1. `npx jest` e `npx tsc --noEmit` passam, com as regras de `src/progress/level.ts` testadas.
+2. O perfil mostra a borda em volta da foto, o nível, a barra de XP e o que falta para as próximas bordas.
+3. Apagar uma captura baixa o XP na hora (e o nível e a borda, quando for o caso).
+4. Registrar uma captura do catálogo abre o card com o aviso de XP.
 5. O Gabriel conferiu no iPhone.
