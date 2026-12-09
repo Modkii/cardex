@@ -1,6 +1,13 @@
 {
   "collections": [
     {
+      "id": "anos-1900",
+      "name": "Carros dos anos 1900",
+      "rule": {
+        "tag": "anos-1900"
+      }
+    },
+    {
       "id": "anos-20",
       "name": "Esportivos dos anos 20",
       "rule": {

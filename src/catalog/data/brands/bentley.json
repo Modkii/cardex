@@ -1,0 +1,225 @@
+{
+  "brand": {
+    "id": "bentley",
+    "name": "Bentley",
+    "country": "GB"
+  },
+  "models": [
+    {
+      "id": "bentley-3-litre",
+      "brandId": "bentley",
+      "name": "3 Litre",
+      "generations": [
+        {
+          "id": "bentley-3-litre",
+          "name": "3 Litre",
+          "years": "1921–1929",
+          "rarity": "lendario",
+          "tags": [
+            "anos-20"
+          ],
+          "specs": {},
+          "fact": "Deu à Bentley as primeiras vitórias em Le Mans, em 1924 e 1927."
+        }
+      ]
+    },
+    {
+      "id": "bentley-4-litre",
+      "brandId": "bentley",
+      "name": "4½ Litre",
+      "generations": [
+        {
+          "id": "bentley-4-5-litre",
+          "name": "4½ Litre",
+          "years": "1927–1931",
+          "rarity": "exotico",
+          "tags": [
+            "anos-20"
+          ],
+          "specs": {},
+          "fact": "Venceu Le Mans em 1928."
+        },
+        {
+          "id": "bentley-4-5-litre-blower",
+          "name": "Blower",
+          "years": "1929–1931",
+          "rarity": "mitico",
+          "tags": [
+            "anos-20"
+          ],
+          "specs": {
+            "unitsProduced": 55
+          },
+          "fact": "O compressor na frente foi ideia de Tim Birkin, contra a vontade de W. O. Bentley; 50 eram de rua, para homologar o carro de corrida."
+        }
+      ]
+    },
+    {
+      "id": "bentley-speed-six",
+      "brandId": "bentley",
+      "name": "Speed Six",
+      "generations": [
+        {
+          "id": "bentley-speed-six",
+          "name": "Speed Six",
+          "years": "1928–1930",
+          "rarity": "exotico",
+          "tags": [
+            "anos-20"
+          ],
+          "specs": {},
+          "fact": "Venceu Le Mans em 1929 e 1930, as últimas vitórias da Bentley na prova até 2003."
+        }
+      ]
+    },
+    {
+      "id": "bentley-r-type-continental",
+      "brandId": "bentley",
+      "name": "R-Type Continental",
+      "generations": [
+        {
+          "id": "bentley-r-type-continental",
+          "name": "R-Type Continental",
+          "years": "1952–1955",
+          "rarity": "exotico",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {
+            "unitsProduced": 208
+          },
+          "fact": "Era o carro de quatro lugares mais rápido do mundo quando foi lançado."
+        }
+      ]
+    },
+    {
+      "id": "bentley-turbo-r",
+      "brandId": "bentley",
+      "name": "Turbo R",
+      "generations": [
+        {
+          "id": "bentley-turbo-r",
+          "name": "Turbo R",
+          "years": "1985–1998",
+          "rarity": "epico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "O R é de roadholding, estabilidade em inglês: a suspensão ficou mais firme que a do Mulsanne Turbo."
+        }
+      ]
+    },
+    {
+      "id": "bentley-continental-r",
+      "brandId": "bentley",
+      "name": "Continental R",
+      "generations": [
+        {
+          "id": "bentley-continental-r",
+          "name": "Continental R",
+          "years": "1991–2003",
+          "rarity": "lendario",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Primeiro Bentley desde o R-Type Continental com carroceria só dele, sem um Rolls-Royce equivalente."
+        }
+      ]
+    },
+    {
+      "id": "bentley-speed-8",
+      "brandId": "bentley",
+      "name": "Speed 8",
+      "generations": [
+        {
+          "id": "bentley-speed-8",
+          "name": "Speed 8",
+          "years": "2001–2003",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Venceu Le Mans em 2003, 73 anos depois da vitória anterior da Bentley."
+        }
+      ]
+    },
+    {
+      "id": "bentley-continental-gt",
+      "brandId": "bentley",
+      "name": "Continental GT",
+      "generations": [
+        {
+          "id": "bentley-continental-gt-1-e-2-geracao",
+          "name": "1ª e 2ª geração",
+          "years": "2003–2018",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 560,
+            "topSpeedKmh": 318
+          },
+          "fact": "Primeiro Bentley criado sob o comando da Volkswagen, com motor W12 biturbo."
+        },
+        {
+          "id": "bentley-continental-gt-3-geracao",
+          "name": "3ª geração",
+          "years": "2018–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Em 2024, o motor W12 deu lugar a um V8 híbrido plug-in."
+        }
+      ]
+    },
+    {
+      "id": "bentley-bacalar",
+      "brandId": "bentley",
+      "name": "Bacalar",
+      "generations": [
+        {
+          "id": "bentley-bacalar",
+          "name": "Bacalar",
+          "years": "2020–2022",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 659,
+            "unitsProduced": 12
+          },
+          "fact": "Barchetta sem teto, feita pela divisão Mulliner; o nome vem de uma lagoa do México."
+        }
+      ]
+    },
+    {
+      "id": "bentley-batur",
+      "brandId": "bentley",
+      "name": "Batur",
+      "generations": [
+        {
+          "id": "bentley-batur",
+          "name": "Batur",
+          "years": "2023–2024",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 750,
+            "unitsProduced": 18
+          },
+          "fact": "Antecipa o desenho dos futuros Bentley elétricos; o nome vem de um lago vulcânico em Bali."
+        }
+      ]
+    }
+  ]
+}

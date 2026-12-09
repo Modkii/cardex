@@ -1,0 +1,155 @@
+{
+  "brand": {
+    "id": "rolls-royce",
+    "name": "Rolls-Royce",
+    "country": "GB"
+  },
+  "models": [
+    {
+      "id": "rolls-royce-silver-ghost",
+      "brandId": "rolls-royce",
+      "name": "Silver Ghost",
+      "generations": [
+        {
+          "id": "rolls-royce-silver-ghost",
+          "name": "Silver Ghost",
+          "years": "1906–1926",
+          "rarity": "epico",
+          "tags": [
+            "anos-1900"
+          ],
+          "specs": {},
+          "fact": "Em 1907, um deles rodou mais de 20 mil km num teste de resistência, e a imprensa britânica o chamou de melhor carro do mundo."
+        }
+      ]
+    },
+    {
+      "id": "rolls-royce-silver-cloud",
+      "brandId": "rolls-royce",
+      "name": "Silver Cloud",
+      "generations": [
+        {
+          "id": "rolls-royce-silver-cloud",
+          "name": "Silver Cloud",
+          "years": "1955–1966",
+          "rarity": "epico",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "A série III, de 1962, trocou os dois faróis por quatro."
+        }
+      ]
+    },
+    {
+      "id": "rolls-royce-silver-shadow",
+      "brandId": "rolls-royce",
+      "name": "Silver Shadow",
+      "generations": [
+        {
+          "id": "rolls-royce-silver-shadow",
+          "name": "Silver Shadow",
+          "years": "1965–1980",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Primeiro Rolls-Royce com carroceria monobloco, sem chassi separado."
+        }
+      ]
+    },
+    {
+      "id": "rolls-royce-phantom",
+      "brandId": "rolls-royce",
+      "name": "Phantom",
+      "generations": [
+        {
+          "id": "rolls-royce-phantom",
+          "name": "Phantom",
+          "years": "2003–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Primeiro Rolls-Royce feito sob o comando da BMW, na fábrica nova de Goodwood."
+        }
+      ]
+    },
+    {
+      "id": "rolls-royce-ghost",
+      "brandId": "rolls-royce",
+      "name": "Ghost",
+      "generations": [
+        {
+          "id": "rolls-royce-ghost",
+          "name": "Ghost",
+          "years": "2009–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Menor que o Phantom, usava parte da base do BMW Série 7 da época."
+        }
+      ]
+    },
+    {
+      "id": "rolls-royce-wraith",
+      "brandId": "rolls-royce",
+      "name": "Wraith",
+      "generations": [
+        {
+          "id": "rolls-royce-wraith",
+          "name": "Wraith",
+          "years": "2013–2023",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 632
+          },
+          "fact": "Cupê fastback com 632 cv, o Rolls-Royce mais potente quando foi lançado."
+        }
+      ]
+    },
+    {
+      "id": "rolls-royce-cullinan",
+      "brandId": "rolls-royce",
+      "name": "Cullinan",
+      "generations": [
+        {
+          "id": "rolls-royce-cullinan",
+          "name": "Cullinan",
+          "years": "2018–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Primeiro SUV da Rolls-Royce; o nome vem do maior diamante bruto já encontrado."
+        }
+      ]
+    },
+    {
+      "id": "rolls-royce-spectre",
+      "brandId": "rolls-royce",
+      "name": "Spectre",
+      "generations": [
+        {
+          "id": "rolls-royce-spectre",
+          "name": "Spectre",
+          "years": "2023–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Primeiro Rolls-Royce elétrico de série."
+        }
+      ]
+    }
+  ]
+}

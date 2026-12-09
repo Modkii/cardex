@@ -1,0 +1,113 @@
+{
+  "brand": {
+    "id": "mini",
+    "name": "Mini",
+    "country": "GB"
+  },
+  "models": [
+    {
+      "id": "mini-cooper",
+      "brandId": "mini",
+      "name": "Cooper",
+      "generations": [
+        {
+          "id": "mini-cooper-classico",
+          "name": "Clássico",
+          "years": "1961–1971",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "O Mini foi criado por Alec Issigonis; John Cooper, construtor de carros de corrida, fez dele um esportivo."
+        },
+        {
+          "id": "mini-cooper-cooper-s-de-rali",
+          "name": "Cooper S de rali",
+          "years": "1963–1967",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Venceu o Rali de Monte Carlo em 1964, 1965 e 1967; em 1966, chegou na frente, mas foi desclassificado por causa dos faróis."
+        },
+        {
+          "id": "mini-cooper-1-geracao",
+          "name": "1ª geração",
+          "years": "2001–2006",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Primeiro Mini feito pela BMW; o Cooper S tinha motor 1.6 com compressor."
+        },
+        {
+          "id": "mini-cooper-2-geracao",
+          "name": "2ª geração",
+          "years": "2006–2013",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "O John Cooper Works deixou de ser um kit de preparação e virou versão de fábrica em 2008."
+        },
+        {
+          "id": "mini-cooper-gp",
+          "name": "GP",
+          "years": "2006–2020",
+          "rarity": "epico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Sem banco traseiro e com aerofólio grande; teve três séries, em 2006, 2012 e 2020."
+        },
+        {
+          "id": "mini-cooper-3-geracao",
+          "name": "3ª geração",
+          "years": "2014–2024",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Cresceu e ganhou, pela primeira vez, uma versão hatch de cinco portas."
+        },
+        {
+          "id": "mini-cooper-4-geracao",
+          "name": "4ª geração",
+          "years": "2024–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "O elétrico é feito na China, numa parceria da BMW com a Great Wall."
+        }
+      ]
+    },
+    {
+      "id": "mini-all4-racing-dakar",
+      "brandId": "mini",
+      "name": "All4 Racing (Dakar)",
+      "generations": [
+        {
+          "id": "mini-all4-racing-dakar",
+          "name": "All4 Racing (Dakar)",
+          "years": "2011–2021",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Venceu o Rali Dakar quatro vezes seguidas, de 2012 a 2015, com a equipe alemã X-raid."
+        }
+      ]
+    }
+  ]
+}

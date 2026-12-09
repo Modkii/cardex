@@ -1,0 +1,326 @@
+{
+  "brand": {
+    "id": "lotus",
+    "name": "Lotus",
+    "country": "GB"
+  },
+  "models": [
+    {
+      "id": "lotus-eleven",
+      "brandId": "lotus",
+      "name": "Eleven",
+      "generations": [
+        {
+          "id": "lotus-eleven",
+          "name": "Eleven",
+          "years": "1956–1958",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "A carroceria de alumínio foi desenhada por Frank Costin, engenheiro de aerodinâmica da indústria aeronáutica."
+        }
+      ]
+    },
+    {
+      "id": "lotus-seven",
+      "brandId": "lotus",
+      "name": "Seven",
+      "generations": [
+        {
+          "id": "lotus-seven",
+          "name": "Seven",
+          "years": "1957–1972",
+          "rarity": "lendario",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Depois que a Lotus parou de fazê-lo, a Caterham comprou os direitos em 1973 e segue fazendo o Seven até hoje."
+        }
+      ]
+    },
+    {
+      "id": "lotus-elite",
+      "brandId": "lotus",
+      "name": "Elite",
+      "generations": [
+        {
+          "id": "lotus-elite",
+          "name": "Elite",
+          "years": "1957–1963",
+          "rarity": "lendario",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Primeiro carro de série com carroceria monobloco de fibra de vidro."
+        }
+      ]
+    },
+    {
+      "id": "lotus-elan",
+      "brandId": "lotus",
+      "name": "Elan",
+      "generations": [
+        {
+          "id": "lotus-elan",
+          "name": "Elan",
+          "years": "1962–1973",
+          "rarity": "epico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Serviu de inspiração para o Mazda MX-5, lançado em 1989."
+        },
+        {
+          "id": "lotus-elan-m100",
+          "name": "M100",
+          "years": "1989–1995",
+          "rarity": "lendario",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Único Lotus de tração dianteira; usava motor Isuzu porque a Lotus era da General Motors."
+        }
+      ]
+    },
+    {
+      "id": "lotus-europa",
+      "brandId": "lotus",
+      "name": "Europa",
+      "generations": [
+        {
+          "id": "lotus-europa",
+          "name": "Europa",
+          "years": "1966–1975",
+          "rarity": "epico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Começou com o motor e o câmbio do Renault 16, montados atrás dos bancos."
+        }
+      ]
+    },
+    {
+      "id": "lotus-esprit",
+      "brandId": "lotus",
+      "name": "Esprit",
+      "generations": [
+        {
+          "id": "lotus-esprit-1-geracao",
+          "name": "1ª geração",
+          "years": "1976–1987",
+          "rarity": "lendario",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Desenhado por Giorgetto Giugiaro; um Esprit vira submarino em 007 O Espião que Me Amava, de 1977."
+        },
+        {
+          "id": "lotus-esprit-2-geracao",
+          "name": "2ª geração",
+          "years": "1987–2004",
+          "rarity": "epico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "É o carro que Richard Gere dirige em Uma Linda Mulher, de 1990."
+        }
+      ]
+    },
+    {
+      "id": "lotus-carlton",
+      "brandId": "lotus",
+      "name": "Carlton",
+      "generations": [
+        {
+          "id": "lotus-carlton",
+          "name": "Carlton",
+          "years": "1990–1992",
+          "rarity": "exotico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 382,
+            "topSpeedKmh": 283,
+            "unitsProduced": 950
+          },
+          "fact": "Chegava a 283 km/h, velocidade de superesportivo, e houve quem pedisse a proibição dele no Reino Unido."
+        }
+      ]
+    },
+    {
+      "id": "lotus-elise",
+      "brandId": "lotus",
+      "name": "Elise",
+      "generations": [
+        {
+          "id": "lotus-elise-s1",
+          "name": "S1",
+          "years": "1996–2001",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 120
+          },
+          "fact": "O nome vem de Elisa, neta de Romano Artioli, dono da Lotus e da Bugatti na época."
+        },
+        {
+          "id": "lotus-elise-gt1",
+          "name": "GT1",
+          "years": "1997",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Feito para o Campeonato FIA GT de 1997, com carroceria inspirada na do Elise."
+        },
+        {
+          "id": "lotus-elise-s2",
+          "name": "S2",
+          "years": "2001–2021",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "A partir de 2004, trocou o motor Rover por motores Toyota."
+        }
+      ]
+    },
+    {
+      "id": "lotus-340r",
+      "brandId": "lotus",
+      "name": "340R",
+      "generations": [
+        {
+          "id": "lotus-340r",
+          "name": "340R",
+          "years": "2000",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "unitsProduced": 340
+          },
+          "fact": "Sem teto nem portas; foram 340 unidades, número que vem da meta de 340 cavalos por tonelada."
+        }
+      ]
+    },
+    {
+      "id": "lotus-exige",
+      "brandId": "lotus",
+      "name": "Exige",
+      "generations": [
+        {
+          "id": "lotus-exige-s1",
+          "name": "S1",
+          "years": "2000–2001",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Versão cupê do Elise, com teto fixo e aerofólio traseiro."
+        },
+        {
+          "id": "lotus-exige-s2",
+          "name": "S2",
+          "years": "2004–2011",
+          "rarity": "epico",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Usava o motor Toyota 1.8 do Elise, com compressor nas versões mais fortes."
+        },
+        {
+          "id": "lotus-exige-v6",
+          "name": "V6",
+          "years": "2012–2021",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 350
+          },
+          "fact": "Recebeu o V6 3.5 Toyota com compressor, o mesmo do Evora S."
+        }
+      ]
+    },
+    {
+      "id": "lotus-evora",
+      "brandId": "lotus",
+      "name": "Evora",
+      "generations": [
+        {
+          "id": "lotus-evora",
+          "name": "Evora",
+          "years": "2009–2021",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 280
+          },
+          "fact": "Primeiro Lotus totalmente novo desde o Elise, com motor V6 Toyota e 2+2 lugares."
+        }
+      ]
+    },
+    {
+      "id": "lotus-evija",
+      "brandId": "lotus",
+      "name": "Evija",
+      "generations": [
+        {
+          "id": "lotus-evija",
+          "name": "Evija",
+          "years": "2020–hoje",
+          "rarity": "lendario",
+          "tags": [
+            "hipercarro",
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 2000
+          },
+          "fact": "Primeiro carro elétrico da Lotus, com um motor elétrico para cada roda."
+        }
+      ]
+    },
+    {
+      "id": "lotus-emira",
+      "brandId": "lotus",
+      "name": "Emira",
+      "generations": [
+        {
+          "id": "lotus-emira",
+          "name": "Emira",
+          "years": "2022–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Anunciado como o último Lotus só a combustão; tem V6 Toyota ou quatro cilindros turbo da Mercedes-AMG."
+        }
+      ]
+    }
+  ]
+}

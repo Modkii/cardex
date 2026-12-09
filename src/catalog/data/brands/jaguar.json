@@ -1,0 +1,305 @@
+{
+  "brand": {
+    "id": "jaguar",
+    "name": "Jaguar",
+    "country": "GB"
+  },
+  "models": [
+    {
+      "id": "jaguar-ss-100",
+      "brandId": "jaguar",
+      "name": "SS 100",
+      "generations": [
+        {
+          "id": "jaguar-ss-100",
+          "name": "SS 100",
+          "years": "1936–1940",
+          "rarity": "exotico",
+          "tags": [
+            "anos-30"
+          ],
+          "specs": {},
+          "fact": "Feito pela SS Cars, que em 1945 mudou o nome para Jaguar para se afastar da sigla das tropas nazistas."
+        }
+      ]
+    },
+    {
+      "id": "jaguar-xk",
+      "brandId": "jaguar",
+      "name": "XK",
+      "generations": [
+        {
+          "id": "jaguar-xk-xk120",
+          "name": "XK120",
+          "years": "1948–1954",
+          "rarity": "epico",
+          "tags": [
+            "anos-40"
+          ],
+          "specs": {},
+          "fact": "O 120 é a velocidade máxima em milhas por hora; foi o carro de série mais rápido do mundo quando saiu."
+        },
+        {
+          "id": "jaguar-xk-xk150",
+          "name": "XK150",
+          "years": "1957–1961",
+          "rarity": "epico",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Um dos primeiros carros de série com freio a disco nas quatro rodas."
+        },
+        {
+          "id": "jaguar-xk-xk8",
+          "name": "XK8",
+          "years": "1996–2006",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Primeiro Jaguar com motor V8; o XKR, com compressor, é o carro do vilão Zao em 007 Um Novo Dia para Morrer."
+        },
+        {
+          "id": "jaguar-xk-xk-2006",
+          "name": "XK (2006)",
+          "years": "2006–2014",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Carroceria de alumínio; a versão mais forte, o XKR-S de 2011, tinha 550 cv e chegava a 300 km/h."
+        }
+      ]
+    },
+    {
+      "id": "jaguar-c-type",
+      "brandId": "jaguar",
+      "name": "C-Type",
+      "generations": [
+        {
+          "id": "jaguar-c-type",
+          "name": "C-Type",
+          "years": "1951–1953",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Venceu Le Mans em 1951 e em 1953, quando usou freios a disco, ainda novidade nas corridas."
+        }
+      ]
+    },
+    {
+      "id": "jaguar-d-type",
+      "brandId": "jaguar",
+      "name": "D-Type",
+      "generations": [
+        {
+          "id": "jaguar-d-type",
+          "name": "D-Type",
+          "years": "1954–1957",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Venceu as 24 Horas de Le Mans três vezes seguidas, de 1955 a 1957."
+        }
+      ]
+    },
+    {
+      "id": "jaguar-xkss",
+      "brandId": "jaguar",
+      "name": "XKSS",
+      "generations": [
+        {
+          "id": "jaguar-xkss",
+          "name": "XKSS",
+          "years": "1957",
+          "rarity": "mitico",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {
+            "unitsProduced": 16
+          },
+          "fact": "Versão de rua do D-Type; um incêndio na fábrica interrompeu a produção, e Steve McQueen teve um dos 16."
+        }
+      ]
+    },
+    {
+      "id": "jaguar-e-type",
+      "brandId": "jaguar",
+      "name": "E-Type",
+      "generations": [
+        {
+          "id": "jaguar-e-type",
+          "name": "E-Type",
+          "years": "1961–1975",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Enzo Ferrari teria dito que era o carro mais bonito já feito."
+        },
+        {
+          "id": "jaguar-e-type-lightweight",
+          "name": "Lightweight",
+          "years": "1963–1964",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-60"
+          ],
+          "specs": {
+            "unitsProduced": 12
+          },
+          "fact": "Versão de corrida com carroceria e bloco do motor de alumínio; em 2014, a Jaguar fez as seis que faltavam."
+        }
+      ]
+    },
+    {
+      "id": "jaguar-xj-s",
+      "brandId": "jaguar",
+      "name": "XJ-S",
+      "generations": [
+        {
+          "id": "jaguar-xj-s",
+          "name": "XJ-S",
+          "years": "1975–1996",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Grã-turismo V12 que ficou 21 anos em produção; com a TWR, venceu o Campeonato Europeu de Turismo de 1984."
+        }
+      ]
+    },
+    {
+      "id": "jaguar-xjr-9",
+      "brandId": "jaguar",
+      "name": "XJR-9",
+      "generations": [
+        {
+          "id": "jaguar-xjr-9",
+          "name": "XJR-9",
+          "years": "1988",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Venceu Le Mans em 1988 e quebrou uma série de sete vitórias seguidas da Porsche."
+        }
+      ]
+    },
+    {
+      "id": "jaguar-xjr-15",
+      "brandId": "jaguar",
+      "name": "XJR-15",
+      "generations": [
+        {
+          "id": "jaguar-xjr-15",
+          "name": "XJR-15",
+          "years": "1990–1992",
+          "rarity": "mitico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Carro de corrida adaptado para a rua pela TWR; teve uma série monomarca com prêmio de 1 milhão de dólares."
+        }
+      ]
+    },
+    {
+      "id": "jaguar-xj220",
+      "brandId": "jaguar",
+      "name": "XJ220",
+      "generations": [
+        {
+          "id": "jaguar-xj220",
+          "name": "XJ220",
+          "years": "1992–1994",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 549,
+            "topSpeedKmh": 341
+          },
+          "fact": "Apresentado com um V12, chegou às lojas com um V6 biturbo; foi o carro de série mais rápido do mundo até o McLaren F1."
+        }
+      ]
+    },
+    {
+      "id": "jaguar-f-type",
+      "brandId": "jaguar",
+      "name": "F-Type",
+      "generations": [
+        {
+          "id": "jaguar-f-type",
+          "name": "F-Type",
+          "years": "2013–2024",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Visto como herdeiro do E-Type, foi o último esportivo a combustão da Jaguar e saiu de linha em 2024."
+        }
+      ]
+    },
+    {
+      "id": "jaguar-c-x75",
+      "brandId": "jaguar",
+      "name": "C-X75",
+      "generations": [
+        {
+          "id": "jaguar-c-x75",
+          "name": "C-X75",
+          "years": "2010–2013",
+          "rarity": "mitico",
+          "tags": [
+            "hipercarro",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "O projeto com a Williams foi cancelado; um dos protótipos aparece em 007 contra Spectre, de 2015."
+        }
+      ]
+    },
+    {
+      "id": "jaguar-xe-sv-project-8",
+      "brandId": "jaguar",
+      "name": "XE SV Project 8",
+      "generations": [
+        {
+          "id": "jaguar-xe-sv-project-8",
+          "name": "XE SV Project 8",
+          "years": "2017–2019",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 600,
+            "zeroTo100": 3.7,
+            "topSpeedKmh": 322,
+            "unitsProduced": 300
+          },
+          "fact": "Em 2017, fez o recorde de sedã de quatro portas em Nürburgring, com 7min21s."
+        }
+      ]
+    }
+  ]
+}
