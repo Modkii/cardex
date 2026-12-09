@@ -1,15 +1,13 @@
 import { View } from 'react-native';
 
 import type { Rarity } from '../domain/types';
+import { RING_BOX } from '../ink/ringInk';
 import { Suminagashi } from '../ink/Suminagashi';
 import { themedStyles } from '../theme/theme';
 import { Avatar, AVATAR_SIZE } from './Avatar';
 
-/**
- * Lado do círculo da borda. A tinta dos cards foi feita em volta de uma foto no
- * meio (56% do lado nos quadros da grade); aqui a foto ocupa 64%. Ajustar no iPhone.
- */
-export const RING_SIZE = 112;
+/** Lado do círculo da borda, com a foto (72) no meio: a chapa de anel é feita para este tamanho. */
+export const RING_SIZE = RING_BOX;
 
 /** A mesma composição em todo perfil: a borda não muda de desenho a cada abertura. */
 const RING_SEED = 7;
@@ -23,7 +21,7 @@ export interface LevelAvatarProps {
   animated: boolean;
 }
 
-/** A foto de perfil dentro da borda do nível: a tinta da raridade num círculo (spec, 12.4). */
+/** A foto de perfil dentro da borda do nível: a tinta de anel da raridade num círculo (spec, 12.4). */
 export function LevelAvatar({ uri, name, border, animated }: LevelAvatarProps) {
   const styles = useStyles();
   if (border === null) return <Avatar uri={uri} name={name} />;
@@ -41,7 +39,7 @@ export function LevelAvatar({ uri, name, border, animated }: LevelAvatarProps) {
       }}
     >
       <View style={{ position: 'absolute', left: 0, top: 0 }} pointerEvents="none">
-        <Suminagashi rarity={border} width={RING_SIZE} height={RING_SIZE} animated={animated} seed={RING_SEED} />
+        <Suminagashi rarity={border} width={RING_SIZE} height={RING_SIZE} animated={animated} seed={RING_SEED} ring />
       </View>
       {/* O fundo do avatar é translúcido: sem um miolo opaco, a tinta apareceria por dentro da foto. */}
       <View testID="level-photo" style={styles.photo}>

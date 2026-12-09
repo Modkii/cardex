@@ -2,6 +2,7 @@ import { RARITY_ORDER, rarityMeta } from '../../src/domain/rarity';
 import type { Rarity } from '../../src/domain/types';
 import { CARD_BOX, cardPlateId, cardSway, type CardPlateKind } from '../../src/ink/cardInk';
 import { GRID_PAD } from '../../src/ink/liveInk';
+import { RING_BOX, ringPlateId } from '../../src/ink/ringInk';
 import { SCENE_HEIGHT, SCENE_WIDTH } from '../../src/scene/sceneConfig';
 
 import type { PlateSpec } from './buildPlate';
@@ -72,7 +73,43 @@ function cardSpec(kind: CardPlateKind, rarity: Rarity): PlateSpec {
   };
 }
 
+/**
+ * A tinta da borda do nível (spec, 12.4): a caixa do círculo mostra 680 px da
+ * água do portfólio, e as gotas caem em volta do meio (`ringChain`), para a
+ * principal empurrar a tinta em faixas em volta da foto. O Gabriel pediu mais
+ * tinta que a da primeira borda (o quadro encolhido): mais pontos por área que
+ * o quadro da mesma raridade, o ponto no tamanho cheio do card e um gesto só,
+ * para as faixas não se desmancharem em pontos soltos. Os números saíram de
+ * olhar a chapa desenhada no computador.
+ */
+export const RING_WATER = 680;
+
+/**
+ * Na borda, cada raridade usa a semente do card, menos a Mítica: com a do card,
+ * a borda mais alta mostrava menos tinta que a Exótica. A 8 foi a mais cheia,
+ * com as quatro cores em volta da foto.
+ */
+const MITICO_RING_SEED = 8;
+
+function ringSpec(rarity: Rarity): PlateSpec {
+  const { intensity } = rarityMeta(rarity);
+  const dot = Math.round((1.2 + 0.3 * intensity) * 100) / 100;
+  return {
+    id: ringPlateId(rarity),
+    width: RING_BOX,
+    height: RING_BOX,
+    seed: rarity === 'mitico' ? MITICO_RING_SEED : CARD_COMPOSITIONS[rarity].seed,
+    heroAt: 0.5,
+    scale: RING_BOX / RING_WATER,
+    density: Math.round(30 + 18 * intensity),
+    dot,
+    gestures: 1,
+    margin: Math.ceil(cardSway(intensity, RING_BOX, RING_BOX).amplitude + dot) + 1,
+    layout: 'ring',
+  };
+}
+
 export const PLATE_SPECS: PlateSpec[] = [
   SHOWCASE_SPEC,
-  ...RARITY_ORDER.flatMap((rarity) => [cardSpec('quadro', rarity), cardSpec('card', rarity)]),
+  ...RARITY_ORDER.flatMap((rarity) => [cardSpec('quadro', rarity), cardSpec('card', rarity), ringSpec(rarity)]),
 ];

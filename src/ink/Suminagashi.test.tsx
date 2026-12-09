@@ -3,6 +3,7 @@ import { render } from '@testing-library/react-native';
 
 import { RARITY_ORDER, rarityMeta } from '@/domain/rarity';
 
+import { INK_PLATES } from './plates';
 import { Suminagashi } from './Suminagashi';
 
 type Json = { props: { style: Record<string, unknown> }; children: Json[] | null };
@@ -62,6 +63,15 @@ describe('Suminagashi', () => {
     drawPoints.mockClear();
     await draw({ rarity: 'raro', width: 358, height: 358, animated: true, seed: 0 });
     expect(dots()).toBeGreaterThan(quadro * 3);
+  });
+
+  test('a borda do nível usa a chapa de anel: bem mais tinta que a do quadro no mesmo tamanho', async () => {
+    await draw({ rarity: 'epico', width: 136, height: 136, animated: true, seed: 0 });
+    const quadro = dots();
+    drawPoints.mockClear();
+    await draw({ rarity: 'epico', width: 136, height: 136, animated: true, seed: 0, ring: true });
+    expect(dots()).toBeGreaterThan(quadro * 1.5);
+    expect(dots()).toBeLessThanOrEqual(INK_PLATES.anelEpico.count);
   });
 
   test('cada card vira a tinta da raridade de um jeito, para a grade não repetir o mesmo desenho', async () => {

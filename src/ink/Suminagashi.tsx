@@ -16,6 +16,7 @@ import { cardPlateId, cardPlateKind, cardSway, inkOrientation, inkPhase, inkSpee
 import { InkField } from './InkField';
 import type { InkPlate } from './plate';
 import { INK_PLATES } from './plates';
+import { ringPlateId } from './ringInk';
 
 export interface SuminagashiProps {
   rarity: Rarity;
@@ -23,13 +24,15 @@ export interface SuminagashiProps {
   height: number;
   animated: boolean;
   seed?: number;
+  /** A tinta da borda do nível: a chapa feita para um círculo (`ringPlateId`), no lugar da do card. */
+  ring?: boolean;
 }
 
 const PLATES: Record<string, InkPlate> = INK_PLATES;
 
-export function Suminagashi({ rarity, width, height, animated, seed = 1 }: SuminagashiProps) {
+export function Suminagashi({ rarity, width, height, animated, seed = 1, ring = false }: SuminagashiProps) {
   const { intensity, colors } = rarityMeta(rarity);
-  const plate = PLATES[cardPlateId(cardPlateKind(width), rarity)];
+  const plate = PLATES[ring ? ringPlateId(rarity) : cardPlateId(cardPlateKind(width), rarity)];
   if (plate === undefined) return null;
   const { quarters, mirrored } = inkOrientation(seed, width === height);
 

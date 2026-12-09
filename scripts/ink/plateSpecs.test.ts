@@ -1,15 +1,16 @@
 import { RARITY_ORDER, rarityMeta } from '../../src/domain/rarity';
 import { CARD_BOX, cardPlateId, cardSway } from '../../src/ink/cardInk';
+import { RING_BOX, ringPlateId } from '../../src/ink/ringInk';
 import { SCENE_HEIGHT, SCENE_WIDTH } from '../../src/scene/sceneConfig';
 
 import { inkChain } from './chain';
-import { CARD_WATER, PLATE_SPECS } from './plateSpecs';
+import { CARD_WATER, PLATE_SPECS, RING_WATER } from './plateSpecs';
 
 const byId = new Map(PLATE_SPECS.map((spec) => [spec.id, spec]));
 
 describe('PLATE_SPECS', () => {
-  test('sem fundos de tela: a tinta ao vivo do mostruário e duas chapas por raridade (quadro e card)', () => {
-    const cards = RARITY_ORDER.flatMap((rarity) => [cardPlateId('quadro', rarity), cardPlateId('card', rarity)]);
+  test('sem fundos de tela: a tinta ao vivo do mostruário, duas chapas por raridade (quadro e card) e a da borda do nível', () => {
+    const cards = RARITY_ORDER.flatMap((rarity) => [cardPlateId('quadro', rarity), cardPlateId('card', rarity), ringPlateId(rarity)]);
     expect(PLATE_SPECS.map((s) => s.id).sort()).toEqual(['mostruario', ...cards].sort());
   });
 
@@ -63,6 +64,26 @@ describe('PLATE_SPECS', () => {
   test('cada raridade tem a sua composição', () => {
     const seeds = RARITY_ORDER.map((rarity) => byId.get(cardPlateId('quadro', rarity))?.seed);
     expect(new Set(seeds).size).toBe(RARITY_ORDER.length);
+  });
+
+  test.each(RARITY_ORDER)('%s: a borda do nível tem chapa própria, em anel, do tamanho do círculo, com mais tinta que o quadro', (rarity) => {
+    const ring = byId.get(ringPlateId(rarity));
+    const quadro = byId.get(cardPlateId('quadro', rarity));
+    if (!ring || !quadro) throw new Error('chapa faltando');
+    expect(ring.layout).toBe('ring');
+    expect([ring.width, ring.height]).toEqual([RING_BOX, RING_BOX]);
+    expect(ring.width / ring.scale).toBeCloseTo(RING_WATER);
+    // Mais tinta que a primeira borda (o quadro encolhido): mais pontos por área e o ponto no tamanho cheio do card.
+    expect(ring.density).toBeGreaterThan(quadro.density);
+    expect(ring.dot).toBe(quadro.dot);
+    expect(ring.gestures).toBe(1);
+    const { intensity } = rarityMeta(rarity);
+    expect(ring.margin).toBeGreaterThanOrEqual(cardSway(intensity, RING_BOX, RING_BOX).amplitude + ring.dot);
+  });
+
+  test('na borda também: quanto mais rara, mais tinta', () => {
+    const specs = RARITY_ORDER.map((rarity) => byId.get(ringPlateId(rarity)));
+    for (let i = 1; i < specs.length; i++) expect(specs[i]?.density).toBeGreaterThan(specs[i - 1]?.density ?? Infinity);
   });
 
   test('o Mítico tem pelo menos uma gota para cada uma das suas cores', () => {

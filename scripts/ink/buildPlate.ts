@@ -19,6 +19,7 @@ import { SWAY_AMP, type InkPlate, type LivePlate } from '../../src/ink/plate';
 
 import { inkChain } from './chain';
 import { Marbling, SETTLE_TAU } from './marbling';
+import { ringChain } from './ringChain';
 
 /** O portfólio adianta isto de simulação antes da primeira pintura. */
 export const WARMUP_SECONDS = 4.5;
@@ -53,6 +54,8 @@ export interface PlateSpec {
    * gotas aberta e antes da gota principal, que o app abre ao vivo (`gestures` não vale aqui).
    */
   live?: boolean;
+  /** `ring`: as gotas caem em volta do meio da caixa, e a principal no centro (a borda do nível, `ringChain`). */
+  layout?: 'ring';
 }
 
 /** Folga em volta da caixa, em pontos de tela: a tinta que o balanço pode trazer de fora. */
@@ -68,7 +71,8 @@ export function waterOrigin(seed: number): { x: number; y: number } {
 
 export function buildPlate(spec: PlateSpec): InkPlate {
   const k = spec.scale;
-  const chain = inkChain({ width: spec.width / k, height: spec.height / k, seed: spec.seed, heroAt: spec.heroAt });
+  const water = { width: spec.width / k, height: spec.height / k };
+  const chain = spec.layout === 'ring' ? ringChain(water) : inkChain({ ...water, seed: spec.seed, heroAt: spec.heroAt });
   // A densidade pedida é em pontos de tela; na simulação, cada px vale k pontos de tela.
   const sim = new Marbling({ density: spec.density * k * k, seed: spec.seed });
   const { x: ox, y: oy } = waterOrigin(spec.seed);

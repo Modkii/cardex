@@ -2,9 +2,12 @@ import { RARITY_ORDER, rarityMeta } from '@/domain/rarity';
 import type { Rarity } from '@/domain/types';
 import { SCENE_HEIGHT, SCENE_WIDTH } from '@/scene/sceneConfig';
 
+import { AVATAR_SIZE } from '@/components/Avatar';
+
 import { CARD_BOX, cardPlateId, type CardPlateKind } from './cardInk';
 import type { InkPlate } from './plate';
 import { INK_PLATES } from './plates';
+import { RING_BOX, ringPlateId } from './ringInk';
 
 const plates: InkPlate[] = Object.values(INK_PLATES);
 const byId: Record<string, InkPlate> = INK_PLATES;
@@ -61,8 +64,8 @@ function coverage(plate: InkPlate): number {
 }
 
 describe('INK_PLATES (gerado por `npm run ink:build`)', () => {
-  test('as chapas do app: a tinta ao vivo do mostruário e duas por raridade', () => {
-    const cards = RARITY_ORDER.flatMap((rarity) => [cardPlateId('quadro', rarity), cardPlateId('card', rarity)]);
+  test('as chapas do app: a tinta ao vivo do mostruário, duas por raridade para os cards e a da borda do nível', () => {
+    const cards = RARITY_ORDER.flatMap((rarity) => [cardPlateId('quadro', rarity), cardPlateId('card', rarity), ringPlateId(rarity)]);
     expect(Object.keys(INK_PLATES).sort()).toEqual(['mostruario', ...cards].sort());
     for (const [id, plate] of Object.entries(byId)) expect(plate.id).toBe(id);
   });
@@ -130,5 +133,45 @@ describe('INK_PLATES (gerado por `npm run ink:build`)', () => {
       });
       for (const seen of perColor) expect(seen / total).toBeGreaterThan(0.05);
     }
+  });
+
+  describe('a borda do nível', () => {
+    /** Os pontos de uma chapa que ficam à vista num círculo de `box` pontos com a foto (72) no meio, por gota. */
+    function inRing(plate: InkPlate, box: number): number[] {
+      const f = box / plate.width;
+      const perDrop: number[] = [];
+      let i = 0;
+      for (const size of plate.groups) {
+        let seen = 0;
+        for (const end = i + size; i < end; i++) {
+          const r = Math.hypot(((plate.dots[i * 2] ?? 0) / plate.unit) * f - box / 2, ((plate.dots[i * 2 + 1] ?? 0) / plate.unit) * f - box / 2);
+          if (r >= AVATAR_SIZE / 2 && r <= box / 2) seen++;
+        }
+        perDrop.push(seen);
+      }
+      return perDrop;
+    }
+    const total = (perDrop: number[]) => perDrop.reduce((sum, n) => sum + n, 0);
+    const ring = (rarity: Rarity): InkPlate => {
+      const plate = byId[ringPlateId(rarity)];
+      if (plate === undefined) throw new Error(`falta a chapa ${ringPlateId(rarity)}`);
+      return plate;
+    };
+
+    test.each(RARITY_ORDER)('%s: mais tinta à vista que a primeira borda (o quadro encolhido num círculo de 112)', (rarity) => {
+      expect(total(inRing(ring(rarity), RING_BOX))).toBeGreaterThan(1.3 * total(inRing(cardPlate('quadro', rarity), 112)));
+    });
+
+    test('quanto mais rara, mais tinta à vista no anel: a Mítica é a mais cheia', () => {
+      const seen = RARITY_ORDER.map((rarity) => total(inRing(ring(rarity), RING_BOX)));
+      for (let i = 1; i < seen.length; i++) expect(seen[i]).toBeGreaterThan(seen[i - 1] ?? Infinity);
+    });
+
+    test('na Mítica as quatro cores aparecem no anel', () => {
+      const perDrop = inRing(ring('mitico'), RING_BOX);
+      const colors = rarityMeta('mitico').colors.length;
+      const perColor = Array.from({ length: colors }, (_, c) => total(perDrop.filter((_, drop) => drop % colors === c)));
+      for (const seen of perColor) expect(seen / total(perDrop)).toBeGreaterThan(0.1);
+    });
   });
 });

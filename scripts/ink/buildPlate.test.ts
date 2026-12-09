@@ -1,5 +1,6 @@
 import { PLATE_UNIT, WATER_SPAN, buildPlate, plateMargin, waterOrigin, type PlateSpec } from './buildPlate';
 import { inkChain } from './chain';
+import { ringChain } from './ringChain';
 
 /** Uma chapa pequena e rala, para o teste ser rápido. */
 const spec: PlateSpec = { id: 'teste', width: 200, height: 200, seed: 3, scale: 0.5, heroAt: 0.4, density: 3, dot: 1.3, gestures: 0 };
@@ -58,6 +59,24 @@ describe('buildPlate', () => {
   test('cada gesto depois de a página abrir marmoriza mais a tinta', () => {
     const stirred = buildPlate({ ...spec, gestures: 1 });
     expect(stirred.dots).not.toEqual(plate.dots);
+  });
+});
+
+describe('buildPlate · anel', () => {
+  const ring = buildPlate({ ...spec, id: 'anel', layout: 'ring', scale: 0.3, density: 6 });
+
+  test('a corrente é a do anel, e a tinta da gota principal fica em volta do meio da caixa', () => {
+    const chain = ringChain({ width: 200 / 0.3, height: 200 / 0.3 });
+    expect(ring.groups).toHaveLength((chain?.settled.length ?? 0) + 1);
+    const hero = ring.groups[ring.groups.length - 1] ?? 0;
+    // A correnteza entorta o anel da principal, mas ele fica em volta do centro: tem tinta dela nos quatro lados.
+    const sides = new Set<string>();
+    for (let i = ring.count - hero; i < ring.count; i++) {
+      const x = (ring.dots[i * 2] ?? 0) / PLATE_UNIT - 100;
+      const y = (ring.dots[i * 2 + 1] ?? 0) / PLATE_UNIT - 100;
+      sides.add(`${x < 0 ? 'esq' : 'dir'}-${y < 0 ? 'cima' : 'baixo'}`);
+    }
+    expect(sides.size).toBe(4);
   });
 });
 

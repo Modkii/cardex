@@ -190,7 +190,8 @@ describe('ProfileScreen · nível', () => {
     await screen.findByText('Nível 0');
     const button = screen.getByLabelText('Adicionar foto de perfil');
     expect(button.props.accessibilityValue).toEqual({ text: 'Borda Comum' });
-    expect(screen.getByTestId('level-ring')).toBeTruthy();
+    // O círculo da borda tem 136 pontos (a foto de 72 no meio), para o anel de tinta ficar largo.
+    expect(StyleSheet.flatten(screen.getByTestId('level-ring').props.style)).toMatchObject({ width: 136, height: 136 });
     expect(screen.getByText('G')).toBeTruthy();
   });
 
