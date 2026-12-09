@@ -6,6 +6,88 @@
   },
   "models": [
     {
+      "id": "mazda-r360",
+      "brandId": "mazda",
+      "name": "R360",
+      "generations": [
+        {
+          "id": "mazda-r360",
+          "name": "R360",
+          "years": "1960–1966",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Primeiro carro de passeio da Mazda, um pequeno cupê kei."
+        }
+      ]
+    },
+    {
+      "id": "mazda-b-series",
+      "brandId": "mazda",
+      "name": "B-Series",
+      "generations": [
+        {
+          "id": "mazda-b-series",
+          "name": "B-Series",
+          "years": "1961–2006",
+          "rarity": "comum",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {}
+        },
+        {
+          "id": "mazda-b-series-rotary-pickup",
+          "name": "Rotary Pickup",
+          "years": "1974–1977",
+          "rarity": "epico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Única picape de série com motor rotativo."
+        }
+      ]
+    },
+    {
+      "id": "mazda-323",
+      "brandId": "mazda",
+      "name": "323",
+      "generations": [
+        {
+          "id": "mazda-323",
+          "name": "323",
+          "years": "1963–2003",
+          "rarity": "comum",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Com um 323 4WD, Timo Salonen venceu o Rali da Suécia de 1987, primeira vitória da Mazda no Mundial de Rali."
+        }
+      ]
+    },
+    {
+      "id": "mazda-luce",
+      "brandId": "mazda",
+      "name": "Luce",
+      "generations": [
+        {
+          "id": "mazda-luce-1-geracao",
+          "name": "1ª geração",
+          "years": "1966–1972",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Desenhado por Giorgetto Giugiaro, então no estúdio Bertone."
+        }
+      ]
+    },
+    {
       "id": "mazda-cosmo-sport",
       "brandId": "mazda",
       "name": "Cosmo Sport",
@@ -27,6 +109,23 @@
       ]
     },
     {
+      "id": "mazda-rx-2",
+      "brandId": "mazda",
+      "name": "RX-2",
+      "generations": [
+        {
+          "id": "mazda-rx-2",
+          "name": "RX-2",
+          "years": "1970–1978",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
       "id": "mazda-savanna-rx-3",
       "brandId": "mazda",
       "name": "Savanna RX-3",
@@ -41,6 +140,59 @@
           ],
           "specs": {},
           "fact": "Encerrou a longa sequência de vitórias do Skyline GT-R nas corridas de turismo do Japão."
+        }
+      ]
+    },
+    {
+      "id": "mazda-rx-4",
+      "brandId": "mazda",
+      "name": "RX-4",
+      "generations": [
+        {
+          "id": "mazda-rx-4",
+          "name": "RX-4",
+          "years": "1972–1978",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "mazda-cosmo-ap",
+      "brandId": "mazda",
+      "name": "Cosmo AP",
+      "generations": [
+        {
+          "id": "mazda-cosmo-ap",
+          "name": "Cosmo AP",
+          "years": "1975–1981",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "O AP do nome quer dizer anti-poluição: o motor rotativo atendia às novas regras de emissões do Japão."
+        }
+      ]
+    },
+    {
+      "id": "mazda-roadpacer",
+      "brandId": "mazda",
+      "name": "Roadpacer",
+      "generations": [
+        {
+          "id": "mazda-roadpacer",
+          "name": "Roadpacer",
+          "years": "1975–1977",
+          "rarity": "exotico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Era um Holden australiano com motor rotativo da Mazda, vendido só no Japão."
         }
       ]
     },
@@ -83,6 +235,41 @@
             "hp": 280
           },
           "fact": "Usava dois turbos em sequência e é o carro de Keisuke Takahashi no mangá Initial D."
+        }
+      ]
+    },
+    {
+      "id": "mazda-626",
+      "brandId": "mazda",
+      "name": "626",
+      "generations": [
+        {
+          "id": "mazda-626",
+          "name": "626",
+          "years": "1978–2002",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "mazda-mx-6",
+      "brandId": "mazda",
+      "name": "MX-6",
+      "generations": [
+        {
+          "id": "mazda-mx-6",
+          "name": "MX-6",
+          "years": "1987–1997",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "A primeira geração podia vir com esterçamento nas quatro rodas."
         }
       ]
     },
@@ -181,6 +368,24 @@
       ]
     },
     {
+      "id": "mazda-mx-3",
+      "brandId": "mazda",
+      "name": "MX-3",
+      "generations": [
+        {
+          "id": "mazda-mx-3",
+          "name": "MX-3",
+          "years": "1991–1998",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "A versão mais forte tinha um V6 de apenas 1,8 litro, um dos menores motores V6 de série já feitos."
+        }
+      ]
+    },
+    {
       "id": "mazda-az-1",
       "brandId": "mazda",
       "name": "AZ-1",
@@ -201,6 +406,58 @@
       ]
     },
     {
+      "id": "mazda-millenia",
+      "brandId": "mazda",
+      "name": "Millenia",
+      "generations": [
+        {
+          "id": "mazda-millenia",
+          "name": "Millenia",
+          "years": "1993–2002",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "A versão S teve o primeiro motor de ciclo Miller de série, um V6 2.3 com compressor."
+        }
+      ]
+    },
+    {
+      "id": "mazda-mazda2",
+      "brandId": "mazda",
+      "name": "Mazda2",
+      "generations": [
+        {
+          "id": "mazda-mazda2",
+          "name": "Mazda2",
+          "years": "1996–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "mazda-mazda6",
+      "brandId": "mazda",
+      "name": "Mazda6",
+      "generations": [
+        {
+          "id": "mazda-mazda6",
+          "name": "Mazda6",
+          "years": "2002–2024",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
       "id": "mazda-rx-8",
       "brandId": "mazda",
       "name": "RX-8",
@@ -217,6 +474,89 @@
             "hp": 231
           },
           "fact": "Tinha quatro portas, as de trás abrindo ao contrário e sem coluna central."
+        }
+      ]
+    },
+    {
+      "id": "mazda-mazda3",
+      "brandId": "mazda",
+      "name": "Mazda3",
+      "generations": [
+        {
+          "id": "mazda-mazda3",
+          "name": "Mazda3",
+          "years": "2003–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        },
+        {
+          "id": "mazda-mazda3-mazdaspeed3",
+          "name": "Mazdaspeed3",
+          "years": "2006–2013",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 260
+          },
+          "fact": "Mandava os 260 cv do motor 2.3 turbo só para as rodas da frente."
+        }
+      ]
+    },
+    {
+      "id": "mazda-cx-5",
+      "brandId": "mazda",
+      "name": "CX-5",
+      "generations": [
+        {
+          "id": "mazda-cx-5",
+          "name": "CX-5",
+          "years": "2012–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Foi o primeiro Mazda feito inteiro com a tecnologia Skyactiv, do motor ao chassi."
+        }
+      ]
+    },
+    {
+      "id": "mazda-cx-30",
+      "brandId": "mazda",
+      "name": "CX-30",
+      "generations": [
+        {
+          "id": "mazda-cx-30",
+          "name": "CX-30",
+          "years": "2019–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "mazda-mx-30",
+      "brandId": "mazda",
+      "name": "MX-30",
+      "generations": [
+        {
+          "id": "mazda-mx-30",
+          "name": "MX-30",
+          "years": "2020–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "A versão R-EV, de 2023, usa um motor rotativo como gerador para recarregar a bateria."
         }
       ]
     }

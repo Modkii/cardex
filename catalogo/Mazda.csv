@@ -1,14 +1,34 @@
 ﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações
+R360;R360;1960–1966;Raro;;;;;;Primeiro carro de passeio da Mazda, um pequeno cupê kei.;mazda-r360;Ano final é palpite. Raridade é palpite.
+B-Series;B-Series;1961–2006;Comum;;;;;;;mazda-b-series;"Picape. No Japão, Proceed. O Ford Courier antigo era feito pela Mazda. Nos EUA, a partir de 1994, a B-Series era um Ford Ranger com emblema da Mazda; essa fica de fora."
+B-Series;Rotary Pickup;1974–1977;Épico;;;;;;Única picape de série com motor rotativo.;mazda-b-series-rotary-pickup;Vendida na América do Norte. Raridade é palpite.
+323;323;1963–2003;Comum;;;;;;Com um 323 4WD, Timo Salonen venceu o Rali da Suécia de 1987, primeira vitória da Mazda no Mundial de Rali.;mazda-323;No Japão, Familia. Nos EUA, também GLC e depois Protegé (o sedã). Junta o 323F, de faróis escamoteáveis, e o GT-R de rali.
+Luce;1ª geração;1966–1972;Raro;;;;;;Desenhado por Giorgetto Giugiaro, então no estúdio Bertone.;mazda-luce-1-geracao;"Só a primeira geração; o Luce rotativo de 1972 a 1978 é o RX-4. Junta o R130 Rotary Coupé, cupê de tração dianteira com motor rotativo. Raridade é palpite."
 Cosmo Sport;Cosmo Sport;1967–1972;Lendário;;110;;;1176;Primeiro Mazda de série com motor rotativo Wankel, de dois rotores.;mazda-cosmo-sport;"Potência da primeira série; a de 1968 tinha 128 cv."
+RX-2;RX-2;1970–1978;Raro;;;;;;;mazda-rx-2;No Japão, Capella Rotary. Raridade é palpite.
 Savanna RX-3;Savanna RX-3;1971–1978;Raro;;;;;;Encerrou a longa sequência de vitórias do Skyline GT-R nas corridas de turismo do Japão.;mazda-savanna-rx-3;Fora do Japão, vendido como RX-3.
+RX-4;RX-4;1972–1978;Raro;;;;;;;mazda-rx-4;No Japão, Luce Rotary. A versão de pistão era vendida como 929. Raridade é palpite.
+Cosmo AP;Cosmo AP;1975–1981;Raro;;;;;;O AP do nome quer dizer anti-poluição: o motor rotativo atendia às novas regras de emissões do Japão.;mazda-cosmo-ap;Fora do Japão, vendido como RX-5. Raridade é palpite.
+Roadpacer;Roadpacer;1975–1977;Exótico;;;;;;Era um Holden australiano com motor rotativo da Mazda, vendido só no Japão.;mazda-roadpacer;Cerca de 800 unidades, sem certeza. Raridade é palpite.
 RX-7;SA22C;1978–1985;Raro;;;;;;O motor rotativo ficava atrás do eixo dianteiro, o que deixava o peso bem distribuído.;mazda-rx-7-sa22c;
 RX-7;FC;1985–1991;Raro;;;;;;É o carro de Ryosuke Takahashi no mangá Initial D.;mazda-rx-7-fc;
 RX-7;FD;1991–2002;Raro;;280;;;;Usava dois turbos em sequência e é o carro de Keisuke Takahashi no mangá Initial D.;mazda-rx-7-fd;"Potência das últimas versões japonesas; no lançamento, 255 cv. Junta o Spirit R, série de despedida de 2002, com 1.500 unidades."
+626;626;1978–2002;Comum;;;;;;;mazda-626;No Japão, Capella. Junta todas as gerações e carrocerias. O Capella rotativo de 1970 é o RX-2, que tem card próprio.
+MX-6;MX-6;1987–1997;Comum;;;;;;A primeira geração podia vir com esterçamento nas quatro rodas.;mazda-mx-6;Feito sobre o 626. O Ford Probe da época era irmão dele.
 MX-5;NA;1989–1997;Raro;;116;;;;Inspirado nos roadsters ingleses dos anos 60, trouxe de volta o conversível leve e barato.;mazda-mx-5-na;"No Japão, vendido como Eunos Roadster. Potência do 1.6; o 1.8 chegou em 1993."
 MX-5;NB;1998–2005;Comum;;;;;;Trocou os faróis escamoteáveis do NA por faróis fixos.;mazda-mx-5-nb;Junta o Mazdaspeed MX-5, turbo, de 2004.
 MX-5;NC;2005–2015;Comum;;;;;;Em 2006 ganhou uma versão com teto rígido retrátil, que fecha em cerca de 12 segundos.;mazda-mx-5-nc;
 MX-5;ND;2015–hoje;Comum;;131;;;;É o MX-5 mais curto de todos, menor até que o NA.;mazda-mx-5-nd;"Potência do 1.5; o 2.0 tem de 160 a 184 cv. Junta o RF, de teto rígido, lançado em 2016."
 Eunos Cosmo;Eunos Cosmo;1990–1996;Épico;;280;;;;Único carro de série com motor rotativo de três rotores, o 20B, com dois turbos.;mazda-eunos-cosmo;"É Eunos, marca da Mazda no Japão; tire se quiser só Mazda. Raridade é palpite."
 787B;787B;1991;Mítico;pista;;;;;Primeiro carro japonês a vencer as 24 Horas de Le Mans, em 1991, e único vencedor com motor rotativo.;mazda-787b;
+MX-3;MX-3;1991–1998;Comum;;;;;;A versão mais forte tinha um V6 de apenas 1,8 litro, um dos menores motores V6 de série já feitos.;mazda-mx-3;No Japão, Eunos Presso e Autozam AZ-3.
 AZ-1;AZ-1;1992–1995;Lendário;;64;;;;Kei car de motor central com portas asa de gaivota e motor turbo da Suzuki.;mazda-az-1;"É Autozam, marca da Mazda no Japão; tire se quiser só Mazda. Unidades: cerca de 4.400."
+Millenia;Millenia;1993–2002;Comum;;;;;;A versão S teve o primeiro motor de ciclo Miller de série, um V6 2.3 com compressor.;mazda-millenia;"No Japão, Eunos 800; na Europa, Xedos 9."
+Mazda2;Mazda2;1996–hoje;Comum;;;;;;;mazda-mazda2;"No Japão, Demio até 2019. O Mazda2 Hybrid, de 2022, é um Toyota Yaris com emblema da Mazda; esse fica de fora."
+Mazda6;Mazda6;2002–2024;Comum;;;;;;;mazda-mazda6;No Japão, Atenza até 2019. Junta sedã, hatch, perua e o Mazdaspeed6 (Mazda6 MPS), de 2005 a 2007. Ano final é palpite.
 RX-8;RX-8;2003–2012;Comum;;231;;;;Tinha quatro portas, as de trás abrindo ao contrário e sem coluna central.;mazda-rx-8;"Potência da versão europeia mais forte; no Japão, 250 cv. Junta o R3 (2008) e o Spirit R, série de despedida de 2012."
+Mazda3;Mazda3;2003–hoje;Comum;;;;;;;mazda-mazda3;No Japão, Axela até 2019. Junta hatch e sedã. O Mazdaspeed3 tem card próprio.
+Mazda3;Mazdaspeed3;2006–2013;Comum;;260;;;;Mandava os 260 cv do motor 2.3 turbo só para as rodas da frente.;mazda-mazda3-mazdaspeed3;"Na Europa, Mazda3 MPS. Potência da versão europeia; nos EUA, 263 hp. Junta as duas gerações. Raridade é palpite."
+CX-5;CX-5;2012–hoje;Comum;;;;;;Foi o primeiro Mazda feito inteiro com a tecnologia Skyactiv, do motor ao chassi.;mazda-cx-5;
+CX-30;CX-30;2019–hoje;Comum;;;;;;;mazda-cx-30;
+MX-30;MX-30;2020–hoje;Comum;;;;;;A versão R-EV, de 2023, usa um motor rotativo como gerador para recarregar a bateria.;mazda-mx-30;Elétrico, com portas de trás que abrem ao contrário. Raridade é palpite.

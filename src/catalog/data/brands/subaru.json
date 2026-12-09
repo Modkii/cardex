@@ -6,6 +6,162 @@
   },
   "models": [
     {
+      "id": "subaru-360",
+      "brandId": "subaru",
+      "name": "360",
+      "generations": [
+        {
+          "id": "subaru-360",
+          "name": "360",
+          "years": "1958–1971",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "No Japão, ganhou o apelido de joaninha pelo formato arredondado."
+        }
+      ]
+    },
+    {
+      "id": "subaru-sambar",
+      "brandId": "subaru",
+      "name": "Sambar",
+      "generations": [
+        {
+          "id": "subaru-sambar",
+          "name": "Sambar",
+          "years": "1961–2012",
+          "rarity": "comum",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Em todas as gerações feitas pela Subaru, o motor ficava atrás."
+        }
+      ]
+    },
+    {
+      "id": "subaru-1000",
+      "brandId": "subaru",
+      "name": "1000",
+      "generations": [
+        {
+          "id": "subaru-1000",
+          "name": "1000",
+          "years": "1966–1972",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Primeiro Subaru com motor boxer, que a marca usa até hoje."
+        }
+      ]
+    },
+    {
+      "id": "subaru-leone",
+      "brandId": "subaru",
+      "name": "Leone",
+      "generations": [
+        {
+          "id": "subaru-leone",
+          "name": "Leone",
+          "years": "1971–1994",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Em 1972, a perua Leone ganhou tração nas quatro rodas, algo raro fora dos jipes na época."
+        }
+      ]
+    },
+    {
+      "id": "subaru-brat",
+      "brandId": "subaru",
+      "name": "BRAT",
+      "generations": [
+        {
+          "id": "subaru-brat",
+          "name": "BRAT",
+          "years": "1978–1994",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Os bancos virados para trás na caçamba faziam a picape ser taxada como carro, e não como caminhonete, nos EUA."
+        }
+      ]
+    },
+    {
+      "id": "subaru-justy",
+      "brandId": "subaru",
+      "name": "Justy",
+      "generations": [
+        {
+          "id": "subaru-justy",
+          "name": "Justy",
+          "years": "1984–1994",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Em 1987, foi o primeiro carro de série vendido com câmbio CVT de controle eletrônico."
+        }
+      ]
+    },
+    {
+      "id": "subaru-xt",
+      "brandId": "subaru",
+      "name": "XT",
+      "generations": [
+        {
+          "id": "subaru-xt",
+          "name": "XT",
+          "years": "1985–1991",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Tinha coeficiente aerodinâmico de 0,29, baixo para a época."
+        }
+      ]
+    },
+    {
+      "id": "subaru-legacy",
+      "brandId": "subaru",
+      "name": "Legacy",
+      "generations": [
+        {
+          "id": "subaru-legacy",
+          "name": "Legacy",
+          "years": "1989–2025",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Em 1989, um Legacy bateu o recorde mundial de velocidade média em 100 mil km, com 223 km/h."
+        },
+        {
+          "id": "subaru-legacy-rali",
+          "name": "Rali",
+          "years": "1990–1993",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Deu à Subaru a primeira vitória no Mundial de Rali, com Colin McRae, na Nova Zelândia, em 1993."
+        }
+      ]
+    },
+    {
       "id": "subaru-svx",
       "brandId": "subaru",
       "name": "SVX",
@@ -28,6 +184,16 @@
       "brandId": "subaru",
       "name": "Impreza",
       "generations": [
+        {
+          "id": "subaru-impreza",
+          "name": "Impreza",
+          "years": "1992–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
+        },
         {
           "id": "subaru-impreza-rali",
           "name": "Rali",
@@ -97,6 +263,57 @@
       ]
     },
     {
+      "id": "subaru-outback",
+      "brandId": "subaru",
+      "name": "Outback",
+      "generations": [
+        {
+          "id": "subaru-outback",
+          "name": "Outback",
+          "years": "1994–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "subaru-forester",
+      "brandId": "subaru",
+      "name": "Forester",
+      "generations": [
+        {
+          "id": "subaru-forester",
+          "name": "Forester",
+          "years": "1997–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "subaru-baja",
+      "brandId": "subaru",
+      "name": "Baja",
+      "generations": [
+        {
+          "id": "subaru-baja",
+          "name": "Baja",
+          "years": "2002–2006",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
       "id": "subaru-brz",
       "brandId": "subaru",
       "name": "BRZ",
@@ -126,6 +343,23 @@
             "hp": 235
           },
           "fact": "Trocou o boxer 2.0 por um 2.4, com mais torque em baixa."
+        }
+      ]
+    },
+    {
+      "id": "subaru-xv",
+      "brandId": "subaru",
+      "name": "XV",
+      "generations": [
+        {
+          "id": "subaru-xv",
+          "name": "XV",
+          "years": "2012–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
         }
       ]
     },

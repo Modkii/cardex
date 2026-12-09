@@ -1,18 +1,44 @@
 ﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações
 S800;S800;1963–1970;Raro;;70;;160;;"A família começou com o S500, primeiro carro de passeio da Honda; os primeiros tinham transmissão final por corrente, como uma moto.";honda-s800;Junta o S500 (1963) e o S600 (1964), quase iguais por fora. Ficha do S800. Raridade é palpite.
+T360;T360;1963–1967;Raro;;;;;;Foi o primeiro automóvel da Honda, uma picape kei lançada meses antes do roadster S500.;honda-t360;Raridade é palpite.
+N360;N360;1967–1972;Raro;;31;;;;Kei car com motor de dois cilindros refrigerado a ar, de 354 cm³.;honda-n360;Junta o N600, com motor maior, exportado para os EUA e a Europa.
+Z;Z;1970–1974;Raro;;;;;;;honda-z;Kei car cupê com tampa traseira de vidro. Exportado como Z600. Raridade é palpite.
+Civic;Civic;1972–hoje;Comum;;;;;;O motor CVCC, de 1973, cumpria as regras de emissões dos Estados Unidos sem precisar de catalisador.;honda-civic;Junta todas as gerações e carrocerias (hatch, sedã, cupê e perua) e o Si. O Type R tem cards próprios. Fabricado no Brasil a partir de 1997.
+Accord;Accord;1976–hoje;Comum;;;;;;Em 1982, foi o primeiro carro japonês fabricado nos Estados Unidos, em Marysville, Ohio.;honda-accord;Junta todas as gerações e carrocerias. Junta o Acura TSX (2004 a 2014), que era o Accord vendido na Europa e no Japão.
+Acty;Acty;1977–2021;Comum;;;;;;Na picape, o motor fica embaixo da caçamba, à frente do eixo traseiro.;honda-acty;Junta picape e van.
 Prelude;Prelude;1978–2001;Raro;;;;;;A terceira geração, de 1987, foi um dos primeiros carros de série com esterçamento nas quatro rodas.;honda-prelude;Junta as cinco gerações de 1978 a 2001. Houve uma sexta, híbrida, lançada em 2025.
+Prelude;6ª geração;2025–hoje;Raro;;;;;;Híbrido, tem o sistema S+ Shift, que simula trocas de marcha.;honda-prelude-6-geracao;Raridade é palpite.
+City;1ª geração;1981–1986;Raro;;;;;;Podia vir com a Motocompo, uma pequena moto dobrável feita para caber no porta-malas.;honda-city-1-geracao;Junta o Turbo, o Turbo II (apelidado de Bulldog) e o conversível.
+City;City;1996–hoje;Comum;;;;;;;honda-city;Sedã feito para a Ásia e a América do Sul, vendido no Brasil desde 2009. Junta o City Hatchback. A segunda geração do City original (1986 a 1994) ficou de fora.
 CR-X;CR-X;1983–1991;Raro;;;;;;No Japão, a versão SiR ganhou em 1989 o motor 1.6 com VTEC, de 160 cv.;honda-cr-x;Junta as duas gerações. O CR-X del Sol, de 1992, ficou de fora.
+CR-X;del Sol;1992–1998;Comum;;;;;;"Tinha teto targa; no Japão, a versão TransTop guardava o teto no porta-malas sozinha.";honda-cr-x-del-sol;Vendido como Civic del Sol nos EUA. Raridade é palpite.
+Integra;Integra;1985–2006;Comum;;;;;;Foi um dos dois primeiros carros da Acura, lançada nos Estados Unidos em 1986 com ele e o Legend.;honda-integra;Vendido como Acura Integra nos EUA de 1986 a 2001 e, na última geração, como Acura RSX. O Type R tem cards próprios.
+Legend;Legend;1985–2021;Comum;;;;;;Em 2021, foi o primeiro carro vendido com direção autônoma de nível 3: 100 unidades, só para aluguel, no Japão.;honda-legend;Vendido como Acura Legend nos EUA de 1986 a 1995 e depois como Acura RL e RLX. Ano final é palpite.
 NSX;1ª geração;1990–2005;Épico;;280;;;;"Primeiro carro de série com monobloco todo de alumínio; Ayrton Senna ajudou no acerto do chassi.";honda-nsx-1-geracao;"Vendido como Acura NSX nos EUA. Junta o NA2 (motor 3.2; faróis fixos a partir de 2002) e as versões mais leves Type S e NSX-R, vendidas só no Japão, além das 5 unidades do NSX-R GT."
 NSX;GT500;1997–2009;Mítico;pista;;;;;Correu na classe GT500 do campeonato japonês de GT de 1997 a 2009.;honda-nsx-gt500;
 NSX;2ª geração;2016–2022;Épico;;581;;307;;Híbrido com três motores elétricos, dois deles no eixo dianteiro, montado nos Estados Unidos, em Ohio.;honda-nsx-2-geracao;Vendido como Acura NSX nos EUA. Junta o Type S de 2022, com 350 unidades e 600 hp. Raridade é palpite.
 Beat;Beat;1991–1996;Raro;;64;;;;"Kei car conversível de motor central; foi o último carro aprovado por Soichiro Honda, que morreu em 1991.";honda-beat;
+Odyssey;Odyssey;1994–hoje;Comum;;;;;;;honda-odyssey;Minivan. Junta a versão japonesa e a americana, maior, que são carros diferentes desde 1999.
 Integra Type R;DC2;1995–2001;Épico;;200;;;;Os dutos de admissão do motor 1.8 eram polidos à mão.;honda-integra-type-r-dc2;Vendido como Acura Integra Type R nos EUA, de 1997 a 2001, com 195 hp. Raridade é palpite.
 Integra Type R;DC5;2001–2006;Raro;;220;;;;Nos Estados Unidos, este carro virou o Acura RSX, que nunca teve a versão Type R.;honda-integra-type-r-dc5;Nos EUA, o mesmo carro era o Acura RSX (a versão mais forte era a Type-S). Raridade é palpite.
+CR-V;CR-V;1995–hoje;Comum;;;;;;Foi o primeiro SUV projetado pela própria Honda.;honda-cr-v;Junta todas as gerações.
 Civic Type R;EK9;1997–2000;Raro;;185;;;;"Primeiro Civic Type R, vendido só no Japão; o motor 1.6 tinha mais de 115 cv por litro.";honda-civic-type-r-ek9;Raridade é palpite.
 Civic Type R;EP3;2001–2005;Comum;;200;;;;Feito em Swindon, na Inglaterra, e exportado até para o Japão.;honda-civic-type-r-ep3;"Potência da versão europeia; no Japão, 215 cv."
 Civic Type R;FD2 e FN2;2007–2011;Comum;;;;;;Nesta geração houve dois Type R: o sedã FD2, do Japão, e o hatch FN2, feito na Inglaterra para a Europa.;honda-civic-type-r-fd2-e-fn2;FD2 com 225 cv e FN2 com 201 cv. Raridade é palpite.
 Civic Type R;FK2;2015–2017;Raro;;310;5,7;270;;"Primeiro Civic Type R com turbo; fez 7min50s63 em Nürburgring em 2015.";honda-civic-type-r-fk2;Raridade é palpite.
 Civic Type R;FK8;2017–2021;Comum;;320;5,8;272;;Fez 7min43s80 em Nürburgring em 2017, recorde de carro de tração dianteira na época.;honda-civic-type-r-fk8;
 Civic Type R;FL5;2022–hoje;Comum;;329;5,4;275;;Trocou as asas e entradas de ar do FK8 por um visual mais discreto.;honda-civic-type-r-fl5;"Potência da versão europeia; no Japão, 330 cv."
+HR-V;HR-V;1998–hoje;Comum;;;;;;;honda-hr-v;Junta o primeiro HR-V, de 1998 a 2006, e os de 2014 em diante, fabricados no Brasil desde 2015. No Japão, os novos se chamam Vezel.
 S2000;S2000;1999–2009;Comum;;240;6,2;240;;"O motor 2.0 girava até 9 mil rpm; na versão japonesa, tinha 125 cv por litro, recorde para um aspirado de série.";honda-s2000;"Ficha do primeiro, europeu; no Japão, 250 cv. Junta o AP2 (2004, motor 2.2) e o CR, série de pista vendida nos Estados Unidos em 2008 e 2009."
+Insight;Insight;1999–2022;Comum;;;;;;O primeiro, de 1999, foi o primeiro carro híbrido vendido nos Estados Unidos, meses antes do Toyota Prius.;honda-insight;Junta o cupê de dois lugares e carroceria de alumínio (1999 a 2006) e o hatch e o sedã que vieram depois.
+Fit;Fit;2001–hoje;Comum;;;;;;O tanque fica embaixo dos bancos da frente, o que libera espaço para os bancos de trás dobrarem de vários jeitos.;honda-fit;Na Europa, Jazz. Fabricado no Brasil a partir de 2003.
+Pilot;Pilot;2002–hoje;Comum;;;;;;;honda-pilot;SUV de três fileiras de bancos, feito para a América do Norte.
+Element;Element;2003–2011;Comum;;;;;;As portas de trás abriam ao contrário, sem coluna no meio, e o assoalho era feito para ser lavado.;honda-element;
+Ridgeline;Ridgeline;2005–hoje;Comum;;;;;;Picape de monobloco, com um porta-malas escondido embaixo do assoalho da caçamba.;honda-ridgeline;
+Clarity;Clarity;2008–2021;Comum;;;;;;O primeiro, o FCX Clarity, de 2008, era movido a hidrogênio e só podia ser alugado.;honda-clarity;Junta o FCX Clarity e as versões a hidrogênio, elétrica e híbrida plug-in de 2016 a 2021. Raridade é palpite.
+HSV-010 GT;HSV-010 GT;2010–2013;Mítico;pista;;;;;Carro do Super GT japonês, feito a partir de um sucessor do NSX que não chegou às ruas.;honda-hsv-010-gt;
+CR-Z;CR-Z;2010–2016;Comum;;;;;;Híbrido com câmbio manual de seis marchas, coisa rara entre os híbridos.;honda-cr-z;Raridade é palpite.
+N-Box;N-Box;2011–hoje;Comum;;;;;;Foi o carro novo mais vendido do Japão em vários anos, à frente até dos carros que não são kei.;honda-n-box;
+N-One;N-One;2012–hoje;Comum;;;;;;O desenho é inspirado no N360, de 1967.;honda-n-one;
 S660;S660;2015–2022;Raro;;64;;;;Herdeiro do Beat, também conversível, de motor central e com motor de kei car.;honda-s660;Raridade é palpite.
+e;e;2020–2024;Raro;;;;;;Os retrovisores externos são câmeras, com as imagens em telas nas pontas do painel.;honda-e;Ano final é palpite. Raridade é palpite.

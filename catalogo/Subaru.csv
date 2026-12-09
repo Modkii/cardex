@@ -1,11 +1,25 @@
 ﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações
+360;360;1958–1971;Raro;;;;;;No Japão, ganhou o apelido de joaninha pelo formato arredondado.;subaru-360;
+Sambar;Sambar;1961–2012;Comum;;;;;;Em todas as gerações feitas pela Subaru, o motor ficava atrás.;subaru-sambar;"Picape e van kei. Desde 2012, o Sambar é um Daihatsu Hijet com emblema da Subaru; esse fica de fora."
+1000;1000;1966–1972;Raro;;;;;;Primeiro Subaru com motor boxer, que a marca usa até hoje.;subaru-1000;Junta o ff-1, versão atualizada de 1969 a 1972. Raridade é palpite.
+Leone;Leone;1971–1994;Raro;;;;;;Em 1972, a perua Leone ganhou tração nas quatro rodas, algo raro fora dos jipes na época.;subaru-leone;Nos EUA, vendido como DL, GL e depois Loyale.
+BRAT;BRAT;1978–1994;Raro;;;;;;Os bancos virados para trás na caçamba faziam a picape ser taxada como carro, e não como caminhonete, nos EUA.;subaru-brat;Na Austrália, Brumby. Raridade é palpite.
+Justy;Justy;1984–1994;Raro;;;;;;Em 1987, foi o primeiro carro de série vendido com câmbio CVT de controle eletrônico.;subaru-justy;"Só a geração feita pela Subaru; depois, o nome foi usado em carros da Suzuki e da Daihatsu. Raridade é palpite."
+XT;XT;1985–1991;Raro;;;;;;Tinha coeficiente aerodinâmico de 0,29, baixo para a época.;subaru-xt;No Japão, Alcyone. Junta o XT6, com motor de seis cilindros. Raridade é palpite.
+Legacy;Legacy;1989–2025;Comum;;;;;;Em 1989, um Legacy bateu o recorde mundial de velocidade média em 100 mil km, com 223 km/h.;subaru-legacy;Junta sedã, perua e as versões turbo (RS, GT, B4). A perua aventureira é o Outback, que tem card próprio. Ano final é palpite.
+Legacy;Rali;1990–1993;Mítico;pista;;;;;Deu à Subaru a primeira vitória no Mundial de Rali, com Colin McRae, na Nova Zelândia, em 1993.;subaru-legacy-rali;
 SVX;SVX;1991–1996;Raro;;;;;;Desenhado por Giorgetto Giugiaro, tinha vidros laterais que abriam só em parte, uma janela dentro da outra.;subaru-svx;No Japão, Alcyone SVX.
+Impreza;Impreza;1992–hoje;Comum;;;;;;;subaru-impreza;Junta todas as gerações, hatch, sedã e perua, e o WRX sem STI até 2014. As versões STI e o carro de rali têm cards próprios.
 Impreza;Rali;1993–2008;Mítico;pista;;;;;Com ele, Colin McRae em 1995, Richard Burns em 2001 e Petter Solberg em 2003 foram campeões mundiais de pilotos.;subaru-impreza-rali;Junta o 555 de Grupo A (1993 a 1996) e o Impreza WRC (1997 a 2008).
 Impreza WRX STI;GC8;1994–2000;Épico;;;;;;Primeira versão de rua do Impreza preparada pela STI, a divisão de competição da Subaru.;subaru-impreza-wrx-sti-gc8;Junta as versões STI de 1994 a 2000 (de 250 a 280 cv) e o P1, feito para o Reino Unido em 2000. Raridade é palpite.
 Impreza WRX STI;22B STI;1998;Lendário;;280;;;400;Comemora os três títulos seguidos de construtores da Subaru no Mundial de Rali, de 1995 a 1997, com carroceria alargada.;subaru-impreza-wrx-sti-22b-sti;"400 para o Japão; algumas dezenas a mais foram para outros mercados."
 Impreza WRX STI;GD;2000–2007;Raro;;;;;;Os faróis redondos da primeira fase renderam o apelido de bugeye, olho de inseto em inglês.;subaru-impreza-wrx-sti-gd;Raridade é palpite.
 Impreza WRX STI;GR/GV;2007–2014;Raro;;;;;;"Nesta geração o STI virou hatch; a versão sedã voltou em 2010.";subaru-impreza-wrx-sti-gr-gv;Raridade é palpite.
+Outback;Outback;1994–hoje;Comum;;;;;;;subaru-outback;"Começou como versão aventureira da perua Legacy; depois, o nome Outback ficou só para ele."
+Forester;Forester;1997–hoje;Comum;;;;;;;subaru-forester;Junta todas as gerações e as versões turbo, como o XT e o STI japonês.
+Baja;Baja;2002–2006;Comum;;;;;;;subaru-baja;Picape feita sobre o Outback, vendida na América do Norte. Raridade é palpite.
 BRZ;ZC6;2012–2020;Comum;;200;;;;"Feito com a Toyota, que vendia o irmão GT86; o motor boxer é da Subaru.";subaru-brz-zc6;
 BRZ;ZD8;2021–hoje;Comum;;235;;;;Trocou o boxer 2.0 por um 2.4, com mais torque em baixa.;subaru-brz-zd8;
+XV;XV;2012–hoje;Comum;;;;;;;subaru-xv;"Nos EUA, Crosstrek; a partir da geração de 2022, Crosstrek em quase todo o mundo."
 WRX STI;VA;2014–2021;Raro;;;;;;Primeira geração em que o WRX deixou de usar o nome Impreza.;subaru-wrx-sti-va;Junta o S209 (2019, 209 unidades nos Estados Unidos) e a EJ20 Final Edition japonesa. Raridade é palpite.
 WRX;VB;2021–hoje;Comum;;275;;;;;subaru-wrx-vb;271 hp nos Estados Unidos, convertidos para cv. Raridade é palpite.

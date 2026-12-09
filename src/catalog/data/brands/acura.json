@@ -6,6 +6,76 @@
   },
   "models": [
     {
+      "id": "acura-tl",
+      "brandId": "acura",
+      "name": "TL",
+      "generations": [
+        {
+          "id": "acura-tl",
+          "name": "TL",
+          "years": "1995–2014",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "acura-cl",
+      "brandId": "acura",
+      "name": "CL",
+      "generations": [
+        {
+          "id": "acura-cl",
+          "name": "CL",
+          "years": "1996–2003",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Foi o primeiro Acura fabricado nos Estados Unidos, em Ohio."
+        }
+      ]
+    },
+    {
+      "id": "acura-mdx",
+      "brandId": "acura",
+      "name": "MDX",
+      "generations": [
+        {
+          "id": "acura-mdx",
+          "name": "MDX",
+          "years": "2000–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "acura-rdx",
+      "brandId": "acura",
+      "name": "RDX",
+      "generations": [
+        {
+          "id": "acura-rdx",
+          "name": "RDX",
+          "years": "2006–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "O primeiro, de 2006, foi o primeiro Acura com motor turbo."
+        }
+      ]
+    },
+    {
       "id": "acura-nsx-gt3",
       "brandId": "acura",
       "name": "NSX GT3",
@@ -68,6 +138,17 @@
       "brandId": "acura",
       "name": "Integra",
       "generations": [
+        {
+          "id": "acura-integra",
+          "name": "Integra",
+          "years": "2022–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Trouxe de volta aos Estados Unidos o nome Integra, fora de uso lá desde 2001."
+        },
         {
           "id": "acura-integra-type-s",
           "name": "Type S",

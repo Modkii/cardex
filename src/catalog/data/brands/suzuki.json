@@ -6,10 +6,73 @@
   },
   "models": [
     {
+      "id": "suzuki-carry",
+      "brandId": "suzuki",
+      "name": "Carry",
+      "generations": [
+        {
+          "id": "suzuki-carry",
+          "name": "Carry",
+          "years": "1961–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "suzuki-jimny",
+      "brandId": "suzuki",
+      "name": "Jimny",
+      "generations": [
+        {
+          "id": "suzuki-jimny",
+          "name": "Jimny",
+          "years": "1970–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "O primeiro, de 1970, era um kei car 4x4 com motor de dois tempos e dois cilindros."
+        }
+      ]
+    },
+    {
+      "id": "suzuki-fronte-coupe",
+      "brandId": "suzuki",
+      "name": "Fronte Coupé",
+      "generations": [
+        {
+          "id": "suzuki-fronte-coupe",
+          "name": "Fronte Coupé",
+          "years": "1971–1976",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Kei car de motor traseiro, com desenho que partiu de um projeto de Giorgetto Giugiaro."
+        }
+      ]
+    },
+    {
       "id": "suzuki-swift",
       "brandId": "suzuki",
       "name": "Swift",
       "generations": [
+        {
+          "id": "suzuki-swift",
+          "name": "Swift",
+          "years": "1983–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {}
+        },
         {
           "id": "suzuki-swift-sport",
           "name": "Sport",
@@ -29,6 +92,17 @@
       "name": "Alto",
       "generations": [
         {
+          "id": "suzuki-alto",
+          "name": "Alto",
+          "years": "1979–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "O primeiro, de 1979, era registrado como utilitário no Japão, o que deixava o preço mais baixo."
+        },
+        {
           "id": "suzuki-alto-works",
           "name": "Works",
           "years": "1987–2000",
@@ -40,6 +114,41 @@
             "hp": 64
           },
           "fact": "Foi o primeiro kei car com 64 cv, número que virou o limite combinado entre as fábricas japonesas."
+        }
+      ]
+    },
+    {
+      "id": "suzuki-mighty-boy",
+      "brandId": "suzuki",
+      "name": "Mighty Boy",
+      "generations": [
+        {
+          "id": "suzuki-mighty-boy",
+          "name": "Mighty Boy",
+          "years": "1983–1988",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Pequena picape kei feita a partir do Cervo, um cupê."
+        }
+      ]
+    },
+    {
+      "id": "suzuki-vitara",
+      "brandId": "suzuki",
+      "name": "Vitara",
+      "generations": [
+        {
+          "id": "suzuki-vitara",
+          "name": "Vitara",
+          "years": "1988–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {}
         }
       ]
     },
@@ -64,6 +173,41 @@
       ]
     },
     {
+      "id": "suzuki-wagon-r",
+      "brandId": "suzuki",
+      "name": "Wagon R",
+      "generations": [
+        {
+          "id": "suzuki-wagon-r",
+          "name": "Wagon R",
+          "years": "1993–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "suzuki-x-90",
+      "brandId": "suzuki",
+      "name": "X-90",
+      "generations": [
+        {
+          "id": "suzuki-x-90",
+          "name": "X-90",
+          "years": "1995–1997",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Tinha dois lugares, teto de vidro removível e porta-malas de sedã, sobre a base do Vitara."
+        }
+      ]
+    },
+    {
       "id": "suzuki-escudo",
       "brandId": "suzuki",
       "name": "Escudo",
@@ -79,6 +223,36 @@
           ],
           "specs": {},
           "fact": "Carro de Nobuhiro Tajima, o Monster, na subida de montanha de Pikes Peak, nos Estados Unidos."
+        }
+      ]
+    },
+    {
+      "id": "suzuki-sx4",
+      "brandId": "suzuki",
+      "name": "SX4",
+      "generations": [
+        {
+          "id": "suzuki-sx4",
+          "name": "SX4",
+          "years": "2006–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Desenhado pela Italdesign, de Giorgetto Giugiaro, num projeto em parceria com a Fiat."
+        },
+        {
+          "id": "suzuki-sx4-wrc",
+          "name": "WRC",
+          "years": "2007–2008",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Correu o Mundial de Rali em 2008, única temporada completa da Suzuki, que saiu no fim do ano por causa da crise econômica."
         }
       ]
     }

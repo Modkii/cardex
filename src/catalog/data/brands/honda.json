@@ -27,6 +27,115 @@
       ]
     },
     {
+      "id": "honda-t360",
+      "brandId": "honda",
+      "name": "T360",
+      "generations": [
+        {
+          "id": "honda-t360",
+          "name": "T360",
+          "years": "1963–1967",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Foi o primeiro automóvel da Honda, uma picape kei lançada meses antes do roadster S500."
+        }
+      ]
+    },
+    {
+      "id": "honda-n360",
+      "brandId": "honda",
+      "name": "N360",
+      "generations": [
+        {
+          "id": "honda-n360",
+          "name": "N360",
+          "years": "1967–1972",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 31
+          },
+          "fact": "Kei car com motor de dois cilindros refrigerado a ar, de 354 cm³."
+        }
+      ]
+    },
+    {
+      "id": "honda-z",
+      "brandId": "honda",
+      "name": "Z",
+      "generations": [
+        {
+          "id": "honda-z",
+          "name": "Z",
+          "years": "1970–1974",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "honda-civic",
+      "brandId": "honda",
+      "name": "Civic",
+      "generations": [
+        {
+          "id": "honda-civic",
+          "name": "Civic",
+          "years": "1972–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "O motor CVCC, de 1973, cumpria as regras de emissões dos Estados Unidos sem precisar de catalisador."
+        }
+      ]
+    },
+    {
+      "id": "honda-accord",
+      "brandId": "honda",
+      "name": "Accord",
+      "generations": [
+        {
+          "id": "honda-accord",
+          "name": "Accord",
+          "years": "1976–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Em 1982, foi o primeiro carro japonês fabricado nos Estados Unidos, em Marysville, Ohio."
+        }
+      ]
+    },
+    {
+      "id": "honda-acty",
+      "brandId": "honda",
+      "name": "Acty",
+      "generations": [
+        {
+          "id": "honda-acty",
+          "name": "Acty",
+          "years": "1977–2021",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Na picape, o motor fica embaixo da caçamba, à frente do eixo traseiro."
+        }
+      ]
+    },
+    {
       "id": "honda-prelude",
       "brandId": "honda",
       "name": "Prelude",
@@ -41,6 +150,45 @@
           ],
           "specs": {},
           "fact": "A terceira geração, de 1987, foi um dos primeiros carros de série com esterçamento nas quatro rodas."
+        },
+        {
+          "id": "honda-prelude-6-geracao",
+          "name": "6ª geração",
+          "years": "2025–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Híbrido, tem o sistema S+ Shift, que simula trocas de marcha."
+        }
+      ]
+    },
+    {
+      "id": "honda-city",
+      "brandId": "honda",
+      "name": "City",
+      "generations": [
+        {
+          "id": "honda-city-1-geracao",
+          "name": "1ª geração",
+          "years": "1981–1986",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Podia vir com a Motocompo, uma pequena moto dobrável feita para caber no porta-malas."
+        },
+        {
+          "id": "honda-city",
+          "name": "City",
+          "years": "1996–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
         }
       ]
     },
@@ -59,6 +207,53 @@
           ],
           "specs": {},
           "fact": "No Japão, a versão SiR ganhou em 1989 o motor 1.6 com VTEC, de 160 cv."
+        },
+        {
+          "id": "honda-cr-x-del-sol",
+          "name": "del Sol",
+          "years": "1992–1998",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Tinha teto targa; no Japão, a versão TransTop guardava o teto no porta-malas sozinha."
+        }
+      ]
+    },
+    {
+      "id": "honda-integra",
+      "brandId": "honda",
+      "name": "Integra",
+      "generations": [
+        {
+          "id": "honda-integra",
+          "name": "Integra",
+          "years": "1985–2006",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Foi um dos dois primeiros carros da Acura, lançada nos Estados Unidos em 1986 com ele e o Legend."
+        }
+      ]
+    },
+    {
+      "id": "honda-legend",
+      "brandId": "honda",
+      "name": "Legend",
+      "generations": [
+        {
+          "id": "honda-legend",
+          "name": "Legend",
+          "years": "1985–2021",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Em 2021, foi o primeiro carro vendido com direção autônoma de nível 3: 100 unidades, só para aluguel, no Japão."
         }
       ]
     },
@@ -129,6 +324,23 @@
       ]
     },
     {
+      "id": "honda-odyssey",
+      "brandId": "honda",
+      "name": "Odyssey",
+      "generations": [
+        {
+          "id": "honda-odyssey",
+          "name": "Odyssey",
+          "years": "1994–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
       "id": "honda-integra-type-r",
       "brandId": "honda",
       "name": "Integra Type R",
@@ -158,6 +370,24 @@
             "hp": 220
           },
           "fact": "Nos Estados Unidos, este carro virou o Acura RSX, que nunca teve a versão Type R."
+        }
+      ]
+    },
+    {
+      "id": "honda-cr-v",
+      "brandId": "honda",
+      "name": "CR-V",
+      "generations": [
+        {
+          "id": "honda-cr-v",
+          "name": "CR-V",
+          "years": "1995–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Foi o primeiro SUV projetado pela própria Honda."
         }
       ]
     },
@@ -251,6 +481,23 @@
       ]
     },
     {
+      "id": "honda-hr-v",
+      "brandId": "honda",
+      "name": "HR-V",
+      "generations": [
+        {
+          "id": "honda-hr-v",
+          "name": "HR-V",
+          "years": "1998–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
       "id": "honda-s2000",
       "brandId": "honda",
       "name": "S2000",
@@ -273,6 +520,186 @@
       ]
     },
     {
+      "id": "honda-insight",
+      "brandId": "honda",
+      "name": "Insight",
+      "generations": [
+        {
+          "id": "honda-insight",
+          "name": "Insight",
+          "years": "1999–2022",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "O primeiro, de 1999, foi o primeiro carro híbrido vendido nos Estados Unidos, meses antes do Toyota Prius."
+        }
+      ]
+    },
+    {
+      "id": "honda-fit",
+      "brandId": "honda",
+      "name": "Fit",
+      "generations": [
+        {
+          "id": "honda-fit",
+          "name": "Fit",
+          "years": "2001–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "O tanque fica embaixo dos bancos da frente, o que libera espaço para os bancos de trás dobrarem de vários jeitos."
+        }
+      ]
+    },
+    {
+      "id": "honda-pilot",
+      "brandId": "honda",
+      "name": "Pilot",
+      "generations": [
+        {
+          "id": "honda-pilot",
+          "name": "Pilot",
+          "years": "2002–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "honda-element",
+      "brandId": "honda",
+      "name": "Element",
+      "generations": [
+        {
+          "id": "honda-element",
+          "name": "Element",
+          "years": "2003–2011",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "As portas de trás abriam ao contrário, sem coluna no meio, e o assoalho era feito para ser lavado."
+        }
+      ]
+    },
+    {
+      "id": "honda-ridgeline",
+      "brandId": "honda",
+      "name": "Ridgeline",
+      "generations": [
+        {
+          "id": "honda-ridgeline",
+          "name": "Ridgeline",
+          "years": "2005–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Picape de monobloco, com um porta-malas escondido embaixo do assoalho da caçamba."
+        }
+      ]
+    },
+    {
+      "id": "honda-clarity",
+      "brandId": "honda",
+      "name": "Clarity",
+      "generations": [
+        {
+          "id": "honda-clarity",
+          "name": "Clarity",
+          "years": "2008–2021",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "O primeiro, o FCX Clarity, de 2008, era movido a hidrogênio e só podia ser alugado."
+        }
+      ]
+    },
+    {
+      "id": "honda-hsv-010-gt",
+      "brandId": "honda",
+      "name": "HSV-010 GT",
+      "generations": [
+        {
+          "id": "honda-hsv-010-gt",
+          "name": "HSV-010 GT",
+          "years": "2010–2013",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Carro do Super GT japonês, feito a partir de um sucessor do NSX que não chegou às ruas."
+        }
+      ]
+    },
+    {
+      "id": "honda-cr-z",
+      "brandId": "honda",
+      "name": "CR-Z",
+      "generations": [
+        {
+          "id": "honda-cr-z",
+          "name": "CR-Z",
+          "years": "2010–2016",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Híbrido com câmbio manual de seis marchas, coisa rara entre os híbridos."
+        }
+      ]
+    },
+    {
+      "id": "honda-n-box",
+      "brandId": "honda",
+      "name": "N-Box",
+      "generations": [
+        {
+          "id": "honda-n-box",
+          "name": "N-Box",
+          "years": "2011–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Foi o carro novo mais vendido do Japão em vários anos, à frente até dos carros que não são kei."
+        }
+      ]
+    },
+    {
+      "id": "honda-n-one",
+      "brandId": "honda",
+      "name": "N-One",
+      "generations": [
+        {
+          "id": "honda-n-one",
+          "name": "N-One",
+          "years": "2012–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "O desenho é inspirado no N360, de 1967."
+        }
+      ]
+    },
+    {
       "id": "honda-s660",
       "brandId": "honda",
       "name": "S660",
@@ -289,6 +716,24 @@
             "hp": 64
           },
           "fact": "Herdeiro do Beat, também conversível, de motor central e com motor de kei car."
+        }
+      ]
+    },
+    {
+      "id": "honda-e",
+      "brandId": "honda",
+      "name": "e",
+      "generations": [
+        {
+          "id": "honda-e",
+          "name": "e",
+          "years": "2020–2024",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Os retrovisores externos são câmeras, com as imagens em telas nas pontas do painel."
         }
       ]
     }
