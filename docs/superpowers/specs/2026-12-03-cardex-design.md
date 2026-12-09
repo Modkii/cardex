@@ -244,3 +244,45 @@ Quando o app abre, o topo da tela Cardex mostra um veículo formado só por pont
 3. Marcas, coleções e progresso continuam funcionando, e "Capturar" abre a aba de captura.
 4. `npx jest` e `npx tsc --noEmit` passam.
 5. O Gabriel aprovou no iPhone (Jesko e Bronco primeiro; os outros três quando as imagens chegarem).
+
+## 11. Revisão de UI/UX: organização, Liquid Glass e modo claro **[decidido em 2026-12-09]**
+
+### 11.1 Intenção
+O Gabriel aprovou a cena de pontos no iPhone e pediu uma revisão do app inteiro, com três imagens de referência: deixar o Cardex "mais elegante, fluido e minimalista", perto do Liquid Glass da Apple, sem perder a identidade (preto e branco, JetBrains Mono, tinta em pontos). Nada é refeito do zero: dados, login, catálogo e capturas ficam como estão. Ele pediu para as etapas saírem em ordem, sem pausa para aprovação entre elas.
+
+Esta seção **substitui** a regra antiga de "bordas retas, sem cantos arredondados, grade visível": agora os cantos são levemente arredondados, as superfícies são translúcidas e as linhas divisórias são curtas e discretas. A cor continua aparecendo só na raridade.
+
+### 11.2 O que o Gabriel decidiu
+1. **Tela inicial.** Sai a frase "Cada carro que você vê na rua vira um card."; entra um botão branco grande **CAPTURAR**, que abre duas opções ligadas aos fluxos reais: **Importar da biblioteca** e **Câmera**. Abaixo de "versões capturadas", uma área **BADGES** só com espaços quadrados reservados (sem arte, sem badge marcado como conquistado). Marcas e coleções continuam no resto da página.
+2. **Aba Coleção.** A aba Capturar da navegação vira **Coleção**, com três categorias: Marcas, Coleções e Busca (por veículo, modelo ou marca), em grade de dois cartões por linha, com estados de busca vazia, com resultados e sem resultados.
+3. **Perfil.** Foto de perfil circular (adicionar, trocar, remover; não some ao reabrir o app), e a ordem: conta, total de capturas, mais rara, fora do catálogo, e o botão Sair separado, no fim. Divisórias menores.
+4. **Liquid Glass no app todo.** Cantos um pouco mais arredondados, transparência sutil, desfoque de fundo, menos linhas brancas de ponta a ponta. Fundo de **Suminagashi do portfólio**, animado e discreto, no Perfil e na Coleção.
+5. **Mostruário.** Saem os pontos soltos acima do veículo (as estrelas); no lugar, o Suminagashi do portfólio. Sai a palavra "TOQUE"; o toque continua funcionando e o veículo passa a trocar sozinho, só com a cena visível e respeitando "reduzir movimento".
+6. **Modo claro.** Fundo branco, texto cinza-escuro, Suminagashi em cinza, superfícies e bordas claras. Vale para todas as telas, e a escolha fica salva.
+
+### 11.3 Abordagens consideradas
+- **Material das superfícies.** (A) `BlurView` do `expo-blur` com um véu translúcido por cima: igual em qualquer iOS, com o tom escolhido pelo tema do app. **Escolhida.** (B) `GlassView` do `expo-glass-effect` (o Liquid Glass de verdade): só existe do iOS 26 em diante e segue o tema do sistema, não o do app. Fica para depois, trocando um arquivo (`src/components/Glass.tsx`). (C) Só transparência, sem desfoque: não atende ao pedido.
+- **Tema.** (A) Um `ThemeProvider` com `useTheme()` e estilos por tema; todo componente lê as cores do tema. **Escolhida**, porque o usuário alterna dentro do app. (B) Cores dinâmicas do sistema (`DynamicColorIOS`): só iOS e não cobre os desenhos do Skia.
+- **Suminagashi dos fundos.** (A) O shader `src/ink/inkShader.ts`, que já é o motor de pontos do portfólio reescrito para o Skia (mesma regra dos anéis em área, mesmo ruído, mesmo balanço). **Escolhida.** (B) Portar a simulação de partículas do portfólio (WebGL2 com transform feedback): não roda no Skia do Expo Go.
+
+### 11.4 Como fica (escolhas do Claude, o Gabriel não comentou)
+- **Painel de captura:** um painel que sobe de baixo (`Sheet`), com as duas opções e o aviso de permissão negada com "Abrir Ajustes". "Importar da biblioteca" usa a galeria de fotos, que é o fluxo que o app já tem; o app Arquivos pediria uma biblioteca nova (`expo-document-picker`) e ficou de fora.
+- **Badges:** um espaço por coleção do catálogo (o badge é o prêmio de completar a coleção), em grade de cinco por linha, todos vazios. Nenhum estado de "conquistado" foi criado.
+- **Aba Coleção:** rota `(tabs)/catalog` (para não confundir com `collection/[id]`). Um seletor Marcas / Coleções / Busca no topo e os cartões embaixo; o cartão leva às telas de marca e de coleção que já existem, e o resultado da busca leva ao card do carro ou à marca. A busca nova ordena por relevância (termo no começo de uma palavra antes de pedaço de palavra) e avisa quando corta a lista.
+- **Foto de perfil:** um serviço novo no `ServicesProvider` (`profilePhoto`). No modo local, arquivo na pasta do app e caminho no AsyncStorage. No modo nuvem, o mesmo bucket `sightings` do Supabase, em `<usuário>/avatar-<momento>.jpg` (as políticas já liberam ler, enviar e apagar dentro da pasta do usuário; não há migration nova).
+- **Tema:** não havia mecanismo de tema no app (só o escuro). Entra um seletor "Aparência" no Perfil, salvo no AsyncStorage; o padrão continua escuro.
+- **Navegação:** barra de abas flutuante, arredondada e com desfoque. Como ela fica por cima do conteúdo, as telas das abas ganham espaço no fim.
+- **Fundo de tinta:** um `InkBackdrop` atrás do conteúdo, sem receber toques, com opacidade baixa, desenhado em meia resolução e a cerca de 20 quadros por segundo para poupar a GPU; para quando a tela perde o foco e fica parado com "reduzir movimento".
+- **Troca automática do mostruário:** a cada 7 s, só com a tela em foco, a cena à vista e o app aberto. Com "reduzir movimento" ligado não há troca automática (a troca sem animação seria um corte seco); o toque continua trocando.
+- **Desktop:** a grade usa mais colunas em telas largas. O app não foi rodado na web: os desenhos do Skia precisam de uma preparação própria para o navegador, que este projeto não tem.
+
+### 11.5 Riscos
+- **Visual só conferido por teste e por compilação.** Não há simulador de iOS nesta máquina: espaçamentos, desfoque e contraste precisam do olho do Gabriel no iPhone.
+- **Biblioteca nova:** `expo-blur` (incluída no Expo Go, instalada com `npx expo install`). O servidor do Expo aberto pode precisar ser reiniciado para enxergá-la.
+- **Foto de perfil na nuvem:** escrita contra as políticas do arquivo de migration; não foi testada no projeto real do Supabase.
+
+### 11.6 Pronto quando
+1. Cada etapa de 11.2 está no app, na ordem pedida, com `npx jest` e `npx tsc --noEmit` passando ao fim de cada uma.
+2. A câmera e a galeria continuam levando ao registro da captura; as capturas antigas continuam aparecendo.
+3. O tema claro e o escuro valem para todas as telas e a escolha sobrevive a fechar o app.
+4. O Gabriel conferiu no iPhone.
