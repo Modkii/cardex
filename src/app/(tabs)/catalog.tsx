@@ -2,6 +2,7 @@ import { useRouter } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { Pressable, View, useWindowDimensions } from 'react-native';
 
+import { BRAND_LOGOS } from '@/catalog/brandLogos';
 import { getBrands, getGenerationsForBrand, getGenerationsForCollection } from '@/catalog/catalog';
 import { generationTitle, searchCatalog } from '@/catalog/search';
 import { AppText } from '@/components/AppText';
@@ -42,6 +43,7 @@ export default function CatalogScreen() {
     <CatalogCard
       key={brand.id}
       title={brand.name}
+      logo={BRAND_LOGOS[brand.id]}
       size={size}
       progress={progressFor(
         getGenerationsForBrand(catalog, brand.id).map((g) => g.id),

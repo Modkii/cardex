@@ -35,6 +35,8 @@ export interface ThemeColors {
   solidPressed: string;
   /** Pontos da tinta de fundo e do mostruário. */
   ink: string;
+  /** Logotipo das marcas na aba Coleção: cinza, para a cor ficar só na raridade. */
+  logo: string;
   /** Véu atrás de um painel aberto. */
   scrim: string;
   /** Véu por cima do desfoque das superfícies de vidro. */
@@ -69,6 +71,7 @@ export const themes: Record<ThemeName, Theme> = {
       onSolid: '#000000',
       solidPressed: '#C7C7CC',
       ink: '#FFFFFF',
+      logo: '#AEAEB2',
       scrim: 'rgba(0,0,0,0.55)',
       glass: 'rgba(22,22,24,0.55)',
     },
@@ -92,6 +95,7 @@ export const themes: Record<ThemeName, Theme> = {
       onSolid: '#FFFFFF',
       solidPressed: '#48484A',
       ink: '#8E8E93',
+      logo: '#48484A',
       scrim: 'rgba(0,0,0,0.28)',
       glass: 'rgba(255,255,255,0.62)',
     },

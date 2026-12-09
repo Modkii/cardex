@@ -1,5 +1,7 @@
 import { fireEvent, screen } from '@testing-library/react-native';
 import CatalogScreen from '../../src/app/(tabs)/catalog';
+import { BRAND_LOGOS } from '../../src/catalog/brandLogos';
+import { testCatalog } from '../../src/catalog/fixture';
 import { makeSighting, renderWithProviders } from '../../src/test/providers';
 
 const mockPush = jest.fn();
@@ -29,10 +31,27 @@ describe('aba Coleção', () => {
     expect(mockPush).toHaveBeenCalledWith({ pathname: '/brand/[id]', params: { id: 'porsche' } });
   });
 
+  test('cada marca com logotipo mostra o logotipo dela', async () => {
+    await renderWithProviders(<CatalogScreen />);
+    await screen.findByText('Porsche');
+    const logos = screen.getAllByTestId('catalog-card-logo').map((logo) => logo.props.source);
+    expect(logos).toContain(BRAND_LOGOS.porsche!.source);
+    expect(logos).toContain(BRAND_LOGOS.ferrari!.source);
+  });
+
+  test('um logotipo por cartão de marca que tem logotipo, e nenhum a mais', async () => {
+    const withLogo = testCatalog.brands.filter((brand) => BRAND_LOGOS[brand.id] !== undefined).length;
+    await renderWithProviders(<CatalogScreen />);
+    await screen.findByText('Porsche');
+    expect(screen.getAllByTestId('catalog-card-logo')).toHaveLength(withLogo);
+  });
+
   test('Coleções mostra as coleções e o cartão abre a tela da coleção', async () => {
     await renderWithProviders(<CatalogScreen />);
     await fireEvent.press(await screen.findByRole('tab', { name: 'Coleções' }));
     expect(screen.queryByText('Lamborghini')).toBeNull();
+    // As coleções não têm logotipo.
+    expect(screen.queryByTestId('catalog-card-logo')).toBeNull();
     await fireEvent.press(screen.getByText('Esportivos dos anos 90'));
     expect(mockPush).toHaveBeenCalledWith({ pathname: '/collection/[id]', params: { id: 'anos-90' } });
   });

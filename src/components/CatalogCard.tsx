@@ -1,7 +1,9 @@
+import { Image } from 'expo-image';
 import { Pressable, View } from 'react-native';
 
+import type { BrandLogo } from '../catalog/brandLogos';
 import { formatProgress, type Progress } from '../progress/progress';
-import { themedStyles } from '../theme/theme';
+import { themedStyles, useTheme } from '../theme/theme';
 import { tokens } from '../theme/tokens';
 import { AppText } from './AppText';
 
@@ -21,16 +23,40 @@ export function cardSize(screenWidth: number): number {
   return Math.max(0, Math.floor(available / columns));
 }
 
+/** Parte da área disponível que um logotipo ocupa quando cabe: o resto fica de respiro. */
+const LOGO_AREA = 0.5;
+/** Altura máxima do logotipo, em relação ao lado do cartão: o resto é do nome e do progresso. */
+const LOGO_HEIGHT = 0.42;
+
+/**
+ * Tamanho do logotipo no cartão. Todos ocupam a mesma área, para um escudo alto
+ * não parecer maior que um nome comprido; o que não cabe encolhe até caber.
+ */
+export function logoSize(aspect: number, maxWidth: number, maxHeight: number): { width: number; height: number } {
+  const area = maxWidth * maxHeight * LOGO_AREA;
+  const width = Math.sqrt(area * aspect);
+  const height = Math.sqrt(area / aspect);
+  const shrink = Math.min(1, maxWidth / width, maxHeight / height);
+  return { width: Math.round(width * shrink), height: Math.round(height * shrink) };
+}
+
 export interface CatalogCardProps {
   title: string;
+  /** Logotipo da marca. Sem ele (as coleções), o nome fica grande, no lugar do logotipo. */
+  logo?: BrandLogo;
   progress: Progress;
   size: number;
   onPress: () => void;
 }
 
-/** Cartão quadrado de uma marca ou coleção: o nome em cima, o progresso embaixo. */
-export function CatalogCard({ title, progress, size, onPress }: CatalogCardProps) {
+/**
+ * Cartão quadrado de uma marca ou coleção. A marca mostra o logotipo no meio, em
+ * cinza, com o nome pequeno embaixo; a coleção mostra o nome grande em cima. O
+ * progresso fica sempre no pé.
+ */
+export function CatalogCard({ title, logo, progress, size, onPress }: CatalogCardProps) {
   const styles = useStyles();
+  const theme = useTheme();
   const percent = Math.round(progress.ratio * 100);
 
   return (
@@ -42,10 +68,28 @@ export function CatalogCard({ title, progress, size, onPress }: CatalogCardProps
       onPress={onPress}
       style={({ pressed }) => [styles.card, { width: size, height: size }, pressed && styles.pressed]}
     >
-      <AppText variant="lead" numberOfLines={3}>
-        {title}
-      </AppText>
+      {logo ? (
+        <View style={styles.logoBox}>
+          <Image
+            source={logo.source}
+            style={logoSize(logo.aspect, size - tokens.space.lg * 2, Math.round(size * LOGO_HEIGHT))}
+            contentFit="contain"
+            tintColor={theme.colors.logo}
+            accessible={false}
+            testID="catalog-card-logo"
+          />
+        </View>
+      ) : (
+        <AppText variant="lead" numberOfLines={3}>
+          {title}
+        </AppText>
+      )}
       <View style={styles.foot}>
+        {logo ? (
+          <AppText weight="medium" numberOfLines={1}>
+            {title}
+          </AppText>
+        ) : null}
         <AppText variant="label" muted={progress.captured === 0}>
           {formatProgress(progress)}
         </AppText>
@@ -67,6 +111,7 @@ const useStyles = themedStyles((theme) => ({
     backgroundColor: theme.colors.surface,
   },
   pressed: { backgroundColor: theme.colors.surfaceStrong },
+  logoBox: { flex: 1, alignItems: 'center', justifyContent: 'center' },
   foot: { gap: tokens.space.sm },
   track: { height: 2, borderRadius: 1, backgroundColor: theme.colors.hairline, overflow: 'hidden' },
   fill: { height: 2, backgroundColor: theme.colors.text },
