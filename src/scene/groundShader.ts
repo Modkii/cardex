@@ -116,14 +116,15 @@ half4 main(float2 xy) {
 }
 `;
 
-export interface GroundUniforms {
+// `type`, não `interface`: o Skia pede um objeto indexável pelo nome do uniform.
+export type GroundUniforms = {
   uClock: number;
   uTime: number;
   uCenter: number[];
   uRadius: number;
   uSquash: number;
   uPixel: number;
-}
+};
 
 /**
  * Uniforms de um quadro. `seconds` é o tempo da cena, `surge` quantas gotas os

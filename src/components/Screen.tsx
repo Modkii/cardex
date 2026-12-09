@@ -14,10 +14,12 @@ export interface ScreenProps {
   bleed?: boolean;
   /** Mostra "← Voltar" no topo do cabeçalho e chama isto ao tocar. */
   onBack?: () => void;
+  /** Conteúdo acima do cabeçalho, de borda a borda (ex.: a cena de pontos da tela Cardex). Rola junto quando `scroll`. */
+  top?: ReactNode;
   children: ReactNode;
 }
 
-export function Screen({ eyebrow, title, scroll = false, bleed = false, onBack, children }: ScreenProps) {
+export function Screen({ eyebrow, title, scroll = false, bleed = false, onBack, top, children }: ScreenProps) {
   const header =
     eyebrow || title || onBack ? (
       <View style={styles.header}>
@@ -43,11 +45,13 @@ export function Screen({ eyebrow, title, scroll = false, bleed = false, onBack, 
     <SafeAreaView style={styles.safe} edges={['top', 'left', 'right']}>
       {scroll ? (
         <ScrollView contentContainerStyle={styles.scroll} keyboardShouldPersistTaps="handled">
+          {top}
           {header}
           {body}
         </ScrollView>
       ) : (
         <View style={styles.fill}>
+          {top}
           {header}
           {body}
         </View>

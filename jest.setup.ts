@@ -16,8 +16,9 @@ jest.mock('expo-crypto', () => {
   };
 });
 
-// Skia não roda no Jest: Canvas vira View e o shader da tinta "compila" para um objeto vazio,
-// então Suminagashi renderiza sem desenhar nada.
+// Skia não roda no Jest: Canvas vira View e os shaders "compilam" para um objeto vazio,
+// então Suminagashi e a cena de pontos renderizam sem desenhar nada. Superfície e imagem
+// voltam null, como num aparelho que as recusasse: a cena fica sem sprite e sem silhueta.
 jest.mock('@shopify/react-native-skia', () => {
   const { View } = require('react-native') as typeof import('react-native');
   const Noop = () => null;
@@ -25,7 +26,18 @@ jest.mock('@shopify/react-native-skia', () => {
     Canvas: View,
     Fill: Noop,
     Shader: Noop,
-    Skia: { RuntimeEffect: { Make: () => ({}) } },
+    Group: Noop,
+    Image: Noop,
+    Atlas: Noop,
+    FilterMode: { Nearest: 0, Linear: 1 },
+    MipmapMode: { None: 0, Nearest: 1, Linear: 2 },
+    notifyChange: () => undefined,
+    Skia: {
+      RuntimeEffect: { Make: () => ({}) },
+      Surface: { Make: () => null },
+      Data: { fromBase64: () => ({}) },
+      Image: { MakeImageFromEncoded: () => null },
+    },
   };
 });
 

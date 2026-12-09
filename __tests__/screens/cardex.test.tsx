@@ -3,7 +3,11 @@ import CardexScreen from '../../src/app/(tabs)/index';
 import { makeSighting, renderWithProviders } from '../../src/test/providers';
 
 const mockPush = jest.fn();
-jest.mock('expo-router', () => ({ useRouter: () => ({ push: mockPush, replace: jest.fn(), back: jest.fn() }) }));
+jest.mock('expo-router', () => ({
+  useRouter: () => ({ push: mockPush, replace: jest.fn(), back: jest.fn() }),
+  // A cena de pontos para de animar quando a tela perde o foco.
+  useIsFocused: () => true,
+}));
 
 beforeEach(() => jest.clearAllMocks());
 
@@ -54,5 +58,41 @@ describe('CardexScreen', () => {
     expect(await screen.findByText('Esportivos dos anos 90')).toBeTruthy();
     await fireEvent.press(screen.getByText('Esportivos dos anos 90'));
     await waitFor(() => expect(mockPush).toHaveBeenCalledWith({ pathname: '/collection/[id]', params: { id: 'anos-90' } }));
+  });
+});
+
+describe('cena de pontos na tela Cardex', () => {
+  test('ao abrir, mostra o Jesko, a classe dele e a posição no ciclo', async () => {
+    await renderWithProviders(<CardexScreen />);
+    expect(await screen.findByText('KOENIGSEGG JESKO')).toBeTruthy();
+    expect(screen.getByText('HIPERCARRO')).toBeTruthy();
+    expect(screen.getByText('1 / 2 · TOQUE')).toBeTruthy();
+    expect(screen.getByLabelText('Koenigsegg Jesko, Hipercarro. Trocar de veículo.')).toBeTruthy();
+  });
+
+  test('o toque na cena leva ao próximo veículo, e do último volta ao primeiro', async () => {
+    await renderWithProviders(<CardexScreen />);
+    await fireEvent.press(await screen.findByLabelText(/Trocar de veículo/));
+    expect(screen.getByText('FORD BRONCO')).toBeTruthy();
+    expect(screen.getByText('OFF-ROAD')).toBeTruthy();
+    expect(screen.getByText('2 / 2 · TOQUE')).toBeTruthy();
+    expect(screen.queryByText('KOENIGSEGG JESKO')).toBeNull();
+    await fireEvent.press(screen.getByLabelText(/Trocar de veículo/));
+    expect(screen.getByText('KOENIGSEGG JESKO')).toBeTruthy();
+    expect(screen.getByText('1 / 2 · TOQUE')).toBeTruthy();
+  });
+
+  test('a frase e o botão Capturar, que abre a aba de captura', async () => {
+    await renderWithProviders(<CardexScreen />);
+    expect(await screen.findByText('Cada carro que você vê na rua vira um card.')).toBeTruthy();
+    await fireEvent.press(screen.getByText('CAPTURAR'));
+    expect(mockPush).toHaveBeenCalledWith('/capture');
+  });
+
+  test('a cena não tira o progresso nem a lista do lugar', async () => {
+    await renderWithProviders(<CardexScreen />, { sightings: [makeSighting({ generationId: 'porsche-911-993' })] });
+    expect(await screen.findByText('1 / 8')).toBeTruthy();
+    expect(screen.getByText('CARDEX · VERSÕES CAPTURADAS')).toBeTruthy();
+    expect(screen.getByText('Porsche')).toBeTruthy();
   });
 });
