@@ -45,8 +45,8 @@ const CARD_COMPOSITIONS: Record<Rarity, { seed: number; heroAt: number }> = {
 function cardSpec(kind: CardPlateKind, rarity: Rarity): PlateSpec {
   const { intensity } = rarityMeta(rarity);
   const box = CARD_BOX[kind];
-  // A intensidade da raridade define a quantidade de tinta: de perto da do portfólio
-  // no celular (densidade 20, ponto de 1,25) até além da do desktop (36 e 1,5).
+  // A intensidade da raridade define a quantidade de tinta: a densidade vai de 25 a 44
+  // (o portfólio usa 20 no celular e 36 no desktop) e o ponto de 1,24 a 1,5 ponto de tela.
   const dot = Math.round((1.2 + 0.3 * intensity) * 100) / 100;
   return {
     id: cardPlateId(kind, rarity),

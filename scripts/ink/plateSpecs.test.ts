@@ -44,7 +44,7 @@ describe('PLATE_SPECS', () => {
     expect(card.margin).toBeGreaterThanOrEqual(cardSway(intensity, CARD_BOX.card, CARD_BOX.card).amplitude + card.dot);
   });
 
-  test('quanto mais rara, mais tinta: mais pontos e pontos um pouco maiores, entre os do portfólio no celular e no desktop', () => {
+  test('quanto mais rara, mais tinta: mais pontos e pontos um pouco maiores', () => {
     const specs = RARITY_ORDER.map((rarity) => byId.get(cardPlateId('quadro', rarity)));
     for (let i = 1; i < specs.length; i++) {
       expect(specs[i]?.density).toBeGreaterThan(specs[i - 1]?.density ?? Infinity);
