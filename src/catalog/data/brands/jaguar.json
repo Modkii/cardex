@@ -75,6 +75,35 @@
       ]
     },
     {
+      "id": "jaguar-defender",
+      "brandId": "jaguar",
+      "name": "Defender",
+      "generations": [
+        {
+          "id": "jaguar-defender",
+          "name": "Defender",
+          "years": "1948–2016",
+          "rarity": "comum",
+          "tags": [
+            "anos-40"
+          ],
+          "specs": {},
+          "fact": "Nasceu em 1948 inspirado no Jeep, com carroceria de alumínio porque o aço estava racionado depois da guerra."
+        },
+        {
+          "id": "jaguar-defender-defender-2020",
+          "name": "Defender (2020)",
+          "years": "2020–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Feito na Eslováquia, aparece nas perseguições de 007 Sem Tempo para Morrer, de 2021."
+        }
+      ]
+    },
+    {
       "id": "jaguar-c-type",
       "brandId": "jaguar",
       "name": "C-Type",
@@ -133,6 +162,24 @@
       ]
     },
     {
+      "id": "jaguar-mark-2",
+      "brandId": "jaguar",
+      "name": "Mark 2",
+      "generations": [
+        {
+          "id": "jaguar-mark-2",
+          "name": "Mark 2",
+          "years": "1959–1969",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "É o carro do inspetor Morse, da série de TV britânica. Nos anos 60, foi usado tanto pela polícia quanto por ladrões de banco."
+        }
+      ]
+    },
+    {
       "id": "jaguar-e-type",
       "brandId": "jaguar",
       "name": "E-Type",
@@ -161,6 +208,53 @@
             "unitsProduced": 12
           },
           "fact": "Versão de corrida com carroceria e bloco do motor de alumínio; em 2014, a Jaguar fez as seis que faltavam."
+        }
+      ]
+    },
+    {
+      "id": "jaguar-xj",
+      "brandId": "jaguar",
+      "name": "XJ",
+      "generations": [
+        {
+          "id": "jaguar-xj",
+          "name": "XJ",
+          "years": "1968–2019",
+          "rarity": "comum",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "O nome ficou mais de 50 anos no catálogo da Jaguar, do XJ6 de 1968 ao último XJ, de 2019."
+        }
+      ]
+    },
+    {
+      "id": "jaguar-range-rover",
+      "brandId": "jaguar",
+      "name": "Range Rover",
+      "generations": [
+        {
+          "id": "jaguar-range-rover-classic",
+          "name": "Classic",
+          "years": "1970–1996",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Em 1971, foi exposto no Museu do Louvre, em Paris, como exemplo de desenho industrial."
+        },
+        {
+          "id": "jaguar-range-rover",
+          "name": "Range Rover",
+          "years": "1994–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "A geração de 2002 foi criada quando a Land Rover era da BMW e estreou com motores BMW."
         }
       ]
     },
@@ -198,6 +292,24 @@
           ],
           "specs": {},
           "fact": "Venceu Le Mans em 1988 e quebrou uma série de sete vitórias seguidas da Porsche."
+        }
+      ]
+    },
+    {
+      "id": "jaguar-discovery",
+      "brandId": "jaguar",
+      "name": "Discovery",
+      "generations": [
+        {
+          "id": "jaguar-discovery",
+          "name": "Discovery",
+          "years": "1989–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Foi usado no Camel Trophy, rali de aventura em florestas e lugares remotos, nos anos 90."
         }
       ]
     },
@@ -242,6 +354,96 @@
       ]
     },
     {
+      "id": "jaguar-s-type",
+      "brandId": "jaguar",
+      "name": "S-Type",
+      "generations": [
+        {
+          "id": "jaguar-s-type",
+          "name": "S-Type",
+          "years": "1999–2007",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "O estilo lembrava o S-Type dos anos 60. Por baixo, dividia a base com o Lincoln LS, da Ford, dona da Jaguar na época."
+        }
+      ]
+    },
+    {
+      "id": "jaguar-x-type",
+      "brandId": "jaguar",
+      "name": "X-Type",
+      "generations": [
+        {
+          "id": "jaguar-x-type",
+          "name": "X-Type",
+          "years": "2001–2009",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Usava a base do Ford Mondeo. A versão perua, de 2004, foi a primeira perua de fábrica da Jaguar."
+        }
+      ]
+    },
+    {
+      "id": "jaguar-range-rover-sport",
+      "brandId": "jaguar",
+      "name": "Range Rover Sport",
+      "generations": [
+        {
+          "id": "jaguar-range-rover-sport",
+          "name": "Range Rover Sport",
+          "years": "2005–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Em 2018, a versão híbrida subiu os 999 degraus da Porta do Céu, numa montanha da China."
+        }
+      ]
+    },
+    {
+      "id": "jaguar-xf",
+      "brandId": "jaguar",
+      "name": "XF",
+      "generations": [
+        {
+          "id": "jaguar-xf",
+          "name": "XF",
+          "years": "2007–2024",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Substituiu o S-Type. O seletor de câmbio redondo sobe do console quando o carro é ligado."
+        }
+      ]
+    },
+    {
+      "id": "jaguar-range-rover-evoque",
+      "brandId": "jaguar",
+      "name": "Range Rover Evoque",
+      "generations": [
+        {
+          "id": "jaguar-range-rover-evoque",
+          "name": "Range Rover Evoque",
+          "years": "2011–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Chegou às lojas quase igual ao carro-conceito LRX, mostrado em 2008."
+        }
+      ]
+    },
+    {
       "id": "jaguar-f-type",
       "brandId": "jaguar",
       "name": "F-Type",
@@ -279,6 +481,42 @@
       ]
     },
     {
+      "id": "jaguar-xe",
+      "brandId": "jaguar",
+      "name": "XE",
+      "generations": [
+        {
+          "id": "jaguar-xe",
+          "name": "XE",
+          "years": "2015–2024",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Sedã médio com estrutura feita em grande parte de alumínio, rival do BMW Série 3."
+        }
+      ]
+    },
+    {
+      "id": "jaguar-f-pace",
+      "brandId": "jaguar",
+      "name": "F-Pace",
+      "generations": [
+        {
+          "id": "jaguar-f-pace",
+          "name": "F-Pace",
+          "years": "2016–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Primeiro SUV da Jaguar, foi eleito Carro Mundial do Ano em 2017."
+        }
+      ]
+    },
+    {
       "id": "jaguar-xe-sv-project-8",
       "brandId": "jaguar",
       "name": "XE SV Project 8",
@@ -298,6 +536,46 @@
             "unitsProduced": 300
           },
           "fact": "Em 2017, fez o recorde de sedã de quatro portas em Nürburgring, com 7min21s."
+        }
+      ]
+    },
+    {
+      "id": "jaguar-e-pace",
+      "brandId": "jaguar",
+      "name": "E-Pace",
+      "generations": [
+        {
+          "id": "jaguar-e-pace",
+          "name": "E-Pace",
+          "years": "2017–2024",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Na apresentação, em 2017, saltou de uma rampa e girou 270 graus no ar antes de pousar, recorde do Guinness."
+        }
+      ]
+    },
+    {
+      "id": "jaguar-i-pace",
+      "brandId": "jaguar",
+      "name": "I-Pace",
+      "generations": [
+        {
+          "id": "jaguar-i-pace",
+          "name": "I-Pace",
+          "years": "2018–2024",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 400,
+            "zeroTo100": 4.8,
+            "topSpeedKmh": 200
+          },
+          "fact": "Em 2019, foi eleito Carro Mundial do Ano e ganhou também os prêmios de melhor design e de carro verde."
         }
       ]
     }

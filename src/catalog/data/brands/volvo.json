@@ -6,6 +6,60 @@
   },
   "models": [
     {
+      "id": "volvo-ov4",
+      "brandId": "volvo",
+      "name": "ÖV4",
+      "generations": [
+        {
+          "id": "volvo-ov4",
+          "name": "ÖV4",
+          "years": "1927–1929",
+          "rarity": "exotico",
+          "tags": [
+            "anos-20"
+          ],
+          "specs": {},
+          "fact": "Primeiro carro da Volvo, também chamado Jakob. O primeiro saiu da fábrica de Gotemburgo em 14 de abril de 1927."
+        }
+      ]
+    },
+    {
+      "id": "volvo-pv36-carioca",
+      "brandId": "volvo",
+      "name": "PV36 Carioca",
+      "generations": [
+        {
+          "id": "volvo-pv36-carioca",
+          "name": "PV36 Carioca",
+          "years": "1935–1938",
+          "rarity": "exotico",
+          "tags": [
+            "anos-30"
+          ],
+          "specs": {},
+          "fact": "O apelido Carioca veio de uma dança da moda nos anos 30."
+        }
+      ]
+    },
+    {
+      "id": "volvo-pv444",
+      "brandId": "volvo",
+      "name": "PV444",
+      "generations": [
+        {
+          "id": "volvo-pv444",
+          "name": "PV444",
+          "years": "1947–1965",
+          "rarity": "raro",
+          "tags": [
+            "anos-40"
+          ],
+          "specs": {},
+          "fact": "Apresentado em 1944, só chegou às lojas em 1947. Um PV544 venceu o Rali Safári da África Oriental em 1965."
+        }
+      ]
+    },
+    {
       "id": "volvo-p1900",
       "brandId": "volvo",
       "name": "P1900",
@@ -22,6 +76,24 @@
             "unitsProduced": 68
           },
           "fact": "Primeiro esportivo da Volvo, um roadster de fibra de vidro."
+        }
+      ]
+    },
+    {
+      "id": "volvo-amazon",
+      "brandId": "volvo",
+      "name": "Amazon",
+      "generations": [
+        {
+          "id": "volvo-amazon",
+          "name": "Amazon",
+          "years": "1956–1970",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Em 1959, foi um dos primeiros carros com cinto de três pontos de série, invenção do engenheiro da Volvo Nils Bohlin."
         }
       ]
     },
@@ -44,10 +116,39 @@
       ]
     },
     {
+      "id": "volvo-140",
+      "brandId": "volvo",
+      "name": "140",
+      "generations": [
+        {
+          "id": "volvo-140",
+          "name": "140",
+          "years": "1966–1974",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Tinha freio a disco nas quatro rodas e dois circuitos de freio, cada um ligado a três rodas."
+        }
+      ]
+    },
+    {
       "id": "volvo-240",
       "brandId": "volvo",
       "name": "240",
       "generations": [
+        {
+          "id": "volvo-240",
+          "name": "240",
+          "years": "1974–1993",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Ficou quase vinte anos em produção e passou de 2,5 milhões de unidades. A perua virou símbolo da Volvo."
+        },
         {
           "id": "volvo-240-turbo-grupo-a",
           "name": "Turbo Grupo A",
@@ -63,10 +164,93 @@
       ]
     },
     {
+      "id": "volvo-262c",
+      "brandId": "volvo",
+      "name": "262C",
+      "generations": [
+        {
+          "id": "volvo-262c",
+          "name": "262C",
+          "years": "1977–1981",
+          "rarity": "epico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Cupê de teto baixo montado pela Bertone, na Itália, a partir do sedã 264."
+        }
+      ]
+    },
+    {
+      "id": "volvo-740",
+      "brandId": "volvo",
+      "name": "740",
+      "generations": [
+        {
+          "id": "volvo-740",
+          "name": "740",
+          "years": "1982–1992",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "O 760, mais luxuoso, saiu primeiro, em 1982. O 740 chegou dois anos depois."
+        }
+      ]
+    },
+    {
+      "id": "volvo-480",
+      "brandId": "volvo",
+      "name": "480",
+      "generations": [
+        {
+          "id": "volvo-480",
+          "name": "480",
+          "years": "1986–1995",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Primeiro Volvo de tração dianteira, com faróis escamoteáveis e tampa traseira toda de vidro."
+        }
+      ]
+    },
+    {
+      "id": "volvo-940",
+      "brandId": "volvo",
+      "name": "940",
+      "generations": [
+        {
+          "id": "volvo-940",
+          "name": "940",
+          "years": "1990–1998",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Evolução do 740, ficou à venda até 1998, entre os últimos Volvo de tração traseira."
+        }
+      ]
+    },
+    {
       "id": "volvo-850",
       "brandId": "volvo",
       "name": "850",
       "generations": [
+        {
+          "id": "volvo-850",
+          "name": "850",
+          "years": "1991–1997",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Em 1994, foi um dos primeiros carros com airbag lateral."
+        },
         {
           "id": "volvo-850-btcc",
           "name": "BTCC",
@@ -92,10 +276,165 @@
       ]
     },
     {
+      "id": "volvo-s40",
+      "brandId": "volvo",
+      "name": "S40",
+      "generations": [
+        {
+          "id": "volvo-s40",
+          "name": "S40",
+          "years": "1995–2012",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "A primeira geração era feita na Holanda, na mesma fábrica e sobre a mesma base do Mitsubishi Carisma."
+        }
+      ]
+    },
+    {
+      "id": "volvo-v70",
+      "brandId": "volvo",
+      "name": "V70",
+      "generations": [
+        {
+          "id": "volvo-v70",
+          "name": "V70",
+          "years": "1996–2016",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "A V70 XC, de 1997, mais alta e com tração integral, deu origem ao XC70."
+        }
+      ]
+    },
+    {
+      "id": "volvo-c70",
+      "brandId": "volvo",
+      "name": "C70",
+      "generations": [
+        {
+          "id": "volvo-c70",
+          "name": "C70",
+          "years": "1997–2013",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Aparece no filme O Santo, de 1997, como carro de Simon Templar, o personagem que dirigia o P1800 na TV."
+        }
+      ]
+    },
+    {
+      "id": "volvo-s80",
+      "brandId": "volvo",
+      "name": "S80",
+      "generations": [
+        {
+          "id": "volvo-s80",
+          "name": "S80",
+          "years": "1998–2016",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "A segunda geração, de 2006, chegou a ter um V8 desenvolvido pela Yamaha."
+        }
+      ]
+    },
+    {
+      "id": "volvo-xc90",
+      "brandId": "volvo",
+      "name": "XC90",
+      "generations": [
+        {
+          "id": "volvo-xc90",
+          "name": "XC90",
+          "years": "2002–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Primeiro SUV da Volvo. A segunda geração, de 2015, foi o primeiro Volvo novo criado sob o comando da chinesa Geely."
+        }
+      ]
+    },
+    {
+      "id": "volvo-c30",
+      "brandId": "volvo",
+      "name": "C30",
+      "generations": [
+        {
+          "id": "volvo-c30",
+          "name": "C30",
+          "years": "2006–2013",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "A tampa traseira toda de vidro foi inspirada na do P1800 ES, a perua esportiva dos anos 70."
+        }
+      ]
+    },
+    {
+      "id": "volvo-xc60",
+      "brandId": "volvo",
+      "name": "XC60",
+      "generations": [
+        {
+          "id": "volvo-xc60",
+          "name": "XC60",
+          "years": "2008–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Estreou o City Safety, que freia sozinho para evitar batidas em baixa velocidade."
+        }
+      ]
+    },
+    {
+      "id": "volvo-v40",
+      "brandId": "volvo",
+      "name": "V40",
+      "generations": [
+        {
+          "id": "volvo-v40",
+          "name": "V40",
+          "years": "2012–2019",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Foi o primeiro carro com airbag para pedestres, que infla sobre a base do para-brisa numa batida."
+        }
+      ]
+    },
+    {
       "id": "volvo-s60",
       "brandId": "volvo",
       "name": "S60",
       "generations": [
+        {
+          "id": "volvo-s60",
+          "name": "S60",
+          "years": "2000–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "A versão S60 R, de 2003, tinha tração integral e 300 cv."
+        },
         {
           "id": "volvo-s60-polestar",
           "name": "Polestar",
@@ -123,6 +462,42 @@
       ]
     },
     {
+      "id": "volvo-s90",
+      "brandId": "volvo",
+      "name": "S90",
+      "generations": [
+        {
+          "id": "volvo-s90",
+          "name": "S90",
+          "years": "2016–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "O nome já tinha sido usado em 1997 e 1998, no 960 rebatizado."
+        }
+      ]
+    },
+    {
+      "id": "volvo-xc40",
+      "brandId": "volvo",
+      "name": "XC40",
+      "generations": [
+        {
+          "id": "volvo-xc40",
+          "name": "XC40",
+          "years": "2017–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Foi eleito Carro do Ano na Europa em 2018."
+        }
+      ]
+    },
+    {
       "id": "volvo-polestar-1",
       "brandId": "volvo",
       "name": "Polestar 1",
@@ -141,6 +516,60 @@
             "topSpeedKmh": 250
           },
           "fact": "Cupê híbrido plug-in com carroceria de fibra de carbono; foi o primeiro carro da Polestar."
+        }
+      ]
+    },
+    {
+      "id": "volvo-c40",
+      "brandId": "volvo",
+      "name": "C40",
+      "generations": [
+        {
+          "id": "volvo-c40",
+          "name": "C40",
+          "years": "2021–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Primeiro Volvo vendido só com motor elétrico."
+        }
+      ]
+    },
+    {
+      "id": "volvo-ex30",
+      "brandId": "volvo",
+      "name": "EX30",
+      "generations": [
+        {
+          "id": "volvo-ex30",
+          "name": "EX30",
+          "years": "2023–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "A versão com dois motores faz de 0 a 100 km/h em 3,6 s, a melhor aceleração de um Volvo até então."
+        }
+      ]
+    },
+    {
+      "id": "volvo-ex90",
+      "brandId": "volvo",
+      "name": "EX90",
+      "generations": [
+        {
+          "id": "volvo-ex90",
+          "name": "EX90",
+          "years": "2024–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Tem um sensor lidar no alto do para-brisa, que ajuda o carro a enxergar longe, mesmo no escuro."
         }
       ]
     }

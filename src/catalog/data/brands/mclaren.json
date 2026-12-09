@@ -6,6 +6,25 @@
   },
   "models": [
     {
+      "id": "mclaren-m8",
+      "brandId": "mclaren",
+      "name": "M8",
+      "generations": [
+        {
+          "id": "mclaren-m8",
+          "name": "M8",
+          "years": "1968–1972",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Em 1969, venceu todas as 11 corridas da Can-Am, campeonato de protótipos dos Estados Unidos e do Canadá."
+        }
+      ]
+    },
+    {
       "id": "mclaren-m6gt",
       "brandId": "mclaren",
       "name": "M6GT",

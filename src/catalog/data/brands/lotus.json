@@ -137,6 +137,24 @@
       ]
     },
     {
+      "id": "lotus-excel",
+      "brandId": "lotus",
+      "name": "Excel",
+      "generations": [
+        {
+          "id": "lotus-excel",
+          "name": "Excel",
+          "years": "1982–1992",
+          "rarity": "lendario",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Usava câmbio e outras peças do Toyota Supra, fruto de uma parceria da Lotus com a Toyota."
+        }
+      ]
+    },
+    {
       "id": "lotus-carlton",
       "brandId": "lotus",
       "name": "Carlton",
@@ -264,6 +282,24 @@
       ]
     },
     {
+      "id": "lotus-2-eleven",
+      "brandId": "lotus",
+      "name": "2-Eleven",
+      "generations": [
+        {
+          "id": "lotus-2-eleven",
+          "name": "2-Eleven",
+          "years": "2007–2011",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Exige sem teto e sem para-brisa, com motor 1.8 com compressor, pensado para dias de pista."
+        }
+      ]
+    },
+    {
       "id": "lotus-evora",
       "brandId": "lotus",
       "name": "Evora",
@@ -280,6 +316,24 @@
             "hp": 280
           },
           "fact": "Primeiro Lotus totalmente novo desde o Elise, com motor V6 Toyota e 2+2 lugares."
+        }
+      ]
+    },
+    {
+      "id": "lotus-3-eleven",
+      "brandId": "lotus",
+      "name": "3-Eleven",
+      "generations": [
+        {
+          "id": "lotus-3-eleven",
+          "name": "3-Eleven",
+          "years": "2016–2018",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Sucessor do 2-Eleven, sem teto nem para-brisa e com V6 com compressor. Havia versão de rua e versão só de pista."
         }
       ]
     },
@@ -319,6 +373,42 @@
           ],
           "specs": {},
           "fact": "Anunciado como o último Lotus só a combustão; tem V6 Toyota ou quatro cilindros turbo da Mercedes-AMG."
+        }
+      ]
+    },
+    {
+      "id": "lotus-eletre",
+      "brandId": "lotus",
+      "name": "Eletre",
+      "generations": [
+        {
+          "id": "lotus-eletre",
+          "name": "Eletre",
+          "years": "2023–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Primeiro SUV da Lotus, elétrico e feito na China. A versão R passa de 900 cv."
+        }
+      ]
+    },
+    {
+      "id": "lotus-emeya",
+      "brandId": "lotus",
+      "name": "Emeya",
+      "generations": [
+        {
+          "id": "lotus-emeya",
+          "name": "Emeya",
+          "years": "2024–hoje",
+          "rarity": "epico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Sedã elétrico de quatro portas que divide a base com o Eletre."
         }
       ]
     }

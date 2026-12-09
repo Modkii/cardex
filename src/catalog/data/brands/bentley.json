@@ -73,6 +73,24 @@
       ]
     },
     {
+      "id": "bentley-8-litre",
+      "brandId": "bentley",
+      "name": "8 Litre",
+      "generations": [
+        {
+          "id": "bentley-8-litre",
+          "name": "8 Litre",
+          "years": "1930–1931",
+          "rarity": "exotico",
+          "tags": [
+            "anos-30"
+          ],
+          "specs": {},
+          "fact": "Último Bentley criado por W. O. Bentley antes de a Rolls-Royce comprar a marca, em 1931."
+        }
+      ]
+    },
+    {
       "id": "bentley-r-type-continental",
       "brandId": "bentley",
       "name": "R-Type Continental",
@@ -129,6 +147,24 @@
       ]
     },
     {
+      "id": "bentley-arnage",
+      "brandId": "bentley",
+      "name": "Arnage",
+      "generations": [
+        {
+          "id": "bentley-arnage",
+          "name": "Arnage",
+          "years": "1998–2009",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Estreou com um V8 da BMW, mas a Volkswagen, nova dona da Bentley, logo voltou ao velho V8 de 6,75 litros da marca."
+        }
+      ]
+    },
+    {
       "id": "bentley-speed-8",
       "brandId": "bentley",
       "name": "Speed 8",
@@ -176,6 +212,84 @@
           ],
           "specs": {},
           "fact": "Em 2024, o motor W12 deu lugar a um V8 híbrido plug-in."
+        }
+      ]
+    },
+    {
+      "id": "bentley-flying-spur",
+      "brandId": "bentley",
+      "name": "Flying Spur",
+      "generations": [
+        {
+          "id": "bentley-flying-spur",
+          "name": "Flying Spur",
+          "years": "2005–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Nasceu em 2005 como versão sedã do Continental GT, com o mesmo W12 biturbo."
+        }
+      ]
+    },
+    {
+      "id": "bentley-brooklands",
+      "brandId": "bentley",
+      "name": "Brooklands",
+      "generations": [
+        {
+          "id": "bentley-brooklands",
+          "name": "Brooklands",
+          "years": "2008–2011",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "unitsProduced": 550
+          },
+          "fact": "Cupê de duas portas feito à mão. O nome vem de um antigo autódromo inglês."
+        }
+      ]
+    },
+    {
+      "id": "bentley-mulsanne",
+      "brandId": "bentley",
+      "name": "Mulsanne",
+      "generations": [
+        {
+          "id": "bentley-mulsanne",
+          "name": "Mulsanne",
+          "years": "2010–2020",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "O nome vem da reta Mulsanne, do circuito de Le Mans, onde a Bentley venceu cinco vezes entre 1924 e 1930."
+        }
+      ]
+    },
+    {
+      "id": "bentley-bentayga",
+      "brandId": "bentley",
+      "name": "Bentayga",
+      "generations": [
+        {
+          "id": "bentley-bentayga",
+          "name": "Bentayga",
+          "years": "2016–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 608,
+            "zeroTo100": 4.1,
+            "topSpeedKmh": 301
+          },
+          "fact": "Primeiro SUV da Bentley. Com 301 km/h, foi lançado como o SUV de série mais rápido do mundo."
         }
       ]
     },

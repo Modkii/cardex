@@ -6,6 +6,24 @@
   },
   "models": [
     {
+      "id": "aston-martin-db2",
+      "brandId": "aston-martin",
+      "name": "DB2",
+      "generations": [
+        {
+          "id": "aston-martin-db2",
+          "name": "DB2",
+          "years": "1950–1959",
+          "rarity": "lendario",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "DB vem de David Brown, o empresário que comprou a Aston Martin em 1947. O motor seis cilindros veio da Lagonda, que ele também comprou."
+        }
+      ]
+    },
+    {
       "id": "aston-martin-dbr1",
       "brandId": "aston-martin",
       "name": "DBR1",
@@ -120,6 +138,24 @@
       ]
     },
     {
+      "id": "aston-martin-lagonda",
+      "brandId": "aston-martin",
+      "name": "Lagonda",
+      "generations": [
+        {
+          "id": "aston-martin-lagonda",
+          "name": "Lagonda",
+          "years": "1976–1990",
+          "rarity": "exotico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Sedã em forma de cunha desenhado por William Towns. O painel digital, com telas, era raro e caro nos anos 70."
+        }
+      ]
+    },
+    {
       "id": "aston-martin-v8-vantage-1977",
       "brandId": "aston-martin",
       "name": "V8 Vantage (1977)",
@@ -134,6 +170,24 @@
           ],
           "specs": {},
           "fact": "Chamado de primeiro supercarro britânico; aparece em 007 Marcado para a Morte, de 1987."
+        }
+      ]
+    },
+    {
+      "id": "aston-martin-virage",
+      "brandId": "aston-martin",
+      "name": "Virage",
+      "generations": [
+        {
+          "id": "aston-martin-virage",
+          "name": "Virage",
+          "years": "1989–2000",
+          "rarity": "epico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Substituiu a família V8, feita desde 1969. O Vantage de 1993, derivado dele, tinha um V8 com dois compressores."
         }
       ]
     },
@@ -316,6 +370,42 @@
       ]
     },
     {
+      "id": "aston-martin-rapide",
+      "brandId": "aston-martin",
+      "name": "Rapide",
+      "generations": [
+        {
+          "id": "aston-martin-rapide",
+          "name": "Rapide",
+          "years": "2010–2020",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Cupê de quatro portas derivado do DB9. Nos primeiros anos, era montado pela Magna Steyr, na Áustria."
+        }
+      ]
+    },
+    {
+      "id": "aston-martin-cygnet",
+      "brandId": "aston-martin",
+      "name": "Cygnet",
+      "generations": [
+        {
+          "id": "aston-martin-cygnet",
+          "name": "Cygnet",
+          "years": "2011–2013",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "É um Toyota iQ refeito pela Aston Martin com acabamento de luxo, pensado para os donos da marca usarem na cidade."
+        }
+      ]
+    },
+    {
       "id": "aston-martin-vanquish",
       "brandId": "aston-martin",
       "name": "Vanquish",
@@ -491,6 +581,28 @@
             "aston-martin-dbs-superleggera-volante",
             "aston-martin-dbs-superleggera-770-ultimate"
           ]
+        }
+      ]
+    },
+    {
+      "id": "aston-martin-dbx",
+      "brandId": "aston-martin",
+      "name": "DBX",
+      "generations": [
+        {
+          "id": "aston-martin-dbx",
+          "name": "DBX",
+          "years": "2020–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 550,
+            "zeroTo100": 4.5,
+            "topSpeedKmh": 291
+          },
+          "fact": "Primeiro SUV da Aston Martin, feito numa fábrica nova em St Athan, no País de Gales. O DBX707 tem 707 cv."
         }
       ]
     },

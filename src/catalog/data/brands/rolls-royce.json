@@ -65,6 +65,17 @@
       "name": "Phantom",
       "generations": [
         {
+          "id": "rolls-royce-phantom-phantom-v",
+          "name": "Phantom V",
+          "years": "1959–1990",
+          "rarity": "exotico",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "John Lennon tinha um, que em 1967 ganhou uma pintura psicodélica."
+        },
+        {
           "id": "rolls-royce-phantom",
           "name": "Phantom",
           "years": "2003–hoje",
@@ -74,6 +85,78 @@
           ],
           "specs": {},
           "fact": "Primeiro Rolls-Royce feito sob o comando da BMW, na fábrica nova de Goodwood."
+        }
+      ]
+    },
+    {
+      "id": "rolls-royce-corniche",
+      "brandId": "rolls-royce",
+      "name": "Corniche",
+      "generations": [
+        {
+          "id": "rolls-royce-corniche",
+          "name": "Corniche",
+          "years": "1971–1995",
+          "rarity": "epico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "O nome vem das Corniches, estradas à beira de penhascos na Riviera Francesa."
+        }
+      ]
+    },
+    {
+      "id": "rolls-royce-camargue",
+      "brandId": "rolls-royce",
+      "name": "Camargue",
+      "generations": [
+        {
+          "id": "rolls-royce-camargue",
+          "name": "Camargue",
+          "years": "1975–1986",
+          "rarity": "exotico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Desenhado pela Pininfarina, era o carro de série mais caro do mundo quando foi lançado."
+        }
+      ]
+    },
+    {
+      "id": "rolls-royce-silver-spirit",
+      "brandId": "rolls-royce",
+      "name": "Silver Spirit",
+      "generations": [
+        {
+          "id": "rolls-royce-silver-spirit",
+          "name": "Silver Spirit",
+          "years": "1980–1998",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Dividia a carroceria com o Bentley Mulsanne, que deu origem ao Turbo R."
+        }
+      ]
+    },
+    {
+      "id": "rolls-royce-silver-seraph",
+      "brandId": "rolls-royce",
+      "name": "Silver Seraph",
+      "generations": [
+        {
+          "id": "rolls-royce-silver-seraph",
+          "name": "Silver Seraph",
+          "years": "1998–2002",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Usava um V12 da BMW, o mesmo do Série 7 da época."
         }
       ]
     },
@@ -116,6 +199,24 @@
       ]
     },
     {
+      "id": "rolls-royce-dawn",
+      "brandId": "rolls-royce",
+      "name": "Dawn",
+      "generations": [
+        {
+          "id": "rolls-royce-dawn",
+          "name": "Dawn",
+          "years": "2016–2023",
+          "rarity": "epico",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Conversível de quatro lugares feito sobre a base do Wraith. O nome vem do Silver Dawn, dos anos 50."
+        }
+      ]
+    },
+    {
       "id": "rolls-royce-cullinan",
       "brandId": "rolls-royce",
       "name": "Cullinan",
@@ -130,6 +231,26 @@
           ],
           "specs": {},
           "fact": "Primeiro SUV da Rolls-Royce; o nome vem do maior diamante bruto já encontrado."
+        }
+      ]
+    },
+    {
+      "id": "rolls-royce-boat-tail",
+      "brandId": "rolls-royce",
+      "name": "Boat Tail",
+      "generations": [
+        {
+          "id": "rolls-royce-boat-tail",
+          "name": "Boat Tail",
+          "years": "2021",
+          "rarity": "mitico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "unitsProduced": 3
+          },
+          "fact": "A traseira, inspirada em barcos, se abre em duas partes e revela um conjunto para piquenique."
         }
       ]
     },
