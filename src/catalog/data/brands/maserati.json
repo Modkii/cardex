@@ -1,0 +1,318 @@
+{
+  "brand": {
+    "id": "maserati",
+    "name": "Maserati",
+    "country": "IT"
+  },
+  "models": [
+    {
+      "id": "maserati-a6gcs",
+      "brandId": "maserati",
+      "name": "A6GCS",
+      "generations": [
+        {
+          "id": "maserati-a6gcs",
+          "name": "A6GCS",
+          "years": "1947–1955",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-40"
+          ],
+          "specs": {},
+          "fact": "A6 homenageia Alfieri Maserati, um dos fundadores da marca, e o motor de seis cilindros."
+        }
+      ]
+    },
+    {
+      "id": "maserati-3500-gt",
+      "brandId": "maserati",
+      "name": "3500 GT",
+      "generations": [
+        {
+          "id": "maserati-3500-gt",
+          "name": "3500 GT",
+          "years": "1957–1964",
+          "rarity": "lendario",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Primeiro Gran Turismo fabricado em série pela Maserati."
+        }
+      ]
+    },
+    {
+      "id": "maserati-tipo-61",
+      "brandId": "maserati",
+      "name": "Tipo 61",
+      "generations": [
+        {
+          "id": "maserati-tipo-61-birdcage",
+          "name": "Birdcage",
+          "years": "1959–1961",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "O apelido, gaiola de passarinho, vem do chassi feito de cerca de 200 tubos finos."
+        }
+      ]
+    },
+    {
+      "id": "maserati-ghibli",
+      "brandId": "maserati",
+      "name": "Ghibli",
+      "generations": [
+        {
+          "id": "maserati-ghibli",
+          "name": "Ghibli",
+          "years": "1967–1973",
+          "rarity": "lendario",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Desenhado por Giorgetto Giugiaro, então na Ghia; o nome é o de um vento do deserto da Líbia."
+        }
+      ]
+    },
+    {
+      "id": "maserati-bora",
+      "brandId": "maserati",
+      "name": "Bora",
+      "generations": [
+        {
+          "id": "maserati-bora",
+          "name": "Bora",
+          "years": "1971–1978",
+          "rarity": "exotico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Primeiro Maserati de rua com motor central; o nome é o de um vento do mar Adriático."
+        }
+      ]
+    },
+    {
+      "id": "maserati-merak",
+      "brandId": "maserati",
+      "name": "Merak",
+      "generations": [
+        {
+          "id": "maserati-merak",
+          "name": "Merak",
+          "years": "1972–1983",
+          "rarity": "lendario",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Usa o V6 que a Maserati criou para o Citroën SM, da época em que a Citroën era dona da marca."
+        }
+      ]
+    },
+    {
+      "id": "maserati-khamsin",
+      "brandId": "maserati",
+      "name": "Khamsin",
+      "generations": [
+        {
+          "id": "maserati-khamsin",
+          "name": "Khamsin",
+          "years": "1974–1982",
+          "rarity": "exotico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Desenhado por Marcello Gandini na Bertone; o nome é o de um vento do Egito."
+        }
+      ]
+    },
+    {
+      "id": "maserati-biturbo",
+      "brandId": "maserati",
+      "name": "Biturbo",
+      "generations": [
+        {
+          "id": "maserati-biturbo",
+          "name": "Biturbo",
+          "years": "1981–1994",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Com ele, Alejandro de Tomaso, então dono da Maserati, quis levar a marca a mais clientes."
+        }
+      ]
+    },
+    {
+      "id": "maserati-shamal",
+      "brandId": "maserati",
+      "name": "Shamal",
+      "generations": [
+        {
+          "id": "maserati-shamal",
+          "name": "Shamal",
+          "years": "1990–1996",
+          "rarity": "exotico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Desenhado por Marcello Gandini; o nome é o de um vento do Golfo Pérsico."
+        }
+      ]
+    },
+    {
+      "id": "maserati-3200-gt",
+      "brandId": "maserati",
+      "name": "3200 GT",
+      "generations": [
+        {
+          "id": "maserati-3200-gt",
+          "name": "3200 GT",
+          "years": "1998–2002",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 370,
+            "topSpeedKmh": 280
+          },
+          "fact": "As lanternas traseiras em forma de bumerangue usavam LEDs, novidade num carro de série na época."
+        }
+      ]
+    },
+    {
+      "id": "maserati-4200-gt",
+      "brandId": "maserati",
+      "name": "4200 GT",
+      "generations": [
+        {
+          "id": "maserati-4200-gt",
+          "name": "4200 GT",
+          "years": "2001–2007",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 390
+          },
+          "fact": "Podia vir com o câmbio automatizado Cambiocorsa, com trocas por borboletas atrás do volante."
+        }
+      ]
+    },
+    {
+      "id": "maserati-mc12",
+      "brandId": "maserati",
+      "name": "MC12",
+      "generations": [
+        {
+          "id": "maserati-mc12",
+          "name": "MC12",
+          "years": "2004–2005",
+          "rarity": "exotico",
+          "tags": [
+            "hipercarro",
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 630,
+            "zeroTo100": 3.8,
+            "topSpeedKmh": 330,
+            "unitsProduced": 50
+          },
+          "fact": "Feito sobre a base do Ferrari Enzo para homologar o carro de corrida do campeonato FIA GT."
+        },
+        {
+          "id": "maserati-mc12-gt1",
+          "name": "GT1",
+          "years": "2004–2010",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Deu à Maserati vários títulos do campeonato FIA GT entre 2005 e 2010."
+        }
+      ]
+    },
+    {
+      "id": "maserati-granturismo",
+      "brandId": "maserati",
+      "name": "GranTurismo",
+      "generations": [
+        {
+          "id": "maserati-granturismo-primeira-geracao",
+          "name": "Primeira geração",
+          "years": "2007–2019",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 405
+          },
+          "fact": "Desenhado pela Pininfarina; foi fabricado por 12 anos sem trocar de geração."
+        },
+        {
+          "id": "maserati-granturismo-segunda-geracao",
+          "name": "Segunda geração",
+          "years": "2023–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 550,
+            "topSpeedKmh": 320
+          },
+          "fact": "A versão Folgore foi o primeiro Maserati elétrico."
+        }
+      ]
+    },
+    {
+      "id": "maserati-mc20",
+      "brandId": "maserati",
+      "name": "MC20",
+      "generations": [
+        {
+          "id": "maserati-mc20",
+          "name": "MC20",
+          "years": "2020–hoje",
+          "rarity": "epico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 630,
+            "zeroTo100": 2.9,
+            "topSpeedKmh": 325
+          },
+          "fact": "O V6 Nettuno usa pré-câmara de combustão, tecnologia vinda da Fórmula 1."
+        },
+        {
+          "id": "maserati-mc20-gt2",
+          "name": "GT2",
+          "years": "2023–hoje",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Marcou a volta da Maserati às corridas de GT, em 2023."
+        }
+      ]
+    }
+  ]
+}

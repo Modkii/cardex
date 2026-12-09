@@ -9,7 +9,9 @@ export interface BrandLogo {
 
 /** Logotipo de cada marca que tem um, pelo ID da marca (marca sem logotipo fica de fora). */
 export const BRAND_LOGOS: Readonly<Partial<Record<string, BrandLogo>>> = {
+  abarth: { source: require('../../assets/logos/abarth.png'), aspect: 0.92 },
   acura: { source: require('../../assets/logos/acura.png'), aspect: 1.57 },
+  'alfa-romeo': { source: require('../../assets/logos/alfa-romeo.png'), aspect: 1.00 },
   alpine: { source: require('../../assets/logos/alpine.png'), aspect: 2.61 },
   apollo: { source: require('../../assets/logos/apollo.png'), aspect: 0.64 },
   'aston-martin': { source: require('../../assets/logos/aston-martin.png'), aspect: 4.39 },
@@ -29,6 +31,7 @@ export const BRAND_LOGOS: Readonly<Partial<Record<string, BrandLogo>>> = {
   dodge: { source: require('../../assets/logos/dodge.png'), aspect: 7.06 },
   ds: { source: require('../../assets/logos/ds.png'), aspect: 1.59 },
   ferrari: { source: require('../../assets/logos/ferrari.png'), aspect: 0.63 },
+  fiat: { source: require('../../assets/logos/fiat.png'), aspect: 1.43 },
   ford: { source: require('../../assets/logos/ford.png'), aspect: 2.67 },
   hennessey: { source: require('../../assets/logos/hennessey.png'), aspect: 1.63 },
   honda: { source: require('../../assets/logos/honda.png'), aspect: 1.53 },
@@ -44,6 +47,7 @@ export const BRAND_LOGOS: Readonly<Partial<Record<string, BrandLogo>>> = {
   lexus: { source: require('../../assets/logos/lexus.png'), aspect: 2.42 },
   lotus: { source: require('../../assets/logos/lotus.png'), aspect: 1.00 },
   mansory: { source: require('../../assets/logos/mansory.png'), aspect: 10.91 },
+  maserati: { source: require('../../assets/logos/maserati.png'), aspect: 2.47 },
   mazda: { source: require('../../assets/logos/mazda.png'), aspect: 1.09 },
   mclaren: { source: require('../../assets/logos/mclaren.png'), aspect: 6.67 },
   'mercedes-amg': { source: require('../../assets/logos/mercedes-amg.png'), aspect: 1.00 },

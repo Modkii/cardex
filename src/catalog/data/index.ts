@@ -1,6 +1,8 @@
 // Gerado por `npm run catalog:import`. Não edite à mão.
 import type { BrandFile, CollectionsFile } from '../../domain/types';
+import abarth from './brands/abarth.json';
 import acura from './brands/acura.json';
+import alfaRomeo from './brands/alfa-romeo.json';
 import alpine from './brands/alpine.json';
 import apollo from './brands/apollo.json';
 import astonMartin from './brands/aston-martin.json';
@@ -20,6 +22,7 @@ import delorean from './brands/delorean.json';
 import dodge from './brands/dodge.json';
 import ds from './brands/ds.json';
 import ferrari from './brands/ferrari.json';
+import fiat from './brands/fiat.json';
 import ford from './brands/ford.json';
 import hennessey from './brands/hennessey.json';
 import honda from './brands/honda.json';
@@ -35,6 +38,7 @@ import lamborghini from './brands/lamborghini.json';
 import lexus from './brands/lexus.json';
 import lotus from './brands/lotus.json';
 import mansory from './brands/mansory.json';
+import maserati from './brands/maserati.json';
 import mazda from './brands/mazda.json';
 import mclaren from './brands/mclaren.json';
 import mercedesAmg from './brands/mercedes-amg.json';
@@ -59,5 +63,5 @@ import volvo from './brands/volvo.json';
 import wMotors from './brands/w-motors.json';
 import collections from './collections.json';
 
-export const brandFiles = [acura, alpine, apollo, astonMartin, audi, bentley, bmwM, brabus, bugatti, byd, cadillac, chery, chevrolet, chrysler, citroen, dacia, delorean, dodge, ds, ferrari, ford, hennessey, honda, hummer, hyundai, infiniti, jac, jaguar, jeep, kia, koenigsegg, lamborghini, lexus, lotus, mansory, mazda, mclaren, mercedesAmg, mini, mitsubishi, nissan, pagani, peugeot, pontiac, porsche, ram, renault, rimac, rollsRoyce, ruf, subaru, suzuki, tesla, toyota, volkswagen, volvo, wMotors] as BrandFile[];
+export const brandFiles = [abarth, acura, alfaRomeo, alpine, apollo, astonMartin, audi, bentley, bmwM, brabus, bugatti, byd, cadillac, chery, chevrolet, chrysler, citroen, dacia, delorean, dodge, ds, ferrari, fiat, ford, hennessey, honda, hummer, hyundai, infiniti, jac, jaguar, jeep, kia, koenigsegg, lamborghini, lexus, lotus, mansory, maserati, mazda, mclaren, mercedesAmg, mini, mitsubishi, nissan, pagani, peugeot, pontiac, porsche, ram, renault, rimac, rollsRoyce, ruf, subaru, suzuki, tesla, toyota, volkswagen, volvo, wMotors] as BrandFile[];
 export const collectionsFile = collections as CollectionsFile;

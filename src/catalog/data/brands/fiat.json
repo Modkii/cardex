@@ -1,0 +1,259 @@
+{
+  "brand": {
+    "id": "fiat",
+    "name": "Fiat",
+    "country": "IT"
+  },
+  "models": [
+    {
+      "id": "fiat-8v",
+      "brandId": "fiat",
+      "name": "8V",
+      "generations": [
+        {
+          "id": "fiat-8v",
+          "name": "8V",
+          "years": "1952–1954",
+          "rarity": "exotico",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {
+            "unitsProduced": 114
+          },
+          "fact": "Teve carrocerias da própria Fiat e de estúdios como Zagato, Ghia e Vignale."
+        }
+      ]
+    },
+    {
+      "id": "fiat-dino",
+      "brandId": "fiat",
+      "name": "Dino",
+      "generations": [
+        {
+          "id": "fiat-dino",
+          "name": "Dino",
+          "years": "1966–1972",
+          "rarity": "epico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Nasceu porque a Ferrari precisava fabricar 500 motores V6 para homologá-lo na Fórmula 2."
+        }
+      ]
+    },
+    {
+      "id": "fiat-124-sport-spider",
+      "brandId": "fiat",
+      "name": "124 Sport Spider",
+      "generations": [
+        {
+          "id": "fiat-124-sport-spider",
+          "name": "124 Sport Spider",
+          "years": "1966–1985",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Desenhado por Tom Tjaarda, na Pininfarina."
+        }
+      ]
+    },
+    {
+      "id": "fiat-x1-9",
+      "brandId": "fiat",
+      "name": "X1/9",
+      "generations": [
+        {
+          "id": "fiat-x1-9",
+          "name": "X1/9",
+          "years": "1972–1989",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Desenhado por Marcello Gandini na Bertone; o teto removível cabe no porta-malas da frente."
+        }
+      ]
+    },
+    {
+      "id": "fiat-lancia-stratos",
+      "brandId": "fiat",
+      "name": "Lancia Stratos",
+      "generations": [
+        {
+          "id": "fiat-lancia-stratos-stratos-hf",
+          "name": "Stratos HF",
+          "years": "1973–1975",
+          "rarity": "exotico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {
+            "hp": 190
+          },
+          "fact": "Usa o V6 da Ferrari Dino e deu à Lancia o título de marcas do Mundial de Rali em 1974, 1975 e 1976."
+        }
+      ]
+    },
+    {
+      "id": "fiat-131",
+      "brandId": "fiat",
+      "name": "131",
+      "generations": [
+        {
+          "id": "fiat-131-abarth-rally",
+          "name": "Abarth Rally",
+          "years": "1976–1981",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Deu à Fiat o título de marcas do Mundial de Rali em 1977, 1978 e 1980."
+        }
+      ]
+    },
+    {
+      "id": "fiat-lancia-037",
+      "brandId": "fiat",
+      "name": "Lancia 037",
+      "generations": [
+        {
+          "id": "fiat-lancia-037-037",
+          "name": "037",
+          "years": "1982–1986",
+          "rarity": "exotico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 205
+          },
+          "fact": "Em 1983, foi o último carro de tração traseira a ganhar o título de marcas do Mundial de Rali."
+        }
+      ]
+    },
+    {
+      "id": "fiat-lancia-delta",
+      "brandId": "fiat",
+      "name": "Lancia Delta",
+      "generations": [
+        {
+          "id": "fiat-lancia-delta-s4",
+          "name": "S4",
+          "years": "1985–1986",
+          "rarity": "exotico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 250
+          },
+          "fact": "O motor tinha compressor e turbo ao mesmo tempo; o acidente de Henri Toivonen num S4, em 1986, levou ao fim do Grupo B."
+        },
+        {
+          "id": "fiat-lancia-delta-hf-integrale",
+          "name": "HF Integrale",
+          "years": "1987–1994",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "O Delta deu à Lancia seis títulos seguidos de marcas no Mundial de Rali, de 1987 a 1992."
+        }
+      ]
+    },
+    {
+      "id": "fiat-uno",
+      "brandId": "fiat",
+      "name": "Uno",
+      "generations": [
+        {
+          "id": "fiat-uno-1-5r-e-1-6r",
+          "name": "1.5R e 1.6R",
+          "years": "1987–1996",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {}
+        },
+        {
+          "id": "fiat-uno-turbo-i-e",
+          "name": "Turbo i.e.",
+          "years": "1994–1996",
+          "rarity": "lendario",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 118
+          }
+        }
+      ]
+    },
+    {
+      "id": "fiat-coupe",
+      "brandId": "fiat",
+      "name": "Coupé",
+      "generations": [
+        {
+          "id": "fiat-coupe",
+          "name": "Coupé",
+          "years": "1993–2000",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 220
+          },
+          "fact": "Desenhado por Chris Bangle, no centro de estilo da Fiat, e montado pela Pininfarina."
+        }
+      ]
+    },
+    {
+      "id": "fiat-tempra",
+      "brandId": "fiat",
+      "name": "Tempra",
+      "generations": [
+        {
+          "id": "fiat-tempra-turbo",
+          "name": "Turbo",
+          "years": "1994–1996",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {
+            "hp": 165
+          }
+        }
+      ]
+    },
+    {
+      "id": "fiat-barchetta",
+      "brandId": "fiat",
+      "name": "Barchetta",
+      "generations": [
+        {
+          "id": "fiat-barchetta",
+          "name": "Barchetta",
+          "years": "1995–2005",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Só foi fabricada com volante à esquerda, mesmo para o Reino Unido."
+        }
+      ]
+    }
+  ]
+}

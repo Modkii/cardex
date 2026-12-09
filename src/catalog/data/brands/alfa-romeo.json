@@ -1,0 +1,427 @@
+{
+  "brand": {
+    "id": "alfa-romeo",
+    "name": "Alfa Romeo",
+    "country": "IT"
+  },
+  "models": [
+    {
+      "id": "alfa-romeo-6c-1750",
+      "brandId": "alfa-romeo",
+      "name": "6C 1750",
+      "generations": [
+        {
+          "id": "alfa-romeo-6c-1750",
+          "name": "6C 1750",
+          "years": "1929–1933",
+          "rarity": "lendario",
+          "tags": [
+            "anos-20"
+          ],
+          "specs": {},
+          "fact": "Com um 6C 1750 Gran Sport, Tazio Nuvolari venceu a Mille Miglia de 1930."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-8c-2300",
+      "brandId": "alfa-romeo",
+      "name": "8C 2300",
+      "generations": [
+        {
+          "id": "alfa-romeo-8c-2300",
+          "name": "8C 2300",
+          "years": "1931–1934",
+          "rarity": "exotico",
+          "tags": [
+            "anos-30"
+          ],
+          "specs": {},
+          "fact": "Venceu as 24 Horas de Le Mans quatro vezes seguidas, de 1931 a 1934."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-8c-2900",
+      "brandId": "alfa-romeo",
+      "name": "8C 2900",
+      "generations": [
+        {
+          "id": "alfa-romeo-8c-2900",
+          "name": "8C 2900",
+          "years": "1936–1939",
+          "rarity": "mitico",
+          "tags": [
+            "anos-30"
+          ],
+          "specs": {},
+          "fact": "Venceu a Mille Miglia em 1936, 1937 e 1938."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-giulietta",
+      "brandId": "alfa-romeo",
+      "name": "Giulietta",
+      "generations": [
+        {
+          "id": "alfa-romeo-giulietta-sprint",
+          "name": "Sprint",
+          "years": "1954–1962",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Foi a primeira Giulietta: o cupê da Bertone chegou em 1954, antes do sedã."
+        },
+        {
+          "id": "alfa-romeo-giulietta-spider",
+          "name": "Spider",
+          "years": "1955–1962",
+          "rarity": "epico",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Desenhado pela Pininfarina, que também fabricava a carroceria."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-giulia-tz",
+      "brandId": "alfa-romeo",
+      "name": "Giulia TZ",
+      "generations": [
+        {
+          "id": "alfa-romeo-giulia-tz",
+          "name": "Giulia TZ",
+          "years": "1963–1967",
+          "rarity": "exotico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "TZ quer dizer Tubolare Zagato: chassi de tubos e carroceria da Zagato."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-giulia-gt",
+      "brandId": "alfa-romeo",
+      "name": "Giulia GT",
+      "generations": [
+        {
+          "id": "alfa-romeo-giulia-gt",
+          "name": "Giulia GT",
+          "years": "1963–1977",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Desenhado por Giorgetto Giugiaro na Bertone; os primeiros tinham um degrau na frente do capô, o scalino."
+        },
+        {
+          "id": "alfa-romeo-giulia-gt-gta",
+          "name": "GTA",
+          "years": "1965–1975",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "O A vem de Alleggerita, aliviada: painéis de alumínio deixavam o carro mais leve para as corridas."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-spider",
+      "brandId": "alfa-romeo",
+      "name": "Spider",
+      "generations": [
+        {
+          "id": "alfa-romeo-spider",
+          "name": "Spider",
+          "years": "1966–1993",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "O primeiro, de traseira arredondada, é o Duetto, que aparece no filme A Primeira Noite de um Homem, de 1967."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-tipo-33-stradale",
+      "brandId": "alfa-romeo",
+      "name": "Tipo 33 Stradale",
+      "generations": [
+        {
+          "id": "alfa-romeo-tipo-33-stradale",
+          "name": "Tipo 33 Stradale",
+          "years": "1967–1969",
+          "rarity": "mitico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {
+            "hp": 230,
+            "topSpeedKmh": 260,
+            "unitsProduced": 18
+          },
+          "fact": "Versão de rua do protótipo de corrida Tipo 33, com desenho de Franco Scaglione."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-tipo-33",
+      "brandId": "alfa-romeo",
+      "name": "Tipo 33",
+      "generations": [
+        {
+          "id": "alfa-romeo-tipo-33",
+          "name": "Tipo 33",
+          "years": "1967–1977",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Venceu a Targa Florio de 1971 e deu à Alfa Romeo o Campeonato Mundial de Marcas de 1975."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-montreal",
+      "brandId": "alfa-romeo",
+      "name": "Montreal",
+      "generations": [
+        {
+          "id": "alfa-romeo-montreal",
+          "name": "Montreal",
+          "years": "1970–1977",
+          "rarity": "lendario",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {
+            "hp": 200
+          },
+          "fact": "O nome vem da Expo 67, em Montreal, onde o carro-conceito foi mostrado."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-alfetta-gtv",
+      "brandId": "alfa-romeo",
+      "name": "Alfetta GTV",
+      "generations": [
+        {
+          "id": "alfa-romeo-alfetta-gtv",
+          "name": "Alfetta GTV",
+          "years": "1974–1987",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "O V6 de 2,5 litros do GTV6, projetado por Giuseppe Busso, ficou famoso pelo som."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-sz",
+      "brandId": "alfa-romeo",
+      "name": "SZ",
+      "generations": [
+        {
+          "id": "alfa-romeo-sz",
+          "name": "SZ",
+          "years": "1989–1991",
+          "rarity": "lendario",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {
+            "hp": 210
+          },
+          "fact": "Apelidado de Il Mostro, o monstro, pelo visual; a carroceria era feita pela Zagato."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-155",
+      "brandId": "alfa-romeo",
+      "name": "155",
+      "generations": [
+        {
+          "id": "alfa-romeo-155-v6-ti",
+          "name": "V6 TI",
+          "years": "1993–1996",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Com ele, Nicola Larini venceu o DTM de 1993, ano de estreia da Alfa Romeo no campeonato."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-gtv",
+      "brandId": "alfa-romeo",
+      "name": "GTV",
+      "generations": [
+        {
+          "id": "alfa-romeo-gtv",
+          "name": "GTV",
+          "years": "1995–2005",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Desenhado na Pininfarina por Enrico Fumia."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-147",
+      "brandId": "alfa-romeo",
+      "name": "147",
+      "generations": [
+        {
+          "id": "alfa-romeo-147-gta",
+          "name": "GTA",
+          "years": "2002–2005",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 250,
+            "zeroTo100": 6.3,
+            "topSpeedKmh": 246
+          },
+          "fact": "Um hatch compacto com V6 de 3,2 litros; a sigla GTA voltou mais de 30 anos depois do Giulia."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-8c-competizione",
+      "brandId": "alfa-romeo",
+      "name": "8C Competizione",
+      "generations": [
+        {
+          "id": "alfa-romeo-8c-competizione",
+          "name": "8C Competizione",
+          "years": "2007–2010",
+          "rarity": "lendario",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 450,
+            "zeroTo100": 4.2,
+            "topSpeedKmh": 292,
+            "unitsProduced": 500
+          },
+          "fact": "Montado pela Maserati em Modena, com um V8 de 4,7 litros de origem Ferrari."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-4c",
+      "brandId": "alfa-romeo",
+      "name": "4C",
+      "generations": [
+        {
+          "id": "alfa-romeo-4c",
+          "name": "4C",
+          "years": "2013–2020",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 240,
+            "zeroTo100": 4.5,
+            "topSpeedKmh": 258
+          },
+          "fact": "O chassi é uma célula de fibra de carbono, coisa rara num esportivo desse preço."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-giulia",
+      "brandId": "alfa-romeo",
+      "name": "Giulia",
+      "generations": [
+        {
+          "id": "alfa-romeo-giulia-quadrifoglio",
+          "name": "Quadrifoglio",
+          "years": "2016–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 510,
+            "zeroTo100": 3.9,
+            "topSpeedKmh": 307
+          },
+          "fact": "Fez 7min32s em Nürburgring em 2016, recorde de sedã de série na época."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-stelvio",
+      "brandId": "alfa-romeo",
+      "name": "Stelvio",
+      "generations": [
+        {
+          "id": "alfa-romeo-stelvio-quadrifoglio",
+          "name": "Quadrifoglio",
+          "years": "2017–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 510,
+            "zeroTo100": 3.8,
+            "topSpeedKmh": 283
+          },
+          "fact": "Usa o mesmo V6 biturbo de 2,9 litros do Giulia Quadrifoglio."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-33-stradale",
+      "brandId": "alfa-romeo",
+      "name": "33 Stradale",
+      "generations": [
+        {
+          "id": "alfa-romeo-33-stradale",
+          "name": "33 Stradale",
+          "years": "2023–hoje",
+          "rarity": "exotico",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 620,
+            "topSpeedKmh": 333,
+            "unitsProduced": 33
+          },
+          "fact": "Homenagem ao Tipo 33 Stradale de 1967; foram feitas só 33 unidades."
+        }
+      ]
+    }
+  ]
+}

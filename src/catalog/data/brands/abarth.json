@@ -1,0 +1,181 @@
+{
+  "brand": {
+    "id": "abarth",
+    "name": "Abarth",
+    "country": "IT"
+  },
+  "models": [
+    {
+      "id": "abarth-750-gt-zagato",
+      "brandId": "abarth",
+      "name": "750 GT Zagato",
+      "generations": [
+        {
+          "id": "abarth-750-gt-zagato",
+          "name": "750 GT Zagato",
+          "years": "1956–1960",
+          "rarity": "exotico",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "As duas bolhas no teto, a double bubble, davam espaço para o capacete dos pilotos."
+        }
+      ]
+    },
+    {
+      "id": "abarth-1000-tc",
+      "brandId": "abarth",
+      "name": "1000 TC",
+      "generations": [
+        {
+          "id": "abarth-1000-tc",
+          "name": "1000 TC",
+          "years": "1961–1971",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Feito sobre o Fiat 600, corria com a tampa do motor traseiro aberta para ajudar no resfriamento."
+        }
+      ]
+    },
+    {
+      "id": "abarth-fiat-abarth-595",
+      "brandId": "abarth",
+      "name": "Fiat Abarth 595",
+      "generations": [
+        {
+          "id": "abarth-fiat-abarth-595",
+          "name": "Fiat Abarth 595",
+          "years": "1963–1971",
+          "rarity": "epico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Feito sobre o Fiat 500: o motor de 499 cm³ cresceu para 594 cm³, de onde vem o nome."
+        }
+      ]
+    },
+    {
+      "id": "abarth-ot-1300",
+      "brandId": "abarth",
+      "name": "OT 1300",
+      "generations": [
+        {
+          "id": "abarth-ot-1300",
+          "name": "OT 1300",
+          "years": "1965–1968",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "A versão Periscopio tem esse apelido por causa da tomada de ar no teto."
+        }
+      ]
+    },
+    {
+      "id": "abarth-grande-punto",
+      "brandId": "abarth",
+      "name": "Grande Punto",
+      "generations": [
+        {
+          "id": "abarth-grande-punto",
+          "name": "Grande Punto",
+          "years": "2007–2010",
+          "rarity": "raro",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {
+            "hp": 155
+          },
+          "fact": "Marcou a volta da Abarth como marca própria, em 2007."
+        }
+      ]
+    },
+    {
+      "id": "abarth-595",
+      "brandId": "abarth",
+      "name": "595",
+      "generations": [
+        {
+          "id": "abarth-595",
+          "name": "595",
+          "years": "2008–2024",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Retoma os números 595 e 695 dos Fiat Abarth dos anos 60."
+        }
+      ]
+    },
+    {
+      "id": "abarth-124-spider",
+      "brandId": "abarth",
+      "name": "124 Spider",
+      "generations": [
+        {
+          "id": "abarth-124-spider",
+          "name": "124 Spider",
+          "years": "2016–2019",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 170
+          },
+          "fact": "Feito no Japão pela Mazda, na mesma linha do MX-5, com motor 1.4 turbo da Fiat."
+        }
+      ]
+    },
+    {
+      "id": "abarth-pulse",
+      "brandId": "abarth",
+      "name": "Pulse",
+      "generations": [
+        {
+          "id": "abarth-pulse",
+          "name": "Pulse",
+          "years": "2022–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 185
+          },
+          "fact": "Relançou a Abarth no Brasil, em 2022, como marca própria."
+        }
+      ]
+    },
+    {
+      "id": "abarth-500e",
+      "brandId": "abarth",
+      "name": "500e",
+      "generations": [
+        {
+          "id": "abarth-500e",
+          "name": "500e",
+          "years": "2023–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 155
+          },
+          "fact": "Primeiro Abarth elétrico; tem um alto-falante que imita o ronco de um motor a combustão."
+        }
+      ]
+    }
+  ]
+}
