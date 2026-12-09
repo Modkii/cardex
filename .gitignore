@@ -42,3 +42,6 @@ example
 # generated native folders
 /ios
 /android
+
+# imagens-fonte da cena de pontos (renders de terceiros; no git ficam só os pontos gerados)
+/cena/fontes/

@@ -1,0 +1,62 @@
+/**
+ * Os veículos da cena de pontos e a ordem em que um vira o outro (spec, seção 10).
+ */
+import { COORD_SCALE, DOT_COUNT, SIZE_SCALE, type SceneVehicleData } from './sceneConfig';
+
+export interface SceneVehicle {
+  /** Também é o nome da imagem em `cena/fontes/<id>.png` e do JSON gerado. */
+  id: string;
+  name: string;
+  /** A classe do veículo, mostrada embaixo do nome. */
+  classLabel: string;
+}
+
+/** O ciclo que o Gabriel escolheu: cada toque leva ao próximo, e o último volta ao primeiro. */
+export const SCENE_CYCLE: readonly SceneVehicle[] = [
+  { id: 'jesko', name: 'Koenigsegg Jesko', classLabel: 'Hipercarro' },
+  { id: 'bronco', name: 'Ford Bronco', classLabel: 'Off-road' },
+  { id: 'vantage', name: 'Aston Martin Vantage', classLabel: 'Esportivo' },
+  { id: 'focus-rs', name: 'Ford Focus RS', classLabel: 'Hatch' },
+  { id: 'gt-63-s', name: 'Mercedes-AMG GT 63 S', classLabel: 'Sedã' },
+];
+
+/** Um veículo pronto para desenhar: os pontos já em unidades da cena. */
+export interface LoadedVehicle extends SceneVehicle {
+  /** Trios x, y, tamanho, na ordem da troca. */
+  dots: number[];
+  silhouette: SceneVehicleData['silhouette'];
+}
+
+/**
+ * Junta o ciclo com os dados gerados: na ordem do ciclo, só os veículos que
+ * já têm pontos. Dados fora do combinado (outra contagem, id desconhecido)
+ * são erro, porque a troca ponto a ponto depende deles.
+ */
+export function loadVehicles(data: readonly SceneVehicleData[]): LoadedVehicle[] {
+  for (const item of data) {
+    if (!SCENE_CYCLE.some((v) => v.id === item.id)) {
+      throw new Error(`Cena: o veículo "${item.id}" não está no ciclo.`);
+    }
+    if (item.count !== DOT_COUNT || item.dots.length !== DOT_COUNT * 3) {
+      throw new Error(`Cena: o veículo "${item.id}" deveria ter ${DOT_COUNT} pontos. Rode npm run scene:build.`);
+    }
+  }
+  const loaded: LoadedVehicle[] = [];
+  for (const vehicle of SCENE_CYCLE) {
+    const item = data.find((d) => d.id === vehicle.id);
+    if (item === undefined) continue;
+    const dots = item.dots.map((v, i) => v / (i % 3 === 2 ? SIZE_SCALE : COORD_SCALE));
+    loaded.push({ ...vehicle, dots, silhouette: item.silhouette });
+  }
+  return loaded;
+}
+
+/** O próximo veículo do ciclo; depois do último vem o primeiro. */
+export function nextIndex(index: number, count: number): number {
+  return count > 0 ? (index + 1) % count : 0;
+}
+
+/** O rótulo do canto da cena, ex.: "1 / 5 · toque". */
+export function positionLabel(index: number, count: number): string {
+  return `${index + 1} / ${count} · toque`;
+}
