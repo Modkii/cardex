@@ -6,6 +6,138 @@
   },
   "models": [
     {
+      "id": "ford-model-t",
+      "brandId": "ford",
+      "name": "Model T",
+      "generations": [
+        {
+          "id": "ford-model-t",
+          "name": "Model T",
+          "years": "1908–1927",
+          "rarity": "raro",
+          "tags": [
+            "anos-1900"
+          ],
+          "specs": {
+            "hp": 20
+          },
+          "fact": "Popularizou o carro com a linha de montagem móvel, adotada em 1913; no Brasil, foi montado a partir de 1919."
+        }
+      ]
+    },
+    {
+      "id": "ford-model-a",
+      "brandId": "ford",
+      "name": "Model A",
+      "generations": [
+        {
+          "id": "ford-model-a",
+          "name": "Model A",
+          "years": "1927–1931",
+          "rarity": "raro",
+          "tags": [
+            "anos-20"
+          ],
+          "specs": {
+            "hp": 40
+          },
+          "fact": "Substituiu o Model T em 1927, depois de a Ford parar as fábricas por meses para a troca."
+        }
+      ]
+    },
+    {
+      "id": "ford-model-18",
+      "brandId": "ford",
+      "name": "Model 18",
+      "generations": [
+        {
+          "id": "ford-model-18",
+          "name": "Model 18",
+          "years": "1932",
+          "rarity": "raro",
+          "tags": [
+            "anos-30"
+          ],
+          "specs": {
+            "hp": 65
+          },
+          "fact": "Primeiro Ford com motor V8; o cupê, apelidado de Deuce, virou a base preferida dos hot rods, como o amarelo de American Graffiti."
+        }
+      ]
+    },
+    {
+      "id": "ford-anglia",
+      "brandId": "ford",
+      "name": "Anglia",
+      "generations": [
+        {
+          "id": "ford-anglia",
+          "name": "Anglia",
+          "years": "1939–1967",
+          "rarity": "raro",
+          "tags": [
+            "anos-30"
+          ],
+          "specs": {},
+          "fact": "Um Anglia 105E azul-claro é o carro voador da família Weasley nos filmes de Harry Potter."
+        }
+      ]
+    },
+    {
+      "id": "ford-mercury-eight",
+      "brandId": "ford",
+      "name": "Mercury Eight",
+      "generations": [
+        {
+          "id": "ford-mercury-eight",
+          "name": "Mercury Eight",
+          "years": "1939–1951",
+          "rarity": "raro",
+          "tags": [
+            "anos-30"
+          ],
+          "specs": {},
+          "fact": "O de 1949 virou o preferido dos customizadores, rebaixado e de teto cortado; James Dean dirigiu um em Juventude Transviada."
+        }
+      ]
+    },
+    {
+      "id": "ford-lincoln-continental",
+      "brandId": "ford",
+      "name": "Lincoln Continental",
+      "generations": [
+        {
+          "id": "ford-lincoln-continental",
+          "name": "Lincoln Continental",
+          "years": "1939–2020",
+          "rarity": "comum",
+          "tags": [
+            "anos-30"
+          ],
+          "specs": {},
+          "fact": "O presidente John F. Kennedy foi assassinado em 1963 dentro de um Continental conversível de quatro portas."
+        }
+      ]
+    },
+    {
+      "id": "ford-f-100",
+      "brandId": "ford",
+      "name": "F-100",
+      "generations": [
+        {
+          "id": "ford-f-100",
+          "name": "F-100",
+          "years": "1953–1985",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Em 1953, a Série F trocou o F-1 pelos nomes de três dígitos, e a picape leve passou a se chamar F-100."
+        }
+      ]
+    },
+    {
       "id": "ford-thunderbird",
       "brandId": "ford",
       "name": "Thunderbird",
@@ -22,6 +154,118 @@
             "unitsProduced": 53166
           },
           "fact": "Resposta da Ford ao Corvette, com dois lugares; vendeu muito mais que o rival nos primeiros anos."
+        },
+        {
+          "id": "ford-thunderbird",
+          "name": "Thunderbird",
+          "years": "1958–2005",
+          "rarity": "comum",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Em 1958 ganhou quatro lugares e passou a vender muito mais; o retrô de 2002 voltou a ter dois."
+        }
+      ]
+    },
+    {
+      "id": "ford-fairlane",
+      "brandId": "ford",
+      "name": "Fairlane",
+      "generations": [
+        {
+          "id": "ford-fairlane",
+          "name": "Fairlane",
+          "years": "1955–1970",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "O nome vem de Fair Lane, a propriedade de Henry Ford em Dearborn, nos EUA."
+        }
+      ]
+    },
+    {
+      "id": "ford-ranchero",
+      "brandId": "ford",
+      "name": "Ranchero",
+      "generations": [
+        {
+          "id": "ford-ranchero",
+          "name": "Ranchero",
+          "years": "1957–1979",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Picape feita a partir de um carro de passeio, lançada em 1957, dois anos antes da rival El Camino, da Chevrolet."
+        }
+      ]
+    },
+    {
+      "id": "ford-edsel",
+      "brandId": "ford",
+      "name": "Edsel",
+      "generations": [
+        {
+          "id": "ford-edsel",
+          "name": "Edsel",
+          "years": "1957–1959",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Lançado em 1957 com muita propaganda, vendeu tão pouco que o nome virou sinônimo de fracasso nos EUA."
+        }
+      ]
+    },
+    {
+      "id": "ford-galaxie",
+      "brandId": "ford",
+      "name": "Galaxie",
+      "generations": [
+        {
+          "id": "ford-galaxie",
+          "name": "Galaxie",
+          "years": "1959–1983",
+          "rarity": "raro",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Foi o primeiro carro de passeio fabricado pela Ford no Brasil, a partir de 1967."
+        }
+      ]
+    },
+    {
+      "id": "ford-falcon",
+      "brandId": "ford",
+      "name": "Falcon",
+      "generations": [
+        {
+          "id": "ford-falcon",
+          "name": "Falcon",
+          "years": "1960–2016",
+          "rarity": "comum",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Nasceu nos EUA em 1960 e ficou em linha na Argentina até 1991 e na Austrália até 2016."
+        },
+        {
+          "id": "ford-falcon-gt",
+          "name": "GT",
+          "years": "1967–1976",
+          "rarity": "epico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Um Falcon XB GT preto, o Interceptor, é o carro do filme Mad Max, de 1979."
         }
       ]
     },
@@ -59,6 +303,35 @@
             "unitsProduced": 6
           },
           "fact": "Só seis foram feitos; em 1965 deram aos Estados Unidos o primeiro título mundial de GT."
+        }
+      ]
+    },
+    {
+      "id": "ford-cortina",
+      "brandId": "ford",
+      "name": "Cortina",
+      "generations": [
+        {
+          "id": "ford-cortina",
+          "name": "Cortina",
+          "years": "1962–1982",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Foi o carro mais vendido do Reino Unido durante boa parte dos anos 1970."
+        },
+        {
+          "id": "ford-cortina-lotus-cortina",
+          "name": "Lotus Cortina",
+          "years": "1963–1970",
+          "rarity": "epico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Com motor Lotus de duplo comando, deu a Jim Clark o título britânico de turismo em 1964."
         }
       ]
     },
@@ -239,10 +512,144 @@
       ]
     },
     {
+      "id": "ford-transit",
+      "brandId": "ford",
+      "name": "Transit",
+      "generations": [
+        {
+          "id": "ford-transit",
+          "name": "Transit",
+          "years": "1965–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Em 1971, a Ford fez uma Transit de corrida, a Supervan, com motor e chassi de GT40."
+        }
+      ]
+    },
+    {
+      "id": "ford-bronco",
+      "brandId": "ford",
+      "name": "Bronco",
+      "generations": [
+        {
+          "id": "ford-bronco-1-geracao",
+          "name": "1ª geração",
+          "years": "1966–1977",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Criado em 1966 para enfrentar o Jeep CJ e o International Scout."
+        },
+        {
+          "id": "ford-bronco-full-size-2-a-5-geracao",
+          "name": "Full-size (2ª a 5ª geração)",
+          "years": "1978–1996",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Um Bronco branco de 1993 ficou famoso na perseguição policial a O. J. Simpson, transmitida ao vivo em 1994."
+        },
+        {
+          "id": "ford-bronco-6-geracao",
+          "name": "6ª geração",
+          "years": "2021–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Voltou em 2021, 25 anos depois do último, com portas e teto que podem ser tirados."
+        }
+      ]
+    },
+    {
+      "id": "ford-mercury-cougar",
+      "brandId": "ford",
+      "name": "Mercury Cougar",
+      "generations": [
+        {
+          "id": "ford-mercury-cougar",
+          "name": "Mercury Cougar",
+          "years": "1967–2002",
+          "rarity": "comum",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "O primeiro, de 1967, era um Mustang mais longo e luxuoso, com faróis escondidos atrás da grade."
+        }
+      ]
+    },
+    {
+      "id": "ford-corcel",
+      "brandId": "ford",
+      "name": "Corcel",
+      "generations": [
+        {
+          "id": "ford-corcel",
+          "name": "Corcel",
+          "years": "1968–1977",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Nasceu de um projeto da Renault herdado com a compra da Willys e é parente do Renault 12."
+        },
+        {
+          "id": "ford-corcel-corcel-ii",
+          "name": "Corcel II",
+          "years": "1977–1986",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Trocou toda a carroceria em 1977 e deu origem ao Del Rey e à picape Pampa."
+        }
+      ]
+    },
+    {
+      "id": "ford-torino",
+      "brandId": "ford",
+      "name": "Torino",
+      "generations": [
+        {
+          "id": "ford-torino",
+          "name": "Torino",
+          "years": "1968–1976",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "O Gran Torino vermelho com faixa branca de Starsky & Hutch e o do filme de Clint Eastwood, de 2008, deixaram o nome famoso."
+        }
+      ]
+    },
+    {
       "id": "ford-capri",
       "brandId": "ford",
       "name": "Capri",
       "generations": [
+        {
+          "id": "ford-capri",
+          "name": "Capri",
+          "years": "1969–1986",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Foi o Mustang da Europa, vendido como o carro que você sempre prometeu a si mesmo."
+        },
         {
           "id": "ford-capri-rs2600",
           "name": "RS2600",
@@ -276,6 +683,17 @@
       "brandId": "ford",
       "name": "Escort",
       "generations": [
+        {
+          "id": "ford-escort",
+          "name": "Escort",
+          "years": "1968–2003",
+          "rarity": "comum",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Ficou mais de 30 anos em linha na Europa, em seis gerações, e foi feito no Brasil a partir de 1983."
+        },
         {
           "id": "ford-escort-rs1600-mk1",
           "name": "RS1600 (Mk1)",
@@ -337,10 +755,39 @@
       ]
     },
     {
+      "id": "ford-belina",
+      "brandId": "ford",
+      "name": "Belina",
+      "generations": [
+        {
+          "id": "ford-belina",
+          "name": "Belina",
+          "years": "1970–1991",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "A perua do Corcel ficou mais de 20 anos em linha e teve uma rara versão com tração 4x4."
+        }
+      ]
+    },
+    {
       "id": "ford-maverick",
       "brandId": "ford",
       "name": "Maverick",
       "generations": [
+        {
+          "id": "ford-maverick",
+          "name": "Maverick",
+          "years": "1969–1979",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Nos EUA, foi lançado em 1969 como compacto barato para enfrentar o Fusca e os japoneses."
+        },
         {
           "id": "ford-maverick-gt",
           "name": "GT",
@@ -353,6 +800,194 @@
             "hp": 197
           },
           "fact": "Com o V8 302, de 5 litros, é o muscle car brasileiro mais lembrado."
+        },
+        {
+          "id": "ford-maverick-maverick-2021",
+          "name": "Maverick (2021)",
+          "years": "2021–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Nos EUA, foi lançada em 2021 com motor híbrido de série."
+        }
+      ]
+    },
+    {
+      "id": "ford-pinto",
+      "brandId": "ford",
+      "name": "Pinto",
+      "generations": [
+        {
+          "id": "ford-pinto",
+          "name": "Pinto",
+          "years": "1970–1980",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Ficou marcado pelo tanque de combustível que podia pegar fogo em batidas traseiras, um dos maiores escândalos do setor."
+        }
+      ]
+    },
+    {
+      "id": "ford-f-150",
+      "brandId": "ford",
+      "name": "F-150",
+      "generations": [
+        {
+          "id": "ford-f-150",
+          "name": "F-150",
+          "years": "1975–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Faz parte da Série F, a linha de picapes mais vendida dos EUA desde 1977."
+        },
+        {
+          "id": "ford-f-150-raptor",
+          "name": "Raptor",
+          "years": "2010–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Feita para correr no deserto, tem suspensão de curso longo e para-lamas largos; a primeira foi criada pela SVT."
+        }
+      ]
+    },
+    {
+      "id": "ford-fiesta",
+      "brandId": "ford",
+      "name": "Fiesta",
+      "generations": [
+        {
+          "id": "ford-fiesta",
+          "name": "Fiesta",
+          "years": "1976–2023",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Ficou 47 anos em linha, de 1976 a 2023, e passou de 20 milhões de unidades."
+        },
+        {
+          "id": "ford-fiesta-st",
+          "name": "ST",
+          "years": "2004–2023",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "A geração de 2018 tem um três cilindros 1.5 turbo que desliga um cilindro para economizar."
+        }
+      ]
+    },
+    {
+      "id": "ford-f-1000",
+      "brandId": "ford",
+      "name": "F-1000",
+      "generations": [
+        {
+          "id": "ford-f-1000",
+          "name": "F-1000",
+          "years": "1979–1998",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Versão brasileira da picape grande da Ford, lançada em 1979 com motor a diesel MWM."
+        }
+      ]
+    },
+    {
+      "id": "ford-del-rey",
+      "brandId": "ford",
+      "name": "Del Rey",
+      "generations": [
+        {
+          "id": "ford-del-rey",
+          "name": "Del Rey",
+          "years": "1981–1991",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Sedã de luxo feito sobre a base do Corcel II, com versões de duas e quatro portas."
+        }
+      ]
+    },
+    {
+      "id": "ford-lincoln-town-car",
+      "brandId": "ford",
+      "name": "Lincoln Town Car",
+      "generations": [
+        {
+          "id": "ford-lincoln-town-car",
+          "name": "Lincoln Town Car",
+          "years": "1981–2011",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Virou o carro preferido para limusines e carros de aluguel com motorista nos EUA."
+        }
+      ]
+    },
+    {
+      "id": "ford-ranger",
+      "brandId": "ford",
+      "name": "Ranger",
+      "generations": [
+        {
+          "id": "ford-ranger",
+          "name": "Ranger",
+          "years": "1982–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "A Ranger mundial, de 2011 em diante, foi desenvolvida pela Ford da Austrália."
+        },
+        {
+          "id": "ford-ranger-raptor",
+          "name": "Raptor",
+          "years": "2018–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "A geração de 2022 trocou o motor diesel por um V6 biturbo a gasolina."
+        }
+      ]
+    },
+    {
+      "id": "ford-pampa",
+      "brandId": "ford",
+      "name": "Pampa",
+      "generations": [
+        {
+          "id": "ford-pampa",
+          "name": "Pampa",
+          "years": "1982–1997",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Picape derivada do Corcel II, teve uma versão 4x4, rara entre as picapes pequenas."
         }
       ]
     },
@@ -386,6 +1021,17 @@
       "name": "Sierra",
       "generations": [
         {
+          "id": "ford-sierra",
+          "name": "Sierra",
+          "years": "1982–1993",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "O desenho aerodinâmico assustou no lançamento, e os ingleses o apelidaram de forma de gelatina."
+        },
+        {
           "id": "ford-sierra-rs-cosworth",
           "name": "RS Cosworth",
           "years": "1986–1987",
@@ -402,6 +1048,266 @@
           "formerIds": [
             "ford-sierra-rs500-cosworth"
           ]
+        }
+      ]
+    },
+    {
+      "id": "ford-taurus",
+      "brandId": "ford",
+      "name": "Taurus",
+      "generations": [
+        {
+          "id": "ford-taurus",
+          "name": "Taurus",
+          "years": "1986–2019",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "O desenho arredondado de 1986 fugiu das linhas retas da época, e ele foi o carro mais vendido dos EUA de 1992 a 1996."
+        },
+        {
+          "id": "ford-taurus-sho",
+          "name": "SHO",
+          "years": "1989–2019",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "O V6 do primeiro SHO, de 1989, foi feito pela Yamaha."
+        }
+      ]
+    },
+    {
+      "id": "ford-probe",
+      "brandId": "ford",
+      "name": "Probe",
+      "generations": [
+        {
+          "id": "ford-probe",
+          "name": "Probe",
+          "years": "1988–1997",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Quase substituiu o Mustang, mas os fãs protestaram, e ele virou um modelo à parte."
+        }
+      ]
+    },
+    {
+      "id": "ford-verona",
+      "brandId": "ford",
+      "name": "Verona",
+      "generations": [
+        {
+          "id": "ford-verona",
+          "name": "Verona",
+          "years": "1989–1996",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Sedã derivado do Escort; na primeira geração, de duas portas, ganhou um gêmeo na VW, o Apollo."
+        }
+      ]
+    },
+    {
+      "id": "ford-explorer",
+      "brandId": "ford",
+      "name": "Explorer",
+      "generations": [
+        {
+          "id": "ford-explorer",
+          "name": "Explorer",
+          "years": "1990–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Lançado em 1990, ajudou a fazer do SUV o carro de família nos EUA."
+        }
+      ]
+    },
+    {
+      "id": "ford-versailles",
+      "brandId": "ford",
+      "name": "Versailles",
+      "generations": [
+        {
+          "id": "ford-versailles",
+          "name": "Versailles",
+          "years": "1991–1996",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Nasceu da Autolatina, a união da Ford com a VW, e era um Santana com frente e traseira da Ford."
+        }
+      ]
+    },
+    {
+      "id": "ford-crown-victoria",
+      "brandId": "ford",
+      "name": "Crown Victoria",
+      "generations": [
+        {
+          "id": "ford-crown-victoria",
+          "name": "Crown Victoria",
+          "years": "1992–2011",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Foi por anos o carro de polícia e de táxi mais comum dos EUA."
+        }
+      ]
+    },
+    {
+      "id": "ford-mondeo",
+      "brandId": "ford",
+      "name": "Mondeo",
+      "generations": [
+        {
+          "id": "ford-mondeo",
+          "name": "Mondeo",
+          "years": "1993–2022",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Eleito Carro Europeu do Ano em 1994; o nome vem de mundo, em latim, porque era o carro mundial da Ford."
+        }
+      ]
+    },
+    {
+      "id": "ford-ka",
+      "brandId": "ford",
+      "name": "Ka",
+      "generations": [
+        {
+          "id": "ford-ka",
+          "name": "Ka",
+          "years": "1996–2021",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "O primeiro, de 1996, estreou o estilo New Edge da Ford, de curvas cortadas por vincos."
+        }
+      ]
+    },
+    {
+      "id": "ford-puma",
+      "brandId": "ford",
+      "name": "Puma",
+      "generations": [
+        {
+          "id": "ford-puma-puma-1997",
+          "name": "Puma (1997)",
+          "years": "1997–2002",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "No comercial de lançamento, Steve McQueen aparecia dirigindo o Puma, com imagens do filme Bullitt."
+        },
+        {
+          "id": "ford-puma-puma-2019",
+          "name": "Puma (2019)",
+          "years": "2019–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Foi o carro mais vendido do Reino Unido em 2024."
+        },
+        {
+          "id": "ford-puma-rally1",
+          "name": "Rally1",
+          "years": "2022–hoje",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Com ele, Sébastien Loeb venceu o Rali de Monte Carlo de 2022, aos 47 anos."
+        }
+      ]
+    },
+    {
+      "id": "ford-courier",
+      "brandId": "ford",
+      "name": "Courier",
+      "generations": [
+        {
+          "id": "ford-courier",
+          "name": "Courier",
+          "years": "1997–2013",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "ford-focus",
+      "brandId": "ford",
+      "name": "Focus",
+      "generations": [
+        {
+          "id": "ford-focus",
+          "name": "Focus",
+          "years": "1998–2025",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Foi eleito Carro Europeu do Ano em 1999."
+        },
+        {
+          "id": "ford-focus-st",
+          "name": "ST",
+          "years": "2002–2025",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "A primeira geração, de 2002, se chamava ST170."
+        }
+      ]
+    },
+    {
+      "id": "ford-lincoln-navigator",
+      "brandId": "ford",
+      "name": "Lincoln Navigator",
+      "generations": [
+        {
+          "id": "ford-lincoln-navigator",
+          "name": "Lincoln Navigator",
+          "years": "1998–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Lançado em 1998, abriu a moda dos SUVs grandes de luxo nos EUA; o Cadillac Escalade veio em resposta."
         }
       ]
     },
@@ -473,6 +1379,42 @@
       ]
     },
     {
+      "id": "ford-troller-t4",
+      "brandId": "ford",
+      "name": "Troller T4",
+      "generations": [
+        {
+          "id": "ford-troller-t4",
+          "name": "Troller T4",
+          "years": "1999–2021",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Feito em Horizonte, no Ceará, com carroceria de plástico reforçado com fibra de vidro."
+        }
+      ]
+    },
+    {
+      "id": "ford-ecosport",
+      "brandId": "ford",
+      "name": "EcoSport",
+      "generations": [
+        {
+          "id": "ford-ecosport",
+          "name": "EcoSport",
+          "years": "2003–2022",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Desenvolvido pela Ford do Brasil e feito em Camaçari, na Bahia, criou a moda dos SUVs compactos no país."
+        }
+      ]
+    },
+    {
       "id": "ford-gt",
       "brandId": "ford",
       "name": "GT",
@@ -527,6 +1469,40 @@
       ]
     },
     {
+      "id": "ford-fusion",
+      "brandId": "ford",
+      "name": "Fusion",
+      "generations": [
+        {
+          "id": "ford-fusion",
+          "name": "Fusion",
+          "years": "2005–2020",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "ford-edge",
+      "brandId": "ford",
+      "name": "Edge",
+      "generations": [
+        {
+          "id": "ford-edge",
+          "name": "Edge",
+          "years": "2006–2024",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
       "id": "ford-fiesta-wrc",
       "brandId": "ford",
       "name": "Fiesta WRC",
@@ -542,6 +1518,24 @@
           ],
           "specs": {},
           "fact": "Com ele Sébastien Ogier foi campeão mundial de rali em 2017 e 2018."
+        }
+      ]
+    },
+    {
+      "id": "ford-mustang-mach-e",
+      "brandId": "ford",
+      "name": "Mustang Mach-E",
+      "generations": [
+        {
+          "id": "ford-mustang-mach-e",
+          "name": "Mustang Mach-E",
+          "years": "2020–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Primeiro Mustang que não é cupê nem conversível: é um SUV elétrico."
         }
       ]
     }
