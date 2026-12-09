@@ -3,6 +3,7 @@
 356;Speedster;1954–1958;Lendário;;;;;;Versão simples e leve, criada a pedido do importador dos EUA, Max Hoffman.;porsche-356-speedster;Unidades: cerca de 4.100, sem certeza.;
 550 Spyder;550 Spyder;1953–1956;Mítico;pista;110;;220;90;James Dean morreu ao volante de um 550 Spyder em 1955.;porsche-550-spyder;;
 904;Carrera GTS;1964–1965;Exótico;pista;180;;;106;Primeiro Porsche com carroceria de fibra de vidro.;porsche-904-carrera-gts;Há fontes com 108 unidades.;
+912;912;1965–1976;Raro;;;;;;Usava o motor de quatro cilindros do 356 na carroceria do 911 e, no começo, vendeu mais que ele.;porsche-912;Junta o 912E, de 1976, feito só para os EUA. Cerca de 30 mil unidades, sem certeza.;
 906;Carrera 6;1966;Mítico;pista;210;;;65;Venceu a Targa Florio de 1966.;porsche-906-carrera-6;;
 917;917 de corrida;1969–1973;Mítico;pista;600;;;;Deu à Porsche as duas primeiras vitórias gerais em Le Mans, em 1970 e 1971. Com turbo, venceu a Can-Am em 1972 e 1973.;porsche-917-917k;"Junta 917K, 917 LH (cauda longa), 917/10 e 917/30 (Can-Am). Potência do 917K com motor 4.9; o 917/30 tinha cerca de 1.100 cv.";porsche-917-917-lh, porsche-917-917-10, porsche-917-917-30
 917;917K de rua;1975;Mítico;;;;;1;Chassi 030, emplacado para a rua em 1975 pelo conde Gregorio Rossi, da família da Martini.;porsche-917-917k-de-rua;;
@@ -21,6 +22,7 @@
 935;935 de corrida;1976–1979;Mítico;pista;;;;;"Derivado do 911 Turbo para o Grupo 5; deu à Porsche o mundial de marcas de 1976. Um 935 K3, da Kremer, venceu as 24 Horas de Le Mans de 1979.";porsche-935-935-76;Junta 935/76, 935/78 Moby Dick (845 cv, 366 km/h em Le Mans) e 935 K3 (Kremer).;porsche-935-935-78-moby-dick, porsche-935-935-k3
 935;935 (2019);2019;Exótico;pista;700;;;77;Homenagem ao Moby Dick, feita sobre o 911 GT2 RS.;porsche-935-935-2019;Só de pista.;
 924;924;1976–1988;Raro;;125;;200;;Primeiro Porsche de série com motor dianteiro refrigerado a água.;porsche-924;Junta o 924 e o 924 Carrera GT (210 cv, 406 unidades). Ficha do 924.;porsche-924-carrera-gt
+936;936;1976–1981;Mítico;pista;;;;;Venceu as 24 Horas de Le Mans em 1976, 1977 e 1981, sempre com Jacky Ickx entre os pilotos.;porsche-936;;
 928;928;1977–1995;Raro;;240;;230;;Único esportivo eleito Carro do Ano na Europa, em 1978.;porsche-928;Junta 928, S4 e GTS. Ficha do 928 original.;porsche-928-s4, porsche-928-gts
 944;944;1982–1991;Raro;;163;8,4;210;;;porsche-944;Junta 944 e 944 Turbo. Ficha do 944. Total da linha 944: cerca de 163 mil.;porsche-944-turbo
 956;956;1982–1984;Mítico;pista;620;;;;"Stefan Bellof fez 6min11s13 em Nürburgring com um 956 em 1983; o recorde durou 35 anos.";porsche-956;;
@@ -33,12 +35,16 @@ Boxster;987;2004–2012;Comum;;240;6,2;256;;;porsche-boxster-987;Junta 987 e 987
 Boxster;981;2012–2016;Comum;;265;5,8;264;;;porsche-boxster-981;Junta 981 e 981 Spyder. Ficha do 981.;porsche-boxster-981-spyder
 911 GT1;Strassenversion;1997–1998;Exótico;;544;3,9;310;;Versão de rua feita para homologar o carro de Le Mans.;porsche-911-gt1-strassenversion;Unidades: cerca de 21 a 25, sem certeza.;
 911 GT1;GT1-98;1998;Mítico;pista;;;;;Venceu as 24 Horas de Le Mans de 1998 com dobradinha.;porsche-911-gt1-gt1-98;;
+Cayenne;Cayenne;2002–hoje;Comum;;;;;;"Primeiro SUV da Porsche, lançado em 2002; dividia a base com o Volkswagen Touareg.";porsche-cayenne;Junta todas as gerações, o Cayenne Coupé e o Turbo GT.;
 Carrera GT;Carrera GT;2003–2006;Épico;hipercarro;612;3,9;330;1270;O V10 nasceu de um projeto de motor de corrida que não chegou a correr.;porsche-carrera-gt-980;;
 Cayman;987;2005–2012;Comum;;245;6,1;258;;;porsche-cayman-987;Junta 987 e 987 R. Ficha do 987.;porsche-cayman-987-r
 Cayman;981;2013–2016;Comum;;275;5,7;266;;O GT4 foi o primeiro Cayman da divisão GT, só com câmbio manual.;porsche-cayman-981;Junta 981 e 981 GT4. Ficha do 981.;porsche-cayman-981-gt4
+Panamera;Panamera;2009–hoje;Comum;;;;;;O nome vem da Carrera Panamericana, corrida de estrada disputada no México nos anos 50.;porsche-panamera;Junta todas as gerações e a perua Sport Turismo.;
 918 Spyder;918 Spyder;2013–2015;Lendário;hipercarro;887;2,6;345;918;Primeiro carro de série a baixar de 7 minutos em Nürburgring (6min57).;porsche-918-spyder;;
 919 Hybrid;919 Hybrid;2014–2018;Mítico;pista;;;;;Venceu as 24 Horas de Le Mans três vezes seguidas, de 2015 a 2017. O 919 Evo fez 5min19s55 em Nürburgring, o recorde absoluto da pista.;porsche-919-hybrid;Junta o 919 Hybrid de Le Mans e o 919 Evo, de 2018 (1.160 cv).;porsche-919-hybrid-evo
+Macan;Macan;2014–hoje;Comum;;;;;;Desde 2024 também é vendido em versão elétrica, feita sobre outra plataforma.;porsche-macan;Junta as versões a combustão e a elétrica.;
 718;Boxster;2016–2025;Comum;;300;5,1;275;;;porsche-718-boxster;Junta 718 Boxster e Spyder RS. Ficha do Boxster.;porsche-718-spyder-rs
 718;Cayman;2016–2025;Comum;;300;5,1;275;;O GT4 RS usa o motor 4.0 aspirado do 911 GT3, que gira a 9.000 rpm.;porsche-718-cayman;Junta 718 Cayman, Cayman GT4 e Cayman GT4 RS. Ficha do Cayman.;porsche-718-cayman-gt4, porsche-718-cayman-gt4-rs
+Taycan;Taycan;2019–hoje;Comum;;;;;;"Primeiro elétrico de série da Porsche; em 2024, o Taycan Turbo GT fez 7min07s55 em Nürburgring.";porsche-taycan;Junta sedã, Cross Turismo, Sport Turismo e Turbo GT.;
 963;963;2023–hoje;Mítico;pista;680;;;;Venceu as 24 Horas de Daytona em 2024 e 2025.;porsche-963;;
 963;RSP;2025;Mítico;;;;;1;Único 963 emplacado para a rua, feito para Roger Penske em homenagem ao 917 do conde Rossi.;porsche-963-rsp;;

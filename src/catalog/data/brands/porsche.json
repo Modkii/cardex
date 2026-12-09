@@ -87,6 +87,24 @@
       ]
     },
     {
+      "id": "porsche-912",
+      "brandId": "porsche",
+      "name": "912",
+      "generations": [
+        {
+          "id": "porsche-912",
+          "name": "912",
+          "years": "1965–1976",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Usava o motor de quatro cilindros do 356 na carroceria do 911 e, no começo, vendeu mais que ele."
+        }
+      ]
+    },
+    {
       "id": "porsche-906",
       "brandId": "porsche",
       "name": "906",
@@ -464,6 +482,25 @@
       ]
     },
     {
+      "id": "porsche-936",
+      "brandId": "porsche",
+      "name": "936",
+      "generations": [
+        {
+          "id": "porsche-936",
+          "name": "936",
+          "years": "1976–1981",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Venceu as 24 Horas de Le Mans em 1976, 1977 e 1981, sempre com Jacky Ickx entre os pilotos."
+        }
+      ]
+    },
+    {
       "id": "porsche-928",
       "brandId": "porsche",
       "name": "928",
@@ -704,6 +741,24 @@
       ]
     },
     {
+      "id": "porsche-cayenne",
+      "brandId": "porsche",
+      "name": "Cayenne",
+      "generations": [
+        {
+          "id": "porsche-cayenne",
+          "name": "Cayenne",
+          "years": "2002–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Primeiro SUV da Porsche, lançado em 2002; dividia a base com o Volkswagen Touareg."
+        }
+      ]
+    },
+    {
       "id": "porsche-carrera-gt",
       "brandId": "porsche",
       "name": "Carrera GT",
@@ -770,6 +825,24 @@
       ]
     },
     {
+      "id": "porsche-panamera",
+      "brandId": "porsche",
+      "name": "Panamera",
+      "generations": [
+        {
+          "id": "porsche-panamera",
+          "name": "Panamera",
+          "years": "2009–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "O nome vem da Carrera Panamericana, corrida de estrada disputada no México nos anos 50."
+        }
+      ]
+    },
+    {
       "id": "porsche-918-spyder",
       "brandId": "porsche",
       "name": "918 Spyder",
@@ -816,6 +889,24 @@
       ]
     },
     {
+      "id": "porsche-macan",
+      "brandId": "porsche",
+      "name": "Macan",
+      "generations": [
+        {
+          "id": "porsche-macan",
+          "name": "Macan",
+          "years": "2014–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Desde 2024 também é vendido em versão elétrica, feita sobre outra plataforma."
+        }
+      ]
+    },
+    {
       "id": "porsche-718",
       "brandId": "porsche",
       "name": "718",
@@ -855,6 +946,24 @@
             "porsche-718-cayman-gt4",
             "porsche-718-cayman-gt4-rs"
           ]
+        }
+      ]
+    },
+    {
+      "id": "porsche-taycan",
+      "brandId": "porsche",
+      "name": "Taycan",
+      "generations": [
+        {
+          "id": "porsche-taycan",
+          "name": "Taycan",
+          "years": "2019–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Primeiro elétrico de série da Porsche; em 2024, o Taycan Turbo GT fez 7min07s55 em Nürburgring."
         }
       ]
     },

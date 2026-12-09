@@ -6,6 +6,42 @@
   },
   "models": [
     {
+      "id": "audi-100",
+      "brandId": "audi",
+      "name": "100",
+      "generations": [
+        {
+          "id": "audi-100",
+          "name": "100",
+          "years": "1968–1994",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "A terceira geração, de 1982, tinha coeficiente aerodinâmico de 0,30, muito baixo para um sedã da época."
+        }
+      ]
+    },
+    {
+      "id": "audi-80",
+      "brandId": "audi",
+      "name": "80",
+      "generations": [
+        {
+          "id": "audi-80",
+          "name": "80",
+          "years": "1972–1996",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Eleito Carro do Ano na Europa em 1973, serviu de base para o primeiro Volkswagen Passat."
+        }
+      ]
+    },
+    {
       "id": "audi-quattro",
       "brandId": "audi",
       "name": "Quattro",
@@ -100,6 +136,42 @@
       ]
     },
     {
+      "id": "audi-s2",
+      "brandId": "audi",
+      "name": "S2",
+      "generations": [
+        {
+          "id": "audi-s2",
+          "name": "S2",
+          "years": "1990–1995",
+          "rarity": "epico",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Seu cinco cilindros turbo de 20 válvulas foi a base do motor do RS2 Avant."
+        }
+      ]
+    },
+    {
+      "id": "audi-cabriolet",
+      "brandId": "audi",
+      "name": "Cabriolet",
+      "generations": [
+        {
+          "id": "audi-cabriolet",
+          "name": "Cabriolet",
+          "years": "1991–2000",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Derivado do Audi 80, aparece em muitas fotos da princesa Diana, que teve um nos anos 90."
+        }
+      ]
+    },
+    {
       "id": "audi-rs2-avant",
       "brandId": "audi",
       "name": "RS2 Avant",
@@ -119,6 +191,88 @@
             "unitsProduced": 2891
           },
           "fact": "Primeiro Audi RS, feito com a Porsche; rodas, freios e retrovisores vieram do 911."
+        }
+      ]
+    },
+    {
+      "id": "audi-a4",
+      "brandId": "audi",
+      "name": "A4",
+      "generations": [
+        {
+          "id": "audi-a4",
+          "name": "A4",
+          "years": "1994–2024",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
+        },
+        {
+          "id": "audi-a4-a4-de-corrida",
+          "name": "A4 de corrida",
+          "years": "1995–2011",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Deu o título do DTM a Mattias Ekström em 2004 e 2007 e a Timo Scheider em 2008 e 2009."
+        }
+      ]
+    },
+    {
+      "id": "audi-a6",
+      "brandId": "audi",
+      "name": "A6",
+      "generations": [
+        {
+          "id": "audi-a6",
+          "name": "A6",
+          "years": "1994–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "audi-a8",
+      "brandId": "audi",
+      "name": "A8",
+      "generations": [
+        {
+          "id": "audi-a8",
+          "name": "A8",
+          "years": "1994–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Um S8, a versão esportiva do A8, ficou famoso pelas perseguições do filme Ronin, de 1998."
+        }
+      ]
+    },
+    {
+      "id": "audi-a3",
+      "brandId": "audi",
+      "name": "A3",
+      "generations": [
+        {
+          "id": "audi-a3",
+          "name": "A3",
+          "years": "1996–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "A primeira geração foi feita também no Brasil, em São José dos Pinhais (PR), ao lado do Golf."
         }
       ]
     },
@@ -160,6 +314,24 @@
             "audi-tt-8s",
             "audi-tt-rs-8s"
           ]
+        }
+      ]
+    },
+    {
+      "id": "audi-a2",
+      "brandId": "audi",
+      "name": "A2",
+      "generations": [
+        {
+          "id": "audi-a2",
+          "name": "A2",
+          "years": "1999–2005",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Tinha carroceria de alumínio; a versão 1.2 TDI, chamada de 3L, gastava cerca de 3 litros a cada 100 km."
         }
       ]
     },
@@ -234,6 +406,24 @@
       ]
     },
     {
+      "id": "audi-q7",
+      "brandId": "audi",
+      "name": "Q7",
+      "generations": [
+        {
+          "id": "audi-q7",
+          "name": "Q7",
+          "years": "2005–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Em 2008 ganhou a versão V12 TDI, com um V12 a diesel de 500 cv."
+        }
+      ]
+    },
+    {
       "id": "audi-r10-tdi",
       "brandId": "audi",
       "name": "R10 TDI",
@@ -291,6 +481,40 @@
       ]
     },
     {
+      "id": "audi-a5",
+      "brandId": "audi",
+      "name": "A5",
+      "generations": [
+        {
+          "id": "audi-a5",
+          "name": "A5",
+          "years": "2007–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "audi-q5",
+      "brandId": "audi",
+      "name": "Q5",
+      "generations": [
+        {
+          "id": "audi-q5",
+          "name": "Q5",
+          "years": "2008–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
       "id": "audi-r15-tdi",
       "brandId": "audi",
       "name": "R15 TDI",
@@ -330,6 +554,52 @@
           "formerIds": [
             "audi-rs5-b9"
           ]
+        },
+        {
+          "id": "audi-rs5-rs5-dtm",
+          "name": "RS5 DTM",
+          "years": "2013–2020",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Deu o título do DTM a Mike Rockenfeller em 2013 e a René Rast em 2017, 2019 e 2020."
+        }
+      ]
+    },
+    {
+      "id": "audi-a1",
+      "brandId": "audi",
+      "name": "A1",
+      "generations": [
+        {
+          "id": "audi-a1",
+          "name": "A1",
+          "years": "2010–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "audi-a7",
+      "brandId": "audi",
+      "name": "A7",
+      "generations": [
+        {
+          "id": "audi-a7",
+          "name": "A7",
+          "years": "2010–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
         }
       ]
     },
@@ -377,6 +647,24 @@
       ]
     },
     {
+      "id": "audi-q3",
+      "brandId": "audi",
+      "name": "Q3",
+      "generations": [
+        {
+          "id": "audi-q3",
+          "name": "Q3",
+          "years": "2011–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Foi fabricado também no Brasil, em São José dos Pinhais (PR)."
+        }
+      ]
+    },
+    {
       "id": "audi-rs7",
       "brandId": "audi",
       "name": "RS7",
@@ -399,6 +687,97 @@
       ]
     },
     {
+      "id": "audi-rs-q3",
+      "brandId": "audi",
+      "name": "RS Q3",
+      "generations": [
+        {
+          "id": "audi-rs-q3",
+          "name": "RS Q3",
+          "years": "2013–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Usa o mesmo cinco cilindros turbo do RS3."
+        }
+      ]
+    },
+    {
+      "id": "audi-q2",
+      "brandId": "audi",
+      "name": "Q2",
+      "generations": [
+        {
+          "id": "audi-q2",
+          "name": "Q2",
+          "years": "2016–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "audi-q8",
+      "brandId": "audi",
+      "name": "Q8",
+      "generations": [
+        {
+          "id": "audi-q8",
+          "name": "Q8",
+          "years": "2018–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "audi-e-tron",
+      "brandId": "audi",
+      "name": "e-tron",
+      "generations": [
+        {
+          "id": "audi-e-tron",
+          "name": "e-tron",
+          "years": "2018–2025",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Primeiro elétrico de grande série da Audi; podia vir com câmeras no lugar dos retrovisores."
+        }
+      ]
+    },
+    {
+      "id": "audi-rs-q8",
+      "brandId": "audi",
+      "name": "RS Q8",
+      "generations": [
+        {
+          "id": "audi-rs-q8",
+          "name": "RS Q8",
+          "years": "2019–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 600,
+            "zeroTo100": 3.8
+          },
+          "fact": "Em 2019, fez 7min42s253 em Nürburgring, recorde dos SUVs na época."
+        }
+      ]
+    },
+    {
       "id": "audi-rs-e-tron-gt",
       "brandId": "audi",
       "name": "RS e-tron GT",
@@ -417,6 +796,23 @@
             "topSpeedKmh": 250
           },
           "fact": "Primeiro RS elétrico; divide a plataforma com o Porsche Taycan."
+        }
+      ]
+    },
+    {
+      "id": "audi-q4-e-tron",
+      "brandId": "audi",
+      "name": "Q4 e-tron",
+      "generations": [
+        {
+          "id": "audi-q4-e-tron",
+          "name": "Q4 e-tron",
+          "years": "2021–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {}
         }
       ]
     },

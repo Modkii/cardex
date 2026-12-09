@@ -6,6 +6,62 @@
   },
   "models": [
     {
+      "id": "volkswagen-fusca",
+      "brandId": "volkswagen",
+      "name": "Fusca",
+      "generations": [
+        {
+          "id": "volkswagen-fusca",
+          "name": "Fusca",
+          "years": "1938–2003",
+          "rarity": "comum",
+          "tags": [
+            "anos-30"
+          ],
+          "specs": {
+            "unitsProduced": 21529464
+          },
+          "fact": "Com mais de 21 milhões de unidades, é o carro de um projeto só mais fabricado da história. O último saiu da fábrica de Puebla, no México, em 2003."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-kubelwagen",
+      "brandId": "volkswagen",
+      "name": "Kübelwagen",
+      "generations": [
+        {
+          "id": "volkswagen-kubelwagen",
+          "name": "Kübelwagen",
+          "years": "1940–1945",
+          "rarity": "raro",
+          "tags": [
+            "anos-40"
+          ],
+          "specs": {},
+          "fact": "Jipe militar alemão da Segunda Guerra, feito sobre a mecânica do Fusca, com motor a ar."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-kombi",
+      "brandId": "volkswagen",
+      "name": "Kombi",
+      "generations": [
+        {
+          "id": "volkswagen-kombi",
+          "name": "Kombi",
+          "years": "1950–2013",
+          "rarity": "comum",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Primeiro Volkswagen fabricado no Brasil, em 1957, saiu de linha no fim de 2013, quando airbag e freio ABS passaram a ser obrigatórios."
+        }
+      ]
+    },
+    {
       "id": "volkswagen-karmann-ghia",
       "brandId": "volkswagen",
       "name": "Karmann-Ghia",
@@ -20,6 +76,60 @@
           ],
           "specs": {},
           "fact": "Desenhado pelo estúdio Ghia, de Turim, e montado pela Karmann sobre a mecânica do Fusca; também foi feito no Brasil."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-1600",
+      "brandId": "volkswagen",
+      "name": "1600",
+      "generations": [
+        {
+          "id": "volkswagen-1600",
+          "name": "1600",
+          "years": "1968–1971",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Sedã de quatro portas feito no Brasil, ganhou o apelido de Zé do Caixão pelo formato quadrado."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-variant",
+      "brandId": "volkswagen",
+      "name": "Variant",
+      "generations": [
+        {
+          "id": "volkswagen-variant",
+          "name": "Variant",
+          "years": "1969–1981",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Perua de motor traseiro a ar e achatado, tinha um porta-malas na frente e outro atrás, sobre o motor."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-tl",
+      "brandId": "volkswagen",
+      "name": "TL",
+      "generations": [
+        {
+          "id": "volkswagen-tl",
+          "name": "TL",
+          "years": "1970–1976",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Versão fastback da linha 1600 feita no Brasil, com motor traseiro a ar."
         }
       ]
     },
@@ -42,6 +152,52 @@
       ]
     },
     {
+      "id": "volkswagen-brasilia",
+      "brandId": "volkswagen",
+      "name": "Brasília",
+      "generations": [
+        {
+          "id": "volkswagen-brasilia",
+          "name": "Brasília",
+          "years": "1973–1982",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Criada no Brasil sobre a mecânica a ar do Fusca; uma delas, amarela, é cantada em Pelados em Santos, dos Mamonas Assassinas."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-passat",
+      "brandId": "volkswagen",
+      "name": "Passat",
+      "generations": [
+        {
+          "id": "volkswagen-passat",
+          "name": "Passat",
+          "years": "1973–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Nos anos 80, a Volkswagen do Brasil vendeu milhares de Passat ao Iraque; os que ficaram por aqui ganharam o apelido de Passat Iraque."
+        },
+        {
+          "id": "volkswagen-passat-ts",
+          "name": "TS",
+          "years": "1976–1988",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
       "id": "volkswagen-scirocco",
       "brandId": "volkswagen",
       "name": "Scirocco",
@@ -56,6 +212,17 @@
           ],
           "specs": {},
           "fact": "Desenhado por Giorgetto Giugiaro, chegou às lojas meses antes do Golf, com a mesma mecânica."
+        },
+        {
+          "id": "volkswagen-scirocco-mk3",
+          "name": "Mk3",
+          "years": "2008–2017",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Voltou em 2008, 16 anos depois do fim da segunda geração, com desenho mais baixo e largo."
         }
       ]
     },
@@ -64,6 +231,17 @@
       "brandId": "volkswagen",
       "name": "Golf",
       "generations": [
+        {
+          "id": "volkswagen-golf",
+          "name": "Golf",
+          "years": "1974–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Lançado em 1974 para suceder o Fusca, passou dele em vendas em 2002 e já soma mais de 35 milhões de unidades."
+        },
         {
           "id": "volkswagen-golf-gti-mk1",
           "name": "GTI Mk1",
@@ -180,6 +358,149 @@
       ]
     },
     {
+      "id": "volkswagen-transporter",
+      "brandId": "volkswagen",
+      "name": "Transporter",
+      "generations": [
+        {
+          "id": "volkswagen-transporter",
+          "name": "Transporter",
+          "years": "1979–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "A T3, de 1979, foi a última da linha alemã com motor traseiro; a T4, de 1990, passou o motor para a frente."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-jetta",
+      "brandId": "volkswagen",
+      "name": "Jetta",
+      "generations": [
+        {
+          "id": "volkswagen-jetta",
+          "name": "Jetta",
+          "years": "1979–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-voyage",
+      "brandId": "volkswagen",
+      "name": "Voyage",
+      "generations": [
+        {
+          "id": "volkswagen-voyage",
+          "name": "Voyage",
+          "years": "1981–2022",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Nos anos 80, a primeira geração foi vendida nos Estados Unidos com o nome de Fox."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-parati",
+      "brandId": "volkswagen",
+      "name": "Parati",
+      "generations": [
+        {
+          "id": "volkswagen-parati",
+          "name": "Parati",
+          "years": "1982–2012",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "A primeira geração também foi vendida nos Estados Unidos, como Fox Wagon."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-saveiro",
+      "brandId": "volkswagen",
+      "name": "Saveiro",
+      "generations": [
+        {
+          "id": "volkswagen-saveiro",
+          "name": "Saveiro",
+          "years": "1982–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Picape derivada do Gol, continuou em produção depois que ele saiu de linha."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-santana",
+      "brandId": "volkswagen",
+      "name": "Santana",
+      "generations": [
+        {
+          "id": "volkswagen-santana",
+          "name": "Santana",
+          "years": "1984–2006",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Foi o primeiro carro da Volkswagen fabricado na China, em Xangai, nos anos 80."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-seat-ibiza",
+      "brandId": "volkswagen",
+      "name": "Seat Ibiza",
+      "generations": [
+        {
+          "id": "volkswagen-seat-ibiza-ibiza",
+          "name": "Ibiza",
+          "years": "1984–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "A primeira geração tinha desenho de Giugiaro e motores com a inscrição System Porsche no cabeçote."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-quantum",
+      "brandId": "volkswagen",
+      "name": "Quantum",
+      "generations": [
+        {
+          "id": "volkswagen-quantum",
+          "name": "Quantum",
+          "years": "1985–2002",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Nos Estados Unidos, o nome Quantum foi usado no Passat da mesma época."
+        }
+      ]
+    },
+    {
       "id": "volkswagen-corrado",
       "brandId": "volkswagen",
       "name": "Corrado",
@@ -203,6 +524,17 @@
       "name": "Gol",
       "generations": [
         {
+          "id": "volkswagen-gol",
+          "name": "Gol",
+          "years": "1980–2022",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Foi o carro mais vendido do Brasil por 27 anos seguidos, de 1987 a 2013."
+        },
+        {
           "id": "volkswagen-gol-gti",
           "name": "GTI",
           "years": "1988–1994",
@@ -212,6 +544,234 @@
           ],
           "specs": {},
           "fact": "Primeiro carro fabricado no Brasil com injeção eletrônica de combustível."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-apollo",
+      "brandId": "volkswagen",
+      "name": "Apollo",
+      "generations": [
+        {
+          "id": "volkswagen-apollo",
+          "name": "Apollo",
+          "years": "1990–1992",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Fruto da Autolatina, união da Volkswagen com a Ford no Brasil, era quase igual ao Ford Verona."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-logus",
+      "brandId": "volkswagen",
+      "name": "Logus",
+      "generations": [
+        {
+          "id": "volkswagen-logus",
+          "name": "Logus",
+          "years": "1993–1997",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Sedã de duas portas desenhado pela Volkswagen do Brasil sobre a base do Ford Escort, na época da Autolatina."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-pointer",
+      "brandId": "volkswagen",
+      "name": "Pointer",
+      "generations": [
+        {
+          "id": "volkswagen-pointer",
+          "name": "Pointer",
+          "years": "1993–1996",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "O nome já tinha sido usado no Passat GTS Pointer, dos anos 80."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-skoda-octavia",
+      "brandId": "volkswagen",
+      "name": "Skoda Octavia",
+      "generations": [
+        {
+          "id": "volkswagen-skoda-octavia-octavia",
+          "name": "Octavia",
+          "years": "1996–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Retomou o nome de um Skoda de 1959 e foi o primeiro da marca feito sobre a mesma base de um Volkswagen."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-new-beetle",
+      "brandId": "volkswagen",
+      "name": "New Beetle",
+      "generations": [
+        {
+          "id": "volkswagen-new-beetle",
+          "name": "New Beetle",
+          "years": "1997–2019",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Feito no México sobre a base do Golf, tinha motor e tração na frente, ao contrário do Fusca original."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-seat-leon",
+      "brandId": "volkswagen",
+      "name": "Seat León",
+      "generations": [
+        {
+          "id": "volkswagen-seat-leon-leon",
+          "name": "León",
+          "years": "1999–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Em 2014, o León Cupra 280 fez 7min58s4 em Nürburgring, recorde dos carros de tração dianteira na época."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-touareg",
+      "brandId": "volkswagen",
+      "name": "Touareg",
+      "generations": [
+        {
+          "id": "volkswagen-touareg",
+          "name": "Touareg",
+          "years": "2002–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Em 2006, um Touareg V10 TDI, a diesel, rebocou um Boeing 747 numa demonstração da Volkswagen."
+        },
+        {
+          "id": "volkswagen-touareg-race-touareg",
+          "name": "Race Touareg",
+          "years": "2005–2011",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Venceu o Rali Dakar três vezes seguidas, de 2009 a 2011, com Giniel de Villiers, Carlos Sainz e Nasser Al-Attiyah."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-phaeton",
+      "brandId": "volkswagen",
+      "name": "Phaeton",
+      "generations": [
+        {
+          "id": "volkswagen-phaeton",
+          "name": "Phaeton",
+          "years": "2002–2016",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Era montado numa fábrica com paredes de vidro em Dresden, a Gläserne Manufaktur, aberta à visitação."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-fox",
+      "brandId": "volkswagen",
+      "name": "Fox",
+      "generations": [
+        {
+          "id": "volkswagen-fox",
+          "name": "Fox",
+          "years": "2003–2021",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Projetado no Brasil, também foi vendido na Europa, onde ocupou o lugar do Lupo."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-tiguan",
+      "brandId": "volkswagen",
+      "name": "Tiguan",
+      "generations": [
+        {
+          "id": "volkswagen-tiguan",
+          "name": "Tiguan",
+          "years": "2007–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "O nome, escolhido por leitores de uma revista alemã, junta Tiger (tigre) e Leguan (iguana)."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-amarok",
+      "brandId": "volkswagen",
+      "name": "Amarok",
+      "generations": [
+        {
+          "id": "volkswagen-amarok",
+          "name": "Amarok",
+          "years": "2010–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "A segunda geração, de 2022, é feita pela Ford, sobre a base da Ranger."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-up",
+      "brandId": "volkswagen",
+      "name": "up!",
+      "generations": [
+        {
+          "id": "volkswagen-up",
+          "name": "up!",
+          "years": "2011–2023",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Teve gêmeos com emblema Seat (Mii) e Skoda (Citigo); no Brasil, ganhou a versão TSI, com motor 1.0 turbo."
         }
       ]
     },
@@ -241,6 +801,17 @@
       "name": "Polo",
       "generations": [
         {
+          "id": "volkswagen-polo",
+          "name": "Polo",
+          "years": "1975–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "A primeira geração, de 1975, era uma versão mais simples do Audi 50."
+        },
+        {
           "id": "volkswagen-polo-r-wrc",
           "name": "R WRC",
           "years": "2013–2016",
@@ -268,6 +839,40 @@
       ]
     },
     {
+      "id": "volkswagen-t-roc",
+      "brandId": "volkswagen",
+      "name": "T-Roc",
+      "generations": [
+        {
+          "id": "volkswagen-t-roc",
+          "name": "T-Roc",
+          "years": "2017–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-arteon",
+      "brandId": "volkswagen",
+      "name": "Arteon",
+      "generations": [
+        {
+          "id": "volkswagen-arteon",
+          "name": "Arteon",
+          "years": "2017–2024",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
       "id": "volkswagen-i-d-r",
       "brandId": "volkswagen",
       "name": "I.D. R",
@@ -285,6 +890,112 @@
             "hp": 680
           },
           "fact": "Elétrico, bateu o recorde de Pikes Peak em 2018 (7min57s148) e o dos elétricos em Nürburgring em 2019."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-virtus",
+      "brandId": "volkswagen",
+      "name": "Virtus",
+      "generations": [
+        {
+          "id": "volkswagen-virtus",
+          "name": "Virtus",
+          "years": "2018–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-t-cross",
+      "brandId": "volkswagen",
+      "name": "T-Cross",
+      "generations": [
+        {
+          "id": "volkswagen-t-cross",
+          "name": "T-Cross",
+          "years": "2019–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "É feito também no Brasil, em São José dos Pinhais (PR)."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-id-4",
+      "brandId": "volkswagen",
+      "name": "ID.4",
+      "generations": [
+        {
+          "id": "volkswagen-id-4",
+          "name": "ID.4",
+          "years": "2020–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Primeiro SUV elétrico da Volkswagen, vendido na Europa, na China e nos Estados Unidos."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-nivus",
+      "brandId": "volkswagen",
+      "name": "Nivus",
+      "generations": [
+        {
+          "id": "volkswagen-nivus",
+          "name": "Nivus",
+          "years": "2020–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Projetado no Brasil, também é feito na Espanha e vendido na Europa como Taigo."
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-taos",
+      "brandId": "volkswagen",
+      "name": "Taos",
+      "generations": [
+        {
+          "id": "volkswagen-taos",
+          "name": "Taos",
+          "years": "2021–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-id-buzz",
+      "brandId": "volkswagen",
+      "name": "ID. Buzz",
+      "generations": [
+        {
+          "id": "volkswagen-id-buzz",
+          "name": "ID. Buzz",
+          "years": "2022–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Elétrico com desenho inspirado na Kombi, inclusive na pintura em duas cores."
         }
       ]
     }
