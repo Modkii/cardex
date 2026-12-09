@@ -24,6 +24,91 @@
       ]
     },
     {
+      "id": "jac-j5",
+      "brandId": "jac",
+      "name": "J5",
+      "generations": [
+        {
+          "id": "jac-j5",
+          "name": "J5",
+          "years": "2011–2015",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "jac-j6",
+      "brandId": "jac",
+      "name": "J6",
+      "generations": [
+        {
+          "id": "jac-j6",
+          "name": "J6",
+          "years": "2011–2016",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "jac-t40",
+      "brandId": "jac",
+      "name": "T40",
+      "generations": [
+        {
+          "id": "jac-t40",
+          "name": "T40",
+          "years": "2016–2021",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "jac-t50",
+      "brandId": "jac",
+      "name": "T50",
+      "generations": [
+        {
+          "id": "jac-t50",
+          "name": "T50",
+          "years": "2016–2021",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "jac-t80",
+      "brandId": "jac",
+      "name": "T80",
+      "generations": [
+        {
+          "id": "jac-t80",
+          "name": "T80",
+          "years": "2018–2021",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
       "id": "jac-e-js1",
       "brandId": "jac",
       "name": "E-JS1",

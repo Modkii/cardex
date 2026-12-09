@@ -1,9 +1,33 @@
 ﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações
+Pony;Pony;1975–1990;Raro;;;;;;Primeiro carro sul-coreano feito em grande série, com desenho de Giorgetto Giugiaro, da Italdesign.;hyundai-pony;Junta o Pony e o Pony 2. Sobe um nível por ter saído de linha antes de 1997.
+Excel;Excel;1985–1994;Raro;;;;;;Foi o primeiro Hyundai vendido nos Estados Unidos, em 1986.;hyundai-excel;Junta as duas gerações. Em alguns mercados, chamava-se Pony Excel ou Presto. Sobe um nível por ter saído de linha antes de 1997.
+Sonata;Sonata;1985–hoje;Comum;;;;;;O primeiro Sonata, de 1985, era uma versão mais luxuosa do sedã Stellar.;hyundai-sonata;
+H100;H100;1986–2004;Comum;;;;;;Na Coreia, a van se chamava Grace.;hyundai-h100;Van. O caminhãozinho HR, montado pela Caoa, ficou de fora por ser caminhão leve. Anos sem certeza.
+Scoupe;Scoupe;1990–1995;Raro;;;;;;Em 1991, estreou o Alpha, primeiro motor projetado pela própria Hyundai.;hyundai-scoupe;Cupê pequeno. Sobe um nível por ter saído de linha antes de 1997. Raridade é palpite.
+Galloper;Galloper;1991–2003;Comum;;;;;;Era feito sob licença da Mitsubishi, a partir do Pajero de primeira geração.;hyundai-galloper;"Feito pela Hyundai Precision, empresa do grupo Hyundai; nos anos 1990, foi vendido no Brasil como Hyundai Galloper."
+Accent;Accent;1994–hoje;Comum;;;;;;"Substituiu o Excel em 1994; em alguns mercados, chama-se Verna.";hyundai-accent;Confira se ainda é fabricado.
+Atos;Atos;1997–2014;Comum;;;;;;Na Índia, foi vendido como Santro e virou um dos carros mais vendidos do país.;hyundai-atos;Junta o Atos Prime. Anos sem certeza.
+Santa Fe;Santa Fe;2000–hoje;Comum;;;;;;O nome vem de Santa Fe, capital do Novo México, nos Estados Unidos.;hyundai-santa-fe;
 Tiburon;Tiburon;2001–2008;Comum;;;;;;"Tiburon quer dizer tubarão em espanhol; na Europa, o carro se chamava Coupé, e na Coreia, Tuscani.";hyundai-tiburon;"Segunda geração, com o V6 2.7 no topo; a primeira, de 1996, ficou de fora."
+Tucson;Tucson;2004–hoje;Comum;;;;;;O nome vem da cidade de Tucson, no Arizona, nos Estados Unidos.;hyundai-tucson;A segunda geração, vendida no Brasil e na Europa como ix35, tem card próprio.
+Azera;Azera;2005–hoje;Comum;;;;;;Na Coreia, chama-se Grandeur, nome que a Hyundai usa desde 1986.;hyundai-azera;"O nome Azera foi usado nos Estados Unidos e no Brasil; os anos contam do primeiro Azera. Confira até quando foi vendido com esse nome."
 Genesis Coupé;Genesis Coupé;2008–2016;Comum;;;;;;Cupê de tração traseira feito sobre a plataforma do sedã Genesis.;hyundai-genesis-coupe;Teve versões 2.0 turbo e 3.8 V6.
+Genesis;Genesis;2008–2016;Comum;;;;;;Foi eleito Carro do Ano da América do Norte em 2009, o primeiro coreano a ganhar o prêmio.;hyundai-genesis;"Sedã de luxo com emblema Hyundai; em 2016 virou o Genesis G80, da marca Genesis. O Genesis Coupé é outro carro e tem card próprio."
+ix35;ix35;2009–2015;Comum;;;;;;No Brasil, foi vendido ao mesmo tempo que o Tucson de primeira geração.;hyundai-ix35;"É a segunda geração do Tucson, com outro nome no Brasil e na Europa; junte ao Tucson se preferir um card só. Anos da Coreia; no Brasil, foi vendido por mais tempo."
+HB20;HB20;2012–hoje;Comum;;;;;;Foi criado para o Brasil e é feito em Piracicaba (SP).;hyundai-hb20;Junta o hatch, o sedã HB20S e o aventureiro HB20X.
 i20;WRC;2014–hoje;Mítico;pista;;;;;Deu à Hyundai os títulos de construtores do Mundial de Rali em 2019 e 2020, e a Thierry Neuville o de pilotos em 2024.;hyundai-i20-wrc;Junta todos os i20 de rali: i20 WRC, i20 Coupe WRC e i20 N Rally1.
 i20;N;2021–2024;Raro;;204;;230;;Faz o punta-tacco sozinho nas reduções, função que a Hyundai chama de Rev Matching.;hyundai-i20-n;Raridade é palpite.
+i30;i30;2007–hoje;Comum;;;;;;Foi desenhado no centro técnico europeu da Hyundai, em Rüsselsheim, na Alemanha.;hyundai-i30;Junta o hatch e a perua i30 CW. O i30 N tem card próprio.
 i30;N;2017–hoje;Comum;;275;6,1;250;;O N vem de Namyang, onde fica o centro de pesquisa da Hyundai, e de Nürburgring, onde o carro foi acertado.;hyundai-i30-n;"Primeiro modelo da linha N. Ficha com o pacote Performance; sem ele, 250 cv. O i30 Fastback N entra aqui. Confira se ainda é fabricado. O i30 N TCR, de corrida, campeão do WTCR de 2018 com Gabriele Tarquini, ficou de fora."
+Veloster;Veloster;2011–2022;Comum;;;;;;A versão de produção estreou no Salão de Detroit de 2011.;hyundai-veloster;Junta as duas gerações. O Veloster N tem card próprio.
 Veloster;N;2018–2022;Comum;;275;;;;"Tem uma porta do lado do motorista e duas do outro lado; foi o primeiro N vendido nos Estados Unidos.";hyundai-veloster-n;Ficha com o pacote Performance. Raridade é palpite. O Veloster de primeira geração (2011) ficou de fora.
+Elantra;Elantra;1990–hoje;Comum;;;;;;"Na Coreia, chama-se Avante; na Europa e na Austrália, as primeiras gerações se chamavam Lantra.";hyundai-elantra;O Elantra N tem card próprio.
 Elantra;N;2021–hoje;Comum;;280;;;;Com câmbio automático, o botão N Grin Shift libera 10 cv a mais por 20 segundos.;hyundai-elantra-n;Sedã de alto desempenho (regra 2). A versão de corrida Elantra N TCR ficou de fora.
+Creta;Creta;2015–hoje;Comum;;;;;;No Brasil, é feito em Piracicaba (SP), na mesma fábrica do HB20.;hyundai-creta;
+Kona;Kona;2017–hoje;Comum;;;;;;"O nome vem de Kona, no Havaí; em Portugal, o carro se chama Kauai.";hyundai-kona;O Kona N tem card próprio.
+Kona;N;2021–2023;Raro;;280;5,5;240;;Foi o primeiro SUV da linha N, a de alto desempenho da Hyundai.;hyundai-kona-n;SUV de alto desempenho (regra 2). Confira o último ano. Raridade é palpite.
+Genesis G70;G70;2017–hoje;Comum;;;;;;Foi eleito Carro do Ano de 2019 pela revista americana Motor Trend.;hyundai-genesis-g70-g70;"É Genesis, marca de luxo da Hyundai; tire se quiser só Hyundai. Sedã esportivo; a perua Shooting Brake entra aqui."
+Genesis GV80;GV80;2020–hoje;Comum;;;;;;Foi o primeiro SUV da Genesis, lançado em janeiro de 2020.;hyundai-genesis-gv80-gv80;"É Genesis, marca de luxo da Hyundai; tire se quiser só Hyundai."
+Ioniq 5;Ioniq 5;2021–hoje;Comum;;;;;;O desenho lembra o Pony Coupé, carro-conceito de Giugiaro de 1974.;hyundai-ioniq-5;O Ioniq 5 N tem card próprio.
 Ioniq 5;N;2023–hoje;Raro;;650;3,5;260;;Simula as trocas de marcha e o ronco de um motor a combustão, com a função N e-Shift.;hyundai-ioniq-5-n;"650 cv com o N Grin Boost; no uso normal, 609 cv. Raridade é palpite."
+Ioniq 6;Ioniq 6;2022–hoje;Comum;;;;;;Foi eleito Carro Mundial do Ano em 2023.;hyundai-ioniq-6;

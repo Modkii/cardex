@@ -24,6 +24,145 @@
       ]
     },
     {
+      "id": "chery-tiggo",
+      "brandId": "chery",
+      "name": "Tiggo",
+      "generations": [
+        {
+          "id": "chery-tiggo",
+          "name": "Tiggo",
+          "years": "2005–2016",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Foi um dos primeiros Chery vendidos no Brasil, a partir de 2009."
+        }
+      ]
+    },
+    {
+      "id": "chery-face",
+      "brandId": "chery",
+      "name": "Face",
+      "generations": [
+        {
+          "id": "chery-face",
+          "name": "Face",
+          "years": "2010–2015",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "chery-cielo",
+      "brandId": "chery",
+      "name": "Cielo",
+      "generations": [
+        {
+          "id": "chery-cielo",
+          "name": "Cielo",
+          "years": "2010–2014",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Na China, chamava-se A3."
+        }
+      ]
+    },
+    {
+      "id": "chery-celer",
+      "brandId": "chery",
+      "name": "Celer",
+      "generations": [
+        {
+          "id": "chery-celer",
+          "name": "Celer",
+          "years": "2012–2018",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Foi feito em Jacareí (SP), na primeira fábrica da Chery no Brasil."
+        }
+      ]
+    },
+    {
+      "id": "chery-arrizo",
+      "brandId": "chery",
+      "name": "Arrizo",
+      "generations": [
+        {
+          "id": "chery-arrizo",
+          "name": "Arrizo",
+          "years": "2016–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "chery-tiggo-2",
+      "brandId": "chery",
+      "name": "Tiggo 2",
+      "generations": [
+        {
+          "id": "chery-tiggo-2",
+          "name": "Tiggo 2",
+          "years": "2016–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "chery-tiggo-7",
+      "brandId": "chery",
+      "name": "Tiggo 7",
+      "generations": [
+        {
+          "id": "chery-tiggo-7",
+          "name": "Tiggo 7",
+          "years": "2016–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "chery-tiggo-5x",
+      "brandId": "chery",
+      "name": "Tiggo 5X",
+      "generations": [
+        {
+          "id": "chery-tiggo-5x",
+          "name": "Tiggo 5X",
+          "years": "2017–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
       "id": "chery-tiggo-8",
       "brandId": "chery",
       "name": "Tiggo 8",

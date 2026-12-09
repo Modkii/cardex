@@ -6,6 +6,168 @@
   },
   "models": [
     {
+      "id": "hyundai-pony",
+      "brandId": "hyundai",
+      "name": "Pony",
+      "generations": [
+        {
+          "id": "hyundai-pony",
+          "name": "Pony",
+          "years": "1975–1990",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Primeiro carro sul-coreano feito em grande série, com desenho de Giorgetto Giugiaro, da Italdesign."
+        }
+      ]
+    },
+    {
+      "id": "hyundai-excel",
+      "brandId": "hyundai",
+      "name": "Excel",
+      "generations": [
+        {
+          "id": "hyundai-excel",
+          "name": "Excel",
+          "years": "1985–1994",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Foi o primeiro Hyundai vendido nos Estados Unidos, em 1986."
+        }
+      ]
+    },
+    {
+      "id": "hyundai-sonata",
+      "brandId": "hyundai",
+      "name": "Sonata",
+      "generations": [
+        {
+          "id": "hyundai-sonata",
+          "name": "Sonata",
+          "years": "1985–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "O primeiro Sonata, de 1985, era uma versão mais luxuosa do sedã Stellar."
+        }
+      ]
+    },
+    {
+      "id": "hyundai-h100",
+      "brandId": "hyundai",
+      "name": "H100",
+      "generations": [
+        {
+          "id": "hyundai-h100",
+          "name": "H100",
+          "years": "1986–2004",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Na Coreia, a van se chamava Grace."
+        }
+      ]
+    },
+    {
+      "id": "hyundai-scoupe",
+      "brandId": "hyundai",
+      "name": "Scoupe",
+      "generations": [
+        {
+          "id": "hyundai-scoupe",
+          "name": "Scoupe",
+          "years": "1990–1995",
+          "rarity": "raro",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Em 1991, estreou o Alpha, primeiro motor projetado pela própria Hyundai."
+        }
+      ]
+    },
+    {
+      "id": "hyundai-galloper",
+      "brandId": "hyundai",
+      "name": "Galloper",
+      "generations": [
+        {
+          "id": "hyundai-galloper",
+          "name": "Galloper",
+          "years": "1991–2003",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Era feito sob licença da Mitsubishi, a partir do Pajero de primeira geração."
+        }
+      ]
+    },
+    {
+      "id": "hyundai-accent",
+      "brandId": "hyundai",
+      "name": "Accent",
+      "generations": [
+        {
+          "id": "hyundai-accent",
+          "name": "Accent",
+          "years": "1994–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Substituiu o Excel em 1994; em alguns mercados, chama-se Verna."
+        }
+      ]
+    },
+    {
+      "id": "hyundai-atos",
+      "brandId": "hyundai",
+      "name": "Atos",
+      "generations": [
+        {
+          "id": "hyundai-atos",
+          "name": "Atos",
+          "years": "1997–2014",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Na Índia, foi vendido como Santro e virou um dos carros mais vendidos do país."
+        }
+      ]
+    },
+    {
+      "id": "hyundai-santa-fe",
+      "brandId": "hyundai",
+      "name": "Santa Fe",
+      "generations": [
+        {
+          "id": "hyundai-santa-fe",
+          "name": "Santa Fe",
+          "years": "2000–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "O nome vem de Santa Fe, capital do Novo México, nos Estados Unidos."
+        }
+      ]
+    },
+    {
       "id": "hyundai-tiburon",
       "brandId": "hyundai",
       "name": "Tiburon",
@@ -24,6 +186,42 @@
       ]
     },
     {
+      "id": "hyundai-tucson",
+      "brandId": "hyundai",
+      "name": "Tucson",
+      "generations": [
+        {
+          "id": "hyundai-tucson",
+          "name": "Tucson",
+          "years": "2004–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "O nome vem da cidade de Tucson, no Arizona, nos Estados Unidos."
+        }
+      ]
+    },
+    {
+      "id": "hyundai-azera",
+      "brandId": "hyundai",
+      "name": "Azera",
+      "generations": [
+        {
+          "id": "hyundai-azera",
+          "name": "Azera",
+          "years": "2005–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Na Coreia, chama-se Grandeur, nome que a Hyundai usa desde 1986."
+        }
+      ]
+    },
+    {
       "id": "hyundai-genesis-coupe",
       "brandId": "hyundai",
       "name": "Genesis Coupé",
@@ -38,6 +236,60 @@
           ],
           "specs": {},
           "fact": "Cupê de tração traseira feito sobre a plataforma do sedã Genesis."
+        }
+      ]
+    },
+    {
+      "id": "hyundai-genesis",
+      "brandId": "hyundai",
+      "name": "Genesis",
+      "generations": [
+        {
+          "id": "hyundai-genesis",
+          "name": "Genesis",
+          "years": "2008–2016",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Foi eleito Carro do Ano da América do Norte em 2009, o primeiro coreano a ganhar o prêmio."
+        }
+      ]
+    },
+    {
+      "id": "hyundai-ix35",
+      "brandId": "hyundai",
+      "name": "ix35",
+      "generations": [
+        {
+          "id": "hyundai-ix35",
+          "name": "ix35",
+          "years": "2009–2015",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "No Brasil, foi vendido ao mesmo tempo que o Tucson de primeira geração."
+        }
+      ]
+    },
+    {
+      "id": "hyundai-hb20",
+      "brandId": "hyundai",
+      "name": "HB20",
+      "generations": [
+        {
+          "id": "hyundai-hb20",
+          "name": "HB20",
+          "years": "2012–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Foi criado para o Brasil e é feito em Piracicaba (SP)."
         }
       ]
     },
@@ -80,6 +332,17 @@
       "name": "i30",
       "generations": [
         {
+          "id": "hyundai-i30",
+          "name": "i30",
+          "years": "2007–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Foi desenhado no centro técnico europeu da Hyundai, em Rüsselsheim, na Alemanha."
+        },
+        {
           "id": "hyundai-i30-n",
           "name": "N",
           "years": "2017–hoje",
@@ -102,6 +365,17 @@
       "name": "Veloster",
       "generations": [
         {
+          "id": "hyundai-veloster",
+          "name": "Veloster",
+          "years": "2011–2022",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "A versão de produção estreou no Salão de Detroit de 2011."
+        },
+        {
           "id": "hyundai-veloster-n",
           "name": "N",
           "years": "2018–2022",
@@ -122,6 +396,17 @@
       "name": "Elantra",
       "generations": [
         {
+          "id": "hyundai-elantra",
+          "name": "Elantra",
+          "years": "1990–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Na Coreia, chama-se Avante; na Europa e na Austrália, as primeiras gerações se chamavam Lantra."
+        },
+        {
           "id": "hyundai-elantra-n",
           "name": "N",
           "years": "2021–hoje",
@@ -137,10 +422,108 @@
       ]
     },
     {
+      "id": "hyundai-creta",
+      "brandId": "hyundai",
+      "name": "Creta",
+      "generations": [
+        {
+          "id": "hyundai-creta",
+          "name": "Creta",
+          "years": "2015–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "No Brasil, é feito em Piracicaba (SP), na mesma fábrica do HB20."
+        }
+      ]
+    },
+    {
+      "id": "hyundai-kona",
+      "brandId": "hyundai",
+      "name": "Kona",
+      "generations": [
+        {
+          "id": "hyundai-kona",
+          "name": "Kona",
+          "years": "2017–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "O nome vem de Kona, no Havaí; em Portugal, o carro se chama Kauai."
+        },
+        {
+          "id": "hyundai-kona-n",
+          "name": "N",
+          "years": "2021–2023",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 280,
+            "zeroTo100": 5.5,
+            "topSpeedKmh": 240
+          },
+          "fact": "Foi o primeiro SUV da linha N, a de alto desempenho da Hyundai."
+        }
+      ]
+    },
+    {
+      "id": "hyundai-genesis-g70",
+      "brandId": "hyundai",
+      "name": "Genesis G70",
+      "generations": [
+        {
+          "id": "hyundai-genesis-g70-g70",
+          "name": "G70",
+          "years": "2017–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Foi eleito Carro do Ano de 2019 pela revista americana Motor Trend."
+        }
+      ]
+    },
+    {
+      "id": "hyundai-genesis-gv80",
+      "brandId": "hyundai",
+      "name": "Genesis GV80",
+      "generations": [
+        {
+          "id": "hyundai-genesis-gv80-gv80",
+          "name": "GV80",
+          "years": "2020–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Foi o primeiro SUV da Genesis, lançado em janeiro de 2020."
+        }
+      ]
+    },
+    {
       "id": "hyundai-ioniq-5",
       "brandId": "hyundai",
       "name": "Ioniq 5",
       "generations": [
+        {
+          "id": "hyundai-ioniq-5",
+          "name": "Ioniq 5",
+          "years": "2021–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "O desenho lembra o Pony Coupé, carro-conceito de Giugiaro de 1974."
+        },
         {
           "id": "hyundai-ioniq-5-n",
           "name": "N",
@@ -155,6 +538,24 @@
             "topSpeedKmh": 260
           },
           "fact": "Simula as trocas de marcha e o ronco de um motor a combustão, com a função N e-Shift."
+        }
+      ]
+    },
+    {
+      "id": "hyundai-ioniq-6",
+      "brandId": "hyundai",
+      "name": "Ioniq 6",
+      "generations": [
+        {
+          "id": "hyundai-ioniq-6",
+          "name": "Ioniq 6",
+          "years": "2022–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Foi eleito Carro Mundial do Ano em 2023."
         }
       ]
     }

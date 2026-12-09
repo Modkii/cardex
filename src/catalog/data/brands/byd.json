@@ -6,6 +6,78 @@
   },
   "models": [
     {
+      "id": "byd-f3",
+      "brandId": "byd",
+      "name": "F3",
+      "generations": [
+        {
+          "id": "byd-f3",
+          "name": "F3",
+          "years": "2005–2013",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Foi o sedã mais vendido da China em 2009."
+        }
+      ]
+    },
+    {
+      "id": "byd-tang",
+      "brandId": "byd",
+      "name": "Tang",
+      "generations": [
+        {
+          "id": "byd-tang",
+          "name": "Tang",
+          "years": "2015–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "A primeira geração, híbrida plug-in, foi vendida com o lema 542: menos de 5 s de 0 a 100 km/h, tração integral e 2 litros a cada 100 km."
+        }
+      ]
+    },
+    {
+      "id": "byd-han",
+      "brandId": "byd",
+      "name": "Han",
+      "generations": [
+        {
+          "id": "byd-han",
+          "name": "Han",
+          "years": "2020–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Faz parte da série Dynasty da BYD, de nomes de dinastias chinesas, como Tang, Song e Yuan."
+        }
+      ]
+    },
+    {
+      "id": "byd-song-plus",
+      "brandId": "byd",
+      "name": "Song Plus",
+      "generations": [
+        {
+          "id": "byd-song-plus",
+          "name": "Song Plus",
+          "years": "2020–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Na Europa, a versão híbrida plug-in é vendida como Seal U DM-i."
+        }
+      ]
+    },
+    {
       "id": "byd-dolphin",
       "brandId": "byd",
       "name": "Dolphin",
@@ -45,6 +117,60 @@
       ]
     },
     {
+      "id": "byd-yuan-plus",
+      "brandId": "byd",
+      "name": "Yuan Plus",
+      "generations": [
+        {
+          "id": "byd-yuan-plus",
+          "name": "Yuan Plus",
+          "years": "2022–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Em muitos mercados fora da China, é vendido como Atto 3."
+        }
+      ]
+    },
+    {
+      "id": "byd-dolphin-mini",
+      "brandId": "byd",
+      "name": "Dolphin Mini",
+      "generations": [
+        {
+          "id": "byd-dolphin-mini",
+          "name": "Dolphin Mini",
+          "years": "2023–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Na China, chama-se Seagull, gaivota em inglês."
+        }
+      ]
+    },
+    {
+      "id": "byd-yangwang-u8",
+      "brandId": "byd",
+      "name": "Yangwang U8",
+      "generations": [
+        {
+          "id": "byd-yangwang-u8-u8",
+          "name": "U8",
+          "years": "2023–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Num modo de emergência, consegue boiar e andar devagar na água por pouco tempo."
+        }
+      ]
+    },
+    {
       "id": "byd-yangwang-u9",
       "brandId": "byd",
       "name": "Yangwang U9",
@@ -59,6 +185,41 @@
           ],
           "specs": {},
           "fact": "A suspensão ativa DiSus-X deixa o carro pular no lugar, truque que a BYD mostrou em vídeos."
+        }
+      ]
+    },
+    {
+      "id": "byd-king",
+      "brandId": "byd",
+      "name": "King",
+      "generations": [
+        {
+          "id": "byd-king",
+          "name": "King",
+          "years": "2024–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "byd-shark",
+      "brandId": "byd",
+      "name": "Shark",
+      "generations": [
+        {
+          "id": "byd-shark",
+          "name": "Shark",
+          "years": "2024–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Primeira picape da BYD, híbrida plug-in, apresentada no México em 2024."
         }
       ]
     }

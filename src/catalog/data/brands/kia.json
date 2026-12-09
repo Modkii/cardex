@@ -6,6 +6,78 @@
   },
   "models": [
     {
+      "id": "kia-bongo",
+      "brandId": "kia",
+      "name": "Bongo",
+      "generations": [
+        {
+          "id": "kia-bongo",
+          "name": "Bongo",
+          "years": "1980–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "O primeiro Bongo, de 1980, era feito sob licença do Mazda Bongo."
+        }
+      ]
+    },
+    {
+      "id": "kia-besta",
+      "brandId": "kia",
+      "name": "Besta",
+      "generations": [
+        {
+          "id": "kia-besta",
+          "name": "Besta",
+          "years": "1986–2005",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Nos anos 1990, virou sinônimo de van de lotação e de transporte escolar no Brasil."
+        }
+      ]
+    },
+    {
+      "id": "kia-sephia",
+      "brandId": "kia",
+      "name": "Sephia",
+      "generations": [
+        {
+          "id": "kia-sephia",
+          "name": "Sephia",
+          "years": "1992–2003",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Usava a plataforma do Mazda 323 da época."
+        }
+      ]
+    },
+    {
+      "id": "kia-sportage",
+      "brandId": "kia",
+      "name": "Sportage",
+      "generations": [
+        {
+          "id": "kia-sportage",
+          "name": "Sportage",
+          "years": "1993–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Parte da primeira geração foi montada pela Karmann, na Alemanha, para o mercado europeu."
+        }
+      ]
+    },
+    {
       "id": "kia-elan",
       "brandId": "kia",
       "name": "Elan",
@@ -20,6 +92,167 @@
           ],
           "specs": {},
           "fact": "Era o Lotus Elan de tração dianteira: a Kia comprou o projeto e passou a fazê-lo na Coreia, com motor próprio."
+        }
+      ]
+    },
+    {
+      "id": "kia-carnival",
+      "brandId": "kia",
+      "name": "Carnival",
+      "generations": [
+        {
+          "id": "kia-carnival",
+          "name": "Carnival",
+          "years": "1998–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Nos Estados Unidos, a minivan foi vendida por muitos anos com o nome Sedona."
+        }
+      ]
+    },
+    {
+      "id": "kia-optima",
+      "brandId": "kia",
+      "name": "Optima",
+      "generations": [
+        {
+          "id": "kia-optima",
+          "name": "Optima",
+          "years": "2000–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "A geração de 2010 foi desenhada sob o comando de Peter Schreyer, que antes trabalhou na Audi."
+        }
+      ]
+    },
+    {
+      "id": "kia-rio",
+      "brandId": "kia",
+      "name": "Rio",
+      "generations": [
+        {
+          "id": "kia-rio",
+          "name": "Rio",
+          "years": "2000–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "kia-sorento",
+      "brandId": "kia",
+      "name": "Sorento",
+      "generations": [
+        {
+          "id": "kia-sorento",
+          "name": "Sorento",
+          "years": "2002–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "A primeira geração tinha chassi separado da carroceria; as seguintes passaram a ter monobloco."
+        }
+      ]
+    },
+    {
+      "id": "kia-cerato",
+      "brandId": "kia",
+      "name": "Cerato",
+      "generations": [
+        {
+          "id": "kia-cerato",
+          "name": "Cerato",
+          "years": "2003–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Nos Estados Unidos e na Coreia, a geração de 2008 ganhou o nome Forte."
+        }
+      ]
+    },
+    {
+      "id": "kia-picanto",
+      "brandId": "kia",
+      "name": "Picanto",
+      "generations": [
+        {
+          "id": "kia-picanto",
+          "name": "Picanto",
+          "years": "2004–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Na Coreia, é vendido com o nome Morning."
+        }
+      ]
+    },
+    {
+      "id": "kia-ceed",
+      "brandId": "kia",
+      "name": "Ceed",
+      "generations": [
+        {
+          "id": "kia-ceed",
+          "name": "Ceed",
+          "years": "2006–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Foi o primeiro Kia projetado e fabricado na Europa, na fábrica de Žilina, na Eslováquia."
+        }
+      ]
+    },
+    {
+      "id": "kia-soul",
+      "brandId": "kia",
+      "name": "Soul",
+      "generations": [
+        {
+          "id": "kia-soul",
+          "name": "Soul",
+          "years": "2008–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Ficou famoso nos Estados Unidos pelos comerciais com hamsters dançando."
+        }
+      ]
+    },
+    {
+      "id": "kia-niro",
+      "brandId": "kia",
+      "name": "Niro",
+      "generations": [
+        {
+          "id": "kia-niro",
+          "name": "Niro",
+          "years": "2016–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Nasceu só com versões híbridas e elétricas, sem opção apenas a gasolina."
         }
       ]
     },
@@ -46,6 +279,24 @@
       ]
     },
     {
+      "id": "kia-stonic",
+      "brandId": "kia",
+      "name": "Stonic",
+      "generations": [
+        {
+          "id": "kia-stonic",
+          "name": "Stonic",
+          "years": "2017–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Segundo a Kia, o nome junta as palavras speedy e tonic."
+        }
+      ]
+    },
+    {
       "id": "kia-proceed",
       "brandId": "kia",
       "name": "ProCeed",
@@ -66,10 +317,57 @@
       ]
     },
     {
+      "id": "kia-seltos",
+      "brandId": "kia",
+      "name": "Seltos",
+      "generations": [
+        {
+          "id": "kia-seltos",
+          "name": "Seltos",
+          "years": "2019–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Segundo a Kia, o nome vem de Celtos, filho de Hércules na mitologia grega."
+        }
+      ]
+    },
+    {
+      "id": "kia-telluride",
+      "brandId": "kia",
+      "name": "Telluride",
+      "generations": [
+        {
+          "id": "kia-telluride",
+          "name": "Telluride",
+          "years": "2019–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Foi eleito Carro Mundial do Ano em 2020."
+        }
+      ]
+    },
+    {
       "id": "kia-ev6",
       "brandId": "kia",
       "name": "EV6",
       "generations": [
+        {
+          "id": "kia-ev6",
+          "name": "EV6",
+          "years": "2021–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Foi eleito Carro do Ano na Europa em 2022."
+        },
         {
           "id": "kia-ev6-gt",
           "name": "GT",
@@ -84,6 +382,24 @@
             "topSpeedKmh": 260
           },
           "fact": "Divide a plataforma elétrica E-GMP com o Hyundai Ioniq 5."
+        }
+      ]
+    },
+    {
+      "id": "kia-ev9",
+      "brandId": "kia",
+      "name": "EV9",
+      "generations": [
+        {
+          "id": "kia-ev9",
+          "name": "EV9",
+          "years": "2023–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Foi eleito Carro Mundial do Ano em 2024."
         }
       ]
     }
