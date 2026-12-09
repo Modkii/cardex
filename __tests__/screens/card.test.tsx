@@ -1,5 +1,7 @@
-import { screen } from '@testing-library/react-native';
+import { fireEvent, screen, waitFor } from '@testing-library/react-native';
 import CardScreen from '../../src/app/card/[generationId]';
+import { DeleteRefusedError } from '../../src/data/SightingsRepository';
+import { formatDate } from '../../src/domain/format';
 import { makeSighting, renderWithProviders } from '../../src/test/providers';
 import { themes } from '../../src/theme/theme';
 
@@ -77,5 +79,88 @@ describe('CardScreen', () => {
     mockParams = { generationId: 'porsche-911-993' };
     await renderWithProviders(<CardScreen />, { sightings: [makeSighting({ generationId: 'porsche-911-993' })] });
     expect(await screen.findByText('LENDÁRIO')).toHaveStyle({ color: '#E8B23A' });
+  });
+});
+
+describe('CardScreen · deletar foto', () => {
+  beforeEach(() => {
+    mockParams = { generationId: 'porsche-911-993' };
+  });
+
+  test('tocar na foto grande abre as opções, com "Deletar foto"', async () => {
+    const only = makeSighting({ generationId: 'porsche-911-993' });
+    await renderWithProviders(<CardScreen />, { sightings: [only] });
+    await fireEvent.press(await screen.findByLabelText('Opções da foto'));
+    expect(screen.getByText(`CAPTURA DE ${formatDate(only.takenAt)}`)).toBeTruthy();
+    expect(screen.getByText('Deletar foto')).toBeTruthy();
+  });
+
+  test('deletar pede confirmação; confirmado, a captura sai e, sem outra, o card volta a "???"', async () => {
+    const only = makeSighting({ generationId: 'porsche-911-993' });
+    const remove = jest.fn(async () => undefined);
+    await renderWithProviders(<CardScreen />, { sightings: [only], repository: { remove } });
+    await fireEvent.press(await screen.findByLabelText('Opções da foto'));
+    await fireEvent.press(screen.getByText('Deletar foto'));
+    expect(remove).not.toHaveBeenCalled();
+    expect(screen.getByText(/Não dá para desfazer/)).toBeTruthy();
+    await fireEvent.press(screen.getByText('DELETAR'));
+    expect(remove).toHaveBeenCalledWith('u1', only.id);
+    expect(await screen.findByText('Visto 0x')).toBeTruthy();
+    expect(screen.getByText('???')).toBeTruthy();
+    await waitFor(() => expect(screen.queryByText('DELETAR')).toBeNull());
+  });
+
+  test('cancelar não apaga nada', async () => {
+    const only = makeSighting({ generationId: 'porsche-911-993' });
+    const remove = jest.fn(async () => undefined);
+    await renderWithProviders(<CardScreen />, { sightings: [only], repository: { remove } });
+    await fireEvent.press(await screen.findByLabelText('Opções da foto'));
+    await fireEvent.press(screen.getByText('Deletar foto'));
+    await fireEvent.press(screen.getByText('CANCELAR'));
+    expect(remove).not.toHaveBeenCalled();
+    expect(screen.getByText('Visto 1x')).toBeTruthy();
+  });
+
+  test('cada captura da lista abre as opções dela e apaga só ela', async () => {
+    const newer = makeSighting({ generationId: 'porsche-911-993' });
+    const older = makeSighting({ generationId: 'porsche-911-993' });
+    const remove = jest.fn(async () => undefined);
+    await renderWithProviders(<CardScreen />, { sightings: [newer, older], repository: { remove } });
+    await fireEvent.press(await screen.findByLabelText(`Opções da captura de ${formatDate(older.takenAt)}`));
+    await fireEvent.press(screen.getByText('Deletar foto'));
+    await fireEvent.press(screen.getByText('DELETAR'));
+    expect(remove).toHaveBeenCalledWith('u1', older.id);
+    expect(await screen.findByText('Visto 1x')).toBeTruthy();
+  });
+
+  test('se apagar falha, avisa e a captura continua', async () => {
+    const only = makeSighting({ generationId: 'porsche-911-993' });
+    const remove = jest.fn(async () => {
+      throw new Error('sem rede');
+    });
+    await renderWithProviders(<CardScreen />, { sightings: [only], repository: { remove } });
+    await fireEvent.press(await screen.findByLabelText('Opções da foto'));
+    await fireEvent.press(screen.getByText('Deletar foto'));
+    await fireEvent.press(screen.getByText('DELETAR'));
+    expect(await screen.findByText('Não foi possível deletar a foto. Verifique a conexão e tente de novo.')).toBeTruthy();
+    expect(screen.getByText('Visto 1x')).toBeTruthy();
+  });
+
+  test('Supabase sem a permissão de apagar: avisa que falta rodar o SQL no painel', async () => {
+    const only = makeSighting({ generationId: 'porsche-911-993' });
+    const remove = jest.fn(async () => {
+      throw new DeleteRefusedError();
+    });
+    await renderWithProviders(<CardScreen />, { sightings: [only], repository: { remove } });
+    await fireEvent.press(await screen.findByLabelText('Opções da foto'));
+    await fireEvent.press(screen.getByText('Deletar foto'));
+    await fireEvent.press(screen.getByText('DELETAR'));
+    expect(await screen.findByText('O Supabase ainda não deixa apagar capturas: falta rodar o SQL de permissão no painel.')).toBeTruthy();
+  });
+
+  test('carro nunca capturado não tem opções de foto', async () => {
+    await renderWithProviders(<CardScreen />);
+    await screen.findByText('Visto 0x');
+    expect(screen.queryByLabelText('Opções da foto')).toBeNull();
   });
 });

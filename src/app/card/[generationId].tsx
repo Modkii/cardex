@@ -1,14 +1,20 @@
 import { Image } from 'expo-image';
 import { useLocalSearchParams, useRouter } from 'expo-router';
-import { StyleSheet, View, useWindowDimensions } from 'react-native';
+import { useState } from 'react';
+import { Pressable, StyleSheet, View, useWindowDimensions } from 'react-native';
 
 import { getGenerationRef } from '@/catalog/catalog';
 import { AppText } from '@/components/AppText';
+import { Button } from '@/components/Button';
 import { RarityBadge } from '@/components/RarityBadge';
 import { Screen } from '@/components/Screen';
+import { Sheet, SheetAction } from '@/components/Sheet';
 import { photoSource } from '@/data/photoSource';
+import { DeleteRefusedError } from '@/data/SightingsRepository';
+import type { Sighting } from '@/domain/types';
 import { formatDate, formatSpecs, seedFromId } from '@/domain/format';
 import { Suminagashi } from '@/ink/Suminagashi';
+import { useSightings } from '@/state/SightingsContext';
 import { useCardexData } from '@/state/useCardexData';
 import { themedStyles } from '@/theme/theme';
 import { tokens } from '@/theme/tokens';
@@ -20,7 +26,13 @@ export default function CardScreen() {
   const styles = useStyles();
   const { generationId } = useLocalSearchParams<{ generationId: string }>();
   const { catalog, sightings } = useCardexData();
+  const { remove } = useSightings();
   const { width } = useWindowDimensions();
+  // A captura cujas opções estão abertas, e se o painel já está pedindo a confirmação.
+  const [chosen, setChosen] = useState<Sighting | null>(null);
+  const [confirming, setConfirming] = useState(false);
+  const [deleting, setDeleting] = useState(false);
+  const [deleteMessage, setDeleteMessage] = useState<string | null>(null);
   const ref = generationId ? getGenerationRef(catalog, generationId) : undefined;
 
   if (!ref) {
@@ -39,9 +51,44 @@ export default function CardScreen() {
   const photo = Math.round(hero * 0.6);
   const specs = formatSpecs(generation.specs);
 
+  function openOptions(sighting: Sighting) {
+    setChosen(sighting);
+    setConfirming(false);
+    setDeleteMessage(null);
+  }
+
+  function closeOptions() {
+    if (deleting) return;
+    setChosen(null);
+  }
+
+  async function confirmDelete() {
+    if (!chosen) return;
+    setDeleting(true);
+    setDeleteMessage(null);
+    try {
+      await remove(chosen.id);
+      setChosen(null);
+    } catch (error) {
+      setDeleteMessage(
+        error instanceof DeleteRefusedError
+          ? 'O Supabase ainda não deixa apagar capturas: falta rodar o SQL de permissão no painel.'
+          : 'Não foi possível deletar a foto. Verifique a conexão e tente de novo.',
+      );
+    } finally {
+      setDeleting(false);
+    }
+  }
+
   return (
     <Screen eyebrow={`${brand.name} · ${model.name}`} title={generation.name} scroll onBack={() => router.back()}>
-      <View style={[styles.hero, { width: hero, height: hero }]}>
+      <Pressable
+        style={[styles.hero, { width: hero, height: hero }]}
+        disabled={!latest}
+        onPress={latest ? () => openOptions(latest) : undefined}
+        accessibilityRole={latest ? 'button' : undefined}
+        accessibilityLabel={latest ? 'Opções da foto' : undefined}
+      >
         {latest ? (
           <>
             <View style={StyleSheet.absoluteFill} pointerEvents="none">
@@ -67,7 +114,7 @@ export default function CardScreen() {
             ???
           </AppText>
         )}
-      </View>
+      </Pressable>
 
       <View style={styles.meta}>
         <AppText variant="caption" muted>
@@ -102,7 +149,13 @@ export default function CardScreen() {
           </AppText>
         ) : (
           captures.map((s) => (
-            <View key={s.id} style={styles.capture}>
+            <Pressable
+              key={s.id}
+              style={({ pressed }) => [styles.capture, pressed && styles.pressed]}
+              onPress={() => openOptions(s)}
+              accessibilityRole="button"
+              accessibilityLabel={`Opções da captura de ${formatDate(s.takenAt)}`}
+            >
               <Image
                 source={photoSource(s.photoUri)}
                 style={styles.thumb}
@@ -115,10 +168,37 @@ export default function CardScreen() {
                   {SOURCE_LABEL[s.source]}
                 </AppText>
               </View>
-            </View>
+            </Pressable>
           ))
         )}
       </View>
+
+      <Sheet visible={chosen !== null} title={chosen ? `Captura de ${formatDate(chosen.takenAt)}` : ''} onClose={closeOptions}>
+        {confirming ? (
+          <>
+            <AppText>
+              {captures.length === 1
+                ? 'A foto e a captura serão apagadas. Era a única: o carro volta a "???" e sai do progresso. Não dá para desfazer.'
+                : 'A foto e a captura serão apagadas. Não dá para desfazer.'}
+            </AppText>
+            <View style={styles.confirmActions}>
+              <View style={styles.confirmAction}>
+                <Button label="Cancelar" variant="outline" onPress={closeOptions} disabled={deleting} />
+              </View>
+              <View style={styles.confirmAction}>
+                <Button label="Deletar" onPress={() => void confirmDelete()} loading={deleting} disabled={deleting} />
+              </View>
+            </View>
+          </>
+        ) : (
+          <SheetAction title="Deletar foto" detail="Apaga a foto e esta captura do carro." onPress={() => setConfirming(true)} />
+        )}
+        {deleteMessage ? (
+          <View style={styles.notice} accessibilityRole="alert">
+            <AppText variant="caption">{deleteMessage}</AppText>
+          </View>
+        ) : null}
+      </Sheet>
     </Screen>
   );
 }
@@ -168,4 +248,14 @@ const useStyles = themedStyles((theme) => ({
     backgroundColor: theme.colors.block,
   },
   captureText: { flex: 1, gap: 2 },
+  pressed: { opacity: 0.6 },
+  confirmActions: { flexDirection: 'row', gap: tokens.space.sm },
+  confirmAction: { flex: 1 },
+  notice: {
+    padding: tokens.space.md,
+    borderRadius: tokens.radii.sm,
+    borderWidth: tokens.border,
+    borderColor: theme.colors.hairline,
+    backgroundColor: theme.colors.surface,
+  },
 }));
