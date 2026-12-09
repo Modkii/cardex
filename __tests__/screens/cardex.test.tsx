@@ -1,4 +1,4 @@
-import { act, fireEvent, screen, waitFor } from '@testing-library/react-native';
+import { act, fireEvent, screen, waitFor, within } from '@testing-library/react-native';
 import CardexScreen from '../../src/app/(tabs)/index';
 import type { LiveInkBackdropProps } from '../../src/ink/LiveInkBackdrop';
 import { INK_PLATES } from '../../src/ink/plates';
@@ -6,6 +6,8 @@ import { SCENE_DATA } from '../../src/scene/data';
 import { sceneLayout } from '../../src/scene/sceneConfig';
 import { AUTO_ADVANCE_MS } from '../../src/scene/useAutoAdvance';
 import { loadVehicles } from '../../src/scene/vehicles';
+import { emptyShowroom, placeCard } from '../../src/showroom/showroom';
+import { SHOWROOM_LOAD_FAILED, SHOWROOM_SAVE_FAILED } from '../../src/state/useShowroom';
 import { makeSighting, renderWithProviders } from '../../src/test/providers';
 
 const mockPush = jest.fn();
@@ -103,9 +105,9 @@ describe('cena de pontos na tela Cardex', () => {
     await renderWithProviders(<CardexScreen />);
     expect(await screen.findByText('KOENIGSEGG JESKO')).toBeTruthy();
     expect(screen.getByText('HIPERCARRO')).toBeTruthy();
-    // A palavra "toque" saiu do rótulo; o toque continua valendo (teste abaixo).
-    expect(screen.queryByText(/toque/i)).toBeNull();
-    expect(screen.getByLabelText('Koenigsegg Jesko, Hipercarro. Trocar de veículo.')).toBeTruthy();
+    // A palavra "toque" saiu do rótulo da cena; o toque continua valendo (teste abaixo).
+    const scene = screen.getByLabelText('Koenigsegg Jesko, Hipercarro. Trocar de veículo.');
+    expect(within(scene).queryByText(/toque/i)).toBeNull();
   });
 
   test('o toque na cena leva ao próximo veículo, e do último volta ao primeiro', async () => {
@@ -283,14 +285,115 @@ describe('legenda da cena', () => {
   });
 });
 
-describe('badges na tela Cardex', () => {
-  test('um espaço reservado por coleção com carros, sem nenhum badge conquistado', async () => {
+describe('showroom na tela Cardex', () => {
+  const porscheAt = (index: number) => placeCard(emptyShowroom(), index, 'porsche-911-993');
+
+  test('no lugar dos badges: 15 espaços vazios e como usar', async () => {
     await renderWithProviders(<CardexScreen />);
-    expect(await screen.findByText('BADGES')).toBeTruthy();
-    // O catálogo de teste tem 4 coleções; uma delas não tem carros e fica sem espaço.
-    expect(screen.getAllByTestId(/^badge-slot-/)).toHaveLength(3);
-    expect(screen.getByLabelText('Espaço reservado para o badge da coleção Esportivos dos anos 90')).toBeTruthy();
-    expect(screen.queryByTestId('badge-slot-vazia')).toBeNull();
-    expect(screen.queryByText(/conquistad/i)).toBeNull();
+    expect(await screen.findByText('SHOWROOM')).toBeTruthy();
+    expect(screen.queryByText('BADGES')).toBeNull();
+    await waitFor(() => expect(screen.getAllByLabelText(/^Espaço \d+ da showroom, vazio$/)).toHaveLength(15));
+    expect(screen.getByText(/Segure um card para trocar ou retirar/)).toBeTruthy();
+  });
+
+  test('tocar num espaço vazio abre os seus cards; escolher um põe ele no espaço e guarda', async () => {
+    const set = jest.fn(async () => undefined);
+    await renderWithProviders(<CardexScreen />, {
+      sightings: [makeSighting({ generationId: 'ferrari-f40-f40' }), makeSighting({ generationId: 'porsche-911-993' })],
+      showroom: { set },
+    });
+    await fireEvent.press(await screen.findByLabelText('Espaço 1 da showroom, vazio'));
+    expect(screen.getByText('ESCOLHER CARD')).toBeTruthy();
+    expect(screen.getByLabelText('Escolher Porsche 911 993')).toBeTruthy();
+    expect(screen.queryByLabelText('Escolher Lamborghini Diablo VT')).toBeNull(); // não capturado
+    await fireEvent.press(screen.getByLabelText('Escolher Ferrari F40'));
+    expect(set).toHaveBeenCalledWith('u1', placeCard(emptyShowroom(), 0, 'ferrari-f40-f40'));
+    expect(screen.getByLabelText('Ferrari F40, na showroom')).toBeTruthy();
+    expect(screen.queryByText('ESCOLHER CARD')).toBeNull();
+  });
+
+  test('tocar num card da showroom abre o card', async () => {
+    await renderWithProviders(<CardexScreen />, {
+      sightings: [makeSighting({ generationId: 'porsche-911-993' })],
+      showroom: { get: async () => porscheAt(4) },
+    });
+    await fireEvent.press(await screen.findByLabelText('Porsche 911 993, na showroom'));
+    expect(mockPush).toHaveBeenCalledWith({ pathname: '/card/[generationId]', params: { generationId: 'porsche-911-993' } });
+  });
+
+  test('segurar um card mostra trocar e retirar; retirar deixa o espaço vazio e guarda', async () => {
+    const set = jest.fn(async () => undefined);
+    await renderWithProviders(<CardexScreen />, {
+      sightings: [makeSighting({ generationId: 'porsche-911-993' })],
+      showroom: { get: async () => porscheAt(4), set },
+    });
+    await fireEvent(await screen.findByLabelText('Porsche 911 993, na showroom'), 'longPress');
+    expect(screen.getByText('Trocar por outro')).toBeTruthy();
+    await fireEvent.press(screen.getByText('Retirar da showroom'));
+    expect(set).toHaveBeenCalledWith('u1', emptyShowroom());
+    expect(screen.getByLabelText('Espaço 5 da showroom, vazio')).toBeTruthy();
+    expect(mockPush).not.toHaveBeenCalled();
+  });
+
+  test('trocar por outro mostra os outros cards e põe o escolhido no mesmo espaço', async () => {
+    const set = jest.fn(async () => undefined);
+    await renderWithProviders(<CardexScreen />, {
+      sightings: [makeSighting({ generationId: 'porsche-911-993' }), makeSighting({ generationId: 'ferrari-f40-f40' })],
+      showroom: { get: async () => porscheAt(4), set },
+    });
+    await fireEvent(await screen.findByLabelText('Porsche 911 993, na showroom'), 'longPress');
+    await fireEvent.press(screen.getByText('Trocar por outro'));
+    expect(screen.getByText('TROCAR PORSCHE 911 993')).toBeTruthy();
+    expect(screen.queryByLabelText('Escolher Porsche 911 993')).toBeNull();
+    await fireEvent.press(screen.getByLabelText('Escolher Ferrari F40'));
+    expect(set).toHaveBeenCalledWith('u1', placeCard(emptyShowroom(), 4, 'ferrari-f40-f40'));
+    expect(screen.getByLabelText('Ferrari F40, na showroom')).toBeTruthy();
+  });
+
+  test('sem cards capturados, a lista explica que é preciso capturar antes', async () => {
+    await renderWithProviders(<CardexScreen />);
+    await fireEvent.press(await screen.findByLabelText('Espaço 1 da showroom, vazio'));
+    expect(screen.getByText('Você ainda não tem cards. Capture um carro para colocá-lo na showroom.')).toBeTruthy();
+  });
+
+  test('um card guardado que não está mais na sua Cardex deixa o espaço vazio', async () => {
+    await renderWithProviders(<CardexScreen />, { showroom: { get: async () => porscheAt(0) } });
+    await waitFor(() => expect(screen.getAllByLabelText(/^Espaço \d+ da showroom, vazio$/)).toHaveLength(15));
+    expect(screen.queryByLabelText(/na showroom$/)).toBeNull();
+  });
+
+  test('se não der para guardar, o espaço volta a ficar vazio e aparece o aviso', async () => {
+    await renderWithProviders(<CardexScreen />, {
+      sightings: [makeSighting({ generationId: 'porsche-911-993' })],
+      showroom: {
+        set: async () => {
+          throw new Error('Supabase: guardar a showroom: offline');
+        },
+      },
+    });
+    await fireEvent.press(await screen.findByLabelText('Espaço 1 da showroom, vazio'));
+    await fireEvent.press(screen.getByLabelText('Escolher Porsche 911 993'));
+    expect(await screen.findByText(SHOWROOM_SAVE_FAILED)).toBeTruthy();
+    expect(screen.getByLabelText('Espaço 1 da showroom, vazio')).toBeTruthy();
+  });
+
+  test('se a showroom não carregar, os espaços não mudam e dá para carregar de novo', async () => {
+    let fail = true;
+    await renderWithProviders(<CardexScreen />, {
+      sightings: [makeSighting({ generationId: 'porsche-911-993' })],
+      showroom: {
+        get: async () => {
+          if (fail) throw new Error('offline');
+          return porscheAt(2);
+        },
+      },
+    });
+    expect(await screen.findByText(SHOWROOM_LOAD_FAILED)).toBeTruthy();
+    await fireEvent.press(screen.getByLabelText('Espaço 1 da showroom, vazio'));
+    expect(screen.queryByText('ESCOLHER CARD')).toBeNull();
+    fail = false;
+    await fireEvent.press(screen.getByText('CARREGAR DE NOVO'));
+    expect(await screen.findByLabelText('Porsche 911 993, na showroom')).toBeTruthy();
+    expect(screen.queryByText(SHOWROOM_LOAD_FAILED)).toBeNull();
   });
 });

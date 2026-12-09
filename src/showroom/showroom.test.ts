@@ -1,5 +1,7 @@
+import type { GenerationRef } from '../domain/types';
 import {
   SHOWROOM_SIZE,
+  cardName,
   emptyShowroom,
   parseShowroom,
   pickableCards,
@@ -74,6 +76,16 @@ describe('showroom', () => {
     expect(removeCard(slots, 0)).toEqual(at({ 1: 'b' }));
     expect(slots).toEqual(at({ 0: 'a', 1: 'b' }));
     expect(() => removeCard(slots, 15)).toThrow(RangeError);
+  });
+
+  test('cardName: marca, modelo e versão, sem repetir o nome do modelo', () => {
+    const ref = (brand: string, model: string, generation: string) =>
+      ({ brand: { name: brand }, model: { name: model }, generation: { name: generation } }) as GenerationRef;
+    expect(cardName(ref('Porsche', '911', '993'))).toBe('Porsche 911 993');
+    expect(cardName(ref('Lamborghini', 'Huracán', 'LP610-4'))).toBe('Lamborghini Huracán LP610-4');
+    // Sem "Ferrari F40 F40" (pendência da revisão de UI/UX).
+    expect(cardName(ref('Ferrari', 'F40', 'F40'))).toBe('Ferrari F40');
+    expect(cardName(ref('Ford', 'Mustang', 'Mustang GT'))).toBe('Ford Mustang GT');
   });
 
   test('pickableCards: os cards capturados que ainda não estão na showroom, na ordem recebida', () => {

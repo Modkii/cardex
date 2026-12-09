@@ -1,3 +1,5 @@
+import type { GenerationRef } from '../domain/types';
+
 /**
  * A showroom da tela Cardex: 15 espaços onde o usuário expõe os cards que quiser
  * (spec, seção 11.2, item 18). Cada espaço guarda o ID de uma versão, ou null.
@@ -54,4 +56,13 @@ export function removeCard(slots: ShowroomSlots, index: number): (string | null)
 export function pickableCards(owned: readonly string[], slots: ShowroomSlots): string[] {
   const shown = new Set(slots.filter((id): id is string => id !== null));
   return owned.filter((id) => !shown.has(id));
+}
+
+/** Nome do card na showroom: marca, modelo e versão, sem repetir o modelo (nada de "Ferrari F40 F40"). */
+export function cardName({ brand, model, generation }: GenerationRef): string {
+  const modelName = model.name.trim();
+  const version = generation.name.trim();
+  const lower = version.toLowerCase();
+  const repeats = lower === modelName.toLowerCase() || lower.startsWith(`${modelName.toLowerCase()} `);
+  return repeats ? `${brand.name} ${version}` : `${brand.name} ${modelName} ${version}`;
 }
