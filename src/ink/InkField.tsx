@@ -42,7 +42,14 @@ const FIELD_PARAMS: InkParams = {
 const NO_DROP: ChainDrop = { x: 0, y: 0, radius: 1, settled: true, pushers: [], pusherLive: [] };
 const CLOSED: InkState = { spread: 0, dropRadii: [0, 0, 0, 0] };
 
-function fieldUniforms(drop: ChainDrop | undefined, t: number, moving: boolean, color: string, seed: number): InkUniforms {
+function fieldUniforms(
+  drop: ChainDrop | undefined,
+  t: number,
+  moving: boolean,
+  color: string,
+  seed: number,
+  scale: number,
+): InkUniforms {
   'worklet';
   const d = drop ?? NO_DROP;
   return buildInkUniforms({
@@ -55,7 +62,8 @@ function fieldUniforms(drop: ChainDrop | undefined, t: number, moving: boolean, 
     colors: [color],
     seed,
     animated: moving,
-    sway: { amplitude: SWAY_AMP / DOWNSCALE, scale: SWAY_SCALE * DOWNSCALE },
+    // O balanço encolhe junto com a corrente, para a tinta pequena ser a mesma tinta, só menor.
+    sway: { amplitude: (SWAY_AMP * scale) / DOWNSCALE, scale: (SWAY_SCALE * DOWNSCALE) / scale },
     edge: 0.6 / DOWNSCALE,
   });
 }
@@ -80,6 +88,7 @@ export function InkField({ width, height, seed, active, scale, heroAt, opacity }
   const moving = active && !reduced;
   const chain = useMemo(() => inkChain({ width, height, seed, scale, heroAt }), [width, height, seed, scale, heroAt]);
   const color = theme.colors.ink;
+  const k = scale !== undefined && scale > 0 ? scale : 1;
 
   const clock = useSharedValue(0);
   const pending = useSharedValue(0);
@@ -95,10 +104,10 @@ export function InkField({ width, height, seed, active, scale, heroAt, opacity }
   }, [frame, moving]);
 
   // Um uniform por vaga da corrente (o número de hooks não pode mudar com o tamanho da tela).
-  const u0 = useDerivedValue(() => fieldUniforms(chain[0], reduced ? Number.POSITIVE_INFINITY : clock.value, moving, color, seed));
-  const u1 = useDerivedValue(() => fieldUniforms(chain[1], reduced ? Number.POSITIVE_INFINITY : clock.value, moving, color, seed + 1));
-  const u2 = useDerivedValue(() => fieldUniforms(chain[2], reduced ? Number.POSITIVE_INFINITY : clock.value, moving, color, seed + 2));
-  const u3 = useDerivedValue(() => fieldUniforms(chain[3], reduced ? Number.POSITIVE_INFINITY : clock.value, moving, color, seed + 3));
+  const u0 = useDerivedValue(() => fieldUniforms(chain[0], reduced ? Number.POSITIVE_INFINITY : clock.value, moving, color, seed, k));
+  const u1 = useDerivedValue(() => fieldUniforms(chain[1], reduced ? Number.POSITIVE_INFINITY : clock.value, moving, color, seed + 1, k));
+  const u2 = useDerivedValue(() => fieldUniforms(chain[2], reduced ? Number.POSITIVE_INFINITY : clock.value, moving, color, seed + 2, k));
+  const u3 = useDerivedValue(() => fieldUniforms(chain[3], reduced ? Number.POSITIVE_INFINITY : clock.value, moving, color, seed + 3, k));
   const slots = [u0, u1, u2, u3].slice(0, MAX_CHAIN);
 
   const effect = inkEffect();
@@ -128,7 +137,7 @@ export function InkField({ width, height, seed, active, scale, heroAt, opacity }
           const drop = chain[index];
           if (!drop) return null;
           // Só a região que a gota alcança, com folga para o empurrão das outras e o balanço.
-          const reach = (drop.radius * 1.5 + SWAY_AMP) / DOWNSCALE;
+          const reach = (drop.radius * 1.5 + SWAY_AMP * k) / DOWNSCALE;
           return (
             <Rect
               key={index}

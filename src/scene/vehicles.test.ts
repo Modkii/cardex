@@ -26,8 +26,9 @@ describe('ciclo da cena', () => {
   });
 
   test('positionLabel', () => {
-    expect(positionLabel(0, 2)).toBe('1 / 2 · toque');
-    expect(positionLabel(4, 5)).toBe('5 / 5 · toque');
+    // Só a posição: a palavra "toque" saiu do rótulo (o toque continua trocando de veículo).
+    expect(positionLabel(0, 2)).toBe('1 / 2');
+    expect(positionLabel(4, 5)).toBe('5 / 5');
   });
 });
 

@@ -1,17 +1,19 @@
 /**
  * A cena de pontos do topo da tela Cardex (spec, seção 10).
  *
- * Um veículo feito de 5.000 pontos brancos sobre anéis de suminagashi em
- * perspectiva. Um toque desfaz o veículo e os mesmos pontos formam o próximo
- * do ciclo.
+ * Um veículo feito de 5.000 pontos sobre anéis de suminagashi em perspectiva,
+ * com a tinta do portfólio no céu, atrás dele. Um toque desfaz o veículo e os
+ * mesmos pontos formam o próximo do ciclo; sem toque, a troca acontece sozinha
+ * a cada alguns segundos (`useAutoAdvance.ts`), enquanto a cena está à vista.
  *
- * O desenho é do Skia, numa cena de 390 × 330 escalada pela largura: o chão é
- * um shader (`groundShader.ts`) num canvas; por cima, em outro canvas, a
- * silhueta do carro em preto esconde a tinta que passa atrás dele e os pontos
- * são um Atlas (um sprite de ponto e uma transformação por ponto). O JS só
- * cuida do tempo: um worklet avança o
- * relógio do chão a cada quadro e, durante a troca, recalcula a posição dos
- * pontos (`morph.ts`) e regrava as transformações no lugar.
+ * O desenho é do Skia, numa cena de 390 × 330 escalada pela largura. De trás
+ * para a frente: a tinta do céu (`InkField`), que some no fundo antes do chão;
+ * o chão, um shader (`groundShader.ts`) num canvas; e, em outro canvas, a
+ * silhueta do carro na cor do fundo, que esconde a tinta que passa atrás dele,
+ * e os pontos, um Atlas (um sprite de ponto e uma transformação por ponto). O
+ * JS só cuida do tempo: um worklet avança o relógio do chão a cada quadro e,
+ * durante a troca, recalcula a posição dos pontos (`morph.ts`) e regrava as
+ * transformações no lugar.
  */
 import {
   Atlas,
@@ -29,8 +31,9 @@ import {
   type SkRect,
   type SkRuntimeEffect,
 } from '@shopify/react-native-skia';
+import { LinearGradient } from 'expo-linear-gradient';
 import { useIsFocused } from 'expo-router';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { PixelRatio, Pressable, StyleSheet, View, type GestureResponderEvent } from 'react-native';
 import {
   Easing,
@@ -42,18 +45,22 @@ import {
 } from 'react-native-reanimated';
 
 import { AppText } from '@/components/AppText';
+import { InkField } from '@/ink/InkField';
 import { themedStyles, useTheme } from '@/theme/theme';
 import { tokens } from '@/theme/tokens';
 
 import { SCENE_DATA } from './data';
-import { GROUND_SKSL, groundUniforms } from './groundShader';
+import { GROUND_SKSL, groundUniforms, inkRgb } from './groundShader';
 import { MORPH_SECONDS, morphStep, planMorph, silhouetteOpacity } from './morph';
-import { DOT_COUNT, DOT_RADIUS, sceneLayout } from './sceneConfig';
+import { DOT_COUNT, DOT_RADIUS, SKY, sceneLayout, skyLayout } from './sceneConfig';
+import { autoAdvanceEnabled, useAppActive, useAutoAdvance } from './useAutoAdvance';
 import { loadVehicles, nextIndex, positionLabel, type LoadedVehicle } from './vehicles';
 
 /** O maior ponto tem tamanho 1,12; o sprite é desenhado com folga para ele. */
 const MAX_DOT_SIZE = 1.2;
 const ATLAS_SAMPLING = { filter: FilterMode.Linear, mipmap: MipmapMode.None };
+/** A tinta do céu é o destaque da cena: um pouco mais visível que a de fundo das telas. */
+const SKY_INK_BOOST = 0.15;
 /** Quanto tempo a gota que o toque adianta leva para abrir. */
 const SURGE_MS = 1800;
 
@@ -130,7 +137,7 @@ function decodeSilhouette(png: string): SkImage | null {
   }
 }
 
-/** Pedido de troca que o toque deixa para o worklet atender no quadro seguinte. */
+/** Pedido de troca que o toque (ou o intervalo) deixa para o worklet atender no quadro seguinte. */
 interface MorphRequest {
   id: number;
   index: number;
@@ -139,20 +146,30 @@ interface MorphRequest {
   phases: number[];
 }
 
-export function DotScene({ width }: { width: number }) {
+export interface DotSceneProps {
+  width: number;
+  /** false quando a cena saiu da vista (página rolada, painel por cima): pausa o movimento e a troca automática. */
+  visible?: boolean;
+}
+
+export function DotScene({ width, visible = true }: DotSceneProps) {
   const vehicles = sceneVehicles();
   const theme = useTheme();
   if (vehicles.length === 0 || width <= 0) return null;
   // O sprite dos pontos é pintado uma vez, na cor do tema: trocar de tema monta a cena de novo.
-  return <SceneCanvas key={theme.name} vehicles={vehicles} width={width} />;
+  return <SceneCanvas key={theme.name} vehicles={vehicles} width={width} visible={visible} />;
 }
 
-function SceneCanvas({ vehicles, width }: { vehicles: LoadedVehicle[]; width: number }) {
+function SceneCanvas({ vehicles, width, visible }: { vehicles: LoadedVehicle[]; width: number; visible: boolean }) {
   const theme = useTheme();
   const styles = useStyles();
   const layout = sceneLayout(width);
+  const sky = skyLayout(width);
   const focused = useIsFocused();
+  const appActive = useAppActive();
   const reducedMotion = useReducedMotion();
+  /** A cena está na tela, na frente do usuário. */
+  const showing = focused && visible && appActive;
   const [index, setIndex] = useState(0);
   const [previous, setPrevious] = useState(0);
 
@@ -225,11 +242,12 @@ function SceneCanvas({ vehicles, width }: { vehicles: LoadedVehicle[]; width: nu
   }, true);
 
   useEffect(() => {
-    frame.setActive(focused);
-  }, [focused, frame]);
+    frame.setActive(showing);
+  }, [showing, frame]);
 
   const pixel = 1 / pixelsPerUnit;
-  const uniforms = useDerivedValue(() => groundUniforms(seconds.value, surge.value, pixel));
+  const ink = useMemo(() => inkRgb(theme.colors.ink), [theme.colors.ink]);
+  const uniforms = useDerivedValue(() => groundUniforms(seconds.value, surge.value, pixel, ink));
   const previousOpacity = useDerivedValue(() => silhouetteOpacity(progress.value).previous);
   const currentOpacity = useDerivedValue(() => silhouetteOpacity(progress.value).current);
 
@@ -250,13 +268,17 @@ function SceneCanvas({ vehicles, width }: { vehicles: LoadedVehicle[]; width: nu
       y,
       phases: [Math.random() * 6.2832, Math.random() * 6.2832, Math.random() * 6.2832, Math.random() * 6.2832],
     };
-    // Cada toque adianta uma gota no chão.
+    // Cada troca adianta uma gota no chão.
     if (!reducedMotion) {
       surge.value = withTiming(requestCount.current, { duration: SURGE_MS, easing: Easing.out(Easing.cubic) });
     }
     setPrevious(index);
     setIndex(next);
   }
+
+  // Sem toque, o próximo veículo entra sozinho; cada troca (do toque ou do intervalo) recomeça a contagem.
+  const autoAdvance = autoAdvanceEnabled({ focused, visible, appActive, reducedMotion, count: vehicles.length });
+  useAutoAdvance(autoAdvance, index, () => handlePress());
 
   const previousImage = previous !== index ? silhouettes[previous] : null;
   const currentImage = silhouettes[index];
@@ -270,6 +292,28 @@ function SceneCanvas({ vehicles, width }: { vehicles: LoadedVehicle[]; width: nu
       accessibilityLabel={`${vehicle.name}, ${vehicle.classLabel}. Trocar de veículo.`}
       style={[styles.scene, { width: layout.width, height: layout.height }]}
     >
+      {/* O céu: a tinta do portfólio, que some no fundo antes de chegar ao chão. */}
+      <View style={[styles.sky, { width: sky.width, height: sky.height }]} pointerEvents="none">
+        <InkField
+          width={sky.width}
+          height={sky.height}
+          seed={SKY.seed}
+          active={showing}
+          scale={sky.inkScale}
+          heroAt={SKY.heroAt}
+          opacity={theme.inkOpacity + SKY_INK_BOOST}
+        />
+        <LinearGradient
+          colors={[theme.colors.bg, theme.colors.bgClear]}
+          style={[styles.skyTop, { height: sky.height * SKY.topFade }]}
+          pointerEvents="none"
+        />
+        <LinearGradient
+          colors={[theme.colors.bgClear, theme.colors.bg]}
+          style={[styles.skyFade, { top: sky.height * SKY.fadeFrom }]}
+          pointerEvents="none"
+        />
+      </View>
       {/* Dois canvases: o chão é redesenhado a cada quadro; o carro, só durante a troca. */}
       {effect !== null ? (
         <Canvas style={StyleSheet.absoluteFill} pointerEvents="none">
@@ -328,6 +372,9 @@ function SceneCanvas({ vehicles, width }: { vehicles: LoadedVehicle[]; width: nu
 
 const useStyles = themedStyles((theme) => ({
   scene: { backgroundColor: theme.colors.bg },
+  sky: { position: 'absolute', left: 0, top: 0, overflow: 'hidden' },
+  skyTop: { position: 'absolute', left: 0, right: 0, top: 0 },
+  skyFade: { position: 'absolute', left: 0, right: 0, bottom: 0 },
   label: {
     position: 'absolute',
     left: tokens.space.lg,

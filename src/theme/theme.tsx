@@ -15,6 +15,8 @@ export type ThemeName = 'dark' | 'light';
 
 export interface ThemeColors {
   bg: string;
+  /** O fundo com opacidade zero: ponta dos degradês que somem no fundo. */
+  bgClear: string;
   text: string;
   muted: string;
   /** Borda forte: botão de contorno, campo em foco, item selecionado. */
@@ -55,6 +57,7 @@ export const themes: Record<ThemeName, Theme> = {
     name: 'dark',
     colors: {
       bg: '#000000',
+      bgClear: 'rgba(0,0,0,0)',
       text: '#FFFFFF',
       muted: '#8E8E93',
       line: '#FFFFFF',
@@ -77,6 +80,7 @@ export const themes: Record<ThemeName, Theme> = {
     name: 'light',
     colors: {
       bg: '#FFFFFF',
+      bgClear: 'rgba(255,255,255,0)',
       text: '#1C1C1E',
       muted: '#6E6E73',
       line: '#1C1C1E',

@@ -1,6 +1,7 @@
 /**
  * Shader SkSL do chão da cena: anéis de suminagashi vistos em perspectiva,
- * feitos de pontos, e algumas estrelas ao fundo.
+ * feitos de pontos. O fundo é transparente e a tinta sai na cor do tema; o céu
+ * acima do carro é a tinta do portfólio (`InkField`), não este shader.
  *
  * A regra é a da tinta do app (`src/ink/inkShader.ts`): cada gota nova que cai
  * no centro empurra a tinta que já estava ali para fora, conservando a área.
@@ -36,6 +37,7 @@ uniform float2 uCenter;
 uniform float uRadius;
 uniform float uSquash;
 uniform float uPixel;
+uniform float3 uInk;
 
 const float RINGS = ${GROUND.rings.toFixed(1)};
 // Fração do meio de cada gota que é água, sem tinta (o anel é o resto).
@@ -43,8 +45,6 @@ const float WATER = 0.36;
 // Lado da célula da grade de nascimento e raio do ponto, em unidades da cena.
 const float CELL = 5.2;
 const float DOT = 0.6;
-const float STAR_CELL = 20.0;
-const float STAR_LIMIT = 150.0;
 
 // Hash sem seno (Dave Hoskins, MIT): três números em [0, 1) por célula.
 float3 hash32(float2 p) {
@@ -53,21 +53,8 @@ float3 hash32(float2 p) {
   return fract((p3.xxy + p3.yzz) * p3.zyx);
 }
 
-// Uma estrela em pouco mais da metade das células do céu, piscando devagar.
-float stars(float2 xy) {
-  if (xy.y > STAR_LIMIT) return 0.0;
-  float2 cell = floor(xy / STAR_CELL);
-  float3 h = hash32(cell + float2(7.0, 113.0));
-  if (h.z > 0.55) return 0.0;
-  float3 k = hash32(cell + float2(91.0, 17.0));
-  float2 pos = (cell + 0.1 + 0.8 * h.xy) * STAR_CELL;
-  float radius = 0.7 * (0.4 + 0.8 * k.x);
-  float twinkle = 0.35 + 0.65 * (0.5 + 0.5 * sin(uTime * (0.3 + 0.9 * k.y) + 6.2832 * k.z));
-  return twinkle * (1.0 - smoothstep(radius - 0.5 * uPixel, radius + 0.5 * uPixel, distance(xy, pos)));
-}
-
 half4 main(float2 xy) {
-  float ink = stars(xy);
+  float ink = 0.0;
 
   // Balanço da água: o chão inteiro ondula devagar.
   float2 q = xy;
@@ -112,9 +99,22 @@ half4 main(float2 xy) {
       }
     }
   }
-  return half4(half3(ink), 1.0);
+  // Cor já multiplicada pela opacidade: onde não há ponto, nada é pintado.
+  return half4(half3(uInk) * half(ink), half(ink));
 }
 `;
+
+/**
+ * Cor do tema ("#RRGGBB" ou "#RGB") como r, g, b de 0 a 1, para o uniform
+ * `uInk`. Cor em outro formato vira branco, para a tinta não sumir.
+ */
+export function inkRgb(color: string): number[] {
+  const short = /^#([0-9a-f])([0-9a-f])([0-9a-f])$/i.exec(color);
+  const long = /^#([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(color);
+  const parts = long ? long.slice(1) : short ? short.slice(1).map((c) => c + c) : null;
+  if (parts === null) return [1, 1, 1];
+  return parts.map((part) => parseInt(part, 16) / 255);
+}
 
 // `type`, não `interface`: o Skia pede um objeto indexável pelo nome do uniform.
 export type GroundUniforms = {
@@ -124,14 +124,16 @@ export type GroundUniforms = {
   uRadius: number;
   uSquash: number;
   uPixel: number;
+  uInk: number[];
 };
 
 /**
  * Uniforms de um quadro. `seconds` é o tempo da cena, `surge` quantas gotas os
- * toques adiantaram e `pixel` o tamanho de um pixel do aparelho em unidades da
- * cena (para a borda dos pontos ficar nítida).
+ * toques adiantaram, `pixel` o tamanho de um pixel do aparelho em unidades da
+ * cena (para a borda dos pontos ficar nítida) e `ink` a cor da tinta (r, g, b
+ * de 0 a 1).
  */
-export function groundUniforms(seconds: number, surge: number, pixel: number): GroundUniforms {
+export function groundUniforms(seconds: number, surge: number, pixel: number, ink: number[]): GroundUniforms {
   'worklet';
   return {
     uClock: seconds / GROUND.period + surge,
@@ -140,5 +142,6 @@ export function groundUniforms(seconds: number, surge: number, pixel: number): G
     uRadius: GROUND.radius,
     uSquash: GROUND.squash,
     uPixel: pixel,
+    uInk: ink,
   };
 }

@@ -1,5 +1,6 @@
-import { fireEvent, screen, waitFor } from '@testing-library/react-native';
+import { act, fireEvent, screen, waitFor } from '@testing-library/react-native';
 import CardexScreen from '../../src/app/(tabs)/index';
+import { AUTO_ADVANCE_MS } from '../../src/scene/useAutoAdvance';
 import { makeSighting, renderWithProviders } from '../../src/test/providers';
 
 const mockPush = jest.fn();
@@ -73,7 +74,9 @@ describe('cena de pontos na tela Cardex', () => {
     await renderWithProviders(<CardexScreen />);
     expect(await screen.findByText('KOENIGSEGG JESKO')).toBeTruthy();
     expect(screen.getByText('HIPERCARRO')).toBeTruthy();
-    expect(screen.getByText('1 / 2 · TOQUE')).toBeTruthy();
+    expect(screen.getByText('1 / 2')).toBeTruthy();
+    // A palavra "toque" saiu do rótulo; o toque continua valendo (teste abaixo).
+    expect(screen.queryByText(/toque/i)).toBeNull();
     expect(screen.getByLabelText('Koenigsegg Jesko, Hipercarro. Trocar de veículo.')).toBeTruthy();
   });
 
@@ -82,11 +85,66 @@ describe('cena de pontos na tela Cardex', () => {
     await fireEvent.press(await screen.findByLabelText(/Trocar de veículo/));
     expect(screen.getByText('FORD BRONCO')).toBeTruthy();
     expect(screen.getByText('OFF-ROAD')).toBeTruthy();
-    expect(screen.getByText('2 / 2 · TOQUE')).toBeTruthy();
+    expect(screen.getByText('2 / 2')).toBeTruthy();
     expect(screen.queryByText('KOENIGSEGG JESKO')).toBeNull();
     await fireEvent.press(screen.getByLabelText(/Trocar de veículo/));
     expect(screen.getByText('KOENIGSEGG JESKO')).toBeTruthy();
-    expect(screen.getByText('1 / 2 · TOQUE')).toBeTruthy();
+    expect(screen.getByText('1 / 2')).toBeTruthy();
+  });
+
+  describe('troca automática', () => {
+    beforeEach(() => jest.useFakeTimers());
+    afterEach(() => jest.useRealTimers());
+
+    const wait = (ms: number) =>
+      act(async () => {
+        jest.advanceTimersByTime(ms);
+      });
+
+    test('depois do intervalo o veículo troca sozinho, e continua trocando', async () => {
+      await renderWithProviders(<CardexScreen />);
+      expect(await screen.findByText('KOENIGSEGG JESKO')).toBeTruthy();
+      await wait(AUTO_ADVANCE_MS - 50);
+      expect(screen.getByText('KOENIGSEGG JESKO')).toBeTruthy();
+      await wait(50);
+      expect(screen.getByText('FORD BRONCO')).toBeTruthy();
+      await wait(AUTO_ADVANCE_MS);
+      expect(screen.getByText('KOENIGSEGG JESKO')).toBeTruthy();
+    });
+
+    test('o toque continua trocando e recomeça a contagem', async () => {
+      await renderWithProviders(<CardexScreen />);
+      await screen.findByText('KOENIGSEGG JESKO');
+      await wait(AUTO_ADVANCE_MS - 100);
+      await fireEvent.press(screen.getByLabelText(/Trocar de veículo/));
+      expect(screen.getByText('FORD BRONCO')).toBeTruthy();
+      // O intervalo antigo venceria agora; o Bronco fica.
+      await wait(200);
+      expect(screen.getByText('FORD BRONCO')).toBeTruthy();
+      await wait(AUTO_ADVANCE_MS);
+      expect(screen.getByText('KOENIGSEGG JESKO')).toBeTruthy();
+    });
+
+    test('com a cena fora da vista (página rolada), nada troca; de volta ao topo, volta a trocar', async () => {
+      await renderWithProviders(<CardexScreen />);
+      await screen.findByText('KOENIGSEGG JESKO');
+      const scroll = (y: number) =>
+        fireEvent.scroll(screen.getByTestId('screen-scroll'), { nativeEvent: { contentOffset: { x: 0, y } } });
+      await scroll(900);
+      await wait(AUTO_ADVANCE_MS * 2);
+      expect(screen.getByText('KOENIGSEGG JESKO')).toBeTruthy();
+      await scroll(0);
+      await wait(AUTO_ADVANCE_MS);
+      expect(screen.getByText('FORD BRONCO')).toBeTruthy();
+    });
+
+    test('com o painel de captura aberto, nada troca por trás dele', async () => {
+      await renderWithProviders(<CardexScreen />);
+      await screen.findByText('KOENIGSEGG JESKO');
+      await fireEvent.press(screen.getByText('CAPTURAR'));
+      await wait(AUTO_ADVANCE_MS * 2);
+      expect(screen.getByText('KOENIGSEGG JESKO')).toBeTruthy();
+    });
   });
 
   test('a frase saiu; CAPTURAR abre o painel com Importar da biblioteca e Câmera', async () => {

@@ -56,7 +56,7 @@ export function nextIndex(index: number, count: number): number {
   return count > 0 ? (index + 1) % count : 0;
 }
 
-/** O rótulo do canto da cena, ex.: "1 / 5 · toque". */
+/** O rótulo do canto da cena, ex.: "1 / 5". */
 export function positionLabel(index: number, count: number): string {
-  return `${index + 1} / ${count} · toque`;
+  return `${index + 1} / ${count}`;
 }

@@ -1,6 +1,6 @@
 import { useRouter } from 'expo-router';
 import { useMemo, useState } from 'react';
-import { View, useWindowDimensions } from 'react-native';
+import { View, useWindowDimensions, type NativeScrollEvent, type NativeSyntheticEvent } from 'react-native';
 
 import { CaptureSheet } from '@/capture/CaptureSheet';
 import { getBrands, getGenerationsForBrand, getGenerationsForCollection } from '@/catalog/catalog';
@@ -12,6 +12,7 @@ import { Screen } from '@/components/Screen';
 import { Segmented } from '@/components/Segmented';
 import { formatProgress, progressFor } from '@/progress/progress';
 import { DotScene } from '@/scene/DotScene';
+import { sceneLayout } from '@/scene/sceneConfig';
 import { useCardexData } from '@/state/useCardexData';
 import { themedStyles } from '@/theme/theme';
 import { tokens } from '@/theme/tokens';
@@ -30,6 +31,13 @@ export default function CardexScreen() {
   const { catalog, captured, loading, error, reload } = useCardexData();
   const [tab, setTab] = useState<Tab>('brands');
   const [capturing, setCapturing] = useState(false);
+  const [sceneInView, setSceneInView] = useState(true);
+
+  // A cena só se mexe e troca de veículo sozinha enquanto está à vista: mais da metade dela na tela.
+  const sceneHeight = sceneLayout(width).height;
+  function handleScroll(event: NativeSyntheticEvent<NativeScrollEvent>) {
+    setSceneInView(event.nativeEvent.contentOffset.y < sceneHeight * 0.5);
+  }
 
   const allIds = useMemo(() => catalog.models.flatMap((m) => m.generations.map((g) => g.id)), [catalog]);
   const overall = progressFor(allIds, captured);
@@ -48,10 +56,11 @@ export default function CardexScreen() {
       title={title}
       scroll
       tabs
+      onScroll={handleScroll}
       top={
         <>
-          {/* Cena de pontos: um toque troca o veículo (spec, seção 10). */}
-          <DotScene width={width} />
+          {/* Cena de pontos: um toque troca o veículo, e ela troca sozinha de tempos em tempos (spec, seção 10). */}
+          <DotScene width={width} visible={sceneInView && !capturing} />
           <View style={styles.hero}>
             <Button label="Capturar" size="large" onPress={() => setCapturing(true)} />
           </View>

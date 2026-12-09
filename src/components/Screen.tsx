@@ -71,6 +71,7 @@ export function Screen({
       <SafeAreaView style={styles.fill} edges={['top', 'left', 'right']}>
         {scroll ? (
           <ScrollView
+            testID="screen-scroll"
             contentContainerStyle={[styles.scroll, { paddingBottom: bottomSpace }]}
             keyboardShouldPersistTaps="handled"
             onScroll={onScroll}
