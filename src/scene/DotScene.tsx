@@ -17,6 +17,7 @@
  */
 import {
   Atlas,
+  BlendColor,
   Canvas,
   Fill,
   FilterMode,
@@ -335,7 +336,9 @@ function SceneCanvas({ vehicles, width, visible }: { vehicles: LoadedVehicle[]; 
               height={previousBox.height}
               fit="fill"
               opacity={previousOpacity}
-            />
+            >
+              <BlendColor color={theme.colors.bg} mode="srcIn" />
+            </Image>
           ) : null}
           {currentImage ? (
             <Image
@@ -346,7 +349,10 @@ function SceneCanvas({ vehicles, width, visible }: { vehicles: LoadedVehicle[]; 
               height={currentBox.height}
               fit="fill"
               opacity={previous !== index ? currentOpacity : 1}
-            />
+            >
+              {/* O recorte é gravado em preto; aqui ele toma a cor do fundo do tema. */}
+              <BlendColor color={theme.colors.bg} mode="srcIn" />
+            </Image>
           ) : null}
           {resources !== null ? (
             <Atlas image={resources.sprite} sprites={resources.sprites} transforms={transforms} sampling={ATLAS_SAMPLING} />

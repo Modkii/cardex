@@ -26,6 +26,7 @@ jest.mock('@shopify/react-native-skia', () => {
     Canvas: View,
     Fill: Noop,
     Rect: Noop,
+    BlendColor: Noop,
     Shader: Noop,
     Group: Noop,
     Image: Noop,

@@ -10,6 +10,7 @@ import { Button } from '@/components/Button';
 import { Divider } from '@/components/Divider';
 import { RarityBadge } from '@/components/RarityBadge';
 import { Screen } from '@/components/Screen';
+import { Segmented } from '@/components/Segmented';
 import { Sheet, SheetAction } from '@/components/Sheet';
 import { photoSource } from '@/data/photoSource';
 import { useServices } from '@/data/services';
@@ -19,11 +20,16 @@ import { rarestSighting } from '@/progress/progress';
 import { authErrorMessage, useAuth } from '@/state/AuthContext';
 import { useCardexData } from '@/state/useCardexData';
 import { useProfilePhoto } from '@/state/useProfilePhoto';
-import { themedStyles } from '@/theme/theme';
+import { themedStyles, useThemeControl, type ThemeName } from '@/theme/theme';
 import { tokens } from '@/theme/tokens';
 
 const REMOVED_LABEL = 'Removido do catálogo';
 export const PROFILE_GALLERY_DENIED = 'Permita o acesso à galeria nos Ajustes para escolher a foto de perfil.';
+
+const APPEARANCE: readonly { key: ThemeName; label: string }[] = [
+  { key: 'dark', label: 'Escuro' },
+  { key: 'light', label: 'Claro' },
+];
 
 export default function ProfileScreen() {
   const styles = useStyles();
@@ -31,6 +37,7 @@ export default function ProfileScreen() {
   const { storage } = useServices();
   const { catalog, sightings, loading, error } = useCardexData();
   const photo = useProfilePhoto();
+  const appearance = useThemeControl();
   // Sem nada carregado (carregando ou falhou), o total ainda não é conhecido.
   const totalUnknown = sightings.length === 0 && (loading || error);
   const [signOutError, setSignOutError] = useState<string | null>(null);
@@ -176,6 +183,16 @@ export default function ProfileScreen() {
             </View>
           ))
         )}
+      </View>
+
+      <Divider />
+
+      {/* A escolha vale na hora, em todas as telas, e fica guardada no aparelho. */}
+      <View style={styles.block}>
+        <AppText variant="label" uppercase muted>
+          Aparência
+        </AppText>
+        <Segmented options={APPEARANCE} value={appearance.name} onChange={appearance.setTheme} />
       </View>
 
       <Divider />

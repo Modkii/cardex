@@ -1,7 +1,9 @@
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import { fireEvent, screen, waitFor } from '@testing-library/react-native';
 import ProfileScreen from '../../src/app/(tabs)/profile';
 import { AuthError } from '../../src/data/AuthService';
 import { makeSighting, renderWithProviders } from '../../src/test/providers';
+import { THEME_KEY, ThemeProvider, themes } from '../../src/theme/theme';
 
 jest.mock('expo-router', () => ({
   useRouter: () => ({ push: jest.fn(), replace: jest.fn(), back: jest.fn() }),
@@ -119,15 +121,54 @@ describe('ProfileScreen · foto de perfil', () => {
 });
 
 describe('ProfileScreen · ordem dos blocos', () => {
-  test('conta, total de capturas, veículo mais raro, fora do catálogo e, por último, sair', async () => {
+  test('conta, total de capturas, veículo mais raro, fora do catálogo, aparência e, por último, sair', async () => {
     await renderWithProviders(<ProfileScreen />);
     await screen.findByText('gabriel@example.com');
     const tree = JSON.stringify(screen.toJSON());
-    const order = ['gabriel@example.com', 'TOTAL DE CAPTURAS', 'VEÍCULO MAIS RARO', 'FORA DO CATÁLOGO', 'SAIR'].map((text) =>
+    const order = ['gabriel@example.com', 'TOTAL DE CAPTURAS', 'VEÍCULO MAIS RARO', 'FORA DO CATÁLOGO', 'APARÊNCIA', 'SAIR'].map((text) =>
       tree.indexOf(`"${text}"`),
     );
     expect(order.every((position) => position >= 0)).toBe(true);
     expect([...order].sort((a, b) => a - b)).toEqual(order);
+  });
+});
+
+describe('ProfileScreen · aparência', () => {
+  beforeEach(async () => {
+    await AsyncStorage.clear();
+  });
+
+  const themed = (
+    <ThemeProvider>
+      <ProfileScreen />
+    </ThemeProvider>
+  );
+
+  test('mostra Escuro e Claro, com o tema em uso marcado (escuro, sem nada salvo)', async () => {
+    await renderWithProviders(themed);
+    expect(await screen.findByText('APARÊNCIA')).toBeTruthy();
+    expect(screen.getByRole('tab', { name: 'Escuro' }).props.accessibilityState).toEqual({ selected: true });
+    expect(screen.getByRole('tab', { name: 'Claro' }).props.accessibilityState).toEqual({ selected: false });
+  });
+
+  test('escolher Claro troca as cores da tela na hora e guarda a preferência', async () => {
+    await renderWithProviders(themed);
+    const email = await screen.findByText('gabriel@example.com');
+    expect(email).toHaveStyle({ color: themes.dark.colors.text });
+    await fireEvent.press(screen.getByRole('tab', { name: 'Claro' }));
+    expect(screen.getByRole('tab', { name: 'Claro' }).props.accessibilityState).toEqual({ selected: true });
+    expect(screen.getByText('gabriel@example.com')).toHaveStyle({ color: themes.light.colors.text });
+    await waitFor(async () => expect(await AsyncStorage.getItem(THEME_KEY)).toBe('light'));
+  });
+
+  test('a preferência guardada vale ao abrir de novo, e dá para voltar ao escuro', async () => {
+    await AsyncStorage.setItem(THEME_KEY, 'light');
+    await renderWithProviders(themed);
+    expect(await screen.findByText('gabriel@example.com')).toHaveStyle({ color: themes.light.colors.text });
+    expect(screen.getByRole('tab', { name: 'Claro' }).props.accessibilityState).toEqual({ selected: true });
+    await fireEvent.press(screen.getByRole('tab', { name: 'Escuro' }));
+    expect(screen.getByText('gabriel@example.com')).toHaveStyle({ color: themes.dark.colors.text });
+    await waitFor(async () => expect(await AsyncStorage.getItem(THEME_KEY)).toBe('dark'));
   });
 });
 
