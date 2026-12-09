@@ -1,15 +1,59 @@
 ﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações
+500;Topolino;1936–1955;Raro;;;;;;Topolino, ratinho em italiano, era o apelido do carro, que oficialmente se chamava Fiat 500.;fiat-500-topolino;Inclui as séries A, B e C.
+500;Nuova 500;1957–1975;Raro;;;;;;"Projetado por Dante Giacosa; o motor de dois cilindros, refrigerado a ar, fica atrás.";fiat-500-nuova-500;Os Fiat Abarth 595 e 695 estão na Abarth.
+500;500 (2007);2007–hoje;Comum;;;;;;Lançado 50 anos depois do Nuova 500, foi eleito Carro do Ano na Europa em 2008.;fiat-500-500-2007;Inclui o 500C, de teto de lona, e o 500e elétrico, de 2020. As versões Abarth estão na Abarth.
 8V;8V;1952–1954;Exótico;;;;;114;Teve carrocerias da própria Fiat e de estúdios como Zagato, Ghia e Vignale.;fiat-8v;
+600;600;1955–1969;Raro;;;;;;"Projetado por Dante Giacosa; também foi fabricado pela Seat, na Espanha, e pela Zastava, na Iugoslávia.";fiat-600;Inclui o 600 Multipla, de 1956, com seis lugares. Anos da produção na Itália.
+850;850;1964–1973;Raro;;;;;;O Spider foi desenhado por Giorgetto Giugiaro, na Bertone.;fiat-850;Junta sedã, Coupé e Spider. Anos aproximados.
 Dino;Dino;1966–1972;Épico;;;;;;Nasceu porque a Ferrari precisava fabricar 500 motores V6 para homologá-lo na Fórmula 2.;fiat-dino;"Inclui o Spider, da Pininfarina, e o Coupé, da Bertone; os dois usam o V6 da Ferrari Dino. Raridade é palpite."
 124 Sport Spider;124 Sport Spider;1966–1985;Raro;;;;;;Desenhado por Tom Tjaarda, na Pininfarina.;fiat-124-sport-spider;Inclui o 124 Abarth Rally de rua (1972–1975), feito para homologar o carro de rali. De 1982 a 1985, foi vendido como Pininfarina Spidereuropa.
+124;124;1966–1974;Raro;;;;;;Eleito Carro do Ano na Europa em 1967, serviu de base para o primeiro Lada, fabricado na União Soviética.;fiat-124;Junta sedã e perua. O 124 Sport Spider tem card próprio.
+128;128;1969–1985;Raro;;;;;;"Eleito Carro do Ano na Europa em 1970; o motor transversal com tração dianteira virou padrão nos carros pequenos.";fiat-128;Junta todas as carrocerias. Anos aproximados.
+Autobianchi A112;A112;1969–1986;Raro;;;;;;Teve versão Abarth, com motor de 58 cv e, depois, de 70 cv.;fiat-autobianchi-a112-a112;"É Autobianchi, marca do grupo Fiat; tire se quiser só Fiat. Inclui o A112 Abarth."
 X1/9;X1/9;1972–1989;Raro;;;;;;"Desenhado por Marcello Gandini na Bertone; o teto removível cabe no porta-malas da frente.";fiat-x1-9;De 1982 em diante, foi vendido como Bertone X1/9.
+126;126;1972–2000;Comum;;;;;;Na Polônia, onde foi fabricado até 2000, ganhou o apelido de Maluch, pequenino.;fiat-126;Inclui o Polski Fiat 126p, feito na Polônia.
 Lancia Stratos;Stratos HF;1973–1975;Exótico;;190;;;;Usa o V6 da Ferrari Dino e deu à Lancia o título de marcas do Mundial de Rali em 1974, 1975 e 1976.;fiat-lancia-stratos-stratos-hf;"É Lancia, marca do grupo Fiat desde 1969; tire se quiser só Fiat. Card do carro de rua, com cerca de 492 unidades, conforme a fonte; inclui o de rali."
+131;131;1974–1984;Raro;;;;;;O apelido Mirafiori vem da fábrica da Fiat em Turim, onde era feito.;fiat-131;O 131 Abarth Rally tem card próprio.
 131;Abarth Rally;1976–1981;Mítico;pista;;;;;Deu à Fiat o título de marcas do Mundial de Rali em 1977, 1978 e 1980.;fiat-131-abarth-rally;"Vendido como Fiat 131 Abarth Rally; deixei na Fiat por causa do nome. Inclui as cerca de 400 unidades de rua feitas para homologação."
+147;147;1976–1986;Raro;;;;;;"Primeiro carro da fábrica de Betim (MG), inaugurada em 1976; em 1979, ganhou versão a álcool, a primeira feita em série no Brasil.";fiat-147;Versão brasileira do Fiat 127 italiano, que não tem card próprio. Junta Spazio, Rallye e a picape. Panorama e Oggi têm card próprio. Anos aproximados.
+Fiorino;Fiorino;1977–hoje;Comum;;;;;;;fiat-fiorino;Junta as gerações feitas sobre o 127, o 147 e o Uno, como furgão e picape. Anos aproximados.
+Ritmo;Ritmo;1978–1988;Raro;;;;;;Na Inglaterra, onde se chamava Strada, ficou conhecido pelo comercial Handbuilt by Robots, de 1979.;fiat-ritmo;Vendido como Strada na Inglaterra e nos EUA. Inclui o Abarth 130 TC.
+Panorama;Panorama;1980–1986;Raro;;;;;;;fiat-panorama;Perua derivada do 147, feita no Brasil. Anos aproximados. Raridade é palpite.
+Panda;Panda;1980–hoje;Comum;;;;;;"O primeiro, de 1980, foi desenhado por Giorgetto Giugiaro; o de 2003 foi eleito Carro do Ano na Europa em 2004.";fiat-panda;Junta todas as gerações, inclusive as 4x4.
+Ducato;Ducato;1981–hoje;Comum;;;;;;;fiat-ducato;Van, muito usada como ambulância e motorhome. É a mesma van que o Peugeot Boxer e o Citroën Jumper. Junta todas as gerações. Anos aproximados.
 Lancia 037;037;1982–1986;Exótico;;205;;;;Em 1983, foi o último carro de tração traseira a ganhar o título de marcas do Mundial de Rali.;fiat-lancia-037-037;"É Lancia, marca do grupo Fiat desde 1969; tire se quiser só Fiat. Card do carro de rua, com cerca de 200 unidades (há fontes com 207); inclui o de rali."
+Oggi;Oggi;1983–1985;Raro;;;;;;;fiat-oggi;Sedã derivado do 147, feito no Brasil e substituído pelo Prêmio. Raridade é palpite.
 Lancia Delta;S4;1985–1986;Exótico;;250;;;;"O motor tinha compressor e turbo ao mesmo tempo; o acidente de Henri Toivonen num S4, em 1986, levou ao fim do Grupo B.";fiat-lancia-delta-s4;"É Lancia, marca do grupo Fiat desde 1969; tire se quiser só Fiat. Card do carro de rua, com cerca de 200 unidades; inclui o de rali."
 Lancia Delta;HF Integrale;1987–1994;Raro;;;;;;O Delta deu à Lancia seis títulos seguidos de marcas no Mundial de Rali, de 1987 a 1992.;fiat-lancia-delta-hf-integrale;"É Lancia, marca do grupo Fiat desde 1969; tire se quiser só Fiat. Inclui 8V, 16V, Evoluzione e Evoluzione II. Raridade é palpite."
+Uno;Uno;1983–2021;Comum;;;;;;Desenhado por Giorgetto Giugiaro, foi eleito Carro do Ano na Europa em 1984.;fiat-uno;Junta o Uno italiano, o Mille brasileiro e o Novo Uno (2010–2021). Os esportivos 1.5R, 1.6R e Turbo i.e. têm cards próprios. Anos aproximados.
 Uno;1.5R e 1.6R;1987–1996;Raro;;;;;;;fiat-uno-1-5r-e-1-6r;Fabricado no Brasil. Anos aproximados. Raridade é palpite.
 Uno;Turbo i.e.;1994–1996;Lendário;;118;;;;;fiat-uno-turbo-i-e;"Fabricado no Brasil. Costuma ser citado como o primeiro carro nacional com turbo de fábrica; confira. Raridade é palpite."
+Prêmio;Prêmio;1985–1996;Raro;;;;;;;fiat-premio;Sedã derivado do Uno, feito no Brasil e exportado para a Europa como Duna. Anos aproximados: há fontes com fim em 1994.
+Elba;Elba;1986–1997;Comum;;;;;;;fiat-elba;"Perua derivada do Uno, feita no Brasil; na Europa, Duna Weekend e, depois, Innocenti Elba. Substituída pela Palio Weekend. Anos aproximados: com fim em 1996, como dizem algumas fontes, seria Raro."
+Lancia Thema;Thema 8.32;1986–1992;Lendário;;215;;;;"O V8 vinha da Ferrari 308 Quattrovalvole; 8.32 quer dizer oito cilindros e 32 válvulas.";fiat-lancia-thema-thema-8-32;"É Lancia, marca do grupo Fiat desde 1969; tire se quiser só Fiat. O Thema comum ficou de fora. Raridade é palpite."
+Tipo;Tipo;1988–1997;Comum;;;;;;Em janeiro de 1995, ainda importado da Itália, vendeu mais que o VW Gol, líder do mercado brasileiro.;fiat-tipo;Eleito Carro do Ano na Europa em 1989. Fabricado no Brasil de 1996 a 1997. O Tipo de 2015 ficou de fora.
+Cinquecento;Cinquecento;1991–2010;Comum;;;;;;;fiat-cinquecento;Junta o Seicento (1998–2010), a evolução dele. Feito na Polônia. Anos aproximados.
 Coupé;Coupé;1993–2000;Raro;;220;;;;Desenhado por Chris Bangle, no centro de estilo da Fiat, e montado pela Pininfarina.;fiat-coupe;Ficha do 20V Turbo, a versão mais potente.
+Tempra;Tempra;1990–1999;Comum;;;;;;;fiat-tempra;No Brasil, de 1991 a 1998. O Tempra Turbo tem card próprio.
 Tempra;Turbo;1994–1996;Épico;;165;;;;;fiat-tempra-turbo;Fabricado no Brasil. Anos aproximados. Raridade é palpite.
+Punto;Punto;1993–2018;Comum;;;;;;O primeiro, desenhado por Giorgetto Giugiaro, foi eleito Carro do Ano na Europa em 1995.;fiat-punto;Junta as gerações europeias e o Punto brasileiro (2007–2017), com a versão T-Jet. O Abarth Grande Punto está na Abarth. Anos aproximados.
 Barchetta;Barchetta;1995–2005;Raro;;;;;;Só foi fabricada com volante à esquerda, mesmo para o Reino Unido.;fiat-barchetta;
+Brava;Brava;1995–2003;Comum;;;;;;Com o Bravo de três portas, foi eleito Carro do Ano na Europa em 1996.;fiat-brava;Junta o Bravo de três portas (1995–2001). No Brasil, de 1999 a 2003, com a versão HGT. Anos aproximados.
+Palio;Palio;1996–2017;Comum;;;;;;Carro mundial da Fiat, foi lançado primeiro no Brasil, em 1996.;fiat-palio;Junta a perua Weekend, que durou até cerca de 2020, e as versões Adventure. Siena e Strada têm card próprio. Anos aproximados.
+Marea;Marea;1996–2007;Comum;;;;;;;fiat-marea;Junta a perua Weekend. O Marea Turbo tem card próprio. No Brasil, de 1998 a 2007. Anos aproximados.
+Marea;Turbo;1999–2007;Raro;;182;;;;Com 182 cv, já foi o carro mais potente fabricado no Brasil.;fiat-marea-turbo;Fabricado no Brasil, com motor 2.0 de cinco cilindros e turbo. Inclui a perua Weekend Turbo. Anos aproximados. Raridade é palpite.
+Siena;Siena;1997–2021;Comum;;;;;;O Siena Tetrafuel, de 2006, rodava com gasolina pura, gasolina com etanol, etanol e GNV.;fiat-siena;Junta o Grand Siena (2012–2021). Anos aproximados.
+Strada;Strada;1998–hoje;Comum;;;;;;Em 2021, foi a primeira picape a terminar o ano como o veículo mais vendido do Brasil.;fiat-strada;Junta as duas gerações (a segunda saiu em 2020) e as versões Adventure.
+Multipla;Multipla;1998–2010;Comum;;;;;;Leva seis pessoas em duas fileiras de três bancos.;fiat-multipla;Ficou conhecido pelo visual estranho. O 600 Multipla, de 1956, está no card do 600. Anos aproximados.
+Doblò;Doblò;2000–hoje;Comum;;;;;;;fiat-doblo;Inclui as versões Adventure e Cargo. No Brasil, a partir de 2001. Desde 2022, o Doblò europeu é feito sobre o Citroën Berlingo. Anos aproximados.
+Stilo;Stilo;2001–2010;Comum;;;;;;;fiat-stilo;No Brasil, de 2002 a 2010. Inclui o Stilo Abarth, com motor 2.4 de cinco cilindros. Anos aproximados.
+Idea;Idea;2003–2016;Comum;;;;;;;fiat-idea;No Brasil, de 2005 a 2016, com a versão Adventure. Anos aproximados.
+Bravo;Bravo;2007–2016;Comum;;;;;;;fiat-bravo;No Brasil, de 2010 a 2016, com a versão T-Jet, de motor turbo. O Bravo de três portas dos anos 90 está no card do Brava. Anos aproximados.
+Linea;Linea;2007–2016;Comum;;;;;;;fiat-linea;No Brasil, de 2008 a 2016, com a versão T-Jet. Anos aproximados.
+Mobi;Mobi;2016–hoje;Comum;;;;;;;fiat-mobi;Fabricado no Brasil. Inclui a versão Way.
+Toro;Toro;2016–hoje;Comum;;;;;;Picape feita em Goiana (PE), sobre a mesma base do Jeep Renegade.;fiat-toro;Inclui as versões Volcano, Ultra e Ranch.
+124 Spider;124 Spider;2016–2020;Raro;;;;;;;fiat-124-spider;Feito pela Mazda, no Japão, ao lado do MX-5. O Abarth 124 Spider tem card próprio, na Abarth. Anos aproximados. Raridade é palpite.
+Argo;Argo;2017–hoje;Comum;;;;;;;fiat-argo;Fabricado no Brasil. Inclui as versões HGT e Trekking.
+Cronos;Cronos;2018–hoje;Comum;;;;;;;fiat-cronos;Sedã feito na Argentina, em Córdoba, e vendido também no Brasil.
+Pulse;Pulse;2021–hoje;Comum;;;;;;Primeiro SUV da Fiat desenvolvido e fabricado no Brasil.;fiat-pulse;O Abarth Pulse tem card próprio, na Abarth.
+Fastback;Fastback;2022–hoje;Comum;;;;;;;fiat-fastback;SUV cupê fabricado no Brasil. O Abarth Fastback tem card próprio, na Abarth.

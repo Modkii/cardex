@@ -85,6 +85,16 @@
           ],
           "specs": {},
           "fact": "Desenhado pela Pininfarina, que também fabricava a carroceria."
+        },
+        {
+          "id": "alfa-romeo-giulietta-giulietta-2010",
+          "name": "Giulietta (2010)",
+          "years": "2010–2020",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {}
         }
       ]
     },
@@ -216,6 +226,42 @@
       ]
     },
     {
+      "id": "alfa-romeo-alfasud",
+      "brandId": "alfa-romeo",
+      "name": "Alfasud",
+      "generations": [
+        {
+          "id": "alfa-romeo-alfasud",
+          "name": "Alfasud",
+          "years": "1971–1989",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Desenhado por Giorgetto Giugiaro e feito numa fábrica nova perto de Nápoles; o nome quer dizer Alfa do Sul."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-alfetta",
+      "brandId": "alfa-romeo",
+      "name": "Alfetta",
+      "generations": [
+        {
+          "id": "alfa-romeo-alfetta",
+          "name": "Alfetta",
+          "years": "1972–1984",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "O câmbio fica atrás, junto ao diferencial, para dividir melhor o peso entre os eixos."
+        }
+      ]
+    },
+    {
       "id": "alfa-romeo-alfetta-gtv",
       "brandId": "alfa-romeo",
       "name": "Alfetta GTV",
@@ -230,6 +276,77 @@
           ],
           "specs": {},
           "fact": "O V6 de 2,5 litros do GTV6, projetado por Giuseppe Busso, ficou famoso pelo som."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-2300",
+      "brandId": "alfa-romeo",
+      "name": "2300",
+      "generations": [
+        {
+          "id": "alfa-romeo-2300",
+          "name": "2300",
+          "years": "1974–1986",
+          "rarity": "raro",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Sedã feito só no Brasil, lançado em 1974 pela FNM, então controlada pela Alfa Romeo."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-33",
+      "brandId": "alfa-romeo",
+      "name": "33",
+      "generations": [
+        {
+          "id": "alfa-romeo-33",
+          "name": "33",
+          "years": "1983–1995",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-75",
+      "brandId": "alfa-romeo",
+      "name": "75",
+      "generations": [
+        {
+          "id": "alfa-romeo-75",
+          "name": "75",
+          "years": "1985–1992",
+          "rarity": "raro",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Lançado nos 75 anos da marca, em 1985, foi o último sedã Alfa Romeo de tração traseira até o Giulia de 2016."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-164",
+      "brandId": "alfa-romeo",
+      "name": "164",
+      "generations": [
+        {
+          "id": "alfa-romeo-164",
+          "name": "164",
+          "years": "1987–1998",
+          "rarity": "comum",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Dividia a base com o Lancia Thema, o Fiat Croma e o Saab 9000, no projeto Tipo Quattro."
         }
       ]
     },
@@ -259,6 +376,16 @@
       "name": "155",
       "generations": [
         {
+          "id": "alfa-romeo-155",
+          "name": "155",
+          "years": "1992–1998",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
+        },
+        {
           "id": "alfa-romeo-155-v6-ti",
           "name": "V6 TI",
           "years": "1993–1996",
@@ -269,6 +396,23 @@
           ],
           "specs": {},
           "fact": "Com ele, Nicola Larini venceu o DTM de 1993, ano de estreia da Alfa Romeo no campeonato."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-145",
+      "brandId": "alfa-romeo",
+      "name": "145",
+      "generations": [
+        {
+          "id": "alfa-romeo-145",
+          "name": "145",
+          "years": "1994–2001",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
         }
       ]
     },
@@ -291,10 +435,56 @@
       ]
     },
     {
+      "id": "alfa-romeo-156",
+      "brandId": "alfa-romeo",
+      "name": "156",
+      "generations": [
+        {
+          "id": "alfa-romeo-156",
+          "name": "156",
+          "years": "1997–2007",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {},
+          "fact": "Eleito Carro do Ano na Europa em 1998; as maçanetas das portas de trás ficam escondidas junto à janela."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-166",
+      "brandId": "alfa-romeo",
+      "name": "166",
+      "generations": [
+        {
+          "id": "alfa-romeo-166",
+          "name": "166",
+          "years": "1998–2007",
+          "rarity": "comum",
+          "tags": [
+            "anos-90"
+          ],
+          "specs": {}
+        }
+      ]
+    },
+    {
       "id": "alfa-romeo-147",
       "brandId": "alfa-romeo",
       "name": "147",
       "generations": [
+        {
+          "id": "alfa-romeo-147",
+          "name": "147",
+          "years": "2000–2010",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Eleito Carro do Ano na Europa em 2001."
+        },
         {
           "id": "alfa-romeo-147-gta",
           "name": "GTA",
@@ -309,6 +499,60 @@
             "topSpeedKmh": 246
           },
           "fact": "Um hatch compacto com V6 de 3,2 litros; a sigla GTA voltou mais de 30 anos depois do Giulia."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-gt",
+      "brandId": "alfa-romeo",
+      "name": "GT",
+      "generations": [
+        {
+          "id": "alfa-romeo-gt",
+          "name": "GT",
+          "years": "2003–2010",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Desenhado pela Bertone, sobre a base do 156."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-159",
+      "brandId": "alfa-romeo",
+      "name": "159",
+      "generations": [
+        {
+          "id": "alfa-romeo-159",
+          "name": "159",
+          "years": "2005–2011",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Desenhado por Giorgetto Giugiaro com o Centro Stile Alfa Romeo."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-brera",
+      "brandId": "alfa-romeo",
+      "name": "Brera",
+      "generations": [
+        {
+          "id": "alfa-romeo-brera",
+          "name": "Brera",
+          "years": "2005–2010",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "Desenhado por Giorgetto Giugiaro, na Italdesign."
         }
       ]
     },
@@ -332,6 +576,24 @@
             "unitsProduced": 500
           },
           "fact": "Montado pela Maserati em Modena, com um V8 de 4,7 litros de origem Ferrari."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-mito",
+      "brandId": "alfa-romeo",
+      "name": "MiTo",
+      "generations": [
+        {
+          "id": "alfa-romeo-mito",
+          "name": "MiTo",
+          "years": "2008–2018",
+          "rarity": "comum",
+          "tags": [
+            "anos-2000"
+          ],
+          "specs": {},
+          "fact": "O nome junta Milão, onde foi desenhado, e Turim, onde foi fabricado."
         }
       ]
     },
@@ -363,6 +625,17 @@
       "name": "Giulia",
       "generations": [
         {
+          "id": "alfa-romeo-giulia-giulia-1962",
+          "name": "Giulia (1962)",
+          "years": "1962–1978",
+          "rarity": "raro",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Apesar das linhas retas, tinha boa aerodinâmica: a Alfa Romeo anunciava Cx de 0,34."
+        },
+        {
           "id": "alfa-romeo-giulia-quadrifoglio",
           "name": "Quadrifoglio",
           "years": "2016–hoje",
@@ -376,6 +649,17 @@
             "topSpeedKmh": 307
           },
           "fact": "Fez 7min32s em Nürburgring em 2016, recorde de sedã de série na época."
+        },
+        {
+          "id": "alfa-romeo-giulia",
+          "name": "Giulia",
+          "years": "2016–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Marcou a volta da Alfa Romeo aos sedãs de tração traseira."
         }
       ]
     },
@@ -398,6 +682,35 @@
             "topSpeedKmh": 283
           },
           "fact": "Usa o mesmo V6 biturbo de 2,9 litros do Giulia Quadrifoglio."
+        },
+        {
+          "id": "alfa-romeo-stelvio",
+          "name": "Stelvio",
+          "years": "2017–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "O nome vem do Passo dello Stelvio, estrada de montanha cheia de curvas nos Alpes italianos."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-tonale",
+      "brandId": "alfa-romeo",
+      "name": "Tonale",
+      "generations": [
+        {
+          "id": "alfa-romeo-tonale",
+          "name": "Tonale",
+          "years": "2022–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "O nome vem do Passo del Tonale, nos Alpes italianos."
         }
       ]
     },
@@ -420,6 +733,24 @@
             "unitsProduced": 33
           },
           "fact": "Homenagem ao Tipo 33 Stradale de 1967; foram feitas só 33 unidades."
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo-junior",
+      "brandId": "alfa-romeo",
+      "name": "Junior",
+      "generations": [
+        {
+          "id": "alfa-romeo-junior",
+          "name": "Junior",
+          "years": "2024–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Ia se chamar Milano, mas trocou de nome em 2024 depois de críticas do governo italiano, porque é feito na Polônia."
         }
       ]
     }

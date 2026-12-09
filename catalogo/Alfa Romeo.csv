@@ -4,6 +4,7 @@
 8C 2900;8C 2900;1936–1939;Mítico;;;;;;Venceu a Mille Miglia em 1936, 1937 e 1938.;alfa-romeo-8c-2900;Cerca de 30 unidades de rua (8C 2900B), conforme a fonte. Inclui as versões de corrida.
 Giulietta;Sprint;1954–1962;Raro;;;;;;Foi a primeira Giulietta: o cupê da Bertone chegou em 1954, antes do sedã.;alfa-romeo-giulietta-sprint;Raridade é palpite.
 Giulietta;Spider;1955–1962;Épico;;;;;;Desenhado pela Pininfarina, que também fabricava a carroceria.;alfa-romeo-giulietta-spider;Raridade é palpite.
+Giulietta;Giulietta (2010);2010–2020;Comum;;;;;;;alfa-romeo-giulietta-giulietta-2010;Hatch. Inclui a versão Quadrifoglio Verde. Os Giulietta dos anos 50 (Sprint e Spider) têm cards próprios.
 Giulia TZ;Giulia TZ;1963–1967;Exótico;;;;;;TZ quer dizer Tubolare Zagato: chassi de tubos e carroceria da Zagato.;alfa-romeo-giulia-tz;Cerca de 112 unidades. Inclui o TZ2, só de corrida, com carroceria de fibra de vidro (cerca de 12 unidades).
 Giulia GT;Giulia GT;1963–1977;Raro;;;;;;"Desenhado por Giorgetto Giugiaro na Bertone; os primeiros tinham um degrau na frente do capô, o scalino.";alfa-romeo-giulia-gt;Inclui Sprint GT, GT Junior, 1750 GTV e 2000 GTV. Os GTA ficaram no card de corrida.
 Giulia GT;GTA;1965–1975;Mítico;pista;;;;;O A vem de Alleggerita, aliviada: painéis de alumínio deixavam o carro mais leve para as corridas.;alfa-romeo-giulia-gt-gta;"Inclui GTA, GTA Junior e GTAm; com o GTAm, Toine Hezemans foi campeão europeu de turismo em 1970. Houve cerca de 500 GTA de rua, para homologação."
@@ -11,13 +12,33 @@ Spider;Spider;1966–1993;Raro;;;;;;O primeiro, de traseira arredondada, é o Du
 Tipo 33 Stradale;Tipo 33 Stradale;1967–1969;Mítico;;230;;260;18;Versão de rua do protótipo de corrida Tipo 33, com desenho de Franco Scaglione.;alfa-romeo-tipo-33-stradale;
 Tipo 33;Tipo 33;1967–1977;Mítico;pista;;;;;Venceu a Targa Florio de 1971 e deu à Alfa Romeo o Campeonato Mundial de Marcas de 1975.;alfa-romeo-tipo-33;Inclui todas as versões de corrida (33/2, 33/3, 33 TT 12 e 33 SC 12).
 Montreal;Montreal;1970–1977;Lendário;;200;;;;O nome vem da Expo 67, em Montreal, onde o carro-conceito foi mostrado.;alfa-romeo-montreal;Cerca de 3.900 unidades.
+Alfasud;Alfasud;1971–1989;Raro;;;;;;"Desenhado por Giorgetto Giugiaro e feito numa fábrica nova perto de Nápoles; o nome quer dizer Alfa do Sul.";alfa-romeo-alfasud;Inclui o cupê Alfasud Sprint, feito até 1989. Anos aproximados.
+Alfetta;Alfetta;1972–1984;Raro;;;;;;O câmbio fica atrás, junto ao diferencial, para dividir melhor o peso entre os eixos.;alfa-romeo-alfetta;Sedã. O cupê Alfetta GTV tem card próprio.
 Alfetta GTV;Alfetta GTV;1974–1987;Raro;;;;;;O V6 de 2,5 litros do GTV6, projetado por Giuseppe Busso, ficou famoso pelo som.;alfa-romeo-alfetta-gtv;Inclui o GTV6 e o GTV 2.0 Turbodelta, de 400 unidades.
+2300;2300;1974–1986;Raro;;;;;;Sedã feito só no Brasil, lançado em 1974 pela FNM, então controlada pela Alfa Romeo.;alfa-romeo-2300;Inclui as versões B, TI e TI4. Anos aproximados. Raridade é palpite.
+33;33;1983–1995;Raro;;;;;;;alfa-romeo-33;"Hatch, sucessor do Alfasud; inclui a perua. O Tipo 33 de corrida, o Tipo 33 Stradale e o 33 Stradale de 2023 têm cards próprios. Anos aproximados."
+75;75;1985–1992;Raro;;;;;;Lançado nos 75 anos da marca, em 1985, foi o último sedã Alfa Romeo de tração traseira até o Giulia de 2016.;alfa-romeo-75;Inclui o 75 Turbo e as versões V6. Nos EUA, vendido como Milano.
+164;164;1987–1998;Comum;;;;;;Dividia a base com o Lancia Thema, o Fiat Croma e o Saab 9000, no projeto Tipo Quattro.;alfa-romeo-164;Inclui o 164 Q4 e as versões V6. Anos aproximados.
 SZ;SZ;1989–1991;Lendário;;210;;;;"Apelidado de Il Mostro, o monstro, pelo visual; a carroceria era feita pela Zagato.";alfa-romeo-sz;Cerca de 1.036 unidades. Inclui o RZ (1992–1993), a versão conversível, com 278 ou 284 unidades, conforme a fonte.
+155;155;1992–1998;Comum;;;;;;;alfa-romeo-155;Inclui o 155 Q4, com a tração integral do Lancia Delta Integrale. O 155 de corrida (V6 TI) tem card próprio.
 155;V6 TI;1993–1996;Mítico;pista;;;;;Com ele, Nicola Larini venceu o DTM de 1993, ano de estreia da Alfa Romeo no campeonato.;alfa-romeo-155-v6-ti;
+145;145;1994–2001;Comum;;;;;;;alfa-romeo-145;Junta o 146, versão de cinco portas, e o Quadrifoglio.
 GTV;GTV;1995–2005;Raro;;;;;;Desenhado na Pininfarina por Enrico Fumia.;alfa-romeo-gtv;Inclui o Spider (916), a versão conversível.
+156;156;1997–2007;Comum;;;;;;"Eleito Carro do Ano na Europa em 1998; as maçanetas das portas de trás ficam escondidas junto à janela.";alfa-romeo-156;Inclui a perua Sportwagon e o 156 GTA, com o V6 3.2 do 147 GTA. Anos aproximados.
+166;166;1998–2007;Comum;;;;;;;alfa-romeo-166;Sedã grande, sucessor do 164. Raridade é palpite.
+147;147;2000–2010;Comum;;;;;;Eleito Carro do Ano na Europa em 2001.;alfa-romeo-147;O 147 GTA tem card próprio.
 147;GTA;2002–2005;Raro;;250;6,3;246;;"Um hatch compacto com V6 de 3,2 litros; a sigla GTA voltou mais de 30 anos depois do Giulia.";alfa-romeo-147-gta;Raridade é palpite. O sedã 156 GTA, com o mesmo motor, ficou de fora.
+GT;GT;2003–2010;Comum;;;;;;Desenhado pela Bertone, sobre a base do 156.;alfa-romeo-gt;Cupê. Raridade é palpite.
+159;159;2005–2011;Comum;;;;;;Desenhado por Giorgetto Giugiaro com o Centro Stile Alfa Romeo.;alfa-romeo-159;Inclui a perua Sportwagon. Anos aproximados.
+Brera;Brera;2005–2010;Comum;;;;;;Desenhado por Giorgetto Giugiaro, na Italdesign.;alfa-romeo-brera;Junta o Spider (2006–2010), a versão conversível. Raridade é palpite.
 8C Competizione;8C Competizione;2007–2010;Lendário;;450;4,2;292;500;Montado pela Maserati em Modena, com um V8 de 4,7 litros de origem Ferrari.;alfa-romeo-8c-competizione;Inclui o 8C Spider (2009–2010), também com 500 unidades.
+MiTo;MiTo;2008–2018;Comum;;;;;;O nome junta Milão, onde foi desenhado, e Turim, onde foi fabricado.;alfa-romeo-mito;Inclui a versão Quadrifoglio Verde.
 4C;4C;2013–2020;Raro;;240;4,5;258;;O chassi é uma célula de fibra de carbono, coisa rara num esportivo desse preço.;alfa-romeo-4c;Inclui o 4C Spider. Raridade é palpite.
+Giulia;Giulia (1962);1962–1978;Raro;;;;;;Apesar das linhas retas, tinha boa aerodinâmica: a Alfa Romeo anunciava Cx de 0,34.;alfa-romeo-giulia-giulia-1962;"Sedã; inclui TI, Super e Nuova Super. O cupê Giulia GT tem card próprio."
 Giulia;Quadrifoglio;2016–hoje;Raro;;510;3,9;307;;Fez 7min32s em Nürburgring em 2016, recorde de sedã de série na época.;alfa-romeo-giulia-quadrifoglio;"Raridade é palpite. Inclui o GTA e o GTAm de 2020 (540 cv, 500 unidades somadas, pelos 110 anos da marca); o GTAm tem asa traseira grande."
+Giulia;Giulia;2016–hoje;Comum;;;;;;Marcou a volta da Alfa Romeo aos sedãs de tração traseira.;alfa-romeo-giulia;O Giulia Quadrifoglio tem card próprio.
 Stelvio;Quadrifoglio;2017–hoje;Raro;;510;3,8;283;;Usa o mesmo V6 biturbo de 2,9 litros do Giulia Quadrifoglio.;alfa-romeo-stelvio-quadrifoglio;Raridade é palpite.
+Stelvio;Stelvio;2017–hoje;Comum;;;;;;O nome vem do Passo dello Stelvio, estrada de montanha cheia de curvas nos Alpes italianos.;alfa-romeo-stelvio;O Stelvio Quadrifoglio tem card próprio.
+Tonale;Tonale;2022–hoje;Comum;;;;;;O nome vem do Passo del Tonale, nos Alpes italianos.;alfa-romeo-tonale;O Dodge Hornet, vendido nos EUA desde 2023, é feito sobre ele.
 33 Stradale;33 Stradale;2023–hoje;Exótico;;620;;333;33;"Homenagem ao Tipo 33 Stradale de 1967; foram feitas só 33 unidades.";alfa-romeo-33-stradale;"Ficha da versão V6; há uma versão elétrica de 750 cv. Apresentado em 2023; confira os anos de produção."
+Junior;Junior;2024–hoje;Comum;;;;;;Ia se chamar Milano, mas trocou de nome em 2024 depois de críticas do governo italiano, porque é feito na Polônia.;alfa-romeo-junior;Inclui a versão Veloce. Raridade é palpite.

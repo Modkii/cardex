@@ -25,6 +25,43 @@
       ]
     },
     {
+      "id": "maserati-a6-1500",
+      "brandId": "maserati",
+      "name": "A6 1500",
+      "generations": [
+        {
+          "id": "maserati-a6-1500",
+          "name": "A6 1500",
+          "years": "1947–1950",
+          "rarity": "mitico",
+          "tags": [
+            "anos-40"
+          ],
+          "specs": {},
+          "fact": "Primeiro Maserati feito para a rua, com carroceria da Pinin Farina."
+        }
+      ]
+    },
+    {
+      "id": "maserati-450s",
+      "brandId": "maserati",
+      "name": "450S",
+      "generations": [
+        {
+          "id": "maserati-450s",
+          "name": "450S",
+          "years": "1956–1958",
+          "rarity": "mitico",
+          "tags": [
+            "pista",
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Com Juan Manuel Fangio e Jean Behra, venceu as 12 Horas de Sebring de 1957."
+        }
+      ]
+    },
+    {
       "id": "maserati-3500-gt",
       "brandId": "maserati",
       "name": "3500 GT",
@@ -62,6 +99,96 @@
       ]
     },
     {
+      "id": "maserati-5000-gt",
+      "brandId": "maserati",
+      "name": "5000 GT",
+      "generations": [
+        {
+          "id": "maserati-5000-gt",
+          "name": "5000 GT",
+          "years": "1959–1965",
+          "rarity": "mitico",
+          "tags": [
+            "anos-50"
+          ],
+          "specs": {},
+          "fact": "Nasceu de um pedido do xá do Irã, que queria um 3500 GT com o motor V8 do carro de corrida 450S."
+        }
+      ]
+    },
+    {
+      "id": "maserati-sebring",
+      "brandId": "maserati",
+      "name": "Sebring",
+      "generations": [
+        {
+          "id": "maserati-sebring",
+          "name": "Sebring",
+          "years": "1962–1969",
+          "rarity": "exotico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "O nome lembra a vitória da Maserati nas 12 Horas de Sebring de 1957."
+        }
+      ]
+    },
+    {
+      "id": "maserati-mistral",
+      "brandId": "maserati",
+      "name": "Mistral",
+      "generations": [
+        {
+          "id": "maserati-mistral",
+          "name": "Mistral",
+          "years": "1963–1970",
+          "rarity": "exotico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "O nome é o de um vento frio do sul da França; foi o primeiro Maserati batizado com nome de vento."
+        }
+      ]
+    },
+    {
+      "id": "maserati-quattroporte",
+      "brandId": "maserati",
+      "name": "Quattroporte",
+      "generations": [
+        {
+          "id": "maserati-quattroporte",
+          "name": "Quattroporte",
+          "years": "1963–2024",
+          "rarity": "comum",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "O nome quer dizer quatro portas; a quinta geração, de 2003, foi desenhada pela Pininfarina."
+        }
+      ]
+    },
+    {
+      "id": "maserati-mexico",
+      "brandId": "maserati",
+      "name": "Mexico",
+      "generations": [
+        {
+          "id": "maserati-mexico",
+          "name": "Mexico",
+          "years": "1966–1972",
+          "rarity": "exotico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Segundo a Maserati, o nome vem do protótipo, que ficou com o presidente do México, Adolfo López Mateos."
+        }
+      ]
+    },
+    {
       "id": "maserati-ghibli",
       "brandId": "maserati",
       "name": "Ghibli",
@@ -76,6 +203,35 @@
           ],
           "specs": {},
           "fact": "Desenhado por Giorgetto Giugiaro, então na Ghia; o nome é o de um vento do deserto da Líbia."
+        },
+        {
+          "id": "maserati-ghibli-ghibli-2013",
+          "name": "Ghibli (2013)",
+          "years": "2013–2024",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Sedã menor que o Quattroporte, foi o primeiro Maserati com motor a diesel."
+        }
+      ]
+    },
+    {
+      "id": "maserati-indy",
+      "brandId": "maserati",
+      "name": "Indy",
+      "generations": [
+        {
+          "id": "maserati-indy",
+          "name": "Indy",
+          "years": "1969–1975",
+          "rarity": "lendario",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "O nome lembra as vitórias da Maserati nas 500 Milhas de Indianápolis de 1939 e 1940."
         }
       ]
     },
@@ -281,6 +437,24 @@
       ]
     },
     {
+      "id": "maserati-levante",
+      "brandId": "maserati",
+      "name": "Levante",
+      "generations": [
+        {
+          "id": "maserati-levante",
+          "name": "Levante",
+          "years": "2016–2024",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {},
+          "fact": "Primeiro SUV da Maserati; o nome é o de um vento do Mediterrâneo."
+        }
+      ]
+    },
+    {
       "id": "maserati-mc20",
       "brandId": "maserati",
       "name": "MC20",
@@ -311,6 +485,24 @@
           ],
           "specs": {},
           "fact": "Marcou a volta da Maserati às corridas de GT, em 2023."
+        }
+      ]
+    },
+    {
+      "id": "maserati-grecale",
+      "brandId": "maserati",
+      "name": "Grecale",
+      "generations": [
+        {
+          "id": "maserati-grecale",
+          "name": "Grecale",
+          "years": "2022–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "O nome é o de um vento que sopra do nordeste no Mediterrâneo."
         }
       ]
     }

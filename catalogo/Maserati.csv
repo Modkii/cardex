@@ -1,8 +1,17 @@
 ﻿Modelo;Versão;Anos;Raridade;Etiquetas;Potência (cv);0–100 km/h (s);Vel. máx. (km/h);Unidades;Curiosidade;ID;Observações
 A6GCS;A6GCS;1947–1955;Mítico;pista;;;;;A6 homenageia Alfieri Maserati, um dos fundadores da marca, e o motor de seis cilindros.;maserati-a6gcs;Inclui a A6GCS/53, a versão mais conhecida.
+A6 1500;A6 1500;1947–1950;Mítico;;;;;;Primeiro Maserati feito para a rua, com carroceria da Pinin Farina.;maserati-a6-1500;Poucas dezenas de unidades. Raridade é palpite.
+450S;450S;1956–1958;Mítico;pista;;;;;Com Juan Manuel Fangio e Jean Behra, venceu as 12 Horas de Sebring de 1957.;maserati-450s;Carro de corrida, com V8 de 4,5 litros.
 3500 GT;3500 GT;1957–1964;Lendário;;;;;;Primeiro Gran Turismo fabricado em série pela Maserati.;maserati-3500-gt;Cerca de 2 mil unidades, somando o cupê e o Spyder da Vignale. Raridade é palpite.
 Tipo 61;Birdcage;1959–1961;Mítico;pista;;;;;O apelido, gaiola de passarinho, vem do chassi feito de cerca de 200 tubos finos.;maserati-tipo-61-birdcage;
+5000 GT;5000 GT;1959–1965;Mítico;;;;;;Nasceu de um pedido do xá do Irã, que queria um 3500 GT com o motor V8 do carro de corrida 450S.;maserati-5000-gt;Cerca de 34 unidades, com carrocerias de vários estúdios.
+Sebring;Sebring;1962–1969;Exótico;;;;;;O nome lembra a vitória da Maserati nas 12 Horas de Sebring de 1957.;maserati-sebring;Cupê 2+2 derivado do 3500 GT. Raridade é palpite.
+Mistral;Mistral;1963–1970;Exótico;;;;;;"O nome é o de um vento frio do sul da França; foi o primeiro Maserati batizado com nome de vento.";maserati-mistral;Junta cupê e Spyder. Raridade é palpite.
+Quattroporte;Quattroporte;1963–2024;Comum;;;;;;"O nome quer dizer quatro portas; a quinta geração, de 2003, foi desenhada pela Pininfarina.";maserati-quattroporte;Junta as seis gerações. Anos aproximados. Raridade é palpite.
+Mexico;Mexico;1966–1972;Exótico;;;;;;Segundo a Maserati, o nome vem do protótipo, que ficou com o presidente do México, Adolfo López Mateos.;maserati-mexico;Cupê 2+2 com motor V8. Raridade é palpite.
 Ghibli;Ghibli;1967–1973;Lendário;;;;;;"Desenhado por Giorgetto Giugiaro, então na Ghia; o nome é o de um vento do deserto da Líbia.";maserati-ghibli;Cerca de 1.300 unidades, somando o cupê e o Spyder. Os sedãs Ghibli dos anos 2010 ficaram de fora.
+Ghibli;Ghibli (2013);2013–2024;Comum;;;;;;Sedã menor que o Quattroporte, foi o primeiro Maserati com motor a diesel.;maserati-ghibli-ghibli-2013;"O Ghibli cupê de 1967 tem card próprio; o Ghibli de 1992, da família Biturbo, ficou de fora. Anos aproximados."
+Indy;Indy;1969–1975;Lendário;;;;;;O nome lembra as vitórias da Maserati nas 500 Milhas de Indianápolis de 1939 e 1940.;maserati-indy;Cupê 2+2 com motor V8. Cerca de 1.100 unidades. Raridade é palpite.
 Bora;Bora;1971–1978;Exótico;;;;;;"Primeiro Maserati de rua com motor central; o nome é o de um vento do mar Adriático.";maserati-bora;Cerca de 570 unidades, conforme a fonte.
 Merak;Merak;1972–1983;Lendário;;;;;;Usa o V6 que a Maserati criou para o Citroën SM, da época em que a Citroën era dona da marca.;maserati-merak;Cerca de 1.800 unidades.
 Khamsin;Khamsin;1974–1982;Exótico;;;;;;"Desenhado por Marcello Gandini na Bertone; o nome é o de um vento do Egito.";maserati-khamsin;Cerca de 435 unidades.
@@ -14,5 +23,7 @@ MC12;MC12;2004–2005;Exótico;hipercarro;630;3,8;330;50;Feito sobre a base do F
 MC12;GT1;2004–2010;Mítico;pista;;;;;Deu à Maserati vários títulos do campeonato FIA GT entre 2005 e 2010.;maserati-mc12-gt1;Inclui o MC12 Corsa (2006), só de pista, vendido a cerca de 12 clientes.
 GranTurismo;Primeira geração;2007–2019;Comum;;405;;;;"Desenhado pela Pininfarina; foi fabricado por 12 anos sem trocar de geração.";maserati-granturismo-primeira-geracao;Ficha do motor 4.2 de lançamento. Inclui o MC Stradale e o GranCabrio, a versão conversível. Raridade é palpite.
 GranTurismo;Segunda geração;2023–hoje;Raro;;550;;320;;A versão Folgore foi o primeiro Maserati elétrico.;maserati-granturismo-segunda-geracao;Ficha da versão Trofeo, com o V6 Nettuno do MC20. Inclui Modena, Folgore (761 cv) e o novo GranCabrio. Apresentada no fim de 2022. Raridade é palpite.
+Levante;Levante;2016–2024;Comum;;;;;;"Primeiro SUV da Maserati; o nome é o de um vento do Mediterrâneo.";maserati-levante;Inclui as versões V8, como o Trofeo. Anos aproximados. Raridade é palpite.
 MC20;MC20;2020–hoje;Épico;;630;2,9;325;;O V6 Nettuno usa pré-câmara de combustão, tecnologia vinda da Fórmula 1.;maserati-mc20;Inclui o MC20 Cielo (conversível) e o GT2 Stradale (640 cv). Raridade é palpite.
 MC20;GT2;2023–hoje;Mítico;pista;;;;;Marcou a volta da Maserati às corridas de GT, em 2023.;maserati-mc20-gt2;Inclui o MCXtrema (740 cv, 62 unidades), só de pista.
+Grecale;Grecale;2022–hoje;Raro;;;;;;O nome é o de um vento que sopra do nordeste no Mediterrâneo.;maserati-grecale;SUV menor que o Levante. Inclui o Trofeo, com o V6 Nettuno do MC20, e o elétrico Folgore. Raridade é palpite.

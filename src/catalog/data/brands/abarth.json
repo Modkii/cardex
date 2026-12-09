@@ -43,6 +43,24 @@
       ]
     },
     {
+      "id": "abarth-simca-1300",
+      "brandId": "abarth",
+      "name": "Simca 1300",
+      "generations": [
+        {
+          "id": "abarth-simca-1300",
+          "name": "Simca 1300",
+          "years": "1962–1965",
+          "rarity": "exotico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Usava a base do Simca 1000 com um motor de duplo comando feito pela Abarth."
+        }
+      ]
+    },
+    {
       "id": "abarth-fiat-abarth-595",
       "brandId": "abarth",
       "name": "Fiat Abarth 595",
@@ -174,6 +192,43 @@
             "hp": 155
           },
           "fact": "Primeiro Abarth elétrico; tem um alto-falante que imita o ronco de um motor a combustão."
+        }
+      ]
+    },
+    {
+      "id": "abarth-fastback",
+      "brandId": "abarth",
+      "name": "Fastback",
+      "generations": [
+        {
+          "id": "abarth-fastback",
+          "name": "Fastback",
+          "years": "2023–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {
+            "hp": 185
+          }
+        }
+      ]
+    },
+    {
+      "id": "abarth-600e",
+      "brandId": "abarth",
+      "name": "600e",
+      "generations": [
+        {
+          "id": "abarth-600e",
+          "name": "600e",
+          "years": "2024–hoje",
+          "rarity": "raro",
+          "tags": [
+            "anos-2020"
+          ],
+          "specs": {},
+          "fact": "Segundo a Abarth, é o carro de série mais potente da marca até hoje."
         }
       ]
     }

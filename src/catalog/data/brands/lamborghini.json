@@ -72,6 +72,60 @@
       ]
     },
     {
+      "id": "lamborghini-islero",
+      "brandId": "lamborghini",
+      "name": "Islero",
+      "generations": [
+        {
+          "id": "lamborghini-islero",
+          "name": "Islero",
+          "years": "1968–1969",
+          "rarity": "exotico",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "O nome é o do touro que matou o toureiro Manolete, em 1947."
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-espada",
+      "brandId": "lamborghini",
+      "name": "Espada",
+      "generations": [
+        {
+          "id": "lamborghini-espada",
+          "name": "Espada",
+          "years": "1968–1978",
+          "rarity": "lendario",
+          "tags": [
+            "anos-60"
+          ],
+          "specs": {},
+          "fact": "Desenhado por Marcello Gandini, na Bertone, tinha quatro lugares e motor V12 na frente."
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-jarama",
+      "brandId": "lamborghini",
+      "name": "Jarama",
+      "generations": [
+        {
+          "id": "lamborghini-jarama",
+          "name": "Jarama",
+          "years": "1970–1976",
+          "rarity": "exotico",
+          "tags": [
+            "anos-70"
+          ],
+          "specs": {},
+          "fact": "Desenhado por Marcello Gandini, na Bertone, sobre o chassi encurtado do Espada."
+        }
+      ]
+    },
+    {
       "id": "lamborghini-urraco",
       "brandId": "lamborghini",
       "name": "Urraco",
@@ -170,6 +224,24 @@
             "unitsProduced": 410
           },
           "fact": "Último Lamborghini com motor V8 até a chegada do SUV Urus, em 2018."
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-lm002",
+      "brandId": "lamborghini",
+      "name": "LM002",
+      "generations": [
+        {
+          "id": "lamborghini-lm002",
+          "name": "LM002",
+          "years": "1986–1993",
+          "rarity": "exotico",
+          "tags": [
+            "anos-80"
+          ],
+          "specs": {},
+          "fact": "Usava o V12 do Countach e ganhou o apelido de Rambo Lambo."
         }
       ]
     },
@@ -497,6 +569,28 @@
           "formerIds": [
             "lamborghini-centenario-roadster"
           ]
+        }
+      ]
+    },
+    {
+      "id": "lamborghini-urus",
+      "brandId": "lamborghini",
+      "name": "Urus",
+      "generations": [
+        {
+          "id": "lamborghini-urus",
+          "name": "Urus",
+          "years": "2018–hoje",
+          "rarity": "comum",
+          "tags": [
+            "anos-2010"
+          ],
+          "specs": {
+            "hp": 650,
+            "zeroTo100": 3.6,
+            "topSpeedKmh": 305
+          },
+          "fact": "Virou o Lamborghini mais vendido; o primeiro SUV da marca foi o LM002, dos anos 80."
         }
       ]
     },
