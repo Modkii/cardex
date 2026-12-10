@@ -23,16 +23,13 @@ import {
   BlendColor,
   Canvas,
   Fill,
-  FilterMode,
   Group,
   Image,
-  MipmapMode,
   Shader,
   Skia,
   notifyChange,
   type SkImage,
   type SkRSXform,
-  type SkRect,
   type SkRuntimeEffect,
 } from '@shopify/react-native-skia';
 import { useIsFocused } from 'expo-router';
@@ -52,17 +49,15 @@ import { useTheme } from '@/theme/theme';
 import { tokens } from '@/theme/tokens';
 
 import { SCENE_DATA } from './data';
+import { ATLAS_SAMPLING, createDotResources } from './dotSprite';
 import { useSceneAnchor } from './sceneAnchor';
 import { GROUND_SKSL, groundUniforms, inkRgb } from './groundShader';
 import { MORPH_SECONDS, morphStep, planMorph, silhouetteOpacity } from './morph';
-import { DOT_COUNT, DOT_RADIUS, sceneLayout } from './sceneConfig';
+import { DOT_COUNT, sceneLayout } from './sceneConfig';
 import { SPARK_COUNT, SPARK_STRIDE, planSparks, sparkStep } from './sparks';
 import { autoAdvanceEnabled, useAppActive, useAutoAdvance } from './useAutoAdvance';
 import { loadVehicles, nextInOrder, shuffledOrder, vehicleIndex, type LoadedVehicle } from './vehicles';
 
-/** O maior ponto tem tamanho 1,12; o sprite é desenhado com folga para ele. */
-const MAX_DOT_SIZE = 1.2;
-const ATLAS_SAMPLING = { filter: FilterMode.Linear, mipmap: MipmapMode.None };
 /** Quanto dura o empurrão que a gota de cada troca dá nas ondas do chão. */
 const SURGE_MS = 1800;
 
@@ -90,51 +85,6 @@ export function sceneVehicles(): LoadedVehicle[] {
   }
   vehiclesCache = loaded;
   return loaded;
-}
-
-interface DotResources {
-  sprite: SkImage;
-  /** O mesmo retângulo do sprite, uma vez por ponto. */
-  sprites: SkRect[];
-  transforms: SkRSXform[];
-  /** O mesmo para os pontos soltos da troca; começam com tamanho 0 (invisíveis). */
-  sparkSprites: SkRect[];
-  sparkTransforms: SkRSXform[];
-  /** Escala do sprite para um ponto de tamanho 1, e o meio do sprite. */
-  unit: number;
-  half: number;
-}
-
-/**
- * O sprite do ponto (um círculo na cor do texto do tema, do tamanho do maior
- * ponto em pixels do aparelho, para não borrar) e as transformações iniciais,
- * já no primeiro veículo. Null se o Skia não der a superfície.
- */
-function createDotResources(dots: Float32Array, pixelsPerUnit: number, color: string): DotResources | null {
-  const radius = Math.max(2, DOT_RADIUS * MAX_DOT_SIZE * pixelsPerUnit);
-  const size = Math.ceil(radius * 2) + 2;
-  const surface = Skia.Surface.Make(size, size);
-  if (surface === null) return null;
-  const paint = Skia.Paint();
-  paint.setAntiAlias(true);
-  paint.setColor(Skia.Color(color));
-  surface.getCanvas().drawCircle(size / 2, size / 2, radius, paint);
-  surface.flush();
-  const sprite = surface.makeImageSnapshot();
-
-  const unit = DOT_RADIUS / radius;
-  const half = size / 2;
-  const rect = Skia.XYWHRect(0, 0, size, size);
-  const sprites: SkRect[] = new Array<SkRect>(DOT_COUNT).fill(rect);
-  const transforms: SkRSXform[] = [];
-  for (let i = 0; i < DOT_COUNT; i++) {
-    const k = dots[i * 3 + 2] * unit;
-    transforms.push(Skia.RSXform(k, 0, dots[i * 3] - k * half, dots[i * 3 + 1] - k * half));
-  }
-  const sparkSprites: SkRect[] = new Array<SkRect>(SPARK_COUNT).fill(rect);
-  const sparkTransforms: SkRSXform[] = [];
-  for (let k = 0; k < SPARK_COUNT; k++) sparkTransforms.push(Skia.RSXform(0, 0, 0, 0));
-  return { sprite, sprites, transforms, sparkSprites, sparkTransforms, unit, half };
 }
 
 function decodeSilhouette(png: string): SkImage | null {
