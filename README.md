@@ -1,5 +1,7 @@
 # Cardex
 
+<p align="center"><img src="logo/logo-1600x1000.png" alt="Logo do Cardex: a frente de um Koenigsegg desenhada em pontos" width="640"></p>
+
 **Uma Pokédex de carros para car spotting.** Você vê um carro na rua, tira uma foto, escolhe o modelo no catálogo e ele entra na sua Cardex como um card, com uma raridade. O app acompanha o progresso por marca e por coleção, dá XP por carro novo e mostra tudo num visual preto e branco em que a cor só aparece na raridade.
 
 É um projeto pessoal e de portfólio, feito em React Native com Expo, e roda no iPhone pelo Expo Go. Não está nas lojas.
