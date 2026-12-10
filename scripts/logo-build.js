@@ -13,5 +13,6 @@ require.extensions['.ts'] = (module, filename) => {
 
 const { runLogoBuildCli } = require('./logo/build.ts');
 
-// Sem argumento, lê logo/jesko-desenho.png e grava logo/logo-1024.png. Outros: npm run logo:build -- <desenho.png> <saida.png>
+// Sem argumento, lê logo/jesko-desenho.png e grava logo/logo-1024.png e logo/logo-1600x1000.png.
+// Outros: npm run logo:build -- <desenho.png> <saida.png> [largura] [altura]
 process.exit(runLogoBuildCli(process.argv.slice(2)));

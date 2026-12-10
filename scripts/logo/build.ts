@@ -16,8 +16,8 @@ export const LOGO = {
   margin: 0.09,
   count: 4400,
   seed: 11,
-  /** Raio do ponto, em fração do lado. */
-  dotRadius: 0.0021,
+  /** Raio do ponto, em fração da largura do carro desenhado (o mesmo em qualquer tamanho de imagem). */
+  dotRadius: 0.00256,
   /** Pixels do mapa de densidade por pixel do desenho. */
   up: 2,
   /** Densidade do papel e do traço mais escuro, e a curva entre eles. */
@@ -234,17 +234,16 @@ export function logoDensity(image: RgbaImage): LogoDensity {
   return { width: mw, height: mh, scale, data, box, along };
 }
 
-/** Pontos brancos sobre preto, num quadrado de `size` pixels. */
-export function renderLogo(density: LogoDensity, points: Float32Array, size = LOGO.size): RgbaImage {
-  const data = new Uint8Array(size * size * 4);
-  for (let i = 0; i < size * size; i++) data[i * 4 + 3] = 255;
+/** Pontos brancos sobre preto, numa imagem de `width` × `height` pixels, com o carro centrado. */
+export function renderLogo(density: LogoDensity, points: Float32Array, width: number = LOGO.size, height: number = width): RgbaImage {
+  const data = new Uint8Array(width * height * 4);
+  for (let i = 0; i < width * height; i++) data[i * 4 + 3] = 255;
   const boxW = density.box.x1 - density.box.x0 + 1;
   const boxH = density.box.y1 - density.box.y0 + 1;
-  const room = size * (1 - 2 * LOGO.margin);
-  const scale = Math.min(room / boxW, room / boxH);
-  const originX = (size - boxW * scale) / 2 - density.box.x0 * scale;
-  const originY = (size - boxH * scale) / 2 - density.box.y0 * scale;
-  const radius = size * LOGO.dotRadius;
+  const scale = Math.min((width * (1 - 2 * LOGO.margin)) / boxW, (height * (1 - 2 * LOGO.margin)) / boxH);
+  const originX = (width - boxW * scale) / 2 - density.box.x0 * scale;
+  const originY = (height - boxH * scale) / 2 - density.box.y0 * scale;
+  const radius = boxW * scale * LOGO.dotRadius;
 
   for (let i = 0; i < points.length / 2; i++) {
     const ix = points[i * 2] / density.scale;
@@ -256,33 +255,42 @@ export function renderLogo(density: LogoDensity, points: Float32Array, size = LO
     const r = radius * (0.75 + 0.25 * fade);
     for (let y = Math.floor(cy - r - 1); y <= Math.ceil(cy + r + 1); y++) {
       for (let x = Math.floor(cx - r - 1); x <= Math.ceil(cx + r + 1); x++) {
-        if (x < 0 || y < 0 || x >= size || y >= size) continue;
+        if (x < 0 || y < 0 || x >= width || y >= height) continue;
         const d = Math.hypot(x + 0.5 - cx, y + 0.5 - cy);
         const cover = Math.min(1, Math.max(0, r + 0.5 - d));
         if (cover <= 0) continue;
-        const o = (y * size + x) * 4;
+        const o = (y * width + x) * 4;
         const v = Math.max(data[o], Math.round(255 * cover));
         data[o] = data[o + 1] = data[o + 2] = v;
       }
     }
   }
-  return { width: size, height: size, data };
+  return { width, height, data };
 }
 
-export function buildLogo(source: string, target: string): void {
+export function buildLogo(source: string, target: string, width: number = LOGO.size, height: number = width): void {
   const image = decodePng(fs.readFileSync(source));
   const density = logoDensity(image);
   const points = stipple(density, LOGO.count, LOGO.seed);
   fs.mkdirSync(path.dirname(target), { recursive: true });
-  fs.writeFileSync(target, encodePng(renderLogo(density, points), 2));
+  fs.writeFileSync(target, encodePng(renderLogo(density, points, width, height), 2));
 }
 
+/** Sem argumentos: a logo quadrada de 1024 e a de 1600 × 1000. Outros: <desenho.png> <saida.png> [largura] [altura]. */
 export function runLogoBuildCli(argv: string[]): number {
   const source = argv[0] ?? path.join('logo', 'jesko-desenho.png');
-  const target = argv[1] ?? path.join('logo', 'logo-1024.png');
+  const jobs: [string, number, number][] = argv[1]
+    ? [[argv[1], Number(argv[2] ?? LOGO.size), Number(argv[3] ?? argv[2] ?? LOGO.size)]]
+    : [
+        [path.join('logo', 'logo-1024.png'), LOGO.size, LOGO.size],
+        [path.join('logo', 'logo-1600x1000.png'), 1600, 1000],
+      ];
   try {
-    buildLogo(source, target);
-    console.log(`Logo gravada em ${target} (${LOGO.count} pontos).`);
+    for (const [target, width, height] of jobs) {
+      if (!(width > 0 && height > 0)) throw new Error(`tamanho inválido: ${width} × ${height}`);
+      buildLogo(source, target, width, height);
+      console.log(`Logo gravada em ${target} (${width} × ${height}, ${LOGO.count} pontos).`);
+    }
     return 0;
   } catch (error) {
     console.error(error instanceof Error ? error.message : String(error));
