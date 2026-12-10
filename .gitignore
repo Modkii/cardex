@@ -48,3 +48,6 @@ example
 
 # logotipos originais das marcas (de terceiros; no git ficam só os cinza de assets/logos/)
 /logos/fontes/
+
+# Configuração local do Claude Code (fica só no PC)
+.claude/
