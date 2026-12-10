@@ -435,3 +435,5 @@ O Gabriel desenhou um Koenigsegg a lápis e pediu a logo do Cardex em pontos, co
 3. Sem login: a logo se dissolve e a tela de entrar entra em fade.
 4. Com "reduzir movimento", só fades.
 5. O Gabriel aprovou no iPhone.
+
+**Aprovado em 2026-12-09.** À pergunta "Aprova a seção 13 para eu escrever o plano?", o Gabriel respondeu "Aprovo".
