@@ -394,3 +394,44 @@ A borda é a identidade do nível: quem olha o perfil vê de longe até onde a p
 5. O Gabriel conferiu no iPhone.
 
 **Aprovado em 2026-12-09.** Depois da segunda rodada (12.2, item 7), à pergunta "Depois de ver no iPhone, aprova o nível e XP?", o Gabriel respondeu "Aprovo".
+
+## 13. Logo e abertura do app **[decidido em 2026-12-09]**
+
+### 13.1 Intenção
+O Gabriel desenhou um Koenigsegg a lápis e pediu a logo do Cardex em pontos, como os carros do mostruário (seção 10): só a frente do carro, a que ele contornou de vermelho, com mais pontos na frente e sumindo para trás. Depois, a abertura do app: "os pontos aparecem na tela e formam a logo, depois eles explodem e a interface aparece com um fade, para não ficar tão robótico. SEMPRE tente ao máximo manter a fluidez". À proposta de os pontos, em vez de sumirem, virarem o primeiro carro do mostruário, ele respondeu "amei essa ideia".
+
+### 13.2 O que o Gabriel decidiu
+1. **A logo** é a frente do Koenigsegg do desenho dele, em pontos brancos sobre preto, densa na frente e rareando para trás até sumir. Ele viu três versões e aprovou a terceira ("Está bom"): pontos menores que a primeira e mais detalhe (os vincos do capô, os faróis, a roda). Pediu também uma versão 1600 × 1000 (16:10).
+2. **A abertura:** os pontos surgem e formam a logo; depois ela se desfaz e a interface entra em fade. Os pontos da logo **viram o primeiro carro do mostruário**, numa coisa só.
+3. **O primeiro carro é o Koenigsegg One:1** (`one-1`, já na cena), porque é nele que a logo se baseia. O sorteio dos carros continua a partir dele.
+4. **Fluidez acima de tudo:** sem corte entre a logo, o carro e a interface.
+
+### 13.3 Abordagens consideradas
+- **Onde a logo vira o carro.** (A) Uma camada de abertura por cima do app, com o mesmo sprite e o mesmo `Atlas` da cena; o app monta por baixo, invisível, e a camada leva os pontos até o lugar exato onde a cena desenha o primeiro carro, depois some. **Escolhida pelo Gabriel** ("pode usar a ideia 1"): reaproveita a troca inteira da cena e deixa a logo no centro da tela. (B) A própria cena começar como logo: a cena ocupa só o alto da tela, e a logo nasceria lá, pequena. (C) Uma tela de abertura que depois dá lugar à Cardex: a troca de tela cortaria o movimento.
+- **A abertura nativa.** No Expo Go, a tela de abertura do sistema (`expo-splash-screen`) não anima: fica até o JavaScript carregar. Ela fica só preta, sem imagem, para a primeira coisa com forma ser os pontos.
+
+### 13.4 Como fica (escolhas do Claude, o Gabriel não comentou)
+- **A logo.** Gerada por `npm run logo:build` a partir do desenho, guardado em `logo/jesko-desenho.png` (é arte do Gabriel, fica no git). O script (`scripts/logo/build.ts`) acha o traço vermelho, fica com o maior pedaço fechado por ele (um pingo vermelho solto no papel não entra), trata o traço como papel, e monta a densidade pelo escuro do lápis e pelas bordas (Sobel), multiplicada por um fade da frente para trás: cheio até 28% do caminho, caindo com potência 1,7 até zero na traseira. O pontilhado é o mesmo relaxamento de Lloyd da cena (`scripts/scene/stipple.ts`). Para trás, o ponto também encolhe um pouco (de 1 a 0,75 do raio) antes de sumir. Saídas: `logo/logo-1024.png` e `logo/logo-1600x1000.png`, com o carro centrado e 9% de margem; outro tamanho com `npm run logo:build -- <desenho> <saída> <largura> <altura>`. O raio do ponto é relativo à largura do carro desenhado, para ficar igual em qualquer tamanho.
+- **A logo para a abertura** passa a ter **5.000 pontos**, os mesmos da cena, na ordem da troca (`orderForMorph`), em `src/opening/data/logo.json` (pares x, y numa caixa de 390 de largura, como a cena, e o tamanho de cada ponto, que encolhe para trás). As imagens PNG são geradas de novo com 5.000 pontos, para serem o mesmo desenho; se o Gabriel preferir as de 4.400, o número das imagens fica separado do da abertura.
+- **A camada de abertura** (`src/opening/`): uma `View` preta por cima de tudo, na raiz (`RootLayout`), com um `Canvas` do Skia e um `Atlas` igual ao da cena, o sprite na cor do texto do tema. A logo fica centrada na tela, com 82% da largura. Três fases, todas na thread de UI, como a troca da cena:
+  1. **Formar** (1,2 s): cada ponto nasce num lugar sorteado da tela, com tamanho quase zero, e escorre pela curva da troca (`planMorph`, com o "toque" na frente do carro, para a frente formar primeiro e a traseira por último) até o lugar dele na logo, crescendo até o tamanho final.
+  2. **Segurar**: a logo fica formada até a sessão ser lida (`AuthContext.loading`), no mínimo 0,5 s. Assim a espera que hoje mostra "Carregando…" vira a logo parada.
+  3. **Virar o carro** (1,6 s, a troca da cena com os pontos soltos de `sparks.ts`): os pontos vão da logo para a posição do One:1 na cena, medida na tela (a cena informa onde está por `measureInWindow`, através de um contexto; com o corte de 44 unidades do alto da cena já descontado). Junto, a interface aparece em fade (a camada preta vai de opaca a transparente em 1,0 s, começando com a troca), e o chão e o céu da cena entram no fade com o resto. No fim, a camada é desmontada; a cena já está montada, parada no One:1, e segue dali (a troca automática só começa a contar depois).
+- **Sem usuário** (sessão lida e vazia): no lugar da fase 3, os pontos se dissolvem para fora (cada um anda um pouco na direção do centro para fora e encolhe até sumir, em 0,8 s, como os pontos soltos da troca) e a tela de entrar entra em fade. Quem entra pelo login não vê a abertura de novo: a cena monta normal.
+- **Só ao abrir o app**, não ao voltar do fundo (a camada monta uma vez, com o `RootLayout`). Trocar de tema no meio não acontece: a abertura usa o tema salvo.
+- **"Reduzir movimento":** a logo aparece em fade (0,4 s), segura, e some em fade enquanto a interface entra; sem escorrer e sem virar o carro.
+- **A cena** recebe de fora qual é o primeiro carro (`one-1` quando há abertura; sorteado quando não há) e quando pode começar a trocar sozinha. Se o One:1 não estiver nos dados, a abertura termina em dissolver, como sem usuário, e a cena abre sorteada.
+- **Se o Skia recusar** a superfície do sprite, a camada só faz o fade da interface, sem pontos. Se a cena não estiver na tela quando a fase 3 começa (a aba Cardex sempre é a primeira, então só por erro), os pontos se dissolvem.
+- **Tempos** ficam num arquivo só (`src/opening/openingConfig.ts`), para ajustar no iPhone.
+
+### 13.5 Riscos
+- **Encaixe no pixel.** A cena mede a própria posição na tela; um erro de medida (barra de status, área segura, corte do alto da cena) apareceria como um pulo no fim da troca. O builder confere no iPhone com um carro parado e a camada com o fundo transparente.
+- **Desempenho na abertura.** A camada e a cena animam 5.000 pontos cada uma; na fase 3 as duas estão montadas, mas só a camada se mexe (a cena está parada). O Jesko e o resto já rodam no iPhone do Gabriel.
+- **O tempo até o primeiro quadro** não muda: o JavaScript ainda carrega com a tela nativa preta. A abertura cobre a leitura da sessão, não a carga do código.
+
+### 13.6 Pronto quando
+1. `npx jest` e `npx tsc --noEmit` passam, com as regras da abertura (fases, tempos, dissolver, reduzir movimento) testadas.
+2. Ao abrir o app logado: os pontos formam a logo, ela segura, vira o One:1 no lugar da cena enquanto a interface entra em fade, sem pulo nem corte; a cena segue trocando a partir dele.
+3. Sem login: a logo se dissolve e a tela de entrar entra em fade.
+4. Com "reduzir movimento", só fades.
+5. O Gabriel aprovou no iPhone.
