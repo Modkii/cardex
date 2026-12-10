@@ -56,6 +56,8 @@ O que um próximo trabalho precisa saber do catálogo:
   - Nos testes, o de "toda década que tem versões tem a sua coleção" (`catalog.test.ts`) prende uma escolha do Gabriel: apagar uma coleção de década, ou pôr um carro de uma década nova sem linha em `Colecoes.csv`, deixa o `npm test` vermelho. E o teste "gt3 rs" do catálogo real passa com qualquer versão da Porsche.
 - **A tinta do card aberto some às vezes**, sem causa achada (detalhes no plano). O arquivo `src/ink/InkField.tsx` tem um teste temporário, sem commit: tire o teste antes de qualquer commit desse arquivo.
 
+**Logo (2026-12-09).** O Gabriel desenhou um Koenigsegg a lápis e pediu a logo em pontos, como os carros do mostruário: só a frente do carro (o que ele contornou de vermelho), densa na frente e sumindo para trás. O desenho está em `logo/jesko-desenho.png` e a logo aprovada, branca sobre preto, em `logo/logo-1024.png`; `npm run logo:build` gera de novo (números em `scripts/logo/build.ts`). Ela ainda não é o ícone nem a abertura do app: o Gabriel quer pensar na abertura depois.
+
 A identificação automática por IA foi **descartada** em 2026-12-04: fotos de spotting nem sempre são nítidas e ela erraria muito. O registro é sempre manual (spec, seção 9).
 
 Próximo: o Gabriel conferir a revisão de UI/UX no iPhone e aprová-la, e revisar o catálogo novo. Depois: conquistas, XP, desafios semanais, compartilhar card como imagem, comparar dois carros, mapa e animação de revelação (spec, seção 5; o tema claro já entrou na revisão). Cada um começa combinando com o Gabriel o que muda (skill `superpowers:brainstorming`) e com uma seção no spec antes do plano.
