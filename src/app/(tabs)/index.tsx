@@ -5,6 +5,7 @@ import { CaptureSheet } from '@/capture/CaptureSheet';
 import { AppText } from '@/components/AppText';
 import { Button } from '@/components/Button';
 import { Screen } from '@/components/Screen';
+import { useOpening } from '@/opening/OpeningProvider';
 import { formatProgress, progressFor } from '@/progress/progress';
 import { DotScene } from '@/scene/DotScene';
 import { sceneWindow } from '@/scene/sceneConfig';
@@ -19,6 +20,8 @@ export default function CardexScreen() {
   const { catalog, captured, loading, error, reload } = useCardexData();
   const [capturing, setCapturing] = useState(false);
   const [sceneInView, setSceneInView] = useState(true);
+  // Ao abrir o app, a abertura forma a logo por cima e entrega os pontos no One:1 desta cena (spec, seção 13).
+  const { opening, firstVehicleId } = useOpening();
 
   // A cena só se mexe e troca de veículo sozinha enquanto algum pedaço dela está na tela.
   // (Com um pedaço à vista ela ainda recebe toques, então não pode estar pausada.)
@@ -49,7 +52,13 @@ export default function CardexScreen() {
               A janela esconde o alto da cena; por dentro, a cena continua com o tamanho inteiro. */}
           <View testID="scene-window" style={{ height: sceneShown.height, overflow: 'hidden' }}>
             <View testID="scene-inner" style={{ marginTop: -sceneShown.cropTop }}>
-              <DotScene width={width} visible={sceneInView && !capturing} />
+              <DotScene
+                width={width}
+                visible={sceneInView && !capturing}
+                firstVehicleId={firstVehicleId}
+                dotsHidden={opening}
+                autoAdvance={!opening}
+              />
             </View>
           </View>
           <View style={styles.hero}>

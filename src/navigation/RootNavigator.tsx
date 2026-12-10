@@ -2,6 +2,7 @@ import { Stack } from 'expo-router';
 
 import { AppText } from '@/components/AppText';
 import { Screen } from '@/components/Screen';
+import { useOpening } from '@/opening/OpeningProvider';
 import { useAuth } from '@/state/AuthContext';
 import { useTheme } from '@/theme/theme';
 
@@ -12,8 +13,11 @@ import { useTheme } from '@/theme/theme';
 export function RootNavigator() {
   const theme = useTheme();
   const { user, loading } = useAuth();
+  const { opening } = useOpening();
   if (loading) {
-    // Ler a sessão pode levar alguns segundos sem internet; tela preta pareceria app travado.
+    // Ler a sessão pode levar alguns segundos sem internet. Com a abertura na tela, a logo cobre a espera;
+    // se ela já saiu e a sessão ainda não chegou, tela preta pareceria app travado.
+    if (opening) return null;
     return (
       <Screen eyebrow="Cardex">
         <AppText muted>Carregando…</AppText>

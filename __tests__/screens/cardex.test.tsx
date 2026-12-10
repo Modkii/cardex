@@ -1,5 +1,6 @@
 import { act, fireEvent, screen, waitFor, within } from '@testing-library/react-native';
 import CardexScreen from '../../src/app/(tabs)/index';
+import { OpeningProvider } from '../../src/opening/OpeningProvider';
 import { DotScene } from '../../src/scene/DotScene';
 import { SCENE_DATA } from '../../src/scene/data';
 import { GROUND, type GroundUniforms } from '../../src/scene/groundShader';
@@ -534,5 +535,18 @@ describe('a cena com a abertura (spec, 13.4)', () => {
       await fireEvent.press(screen.getByLabelText(/Trocar de veículo/));
       expect(screen.getByText('KOENIGSEGG ONE:1')).toBeTruthy();
     });
+  });
+});
+
+describe('a tela Cardex com a abertura do app', () => {
+  test('abre no One:1, que é o carro da logo, e não troca enquanto a abertura está por cima', async () => {
+    await renderWithProviders(
+      <OpeningProvider>
+        <CardexScreen />
+      </OpeningProvider>,
+    );
+    expect(await screen.findByText('KOENIGSEGG ONE:1')).toBeTruthy();
+    await fireEvent.press(screen.getByLabelText(/Trocar de veículo/));
+    expect(screen.getByText('KOENIGSEGG ONE:1')).toBeTruthy();
   });
 });

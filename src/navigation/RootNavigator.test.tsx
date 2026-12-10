@@ -1,5 +1,7 @@
-import { screen } from '@testing-library/react-native';
+import { act, screen } from '@testing-library/react-native';
 import type { ReactNode } from 'react';
+import { OPENING_MAX_MS } from '../opening/openingConfig';
+import { OpeningProvider } from '../opening/OpeningProvider';
 import { renderWithProviders } from '../test/providers';
 import { RootNavigator } from './RootNavigator';
 
@@ -12,6 +14,28 @@ jest.mock('expo-router', () => {
 });
 
 describe('RootNavigator', () => {
+  test('com a abertura na tela, enquanto a sessão é lida, não mostra "Carregando…": a logo cobre a espera', async () => {
+    jest.useFakeTimers();
+    try {
+      const getCurrentUser = jest.fn(() => new Promise<never>(() => undefined));
+      await renderWithProviders(
+        <OpeningProvider>
+          <RootNavigator />
+        </OpeningProvider>,
+        { auth: { getCurrentUser } },
+      );
+      expect(screen.queryByText('Carregando…')).toBeNull();
+      expect(screen.getByTestId('opening-backdrop')).toBeTruthy();
+      // A sessão demora mais que a abertura (sem internet): o "Carregando…" volta, e não uma tela preta.
+      await act(async () => {
+        jest.advanceTimersByTime(OPENING_MAX_MS);
+      });
+      expect(screen.getByText('Carregando…')).toBeTruthy();
+    } finally {
+      jest.useRealTimers();
+    }
+  });
+
   test('enquanto a sessão salva é lida, mostra "Carregando…" em vez de tela preta', async () => {
     const getCurrentUser = jest.fn(() => new Promise<never>(() => undefined));
     await renderWithProviders(<RootNavigator />, { auth: { getCurrentUser } });

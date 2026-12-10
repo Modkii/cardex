@@ -2,6 +2,7 @@ import { StatusBar } from 'expo-status-bar';
 
 import { ServicesProvider } from '@/data/services';
 import { RootNavigator } from '@/navigation/RootNavigator';
+import { OpeningProvider } from '@/opening/OpeningProvider';
 import { AuthProvider } from '@/state/AuthContext';
 import { SightingsProvider } from '@/state/SightingsContext';
 import { useAppFonts } from '@/theme/fonts';
@@ -23,7 +24,10 @@ export default function RootLayout() {
         <AuthProvider>
           <SightingsProvider>
             <ThemedStatusBar />
-            <RootNavigator />
+            {/* A abertura forma a logo por cima de tudo e entrega os pontos à cena da tela Cardex (spec, seção 13). */}
+            <OpeningProvider>
+              <RootNavigator />
+            </OpeningProvider>
           </SightingsProvider>
         </AuthProvider>
       </ServicesProvider>
