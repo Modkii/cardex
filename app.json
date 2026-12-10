@@ -37,6 +37,23 @@
       "typedRoutes": true,
       "reactCompiler": true
     },
-    "backgroundColor": "#000000"
+    "backgroundColor": "#000000",
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "82c3ca69-4ffa-4c8a-988f-cf33e5f0d66e"
+      }
+    },
+    "owner": "modki",
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/82c3ca69-4ffa-4c8a-988f-cf33e5f0d66e"
+    }
   }
 }
