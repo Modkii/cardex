@@ -1,5 +1,6 @@
 import { planDissolve } from '../opening/motion';
 import { OPENING } from '../opening/openingConfig';
+import { STEP, openingStep } from '../opening/step';
 import { becomesCar, openingFrame, phaseStart } from '../opening/timeline';
 
 import { groundUniforms } from './groundShader';
@@ -102,4 +103,18 @@ describe('as contas da cena rodam na thread de animação', () => {
     onUiThread(planDissolve)(FROM, COUNT, 40, ui);
     expect(ui).toEqual(js);
   });
+});
+
+test('openingStep roda na thread de animação, com e sem reduzir movimento', () => {
+  const step = onUiThread(openingStep);
+  for (const reduced of [false, true]) {
+    const b = {
+      count: COUNT, from: FROM.slice(), live: FROM.slice(), logo: TO.slice(), car: FROM.slice(),
+      target: new Float32Array(COUNT * 3), ctrl: new Float32Array(COUNT * 2), delay: new Float32Array(COUNT),
+      formTap: [10, 10], morphTap: [200, 150], phases: PHASES, dissolveDistance: 40,
+    };
+    let planned: number = STEP.NONE;
+    for (const [phase, p] of [['form', 0.5], ['hold', 0], ['dissolve', 0.5], ['done', 1]] as const) planned = step(phase, p, planned, reduced, b);
+    expect(planned).toBe(STEP.DONE);
+  }
 });

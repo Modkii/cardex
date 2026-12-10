@@ -545,8 +545,9 @@ describe('a tela Cardex com a abertura do app', () => {
         <CardexScreen />
       </OpeningProvider>,
     );
-    expect(await screen.findByText('KOENIGSEGG ONE:1')).toBeTruthy();
-    await fireEvent.press(screen.getByLabelText(/Trocar de veículo/));
-    expect(screen.getByText('KOENIGSEGG ONE:1')).toBeTruthy();
+    const hidden = { includeHiddenElements: true };
+    expect(await screen.findByText('KOENIGSEGG ONE:1', hidden)).toBeTruthy();
+    await fireEvent.press(screen.getByLabelText(/Trocar de veículo/, hidden));
+    expect(screen.getByText('KOENIGSEGG ONE:1', hidden)).toBeTruthy();
   });
 });

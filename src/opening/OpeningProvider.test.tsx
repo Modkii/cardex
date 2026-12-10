@@ -34,7 +34,9 @@ describe('OpeningProvider', () => {
         <Probe />
       </OpeningProvider>,
     );
-    expect(screen.getByText('abertura:sim carro:one-1')).toBeTruthy();
+    // Com a abertura por cima, a tela de trás fica fora do alcance do VoiceOver (accessibilityViewIsModal).
+    expect(screen.queryByText('abertura:sim carro:one-1')).toBeNull();
+    expect(screen.getByText('abertura:sim carro:one-1', { includeHiddenElements: true })).toBeTruthy();
     expect(screen.getByTestId('opening-backdrop')).toBeTruthy();
     await endOpening();
     expect(screen.getByText('abertura:não carro:—')).toBeTruthy();

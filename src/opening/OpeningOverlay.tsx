@@ -17,7 +17,6 @@ import Animated, { useAnimatedStyle, useFrameCallback, useReducedMotion, useShar
 import { scheduleOnRN } from 'react-native-worklets';
 
 import { ATLAS_SAMPLING, createDotResources } from '@/scene/dotSprite';
-import { morphStep, planMorph } from '@/scene/morph';
 import { useSceneAnchor } from '@/scene/sceneAnchor';
 import { DOT_COUNT, sceneLayout } from '@/scene/sceneConfig';
 import { SPARK_COUNT, SPARK_STRIDE, planSparks, sparkStep } from '@/scene/sparks';
@@ -25,8 +24,9 @@ import type { LoadedVehicle } from '@/scene/vehicles';
 import { useTheme } from '@/theme/theme';
 
 import { LOGO } from './logoDots';
-import { planDissolve, scatterDots } from './motion';
+import { scatterDots } from './motion';
 import { LOGO_BOX, OPENING, OPENING_MAX_MS } from './openingConfig';
+import { STEP, openingStep } from './step';
 import { openingFrame } from './timeline';
 
 export interface OpeningOverlayProps {
@@ -39,13 +39,7 @@ export interface OpeningOverlayProps {
   onDone(): void;
 }
 
-/** A fase que o worklet já planejou: nenhuma, formar, segurar, virar o carro, dissolver, fim. */
-const NONE = 0;
-const FORM = 1;
-const HOLD = 2;
-const MORPH = 3;
-const DISSOLVE = 4;
-const DONE = 5;
+const { NONE, HOLD, MORPH, DONE } = STEP;
 
 export function OpeningOverlay({ firstVehicle, sessionReady, signedIn, onDone }: OpeningOverlayProps): ReactElement {
   const theme = useTheme();
@@ -66,6 +60,7 @@ export function OpeningOverlay({ firstVehicle, sessionReady, signedIn, onDone }:
     latestDone.current();
   }, []);
   useEffect(() => {
+    finished.current = false;
     const timer = setTimeout(finish, OPENING_MAX_MS);
     return () => {
       finished.current = true;
@@ -118,14 +113,16 @@ export function OpeningOverlay({ firstVehicle, sessionReady, signedIn, onDone }:
   const readyAt = useSharedValue(-1);
   const anchorAt = useSharedValue(-1);
   const signed = useSharedValue(false);
-  const planned = useSharedValue(NONE);
+  const planned = useSharedValue<number>(NONE);
+  const passed = useSharedValue(false);
   const backdrop = useSharedValue(1);
   const dotsAlpha = useSharedValue(reducedMotion ? 0 : 1);
 
   useEffect(() => {
-    readyFlag.value = sessionReady;
-    // Sem o carro nos dados, logado ou não, a logo se dissolve.
+    // Sem o carro nos dados, logado ou não, a logo se dissolve. `signed` antes de `readyFlag`:
+    // um quadro entre as duas escritas nunca vê a sessão lida com o usuário errado.
     signed.value = signedIn && firstVehicle !== null;
+    readyFlag.value = sessionReady;
   }, [sessionReady, signedIn, firstVehicle, readyFlag, signed]);
 
   // Onde o carro fica na tela: os pontos dele, levados para a posição que a cena informou.
@@ -148,7 +145,7 @@ export function OpeningOverlay({ firstVehicle, sessionReady, signedIn, onDone }:
   const morphTap = setup.morphTap;
   const phases = setup.phases;
   useFrameCallback((info) => {
-    if (planned.value === DONE) return;
+    if (planned.value === STEP.DONE) return;
     clock.value += Math.min(0.1, (info.timeSincePreviousFrame ?? 0) / 1000);
     const t = clock.value;
     if (readyFlag.value && readyAt.value < 0) readyAt.value = t;
@@ -160,41 +157,40 @@ export function OpeningOverlay({ firstVehicle, sessionReady, signedIn, onDone }:
     backdrop.value = frame.backdrop;
     dotsAlpha.value = frame.dots;
 
-    const code =
-      frame.phase === 'form' ? FORM : frame.phase === 'hold' ? HOLD : frame.phase === 'morph' ? MORPH : frame.phase === 'dissolve' ? DISSOLVE : DONE;
+    const before = planned.value;
     const live = current.value;
-    if (code !== planned.value) {
-      const start = from.value;
-      if (code === FORM) {
-        // Com "reduzir movimento" a logo já nasce no lugar e só aparece.
-        const logo = logoLayout.value;
-        if (reducedMotion) for (let i = 0; i < DOT_COUNT * 3; i++) start[i] = logo[i];
-        planMorph(start, logoLayout.value, DOT_COUNT, formTap[0], formTap[1], phases, ctrl.value, delay.value);
-      } else if (code === MORPH || code === DISSOLVE) {
-        for (let i = 0; i < DOT_COUNT * 3; i++) start[i] = live[i];
-        let to = carLayout.value;
-        if (code === DISSOLVE) {
-          to = target.value;
-          planDissolve(start, DOT_COUNT, OPENING.dissolveDistance, to);
-        }
-        planMorph(start, to, DOT_COUNT, morphTap[0], morphTap[1], phases, ctrl.value, delay.value);
-        if (code === MORPH) planSparks(start, delay.value, DOT_COUNT, phases, sparkPlan.value);
-        scheduleOnRN(setPassThrough, true);
-      } else if (code === DONE) {
-        planned.value = DONE;
-        scheduleOnRN(finish);
-        return;
-      }
-      // Ao segurar, a logo fica exatamente formada, mesmo se o último quadro da formação veio antes do fim.
-      if (code === HOLD) morphStep(1, from.value, logoLayout.value, ctrl.value, delay.value, DOT_COUNT, live);
-      planned.value = code;
-    } else if (code === HOLD) {
+    const code = openingStep(
+      frame.phase,
+      frame.progress,
+      before,
+      reducedMotion,
+      {
+        count: DOT_COUNT,
+        from: from.value,
+        live,
+        logo: logoLayout.value,
+        car: carLayout.value,
+        target: target.value,
+        ctrl: ctrl.value,
+        delay: delay.value,
+        formTap,
+        morphTap,
+        phases,
+        dissolveDistance: OPENING.dissolveDistance,
+      },
+    );
+    planned.value = code;
+    // Os toques passam para a interface só quando ela já aparece (a camada abaixo de 30%).
+    if (!passed.value && (frame.backdrop < 0.3 || code === DONE)) {
+      passed.value = true;
+      scheduleOnRN(setPassThrough, true);
+    }
+    if (code === DONE) {
+      scheduleOnRN(finish);
       return;
     }
-
-    if (code === FORM) morphStep(frame.progress, from.value, logoLayout.value, ctrl.value, delay.value, DOT_COUNT, live);
-    else if (code === MORPH) morphStep(frame.progress, from.value, carLayout.value, ctrl.value, delay.value, DOT_COUNT, live);
-    else if (code === DISSOLVE) morphStep(frame.progress, from.value, target.value, ctrl.value, delay.value, DOT_COUNT, live);
+    if (code === HOLD && before === HOLD) return;
+    if (code === MORPH && before !== MORPH && !reducedMotion) planSparks(from.value, delay.value, DOT_COUNT, phases, sparkPlan.value);
     const forms = transforms.value;
     for (let i = 0; i < forms.length; i++) {
       const k = live[i * 3 + 2] * unit;
@@ -220,6 +216,7 @@ export function OpeningOverlay({ firstVehicle, sessionReady, signedIn, onDone }:
       style={StyleSheet.absoluteFill}
       pointerEvents={passThrough ? 'none' : 'auto'}
       accessible={!passThrough}
+      accessibilityViewIsModal={!passThrough}
       accessibilityLabel="Cardex"
     >
       <Animated.View
