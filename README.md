@@ -6,6 +6,10 @@
 
 É um projeto pessoal e de portfólio, feito em React Native com Expo, e roda no iPhone pelo Expo Go. Não está nas lojas.
 
+**🎬 Veja o app funcionando:** [vídeo de 1min33 no YouTube](https://youtu.be/FAzoMFHwIB4)
+
+[![Vídeo do Cardex no YouTube](https://img.youtube.com/vi/FAzoMFHwIB4/maxresdefault.jpg)](https://youtu.be/FAzoMFHwIB4)
+
 ---
 
 ## O que o app faz
