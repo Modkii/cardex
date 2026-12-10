@@ -1,6 +1,6 @@
 # Descrição para o YouTube
 
-**Título:** Cardex: uma Pokédex de carros para car spotting (React Native + Expo)
+**Título:** Cardex: uma Pokédex de carros | App em React Native e Expo
 
 ---
 
