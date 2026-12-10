@@ -1,10 +1,10 @@
 # Cardex: roteiro do vídeo de pitch
 
-Cerca de 1min20, em 16:9, para o portfólio. Fundo preto, a tela do iPhone à esquerda e, à direita, o título de cada parte e a frase que a voz sintética (Microsoft Maria, pt-BR, do Windows) lê. As frases também ficam escritas na tela, para quem assiste sem som.
+Cerca de 1min33, em 16:9, para o portfólio. Fundo preto, a tela do iPhone à esquerda e, à direita, o título de cada parte e a frase de cada parte, escrita na tela. Sem voz: só legendas e, por baixo, a música Deep Techno Ambience, do Mixkit (gratuita, sem crédito obrigatório; o arquivo fica em Downloads).
 
 Gravações: `A` é a de 22h25 (conta sem capturas, tour pelo app) e `B` é a de 22h27 (o registro de um Porsche 917). Os tempos são do arquivo original.
 
-| # | Título na tela | Imagem | Narração |
+| # | Título na tela | Imagem | Legenda |
 |---|---|---|---|
 | 1 | CARDEX | A logo em pontos | Este é o Cardex, uma Pokédex de carros para quem faz car spotting. |
 | 2 | MOSTRUÁRIO | A, 0:02 a 0:09 | Na tela inicial, os carros do catálogo aparecem desenhados em pontos, e o contador mostra quantos dos 1.643 você já encontrou. |
@@ -20,4 +20,4 @@ Gravações: `A` é a de 22h25 (conta sem capturas, tour pelo app) e `B` é a de
 | 12 | TEMA CLARO | A, 1:20 a 1:30 | E o app também tem um tema claro. |
 | 13 | CARDEX | A logo em pontos | Cardex. Feito em React Native, com Expo e Supabase. |
 
-Para montar de novo depois de mudar o roteiro: edite `CENAS` em `montar.py` e rode `python montar.py` (precisa do pacote `imageio-ffmpeg`).
+Para montar de novo depois de mudar o roteiro: edite `CENAS` em `montar.py` e rode `python montar.py` (precisa do pacote `imageio-ffmpeg`, das duas gravações e da música em Downloads).

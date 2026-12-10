@@ -1,6 +1,6 @@
-"""Monta o vídeo de pitch do Cardex (roteiro.md): narração sintética do Windows,
+"""Monta o vídeo de pitch do Cardex (roteiro.md): só legendas, sem voz;
 a tela do iPhone à esquerda e o título e a frase à direita. Uso: python montar.py"""
-import os, shutil, subprocess, sys, textwrap, wave
+import os, shutil, subprocess, textwrap
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(AQUI)
@@ -10,6 +10,8 @@ GRAVACOES = {
     "B": r"C:\Users\Usuario\Downloads\ScreenRecording_12-09-2026 22-27-51_1.mp4",
 }
 LOGO = os.path.join(RAIZ, "logo", "logo-1600x1000.png")
+# Deep Techno Ambience, do Mixkit: gratuita, sem crédito obrigatório.
+MUSICA = "C:/Users/Usuario/Downloads/mixkit-deep-techno-ambience-134.mp3"
 SAIDA = os.path.join(AQUI, "cardex-pitch.mp4")
 
 # (título, fonte, início, fim, narração); fonte None = a logo.
@@ -28,7 +30,7 @@ CENAS = [
     ("TEMA CLARO", "A", 83, 89, "E o app também tem um tema claro."),
     ("CARDEX", None, 0, 0, "Cardex. Feito em React Native, com Expo e Supabase."),
 ]
-LEAD, TAIL, FADE = 0.35, 0.7, 0.3
+FADE = 0.3
 # O nome e o e-mail do perfil ficam borrados (a faixa cobre o perfil antes e depois de rolar); a barra de status da gravação é cortada.
 ESCONDE_EMAIL = {"PERFIL"}
 CORTE_TOPO = 200
@@ -39,21 +41,6 @@ def ffmpeg():
     return imageio_ffmpeg.get_ffmpeg_exe()
 
 
-def falar(texto, wav):
-    ps = (
-        "Add-Type -AssemblyName System.Speech;"
-        "$s=New-Object System.Speech.Synthesis.SpeechSynthesizer;"
-        "$s.SelectVoice('Microsoft Maria Desktop');$s.Rate=0;"
-        f"$s.SetOutputToWaveFile('{wav}');"
-        f"$s.Speak([IO.File]::ReadAllText('{wav}.txt'));$s.Dispose()"
-    )
-    with open(wav + ".txt", "w", encoding="utf-8") as f:
-        f.write(texto)
-    subprocess.run(["powershell", "-NoProfile", "-Command", ps], check=True)
-    with wave.open(wav) as w:
-        return w.getnframes() / w.getframerate()
-
-
 def escrever(nome, texto):
     with open(os.path.join(OBRA, nome), "w", encoding="utf-8", newline=chr(10)) as f:
         f.write(texto)
@@ -61,14 +48,12 @@ def escrever(nome, texto):
 
 
 def cena(i, titulo, fonte, ini, fim, frase, ff):
-    wav = os.path.join(OBRA, f"voz{i}.wav")
-    d = LEAD + falar(frase, wav) + TAIL
+    d = max(4.5, len(frase.split()) / 2.6 + 1.5)  # tempo de ler a frase com calma
     rotulo = escrever(f"rot{i}.txt", f"{i + 1:02d} / {len(CENAS)}")
     tit = escrever(f"tit{i}.txt", titulo)
     texto = escrever(f"fra{i}.txt", "\n".join(textwrap.wrap(frase, 34)))
     saida = os.path.join(OBRA, f"cena{i:02d}.mp4")
     fade = f"fade=in:st=0:d={FADE},fade=out:st={d - FADE:.2f}:d={FADE}"
-    voz = f"[1:a]adelay={int(LEAD * 1000)}:all=1,apad,atrim=0:{d:.2f}[a]"
     if fonte is None:
         entrada = ["-loop", "1", "-t", f"{d:.2f}", "-i", LOGO]
         video = (
@@ -84,14 +69,14 @@ def cena(i, titulo, fonte, ini, fim, frase, ff):
             ("[0:v]split[s][b];[b]crop=700:220:30:530,boxblur=20[bb];[s][bb]overlay=30:530," if titulo in ESCONDE_EMAIL else "[0:v]")
             + f"crop=iw:ih-{CORTE_TOPO}:0:{CORTE_TOPO},fps=30,scale=-2:980,tpad=stop_mode=clone:stop_duration={congela:.2f},"
             "pad=1920:1080:300:50:black,"
-            "drawbox=x=299:y=49:w=iw*0+454:h=982:color=0x333333:t=1,"
             f"drawtext=fontfile=mono.ttf:textfile={rotulo}:fontsize=26:fontcolor=0x888888:x=920:y=300,"
             f"drawtext=fontfile=mono-bold.ttf:textfile={tit}:fontsize=76:fontcolor=white:x=920:y=350,"
             f"drawtext=fontfile=texto.ttf:textfile={texto}:fontsize=42:fontcolor=0xDDDDDD:line_spacing=14:x=920:y=470,"
         )
-    filtro = video + f"{fade},format=yuv420p[v];" + voz
+    filtro = video + f"{fade},format=yuv420p[v]"
     subprocess.run(
-        [ff, "-v", "error", "-y", *entrada, "-i", wav, "-filter_complex", filtro, "-map", "[v]", "-map", "[a]",
+        [ff, "-v", "error", "-y", *entrada, "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo",
+         "-filter_complex", filtro, "-map", "[v]", "-map", "1:a",
          "-t", f"{d:.2f}", "-r", "30", "-c:v", "libx264", "-crf", "20", "-preset", "medium",
          "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", saida],
         check=True, cwd=OBRA,
@@ -114,6 +99,11 @@ def main():
         print(f"cena {i + 1:2d}: {d:5.1f} s  {c[0]}", flush=True)
     escrever("lista.txt", "\n".join(lista))
     subprocess.run([ff, "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", "lista.txt", "-c", "copy",
+                    "juntas.mp4"], check=True, cwd=OBRA)
+    # A música por baixo do vídeo inteiro: sobe em 1,5 s e desce nos 3 s finais, junto com a logo.
+    subprocess.run([ff, "-v", "error", "-y", "-i", "juntas.mp4", "-i", MUSICA, "-filter_complex",
+                    f"[1:a]atrim=0:{total:.2f},afade=in:st=0:d=1.5,afade=out:st={total - 3:.2f}:d=3,volume=0.85[m]",
+                    "-map", "0:v", "-map", "[m]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
                     "-movflags", "+faststart", SAIDA], check=True, cwd=OBRA)
     print(f"pronto: {SAIDA} ({total:.0f} s)")
 
