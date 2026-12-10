@@ -10,6 +10,9 @@
 
 **Spec:** `docs/superpowers/specs/2026-12-03-cardex-design.md`, seção 13 (e a 10 para a cena).
 
+## Estado (2026-12-09): as seis tarefas estão no app; falta o Gabriel conferir no iPhone (13.6, item 5)
+Commits: `ec4c4f8` (logo de 5.000 pontos), `01fb3b3` (fases, tempos e movimentos), `f28fa51` (a cena informa a posição e abre no carro pedido), `dde360a` (a camada de abertura), `120200c` (ligada na raiz, na navegação e na tela Cardex). Conferido com `npx jest` (973 testes), `npx tsc --noEmit`, o bundle do iOS (`npx expo export --platform ios`) e cinco quadros desenhados no CanvasKit com as contas da troca. As decisões tomadas fora do plano estão nos commits e no `CLAUDE.md` (a âncora medida de novo, o "Carregando…" que volta depois de 8 s, a abertura que termina em 3,0 s sem usuário).
+
 ## Restrições globais
 - Custo zero; nada fora das contas modkii; nenhuma migration; nenhuma biblioteca nova (só o que já está no Expo Go).
 - TypeScript strict; TDD nas regras; textos em pt-BR; sem `npx expo lint`.
