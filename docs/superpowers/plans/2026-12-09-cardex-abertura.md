@@ -28,7 +28,7 @@
 
 ---
 
-### Tarefa 1: A logo de 5.000 pontos para o app
+### Task 1: A logo de 5.000 pontos para o app
 
 **Arquivos:**
 - Modificar: `scripts/logo/build.ts` (`LOGO.count`, `buildLogoData`, `runLogoBuildCli`)
@@ -65,7 +65,7 @@ test('buildLogoData tem DOT_COUNT trios, na caixa, na ordem da troca', ...)     
 
 ---
 
-### Tarefa 2: Fases, tempos e movimentos da abertura (regras puras)
+### Task 2: Fases, tempos e movimentos da abertura (regras puras)
 
 **Arquivos:**
 - Modificar: `src/opening/openingConfig.ts`
@@ -120,7 +120,7 @@ test('planDissolve com morphStep: no fim, todos os pontos estão no alvo')     /
 
 ---
 
-### Tarefa 3: A cena diz onde está e aceita o primeiro carro de fora
+### Task 3: A cena diz onde está e aceita o primeiro carro de fora
 
 **Arquivos:**
 - Criar: `src/scene/sceneAnchor.tsx`, `src/scene/sceneAnchor.test.tsx`
@@ -143,7 +143,7 @@ test('planDissolve com morphStep: no fim, todos os pontos estão no alvo')     /
 
 ---
 
-### Tarefa 4: A camada de abertura
+### Task 4: A camada de abertura
 
 **Arquivos:**
 - Criar: `src/opening/OpeningOverlay.tsx`, `src/opening/OpeningOverlay.test.tsx`
@@ -174,7 +174,7 @@ test('só reduzir movimento também termina')                            // useR
 
 ---
 
-### Tarefa 5: Ligar na raiz, na navegação e na tela Cardex
+### Task 5: Ligar na raiz, na navegação e na tela Cardex
 
 **Arquivos:**
 - Criar: `src/opening/OpeningProvider.tsx`, `src/opening/OpeningProvider.test.tsx`
@@ -191,7 +191,7 @@ test('só reduzir movimento também termina')                            // useR
 
 ---
 
-### Tarefa 6: Conferência fora do Jest e documentação
+### Task 6: Conferência fora do Jest e documentação
 
 - [ ] **Passo 1:** `npx expo export --platform ios --output-dir "$TEMP/cardex-export"` (ou o scratchpad) → o bundle fecha sem erro; apagar a pasta depois.
 - [ ] **Passo 2:** Um quadro da abertura desenhado no CanvasKit (como `groundShader.test.ts` faz): a logo em `logoY`, com os pontos de `LOGO`, sobre preto, 390 × 844 → salvar no scratchpad e olhar: a logo centrada, do tamanho de 82% da largura.
