@@ -6,6 +6,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
+import { LOGO_BOX, LOGO_DOT_SIZE, type LogoData } from '../../src/opening/openingConfig';
+import { COORD_SCALE, DOT_COUNT, SIZE_SCALE } from '../../src/scene/sceneConfig';
+
+import { orderForMorph } from '../scene/buildVehicle';
 import { decodePng, encodePng, type RgbaImage } from '../scene/png';
 import { stipple, type DensityMap } from '../scene/stipple';
 
@@ -14,7 +18,8 @@ export const LOGO = {
   size: 1024,
   /** Margem mínima entre o desenho e a borda, em fração do lado. */
   margin: 0.09,
-  count: 4400,
+  /** Os mesmos 5.000 da cena: a abertura leva os pontos da logo, um a um, até o primeiro carro. */
+  count: DOT_COUNT,
   seed: 11,
   /** Raio do ponto, em fração da largura do carro desenhado (o mesmo em qualquer tamanho de imagem). */
   dotRadius: 0.00256,
@@ -268,29 +273,71 @@ export function renderLogo(density: LogoDensity, points: Float32Array, width: nu
   return { width, height, data };
 }
 
-export function buildLogo(source: string, target: string, width: number = LOGO.size, height: number = width): void {
-  const image = decodePng(fs.readFileSync(source));
-  const density = logoDensity(image);
-  const points = stipple(density, LOGO.count, LOGO.seed);
-  fs.mkdirSync(path.dirname(target), { recursive: true });
-  fs.writeFileSync(target, encodePng(renderLogo(density, points, width, height), 2));
+/**
+ * Os pontos da logo para o app: o carro com `LOGO_BOX.carWidth` de largura,
+ * centrado numa caixa de `LOGO_BOX.width`, com o alto em y = 0, na ordem da troca.
+ */
+export function buildLogoData(density: LogoDensity, points: Float32Array): LogoData {
+  const boxW = density.box.x1 - density.box.x0 + 1;
+  const boxH = density.box.y1 - density.box.y0 + 1;
+  const scale = LOGO_BOX.carWidth / boxW;
+  const originX = (LOGO_BOX.width - LOGO_BOX.carWidth) / 2 - density.box.x0 * scale;
+  const originY = -density.box.y0 * scale;
+  const count = points.length / 2;
+  const dots: number[] = [];
+  for (let i = 0; i < count; i++) {
+    const ix = points[i * 2] / density.scale;
+    const iy = points[i * 2 + 1] / density.scale;
+    // Como em `renderLogo`: para trás, o ponto encolhe um pouco antes de sumir.
+    const size = LOGO_DOT_SIZE * (0.75 + 0.25 * fadeAt(density.along(ix, iy)));
+    dots.push(Math.round((originX + ix * scale) * COORD_SCALE), Math.round((originY + iy * scale) * COORD_SCALE), Math.round(size * SIZE_SCALE));
+  }
+  return { count, height: Math.round(boxH * scale * 100) / 100, dots: orderForMorph(dots) };
 }
 
-/** Sem argumentos: a logo quadrada de 1024 e a de 1600 × 1000. Outros: <desenho.png> <saida.png> [largura] [altura]. */
+/** A densidade e os pontos do desenho, sempre os mesmos para o mesmo desenho. */
+function stippleSketch(source: string): { density: LogoDensity; points: Float32Array } {
+  const density = logoDensity(decodePng(fs.readFileSync(source)));
+  return { density, points: stipple(density, LOGO.count, LOGO.seed) };
+}
+
+function writeFile(target: string, contents: string | Buffer): void {
+  fs.mkdirSync(path.dirname(target), { recursive: true });
+  fs.writeFileSync(target, contents);
+}
+
+export function buildLogo(source: string, target: string, width: number = LOGO.size, height: number = width): void {
+  const { density, points } = stippleSketch(source);
+  writeFile(target, encodePng(renderLogo(density, points, width, height), 2));
+}
+
+/**
+ * Sem argumentos: a logo quadrada de 1024, a de 1600 × 1000 e os pontos da abertura
+ * (`src/opening/data/logo.json`). Outros: <desenho.png> <saida.png> [largura] [altura], só a imagem.
+ */
 export function runLogoBuildCli(argv: string[]): number {
-  const source = argv[0] ?? path.join('logo', 'jesko-desenho.png');
-  const jobs: [string, number, number][] = argv[1]
-    ? [[argv[1], Number(argv[2] ?? LOGO.size), Number(argv[3] ?? argv[2] ?? LOGO.size)]]
-    : [
-        [path.join('logo', 'logo-1024.png'), LOGO.size, LOGO.size],
-        [path.join('logo', 'logo-1600x1000.png'), 1600, 1000],
-      ];
   try {
-    for (const [target, width, height] of jobs) {
+    if (argv[1] !== undefined) {
+      const width = Number(argv[2] ?? LOGO.size);
+      const height = Number(argv[3] ?? argv[2] ?? LOGO.size);
       if (!(width > 0 && height > 0)) throw new Error(`tamanho inválido: ${width} × ${height}`);
-      buildLogo(source, target, width, height);
+      buildLogo(argv[0], argv[1], width, height);
+      console.log(`Logo gravada em ${argv[1]} (${width} × ${height}, ${LOGO.count} pontos).`);
+      return 0;
+    }
+    const source = argv[0] ?? path.join('logo', 'jesko-desenho.png');
+    const { density, points } = stippleSketch(source);
+    for (const [target, width, height] of [
+      [path.join('logo', 'logo-1024.png'), LOGO.size, LOGO.size],
+      [path.join('logo', 'logo-1600x1000.png'), 1600, 1000],
+    ] as const) {
+      writeFile(target, encodePng(renderLogo(density, points, width, height), 2));
       console.log(`Logo gravada em ${target} (${width} × ${height}, ${LOGO.count} pontos).`);
     }
+    const data = path.join('src', 'opening', 'data', 'logo.json');
+    writeFile(data, `${JSON.stringify(buildLogoData(density, points))}
+`);
+    console.log(`Pontos da abertura gravados em ${data}.`);
     return 0;
   } catch (error) {
     console.error(error instanceof Error ? error.message : String(error));
