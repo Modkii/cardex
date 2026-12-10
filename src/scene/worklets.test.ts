@@ -1,3 +1,7 @@
+import { planDissolve } from '../opening/motion';
+import { OPENING } from '../opening/openingConfig';
+import { becomesCar, openingFrame, phaseStart } from '../opening/timeline';
+
 import { groundUniforms } from './groundShader';
 import { easeInOutCubic, morphStep, planMorph, silhouetteOpacity } from './morph';
 import { SPARK_COUNT, SPARK_STRIDE, planSparks, sparkStep } from './sparks';
@@ -72,5 +76,30 @@ describe('as contas da cena rodam na thread de animação', () => {
     // 12,5 s a uma gota a cada 5,2 s, mais 3 gotas das trocas: não é uma comparação entre dois vazios.
     expect(ui.uClock).toBeCloseTo(12.5 / 5.2 + 3, 9);
     expect(ui.uPulse).toBe(0.4);
+  });
+
+  test('a abertura também: fases, prazo da cena e o dissolver', () => {
+    const inputs = [
+      { elapsed: 0.6, readyAt: -1, signedIn: true, anchorAt: -1, reducedMotion: false },
+      { elapsed: 1.75, readyAt: 0.1, signedIn: true, anchorAt: 0.2, reducedMotion: false },
+      { elapsed: 3.6, readyAt: 2.0, signedIn: true, anchorAt: -1, reducedMotion: false },
+      { elapsed: 2.4, readyAt: 2.0, signedIn: false, anchorAt: 1.0, reducedMotion: false },
+      { elapsed: 1.9, readyAt: 1.7, signedIn: true, anchorAt: 1.7, reducedMotion: true },
+    ];
+    const phases = new Set<string>();
+    for (const input of inputs) {
+      const ui = onUiThread(openingFrame)(input, OPENING);
+      expect(ui).toEqual(openingFrame(input, OPENING));
+      expect(onUiThread(phaseStart)(input, OPENING)).toBe(phaseStart(input, OPENING));
+      expect(onUiThread(becomesCar)(input, OPENING)).toBe(becomesCar(input, OPENING));
+      phases.add(ui.phase);
+    }
+    // Não é uma comparação entre cinco quadros iguais.
+    expect([...phases].sort()).toEqual(['dissolve', 'form', 'morph']);
+    const js = new Float32Array(COUNT * 3);
+    const ui = new Float32Array(COUNT * 3);
+    planDissolve(FROM, COUNT, 40, js);
+    onUiThread(planDissolve)(FROM, COUNT, 40, ui);
+    expect(ui).toEqual(js);
   });
 });
