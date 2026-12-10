@@ -1,5 +1,6 @@
 import { act, fireEvent, screen, waitFor, within } from '@testing-library/react-native';
 import CardexScreen from '../../src/app/(tabs)/index';
+import { DotScene } from '../../src/scene/DotScene';
 import { SCENE_DATA } from '../../src/scene/data';
 import { GROUND, type GroundUniforms } from '../../src/scene/groundShader';
 import { sceneLayout, sceneWindow } from '../../src/scene/sceneConfig';
@@ -498,5 +499,40 @@ describe('showroom na tela Cardex', () => {
     await fireEvent.press(screen.getByText('CARREGAR DE NOVO'));
     expect(await screen.findByLabelText('Porsche 911 993, na showroom')).toBeTruthy();
     expect(screen.queryByText(SHOWROOM_LOAD_FAILED)).toBeNull();
+  });
+});
+
+describe('a cena com a abertura (spec, 13.4)', () => {
+  test('abre no carro pedido, e não no primeiro da ordem', async () => {
+    await renderWithProviders(<DotScene width={390} firstVehicleId="one-1" />);
+    expect(await screen.findByText('KOENIGSEGG ONE:1')).toBeTruthy();
+    expect(screen.queryByText('KOENIGSEGG JESKO')).toBeNull();
+  });
+
+  test('depois do carro pedido, segue a ordem sem repeti-lo logo em seguida', async () => {
+    await renderWithProviders(<DotScene width={390} firstVehicleId="one-1" />);
+    await fireEvent.press(await screen.findByLabelText(/Trocar de veículo/));
+    expect(screen.queryByText('KOENIGSEGG ONE:1')).toBeNull();
+    expect(screen.getByText('KOENIGSEGG JESKO')).toBeTruthy();
+  });
+
+  test('um carro pedido que não existe abre no primeiro da ordem, sem erro', async () => {
+    await renderWithProviders(<DotScene width={390} firstVehicleId="nope" />);
+    expect(await screen.findByText('KOENIGSEGG JESKO')).toBeTruthy();
+  });
+
+  describe('sem troca enquanto a abertura está por cima', () => {
+    beforeEach(() => jest.useFakeTimers());
+    afterEach(() => jest.useRealTimers());
+
+    test('nem pelo intervalo nem pelo toque', async () => {
+      await renderWithProviders(<DotScene width={390} firstVehicleId="one-1" autoAdvance={false} dotsHidden />);
+      expect(await screen.findByText('KOENIGSEGG ONE:1')).toBeTruthy();
+      await act(async () => {
+        jest.advanceTimersByTime(AUTO_ADVANCE_MS * 2);
+      });
+      await fireEvent.press(screen.getByLabelText(/Trocar de veículo/));
+      expect(screen.getByText('KOENIGSEGG ONE:1')).toBeTruthy();
+    });
   });
 });

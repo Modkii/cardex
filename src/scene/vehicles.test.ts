@@ -1,5 +1,6 @@
 import { DOT_COUNT, type SceneVehicleData } from './sceneConfig';
-import { SCENE_CYCLE, loadVehicles, nextInOrder, shuffledOrder } from './vehicles';
+import { SCENE_DATA } from './data';
+import { SCENE_CYCLE, loadVehicles, nextInOrder, shuffledOrder, vehicleIndex } from './vehicles';
 
 /** Sorteio repetível para os testes (LCG simples), no lugar do Math.random. */
 function seeded(seed: number): () => number {
@@ -135,5 +136,15 @@ describe('loadVehicles', () => {
 
   test('recusa veículo que não é do ciclo', () => {
     expect(() => loadVehicles([fakeData('fusca')])).toThrow(/não está no ciclo/);
+  });
+});
+
+describe('vehicleIndex', () => {
+  test('acha o veículo pelo id e devolve undefined para um que não existe', () => {
+    const vehicles = loadVehicles(SCENE_DATA);
+    const index = vehicleIndex(vehicles, 'one-1');
+    expect(index).toBeDefined();
+    expect(vehicles[index as number].name).toBe('Koenigsegg One:1');
+    expect(vehicleIndex(vehicles, 'nope')).toBeUndefined();
   });
 });

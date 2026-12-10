@@ -95,6 +95,12 @@ export function loadVehicles(data: readonly SceneVehicleData[]): LoadedVehicle[]
   return loaded;
 }
 
+/** O índice do veículo com este id, ou undefined se ele não tem pontos gerados. */
+export function vehicleIndex(vehicles: readonly LoadedVehicle[], id: string): number | undefined {
+  const index = vehicles.findIndex((vehicle) => vehicle.id === id);
+  return index < 0 ? undefined : index;
+}
+
 /**
  * Uma ordem sorteada dos veículos (os índices de 0 a `count - 1`, cada um uma vez).
  * Com `avoidFirst`, esse veículo não abre a ordem: na virada de uma rodada para a

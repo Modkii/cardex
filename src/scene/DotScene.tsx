@@ -37,7 +37,7 @@ import {
 } from '@shopify/react-native-skia';
 import { useIsFocused } from 'expo-router';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { PixelRatio, Pressable, StyleSheet, View, type GestureResponderEvent } from 'react-native';
+import { PixelRatio, Pressable, StyleSheet, View, type GestureResponderEvent, type HostInstance } from 'react-native';
 import {
   Easing,
   useDerivedValue,
@@ -52,12 +52,13 @@ import { useTheme } from '@/theme/theme';
 import { tokens } from '@/theme/tokens';
 
 import { SCENE_DATA } from './data';
+import { useSceneAnchor } from './sceneAnchor';
 import { GROUND_SKSL, groundUniforms, inkRgb } from './groundShader';
 import { MORPH_SECONDS, morphStep, planMorph, silhouetteOpacity } from './morph';
 import { DOT_COUNT, DOT_RADIUS, sceneLayout } from './sceneConfig';
 import { SPARK_COUNT, SPARK_STRIDE, planSparks, sparkStep } from './sparks';
 import { autoAdvanceEnabled, useAppActive, useAutoAdvance } from './useAutoAdvance';
-import { loadVehicles, nextInOrder, shuffledOrder, type LoadedVehicle } from './vehicles';
+import { loadVehicles, nextInOrder, shuffledOrder, vehicleIndex, type LoadedVehicle } from './vehicles';
 
 /** O maior ponto tem tamanho 1,12; o sprite é desenhado com folga para ele. */
 const MAX_DOT_SIZE = 1.2;
@@ -79,7 +80,7 @@ function groundEffect(): SkRuntimeEffect | null {
 let vehiclesCache: LoadedVehicle[] | undefined;
 
 /** Os veículos com pontos gerados. Dados fora do combinado deixam a cena vazia, sem derrubar a tela. */
-function sceneVehicles(): LoadedVehicle[] {
+export function sceneVehicles(): LoadedVehicle[] {
   if (vehiclesCache !== undefined) return vehiclesCache;
   let loaded: LoadedVehicle[] = [];
   try {
@@ -157,23 +158,50 @@ export interface DotSceneProps {
   width: number;
   /** false quando a cena saiu da vista (página rolada, painel por cima): pausa o movimento e a troca automática. */
   visible?: boolean;
+  /** Abre neste veículo (a abertura do app abre no One:1); desconhecido ou ausente, num sorteado. */
+  firstVehicleId?: string;
+  /** Não desenha os pontos do carro (a abertura desenha os dela por cima); o chão, o céu e a silhueta continuam. */
+  dotsHidden?: boolean;
+  /** false segura a troca, do intervalo e do toque, enquanto a abertura está por cima. */
+  autoAdvance?: boolean;
 }
 
-export function DotScene({ width, visible = true }: DotSceneProps) {
+export function DotScene({ width, visible = true, firstVehicleId, dotsHidden = false, autoAdvance = true }: DotSceneProps) {
   const vehicles = sceneVehicles();
   const theme = useTheme();
   if (vehicles.length === 0 || width <= 0) return null;
   // O sprite dos pontos é pintado uma vez, na cor do tema: trocar de tema monta a cena de novo.
-  return <SceneCanvas key={theme.name} vehicles={vehicles} width={width} visible={visible} />;
+  return (
+    <SceneCanvas
+      key={theme.name}
+      vehicles={vehicles}
+      width={width}
+      visible={visible}
+      firstVehicleId={firstVehicleId}
+      dotsHidden={dotsHidden}
+      allowSwap={autoAdvance}
+    />
+  );
 }
 
 interface SceneCanvasProps {
   vehicles: LoadedVehicle[];
   width: number;
   visible: boolean;
+  firstVehicleId: string | undefined;
+  dotsHidden: boolean;
+  allowSwap: boolean;
 }
 
-function SceneCanvas({ vehicles, width, visible }: SceneCanvasProps) {
+/** Uma ordem sorteada; com `firstId` conhecido, ele vai para a frente e o resto segue sorteado. */
+function openingOrder(vehicles: readonly LoadedVehicle[], firstId: string | undefined): readonly number[] {
+  const order = shuffledOrder(vehicles.length);
+  const forced = firstId !== undefined ? vehicleIndex(vehicles, firstId) : undefined;
+  if (forced === undefined) return order;
+  return [forced, ...order.filter((i) => i !== forced)];
+}
+
+function SceneCanvas({ vehicles, width, visible, firstVehicleId, dotsHidden, allowSwap }: SceneCanvasProps) {
   const theme = useTheme();
   const layout = sceneLayout(width);
   const focused = useIsFocused();
@@ -182,7 +210,7 @@ function SceneCanvas({ vehicles, width, visible }: SceneCanvasProps) {
   /** A cena está na tela, na frente do usuário. */
   const showing = focused && visible && appActive;
   // A ordem dos carros é sorteada a cada vez que a cena abre e a cada rodada (pedido do Gabriel, 2026-12-09).
-  const [round, setRound] = useState(() => ({ order: shuffledOrder(vehicles.length) as readonly number[], position: 0 }));
+  const [round, setRound] = useState(() => ({ order: openingOrder(vehicles, firstVehicleId), position: 0 }));
   const index = round.order[round.position] ?? 0;
   const [first] = useState(index);
   const [previous, setPrevious] = useState(first);
@@ -293,7 +321,8 @@ function SceneCanvas({ vehicles, width, visible }: SceneCanvasProps) {
 
   function handlePress(event?: GestureResponderEvent) {
     // Com a cena pausada o worklet não atenderia o pedido: o rótulo mudaria e os pontos, não.
-    if (!showing) return;
+    // Com a abertura por cima, o carro fica parado até ela entregar os pontos.
+    if (!showing || !allowSwap) return;
     const upcoming = nextInOrder(round.order, round.position, (avoidFirst) =>
       shuffledOrder(vehicles.length, Math.random, avoidFirst),
     );
@@ -320,7 +349,7 @@ function SceneCanvas({ vehicles, width, visible }: SceneCanvasProps) {
   }
 
   // Sem toque, o próximo veículo entra sozinho; cada troca (do toque ou do intervalo) recomeça a contagem.
-  const autoAdvance = autoAdvanceEnabled({ focused, visible, appActive, reducedMotion, count: vehicles.length });
+  const autoAdvance = allowSwap && autoAdvanceEnabled({ focused, visible, appActive, reducedMotion, count: vehicles.length });
   useAutoAdvance(autoAdvance, index, () => handlePress());
 
   const previousImage = previous !== index ? silhouettes[previous] : null;
@@ -328,8 +357,30 @@ function SceneCanvas({ vehicles, width, visible }: SceneCanvasProps) {
   const previousBox = vehicles[previous].silhouette;
   const currentBox = vehicle.silhouette;
 
+  // A abertura precisa saber onde a cena está na tela para entregar os pontos da logo no lugar do carro.
+  const { report } = useSceneAnchor();
+  const pressable = useRef<HostInstance>(null);
+  function handleLayout() {
+    pressable.current?.measureInWindow((x, y) => {
+      if (Number.isFinite(x) && Number.isFinite(y)) report({ x, y, scale: layout.scale });
+    });
+  }
+  // Se o que está acima da cena muda de tamanho (a área segura chegando depois do primeiro
+  // layout), a cena anda sem receber outro onLayout: enquanto a abertura espera, ela mede de novo.
+  const measureAgain = useRef(handleLayout);
+  useEffect(() => {
+    measureAgain.current = handleLayout;
+  });
+  useEffect(() => {
+    if (!dotsHidden) return;
+    const timers = [400, 1200].map((ms) => setTimeout(() => measureAgain.current(), ms));
+    return () => timers.forEach(clearTimeout);
+  }, [dotsHidden]);
+
   return (
     <Pressable
+      ref={pressable}
+      onLayout={handleLayout}
       onPress={handlePress}
       accessibilityRole="button"
       accessibilityLabel={`${vehicle.name}, ${vehicle.classLabel}. Trocar de veículo.`}
@@ -375,10 +426,10 @@ function SceneCanvas({ vehicles, width, visible }: SceneCanvasProps) {
               <BlendColor color={theme.colors.bg} mode="srcIn" />
             </Image>
           ) : null}
-          {resources !== null ? (
+          {resources !== null && !dotsHidden ? (
             <Atlas image={resources.sprite} sprites={resources.sprites} transforms={transforms} sampling={ATLAS_SAMPLING} />
           ) : null}
-          {resources !== null ? (
+          {resources !== null && !dotsHidden ? (
             <Atlas
               image={resources.sprite}
               sprites={resources.sparkSprites}
